@@ -3,7 +3,7 @@
   "ticker": "CMCSA",
   "name_en": "Comcast",
   "name_zh": "康卡斯特",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mid-mega caps ($50B–$100B). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,190 +11,190 @@
     "notes_en": "Industry value-chain template plus curated rivals for the US mcap $50B–$100B batch. No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "telecom-v1",
+    "modelId": "telecom-cable-v1",
     "references": [
-      "Industry model `telecom-v1`",
+      "Industry model `telecom-cable-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json marketCap screen: USD 50B ≤ mcap < 100B",
       "Mega ≥$100B batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "telecom-v1",
-    "label_zh": "電信營運價值鏈",
-    "label_en": "Telecom operator value chain",
-    "description_zh": "網路設備 → 頻譜／鐵塔 → 設備／OEM → 內容／應用 → 企業／零售客戶。",
-    "description_en": "Network gear → spectrum/towers → devices/OEMs → content/apps → enterprise/retail."
+    "id": "telecom-cable-v1",
+    "label_zh": "有線寬頻營運價值鏈",
+    "label_en": "Cable broadband operator value chain",
+    "description_zh": "網路設備 → CPE → 雲／OSS → 廣告科技 → 支付。自有／授權內容≠向串流對手採購上游。",
+    "description_en": "Network gear → CPE → cloud/OSS → ad-tech → payments. Owned/licensed content is not a Netflix/Disney procurement upstream."
   },
   "stages": [
     {
-      "id": "equipment",
+      "id": "network-gear",
       "order": 1,
-      "label_zh": "網路設備／無線基礎設施",
-      "label_en": "Network equipment / RAN",
-      "summary_zh": "RAN、傳輸與核心網設備。",
-      "summary_en": "RAN, transport, core gear.",
+      "label_zh": "網路／光傳輸設備",
+      "label_en": "Network / optical gear",
+      "summary_zh": "HFC／光纖與路由交換設備。",
+      "summary_en": "HFC/fiber and routing/switching gear.",
       "players": [
         {
           "ticker": "CSCO",
           "name_en": "Cisco Systems",
           "name_zh": "思科",
-          "role_zh": "思科：網路設備／無線基礎設施代表性玩家",
-          "role_en": "Cisco Systems: representative player in Network equipment / RAN",
+          "role_zh": "思科：網路／光傳輸設備代表性玩家",
+          "role_en": "Cisco Systems: representative player in Network / optical gear",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "ERIC",
-          "name_en": "Ericsson",
-          "name_zh": "Ericsson",
-          "role_zh": "Ericsson：網路設備／無線基礎設施代表性玩家",
-          "role_en": "Ericsson: representative player in Network equipment / RAN",
-          "exchange": "NASDAQ"
+          "ticker": "ANET",
+          "name_en": "Arista Networks",
+          "name_zh": "Arista 網路",
+          "role_zh": "Arista 網路：網路／光傳輸設備代表性玩家",
+          "role_en": "Arista Networks: representative player in Network / optical gear",
+          "exchange": "NYSE"
         },
         {
           "ticker": "NOK",
           "name_en": "Nokia",
           "name_zh": "Nokia",
-          "role_zh": "Nokia：網路設備／無線基礎設施代表性玩家",
-          "role_en": "Nokia: representative player in Network equipment / RAN",
+          "role_zh": "Nokia：網路／光傳輸設備代表性玩家",
+          "role_en": "Nokia: representative player in Network / optical gear",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "towers",
+      "id": "cpe-devices",
       "order": 2,
-      "label_zh": "鐵塔／頻譜／回傳",
-      "label_en": "Towers / spectrum / backhaul",
-      "summary_zh": "站址、頻譜與光纖回傳。",
-      "summary_en": "Sites, spectrum, fiber backhaul.",
-      "players": [
-        {
-          "ticker": "AMT",
-          "name_en": "American Tower",
-          "name_zh": "美國電塔",
-          "role_zh": "美國電塔：鐵塔／頻譜／回傳代表性玩家",
-          "role_en": "American Tower: representative player in Towers / spectrum / backhaul",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "CCI",
-          "name_en": "Crown Castle",
-          "name_zh": "Crown Castle",
-          "role_zh": "Crown Castle：鐵塔／頻譜／回傳代表性玩家",
-          "role_en": "Crown Castle: representative player in Towers / spectrum / backhaul",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "SBAC",
-          "name_en": "SBA Communications",
-          "name_zh": "SBA Communications",
-          "role_zh": "SBA Communications：鐵塔／頻譜／回傳代表性玩家",
-          "role_en": "SBA Communications: representative player in Towers / spectrum / backhaul",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "devices",
-      "order": 3,
-      "label_zh": "終端裝置／OEM",
-      "label_en": "Handsets / OEMs",
-      "summary_zh": "手機與 CPE 供應。",
-      "summary_en": "Handsets and CPE supply.",
+      "label_zh": "CPE／終端",
+      "label_en": "CPE / devices",
+      "summary_zh": "機上盒、閘道與消費終端鄰近。",
+      "summary_en": "Set-tops, gateways, and consumer-device adjacency.",
       "players": [
         {
           "ticker": "AAPL",
           "name_en": "Apple",
           "name_zh": "蘋果",
-          "role_zh": "蘋果：終端裝置／OEM代表性玩家",
-          "role_en": "Apple: representative player in Handsets / OEMs",
+          "role_zh": "蘋果：CPE／終端代表性玩家",
+          "role_en": "Apple: representative player in CPE / devices",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "005930.KS",
           "name_en": "Samsung Electronics",
           "name_zh": "三星電子",
-          "role_zh": "三星電子：終端裝置／OEM代表性玩家",
-          "role_en": "Samsung Electronics: representative player in Handsets / OEMs",
+          "role_zh": "三星電子：CPE／終端代表性玩家",
+          "role_en": "Samsung Electronics: representative player in CPE / devices",
           "exchange": "KRX",
           "listedInApp": false
         },
         {
           "ticker": "SONY",
           "name_en": "Sony",
-          "name_zh": "Sony",
-          "role_zh": "Sony：終端裝置／OEM代表性玩家",
-          "role_en": "Sony: representative player in Handsets / OEMs",
+          "name_zh": "索尼",
+          "role_zh": "索尼：CPE／終端代表性玩家",
+          "role_en": "Sony: representative player in CPE / devices",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "content",
-      "order": 4,
-      "label_zh": "內容／應用生態",
-      "label_en": "Content / app ecosystem",
-      "summary_zh": "串流、雲遊戲與 App。",
-      "summary_en": "Streaming, cloud gaming, apps.",
+      "id": "cloud-oss",
+      "order": 3,
+      "label_zh": "雲／OSS／BSS",
+      "label_en": "Cloud / OSS / BSS",
+      "summary_zh": "寬頻營運與串流平台雲。",
+      "summary_en": "Broadband ops and streaming-platform cloud.",
       "players": [
-        {
-          "ticker": "NFLX",
-          "name_en": "Netflix",
-          "name_zh": "網飛",
-          "role_zh": "網飛：內容／應用生態代表性玩家",
-          "role_en": "Netflix: representative player in Content / app ecosystem",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "DIS",
-          "name_en": "The Walt Disney",
-          "name_zh": "迪士尼",
-          "role_zh": "迪士尼：內容／應用生態代表性玩家",
-          "role_en": "The Walt Disney: representative player in Content / app ecosystem",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "GOOG",
-          "name_en": "Alphabet",
-          "name_zh": "Alphabet（Google）",
-          "role_zh": "Alphabet（Google）：內容／應用生態代表性玩家",
-          "role_en": "Alphabet: representative player in Content / app ecosystem",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "零售／企業客戶",
-      "label_en": "Retail / enterprise customers",
-      "summary_zh": "消費門號與企業專線。",
-      "summary_en": "Consumer lines and enterprise.",
-      "players": [
-        {
-          "ticker": "AMZN",
-          "name_en": "Amazon.com",
-          "name_zh": "亞馬遜",
-          "role_zh": "亞馬遜：零售／企業客戶代表性玩家",
-          "role_en": "Amazon.com: representative player in Retail / enterprise customers",
-          "exchange": "NASDAQ"
-        },
         {
           "ticker": "MSFT",
           "name_en": "Microsoft",
           "name_zh": "微軟",
-          "role_zh": "微軟：零售／企業客戶代表性玩家",
-          "role_en": "Microsoft: representative player in Retail / enterprise customers",
+          "role_zh": "微軟：雲／OSS／BSS代表性玩家",
+          "role_en": "Microsoft: representative player in Cloud / OSS / BSS",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "JPM",
-          "name_en": "JPMorgan Chase & Co.",
-          "name_zh": "摩根大通",
-          "role_zh": "摩根大通：零售／企業客戶代表性玩家",
-          "role_en": "JPMorgan Chase & Co.: representative player in Retail / enterprise customers",
+          "ticker": "AMZN",
+          "name_en": "Amazon.com",
+          "name_zh": "亞馬遜",
+          "role_zh": "亞馬遜：雲／OSS／BSS代表性玩家",
+          "role_en": "Amazon.com: representative player in Cloud / OSS / BSS",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "ORCL",
+          "name_en": "Oracle",
+          "name_zh": "甲骨文",
+          "role_zh": "甲骨文：雲／OSS／BSS代表性玩家",
+          "role_en": "Oracle: representative player in Cloud / OSS / BSS",
           "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "ads-tech",
+      "order": 4,
+      "label_zh": "廣告／流量科技",
+      "label_en": "Ads / traffic tech",
+      "summary_zh": "影音與寬頻廣告科技夥伴。",
+      "summary_en": "Video and broadband ad-tech partners.",
+      "players": [
+        {
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：廣告／流量科技代表性玩家",
+          "role_en": "Alphabet: representative player in Ads / traffic tech",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：廣告／流量科技代表性玩家",
+          "role_en": "Meta Platforms: representative player in Ads / traffic tech",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "APP",
+          "name_en": "AppLovin",
+          "name_zh": "AppLovin",
+          "role_zh": "AppLovin：廣告／流量科技代表性玩家",
+          "role_en": "AppLovin: representative player in Ads / traffic tech",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 5,
+      "label_zh": "支付／帳單清算",
+      "label_en": "Payments / billing rails",
+      "summary_zh": "訂閱帳單與電子支付。",
+      "summary_en": "Subscription billing and e-pay.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／帳單清算代表性玩家",
+          "role_en": "Visa: representative player in Payments / billing rails",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／帳單清算代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / billing rails",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PYPL",
+          "name_en": "PayPal",
+          "name_zh": "PayPal",
+          "role_zh": "PayPal：支付／帳單清算代表性玩家",
+          "role_en": "PayPal: representative player in Payments / billing rails",
+          "exchange": "NASDAQ"
         }
       ]
     }
@@ -231,15 +231,6 @@
       "basis_zh": "有線／寬頻對手",
       "basis_en": "Cable / broadband rival",
       "exchange": "NASDAQ"
-    },
-    {
-      "ticker": "DISH",
-      "name_en": "EchoStar / Dish",
-      "name_zh": "Dish",
-      "basis_zh": "有線／寬頻對手",
-      "basis_en": "Cable / broadband rival",
-      "exchange": "NASDAQ",
-      "listedInApp": false
     }
   ]
 }

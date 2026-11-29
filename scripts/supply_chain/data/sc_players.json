@@ -3563,5 +3563,142 @@
       "META",
       "APP"
     ]
+  },
+  "energy-ioc-v1": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "chemicals": [
+      "DOW",
+      "LYB",
+      "DD"
+    ],
+    "equipment": [
+      "CAT",
+      "HON",
+      "GEV"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ]
+  },
+  "energy-ep-v1": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "energy-midstream-v1": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "COP",
+      "EOG",
+      "OXY"
+    ],
+    "offtake": [
+      "NEE",
+      "DUK",
+      "SO"
+    ]
+  },
+  "energy-refining-v1": {
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "process-tech": [
+      "HON",
+      "EMR",
+      "DD"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "CASY",
+      "MUSA",
+      "COST"
+    ]
+  },
+  "telecom-wireless-v1": {
+    "equipment": [
+      "CSCO",
+      "ERIC",
+      "NOK"
+    ],
+    "towers": [
+      "AMT",
+      "CCI",
+      "SBAC"
+    ],
+    "devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "cloud-oss": [
+      "MSFT",
+      "AMZN",
+      "ORCL"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "PYPL"
+    ]
+  },
+  "telecom-cable-v1": {
+    "network-gear": [
+      "CSCO",
+      "ANET",
+      "NOK"
+    ],
+    "cpe-devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "cloud-oss": [
+      "MSFT",
+      "AMZN",
+      "ORCL"
+    ],
+    "ads-tech": [
+      "GOOG",
+      "META",
+      "APP"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "PYPL"
+    ]
   }
 }

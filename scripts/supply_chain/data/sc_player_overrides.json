@@ -248,24 +248,24 @@
       "HAL",
       "BKR"
     ],
-    "upstream": [
-      "COP",
-      "EOG",
-      "OXY"
-    ],
     "midstream": [
       "ENB",
       "KMI",
       "WMB"
     ],
-    "refining": [
-      "MPC",
-      "VLO",
-      "PSX"
+    "chemicals": [
+      "DOW",
+      "LYB",
+      "DD"
     ],
-    "marketing": [
-      "DAL",
+    "equipment": [
       "CAT",
+      "HON",
+      "GEV"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
       "UNP"
     ]
   },
@@ -4223,6 +4223,376 @@
       "2318.HK",
       "1299.HK",
       "0005.HK"
+    ]
+  },
+  "CVX": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "PAA"
+    ],
+    "chemicals": [
+      "LYB",
+      "APD",
+      "DD"
+    ],
+    "equipment": [
+      "HON",
+      "ETN",
+      "GEV"
+    ],
+    "customers": [
+      "UAL",
+      "DAL",
+      "CSX"
+    ]
+  },
+  "SHEL": {
+    "services": [
+      "BKR",
+      "SLB",
+      "HAL"
+    ],
+    "midstream": [
+      "WMB",
+      "EPD",
+      "KMI"
+    ],
+    "chemicals": [
+      "DOW",
+      "LIN",
+      "APD"
+    ],
+    "equipment": [
+      "CAT",
+      "GEV",
+      "IR"
+    ],
+    "customers": [
+      "DAL",
+      "FDX",
+      "UNP"
+    ]
+  },
+  "BP": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "ENB",
+      "WMB",
+      "EPD"
+    ],
+    "chemicals": [
+      "LYB",
+      "LIN",
+      "DD"
+    ],
+    "equipment": [
+      "HON",
+      "CAT",
+      "ETN"
+    ],
+    "customers": [
+      "UAL",
+      "UNP",
+      "FDX"
+    ]
+  },
+  "TTE": {
+    "services": [
+      "HAL",
+      "SLB",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "PAA",
+      "ENB"
+    ],
+    "chemicals": [
+      "DOW",
+      "LYB",
+      "APD"
+    ],
+    "equipment": [
+      "GEV",
+      "HON",
+      "IR"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "NSC"
+    ]
+  },
+  "PBR": {
+    "services": [
+      "BKR",
+      "HAL",
+      "SLB"
+    ],
+    "midstream": [
+      "WMB",
+      "PAA",
+      "KMI"
+    ],
+    "chemicals": [
+      "DD",
+      "LIN",
+      "DOW"
+    ],
+    "equipment": [
+      "CAT",
+      "IR",
+      "GEV"
+    ],
+    "customers": [
+      "UAL",
+      "FDX",
+      "CSX"
+    ]
+  },
+  "EQNR": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "WMB",
+      "PAA"
+    ],
+    "chemicals": [
+      "APD",
+      "LYB",
+      "EMN"
+    ],
+    "equipment": [
+      "ETN",
+      "HON",
+      "CAT"
+    ],
+    "customers": [
+      "DAL",
+      "UNP",
+      "FDX"
+    ]
+  },
+  "COP": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "CNQ": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "KMI",
+      "EPD",
+      "PAA"
+    ],
+    "offtake": [
+      "VLO",
+      "PSX",
+      "MPC"
+    ]
+  },
+  "ENB": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "COP",
+      "EOG",
+      "OXY"
+    ],
+    "offtake": [
+      "NEE",
+      "DUK",
+      "SO"
+    ]
+  },
+  "MPC": {
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "process-tech": [
+      "HON",
+      "EMR",
+      "DD"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "CASY",
+      "MUSA",
+      "COST"
+    ]
+  },
+  "T": {
+    "equipment": [
+      "CSCO",
+      "ERIC",
+      "NOK"
+    ],
+    "towers": [
+      "AMT",
+      "CCI",
+      "SBAC"
+    ],
+    "devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "cloud-oss": [
+      "MSFT",
+      "AMZN",
+      "ORCL"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "PYPL"
+    ]
+  },
+  "VZ": {
+    "equipment": [
+      "ERIC",
+      "NOK",
+      "ANET"
+    ],
+    "towers": [
+      "CCI",
+      "SBAC",
+      "AMT"
+    ],
+    "devices": [
+      "005930.KS",
+      "AAPL",
+      "SONY"
+    ],
+    "cloud-oss": [
+      "AMZN",
+      "MSFT",
+      "EQIX"
+    ],
+    "payments": [
+      "MA",
+      "V",
+      "AXP"
+    ]
+  },
+  "TMUS": {
+    "equipment": [
+      "NOK",
+      "CSCO",
+      "ANET"
+    ],
+    "towers": [
+      "SBAC",
+      "AMT",
+      "CCI"
+    ],
+    "devices": [
+      "AAPL",
+      "SONY",
+      "005930.KS"
+    ],
+    "cloud-oss": [
+      "ORCL",
+      "MSFT",
+      "EQIX"
+    ],
+    "payments": [
+      "PYPL",
+      "V",
+      "MA"
+    ]
+  },
+  "CMCSA": {
+    "network-gear": [
+      "CSCO",
+      "ANET",
+      "NOK"
+    ],
+    "cpe-devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "cloud-oss": [
+      "MSFT",
+      "AMZN",
+      "ORCL"
+    ],
+    "ads-tech": [
+      "GOOG",
+      "META",
+      "APP"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "PYPL"
+    ]
+  },
+  "CHTR": {
+    "network-gear": [
+      "ANET",
+      "CIEN",
+      "CSCO"
+    ],
+    "cpe-devices": [
+      "005930.KS",
+      "SONY",
+      "AAPL"
+    ],
+    "cloud-oss": [
+      "AMZN",
+      "ORCL",
+      "EQIX"
+    ],
+    "ads-tech": [
+      "META",
+      "TTD",
+      "APP"
+    ],
+    "payments": [
+      "MA",
+      "AXP",
+      "PYPL"
     ]
   }
 }

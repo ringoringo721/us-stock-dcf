@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ticker": "XOM",
-  "name_en": "Exxonmobil Holdings Corporation",
+  "name_en": "Exxonmobil",
   "name_zh": "埃克森美孚",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mega-cap ≥$100B expansion. Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates and spot review on NVDA/MSFT/JPM. Preview-before-merge.",
@@ -11,187 +11,187 @@
     "notes_en": "Industry value-chain template plus curated rivals for the US mcap≥$100B batch. No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "energy-integrated-v1",
+    "modelId": "energy-ioc-v1",
     "references": [
-      "Industry model `energy-integrated-v1`",
+      "Industry model `energy-ioc-v1`",
       "cache/us_universe.json marketCap ≥ USD 100B screen",
       "AAPL curated seed shape on main (schema reference)"
     ]
   },
   "model": {
-    "id": "energy-integrated-v1",
-    "label_zh": "綜合油氣價值鏈",
-    "label_en": "Integrated oil & gas value chain",
-    "description_zh": "油服／設備 → 上游開採 → 中游管輸 → 煉製化工 → 零售／航煤客戶。",
-    "description_en": "Oilfield services → upstream → midstream → refining/chem → retail/jet customers."
+    "id": "energy-ioc-v1",
+    "label_zh": "綜合油氣（IOC）價值鏈",
+    "label_en": "Integrated oil & gas (IOC) value chain",
+    "description_zh": "油服 → 第三方中游 → 石化夥伴 → 工程裝備 → 航煤／工業客戶。同業 E&P／煉廠只列對手，不進階段。",
+    "description_en": "OFS → third-party midstream → petchem partners → engineering equipment → jet/industrial customers. Peer E&P/refiners stay rivals only."
   },
   "stages": [
     {
       "id": "services",
       "order": 1,
-      "label_zh": "油服／設備",
-      "label_en": "Oilfield services / equipment",
-      "summary_zh": "鑽完井與油田服務。",
+      "label_zh": "油服／設備服務",
+      "label_en": "Oilfield services",
+      "summary_zh": "鑽完井與油田服務供應。",
       "summary_en": "Drilling and oilfield services.",
       "players": [
         {
           "ticker": "SLB",
           "name_en": "Schlumberger",
           "name_zh": "斯倫貝謝",
-          "role_zh": "斯倫貝謝：油服／設備代表性玩家",
-          "role_en": "Schlumberger: representative player in Oilfield services / equipment",
+          "role_zh": "斯倫貝謝：油服／設備服務代表性玩家",
+          "role_en": "Schlumberger: representative player in Oilfield services",
           "exchange": "NYSE"
         },
         {
           "ticker": "HAL",
           "name_en": "Halliburton",
           "name_zh": "哈里伯頓",
-          "role_zh": "哈里伯頓：油服／設備代表性玩家",
-          "role_en": "Halliburton: representative player in Oilfield services / equipment",
+          "role_zh": "哈里伯頓：油服／設備服務代表性玩家",
+          "role_en": "Halliburton: representative player in Oilfield services",
           "exchange": "NYSE"
         },
         {
           "ticker": "BKR",
           "name_en": "Baker Hughes",
           "name_zh": "貝克休斯",
-          "role_zh": "貝克休斯：油服／設備代表性玩家",
-          "role_en": "Baker Hughes: representative player in Oilfield services / equipment",
+          "role_zh": "貝克休斯：油服／設備服務代表性玩家",
+          "role_en": "Baker Hughes: representative player in Oilfield services",
           "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "upstream",
-      "order": 2,
-      "label_zh": "上游勘探開發",
-      "label_en": "Upstream E&P",
-      "summary_zh": "勘探開發與權益油。",
-      "summary_en": "Exploration and production.",
-      "players": [
-        {
-          "ticker": "COP",
-          "name_en": "ConocoPhillips",
-          "name_zh": "康菲石油",
-          "role_zh": "康菲石油：上游勘探開發代表性玩家",
-          "role_en": "ConocoPhillips: representative player in Upstream E&P",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EOG",
-          "name_en": "EOG Resources",
-          "name_zh": "EOG 能源",
-          "role_zh": "EOG 能源：上游勘探開發代表性玩家",
-          "role_en": "EOG Resources: representative player in Upstream E&P",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "OXY",
-          "name_en": "Occidental",
-          "name_zh": "西方石油",
-          "role_zh": "西方石油：上游勘探開發代表性玩家",
-          "role_en": "Occidental: representative player in Upstream E&P",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
       "id": "midstream",
-      "order": 3,
-      "label_zh": "中游管輸／液化",
-      "label_en": "Midstream / LNG",
-      "summary_zh": "管線、儲運與 LNG。",
-      "summary_en": "Pipelines, storage, LNG.",
+      "order": 2,
+      "label_zh": "第三方中游管輸",
+      "label_en": "Third-party midstream",
+      "summary_zh": "管線、儲運與接管夥伴。",
+      "summary_en": "Pipeline, storage, and takeaway partners.",
       "players": [
         {
           "ticker": "ENB",
           "name_en": "Enbridge Inc.",
           "name_zh": "恩橋公司",
-          "role_zh": "恩橋公司：中游管輸／液化代表性玩家",
-          "role_en": "Enbridge Inc.: representative player in Midstream / LNG",
+          "role_zh": "恩橋公司：第三方中游管輸代表性玩家",
+          "role_en": "Enbridge Inc.: representative player in Third-party midstream",
           "exchange": "NYSE"
         },
         {
           "ticker": "KMI",
           "name_en": "Kinder Morgan",
           "name_zh": "金德摩根",
-          "role_zh": "金德摩根：中游管輸／液化代表性玩家",
-          "role_en": "Kinder Morgan: representative player in Midstream / LNG",
+          "role_zh": "金德摩根：第三方中游管輸代表性玩家",
+          "role_en": "Kinder Morgan: representative player in Third-party midstream",
           "exchange": "NYSE"
         },
         {
           "ticker": "WMB",
           "name_en": "Williams",
           "name_zh": "威廉斯公司",
-          "role_zh": "威廉斯公司：中游管輸／液化代表性玩家",
-          "role_en": "Williams: representative player in Midstream / LNG",
+          "role_zh": "威廉斯公司：第三方中游管輸代表性玩家",
+          "role_en": "Williams: representative player in Third-party midstream",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "refining",
-      "order": 4,
-      "label_zh": "煉製／化工",
-      "label_en": "Refining / chemicals",
-      "summary_zh": "煉廠與石化下游。",
-      "summary_en": "Refineries and downstream chem.",
+      "id": "chemicals",
+      "order": 3,
+      "label_zh": "石化／化學夥伴",
+      "label_en": "Petchem / chemical partners",
+      "summary_zh": "烯烴與基礎化學下游夥伴（非同業煉廠）。",
+      "summary_en": "Olefins and base-chem partners — not peer refiners.",
       "players": [
         {
-          "ticker": "MPC",
-          "name_en": "Marathon Petroleum Corporation",
-          "name_zh": "馬拉松石油",
-          "role_zh": "馬拉松石油：煉製／化工代表性玩家",
-          "role_en": "Marathon Petroleum Corporation: representative player in Refining / chemicals",
+          "ticker": "DOW",
+          "name_en": "Dow",
+          "name_zh": "陶氏化學",
+          "role_zh": "陶氏化學：石化／化學夥伴代表性玩家",
+          "role_en": "Dow: representative player in Petchem / chemical partners",
           "exchange": "NYSE"
         },
         {
-          "ticker": "VLO",
-          "name_en": "Valero",
-          "name_zh": "維萊羅",
-          "role_zh": "維萊羅：煉製／化工代表性玩家",
-          "role_en": "Valero: representative player in Refining / chemicals",
+          "ticker": "LYB",
+          "name_en": "LyondellBasell",
+          "name_zh": "LyondellBasell",
+          "role_zh": "LyondellBasell：石化／化學夥伴代表性玩家",
+          "role_en": "LyondellBasell: representative player in Petchem / chemical partners",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PSX",
-          "name_en": "Phillips 66",
-          "name_zh": "菲利普斯66",
-          "role_zh": "菲利普斯66：煉製／化工代表性玩家",
-          "role_en": "Phillips 66: representative player in Refining / chemicals",
+          "ticker": "DD",
+          "name_en": "DuPont",
+          "name_zh": "杜邦",
+          "role_zh": "杜邦：石化／化學夥伴代表性玩家",
+          "role_en": "DuPont: representative player in Petchem / chemical partners",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "marketing",
+      "id": "equipment",
+      "order": 4,
+      "label_zh": "工程／動力裝備",
+      "label_en": "Engineering / power equipment",
+      "summary_zh": "專案工程、動力與工業裝備。",
+      "summary_en": "Project engineering, power, and industrial equipment.",
+      "players": [
+        {
+          "ticker": "CAT",
+          "name_en": "Caterpillar",
+          "name_zh": "開拓重工",
+          "role_zh": "開拓重工：工程／動力裝備代表性玩家",
+          "role_en": "Caterpillar: representative player in Engineering / power equipment",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "HON",
+          "name_en": "Honeywell",
+          "name_zh": "漢威聯合",
+          "role_zh": "漢威聯合：工程／動力裝備代表性玩家",
+          "role_en": "Honeywell: representative player in Engineering / power equipment",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "GEV",
+          "name_en": "GE Vernova",
+          "name_zh": "GE Vernova",
+          "role_zh": "GE Vernova：工程／動力裝備代表性玩家",
+          "role_en": "GE Vernova: representative player in Engineering / power equipment",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "customers",
       "order": 5,
-      "label_zh": "零售／航煤／工業客戶",
-      "label_en": "Retail / jet / industrial customers",
-      "summary_zh": "加油站、航空與工業使用者。",
-      "summary_en": "Fuel retail, aviation, industrials.",
+      "label_zh": "航煤／工業客戶",
+      "label_en": "Jet / industrial customers",
+      "summary_zh": "航空與貨運／工業燃料客戶。",
+      "summary_en": "Aviation and freight/industrial fuel customers.",
       "players": [
         {
           "ticker": "DAL",
           "name_en": "Delta Air Lines",
           "name_zh": "達美航空",
-          "role_zh": "達美航空：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Delta Air Lines: representative player in Retail / jet / industrial customers",
+          "role_zh": "達美航空：航煤／工業客戶代表性玩家",
+          "role_en": "Delta Air Lines: representative player in Jet / industrial customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar Inc.",
-          "name_zh": "卡特彼勒",
-          "role_zh": "卡特彼勒：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Caterpillar Inc.: representative player in Retail / jet / industrial customers",
-          "exchange": "NYSE"
+          "ticker": "UAL",
+          "name_en": "United Airlines",
+          "name_zh": "聯合航空",
+          "role_zh": "聯合航空：航煤／工業客戶代表性玩家",
+          "role_en": "United Airlines: representative player in Jet / industrial customers",
+          "exchange": "NASDAQ"
         },
         {
           "ticker": "UNP",
-          "name_en": "Union Pacific Corporation",
-          "name_zh": "聯合太平洋",
-          "role_zh": "聯合太平洋：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Union Pacific Corporation: representative player in Retail / jet / industrial customers",
+          "name_en": "Union Pacific",
+          "name_zh": "聯合太平洋鐵路",
+          "role_zh": "聯合太平洋鐵路：航煤／工業客戶代表性玩家",
+          "role_en": "Union Pacific: representative player in Jet / industrial customers",
           "exchange": "NYSE"
         }
       ]
@@ -200,7 +200,7 @@
   "competitors": [
     {
       "ticker": "CVX",
-      "name_en": "Chevron Corporation",
+      "name_en": "Chevron",
       "name_zh": "雪佛龍",
       "basis_zh": "油氣產品對手",
       "basis_en": "Oil & gas product rival",
@@ -208,7 +208,7 @@
     },
     {
       "ticker": "SHEL",
-      "name_en": "Shell plc",
+      "name_en": "Shell",
       "name_zh": "殼牌",
       "basis_zh": "油氣產品對手",
       "basis_en": "Oil & gas product rival",
@@ -217,7 +217,7 @@
     {
       "ticker": "BP",
       "name_en": "BP",
-      "name_zh": "英國石油",
+      "name_zh": "BP",
       "basis_zh": "油氣產品對手",
       "basis_en": "Oil & gas product rival",
       "exchange": "NYSE"

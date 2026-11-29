@@ -1,13 +1,11 @@
 {
-  "megaTotal": 159,
+  "megaTotal": 162,
   "excludedAAPL": true,
-  "written": 3,
+  "written": 1,
   "failures": [],
   "tickers": [
-    "WMT",
-    "COST",
-    "TJX"
+    "TMUS"
   ],
   "dryRun": false,
-  "date": "2026-11-27"
+  "date": "2026-11-29"
 }
