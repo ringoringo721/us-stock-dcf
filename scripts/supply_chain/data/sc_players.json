@@ -4566,5 +4566,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-facility-services-v1": {
+    "cleaning-chems": [
+      "ECL",
+      "CLX",
+      "CHD"
+    ],
+    "food-distribution": [
+      "SYY",
+      "USFD",
+      "PFGC"
+    ],
+    "cre-customers": [
+      "CBRE",
+      "JLL",
+      "PLD"
+    ],
+    "workforce-payroll": [
+      "ADP",
+      "PAYX",
+      "PCTY"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }

@@ -7843,29 +7843,24 @@
   ],
   "CTAS": [
     [
-      "UNF",
-      "制服／設施服務對手",
-      "Uniform / facility-services rival"
-    ],
-    [
       "ARMK",
-      "制服／設施服務對手",
-      "Uniform / facility-services rival"
+      "制服／餐飲設施服務對手",
+      "Uniform / foodservice / facility-services rival"
     ],
     [
       "ROL",
-      "制服／設施服務對手",
-      "Uniform / facility-services rival"
+      "設施／害蟲防治服務對手",
+      "Facility / pest-control services rival"
     ],
     [
-      "ABM",
-      "制服／設施服務對手",
-      "Uniform / facility-services rival"
+      "WM",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ],
     [
-      "HCSG",
-      "制服／設施服務對手",
-      "Uniform / facility-services rival"
+      "RSG",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ]
   ],
   "RSG": [
@@ -15463,8 +15458,8 @@
   "ROL": [
     [
       "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "制服／設施服務對手",
+      "Uniform / facility-services rival"
     ],
     [
       "ARMK",
@@ -15472,14 +15467,14 @@
       "Uniform / foodservice / facility-services rival"
     ],
     [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "WM",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ],
     [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "RSG",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ]
   ],
   "SSNC": [
@@ -18531,23 +18526,23 @@
   "ARMK": [
     [
       "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "制服／設施服務對手",
+      "Uniform / facility-services rival"
     ],
     [
       "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "設施／害蟲防治服務對手",
+      "Facility / pest-control services rival"
     ],
     [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "WM",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ],
     [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "RSG",
+      "廢棄物／設施清潔鄰近對手",
+      "Waste / facility-cleaning adjacency rival"
     ]
   ],
   "COKE": [
