@@ -4411,6 +4411,19 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "貨到付款與卡清算鄰近。", "summary_en": "COD and card-settlement adjacency."},
         ],
     },
+    "rail-equipment-v1": {
+        "label_zh": "軌道設備價值鏈",
+        "label_en": "Rail equipment value chain",
+        "description_zh": "金屬材料 → 控制／自動化 → 零件／MRO → 一級鐵路客戶 → 車隊融資。一級鐵路是客戶不是對手；重工／軌道設備鄰近對手只進對手弧。",
+        "description_en": "Metals → controls / automation → parts / MRO → Class I railroad customers → fleet finance. Class I operators are customers, not rivals; heavy-equipment / rail-gear adjacency rivals stay rivals only.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "金屬／材料", "label_en": "Metals / materials", "summary_zh": "鋼材與工業金屬。", "summary_en": "Steel and industrial metals."},
+            {"id": "controls", "order": 2, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "列車控制與工業自動化鄰近。", "summary_en": "Train-control and industrial-automation adjacency."},
+            {"id": "parts-mro", "order": 3, "label_zh": "零件／維修耗材", "label_en": "Parts / MRO", "summary_zh": "工業零件與 MRO 通路。", "summary_en": "Industrial parts and MRO channels."},
+            {"id": "customers", "order": 4, "label_zh": "一級鐵路客戶", "label_en": "Class I railroad customers", "summary_zh": "北美一級鐵路營運客戶（非對手）。", "summary_en": "North American Class I operator customers — not rivals."},
+            {"id": "fleet-finance", "order": 5, "label_zh": "車隊／設備融資", "label_en": "Fleet / equipment finance", "summary_zh": "銀行設備融資鄰近。", "summary_en": "Bank equipment-finance adjacency."},
+        ],
+    },
 }
 
 
@@ -4594,7 +4607,7 @@ TICKER_MODEL: dict[str, str] = {
     "TEL": "hardware-value-chain-v1",
     "ASX": "semiconductor-osat-v1",
     "WDC": "semiconductor-memory-v1",
-    "JCI": "hvac-equip-v1",
+    "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
     "VRT": "industrials-v1",
@@ -4997,6 +5010,7 @@ TICKER_MODEL: dict[str, str] = {
     "FDX": "us-express-parcel-v1",
     "TT": "hvac-equip-v1",
     "CARR": "hvac-equip-v1",
+    "WAB": "rail-equipment-v1",
 }
 
 

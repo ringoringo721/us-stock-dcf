@@ -4296,5 +4296,32 @@
       "JPM",
       "USB"
     ]
+  },
+  "rail-equipment-v1": {
+    "materials": [
+      "NUE",
+      "FCX",
+      "DOW"
+    ],
+    "controls": [
+      "HON",
+      "ROK",
+      "TXN"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "ITW"
+    ],
+    "customers": [
+      "UNP",
+      "CSX",
+      "NSC"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ]
   }
 }
