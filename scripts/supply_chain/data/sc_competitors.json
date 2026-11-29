@@ -14696,29 +14696,24 @@
   ],
   "JBHT": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
       "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
       "XPO",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
+    ],
+    [
+      "KNX",
+      "卡車貨運／區域對手",
+      "Trucking / regional rival"
+    ],
+    [
+      "TFII",
+      "卡車貨運／區域對手",
+      "Trucking / regional rival"
     ]
   ],
   "AFRM": [

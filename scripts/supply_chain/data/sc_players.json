@@ -4458,5 +4458,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-intermodal-v1": {
+    "rail-partners": [
+      "UNP",
+      "CSX",
+      "NSC"
+    ],
+    "truck-oem": [
+      "PCAR",
+      "OSK",
+      "F"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "shippers": [
+      "WMT",
+      "TGT",
+      "COST"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "EMR"
+    ]
   }
 }
