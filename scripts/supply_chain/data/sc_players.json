@@ -3664,6 +3664,28 @@
       "COST"
     ]
   },
+  "energy-royalty-v1": {
+    "title": [
+      "FNF",
+      "FAF",
+      "ORI"
+    ],
+    "operators": [
+      "FANG",
+      "OXY",
+      "PR"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "water": [
+      "XYL",
+      "PNR",
+      "WMS"
+    ]
+  },
   "telecom-wireless-v1": {
     "equipment": [
       "CSCO",

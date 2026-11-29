@@ -4213,6 +4213,18 @@ MODELS: dict[str, dict] = {
             {"id": "retail-channel", "order": 4, "label_zh": "燃料零售通路", "label_en": "Fuel retail channel", "summary_zh": "便利店／加油與倉儲燃料通路。", "summary_en": "C-store/fuel and warehouse fuel channels."},
         ],
     },
+    "energy-royalty-v1": {
+        "label_zh": "礦權／地表權利金價值鏈",
+        "label_en": "Mineral / surface royalty value chain",
+        "description_zh": "產權保險 → 作業者承租客戶 → 地役／接管中游 → 水源／產水裝備。同業權利金／地表只列對手；作業者是客戶不是對手。",
+        "description_en": "Title insurance → operator lessees → easement/takeaway midstream → water/produced-water gear. Peer royalty/surface names stay rivals only — operators are customers, not rivals.",
+        "stages": [
+            {"id": "title", "order": 1, "label_zh": "產權／權利保險", "label_en": "Title / rights insurance", "summary_zh": "礦權與地表產權保險／權利審查。", "summary_en": "Mineral and surface title insurance / rights review."},
+            {"id": "operators", "order": 2, "label_zh": "作業者承租／用水客戶", "label_en": "Operator lessee / water customers", "summary_zh": "Permian 作業者為租約與水源客戶（非權利金對手）。", "summary_en": "Permian operators as lease and water customers — not royalty rivals."},
+            {"id": "midstream", "order": 3, "label_zh": "地役／接管中游", "label_en": "Easement / takeaway midstream", "summary_zh": "管線地役與產量接管中游。", "summary_en": "Pipeline easements and production takeaway midstream."},
+            {"id": "water", "order": 4, "label_zh": "水源／產水裝備", "label_en": "Source / produced-water equipment", "summary_zh": "水源、產水處置與流體裝備。", "summary_en": "Source water, produced-water handling, and fluid gear."},
+        ],
+    },
     "telecom-wireless-v1": {
         "label_zh": "無線電信營運價值鏈",
         "label_en": "Wireless telecom operator value chain",
@@ -4771,6 +4783,11 @@ TICKER_MODEL: dict[str, str] = {
     "IMO": "energy-ioc-v1",
     "CVE": "energy-ioc-v1",  # was wrongly locked to energy-integrated-v1
     "EC": "energy-ioc-v1",
+    # Batch 14 — Permian mineral/surface royalties + VIST LatAm E&P
+    "TPL": "energy-royalty-v1",
+    "LB": "energy-royalty-v1",
+    "VNOM": "energy-royalty-v1",
+    "VIST": "energy-ep-v1",  # Vista = Vaca Muerta operator, not a royalty co
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

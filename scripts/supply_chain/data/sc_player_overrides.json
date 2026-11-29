@@ -5310,5 +5310,88 @@
       "DAL",
       "UNP"
     ]
+  },
+  "TPL": {
+    "title": [
+      "FNF",
+      "FAF",
+      "ORI"
+    ],
+    "operators": [
+      "FANG",
+      "OXY",
+      "PR"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "water": [
+      "XYL",
+      "PNR",
+      "WMS"
+    ]
+  },
+  "LB": {
+    "title": [
+      "FAF",
+      "ORI",
+      "FNF"
+    ],
+    "operators": [
+      "DVN",
+      "PR",
+      "OXY"
+    ],
+    "midstream": [
+      "EPD",
+      "PAA",
+      "WES"
+    ],
+    "water": [
+      "PNR",
+      "WMS",
+      "IEX"
+    ]
+  },
+  "VNOM": {
+    "title": [
+      "ORI",
+      "FNF",
+      "FAF"
+    ],
+    "operators": [
+      "FANG",
+      "DVN",
+      "MTDR"
+    ],
+    "midstream": [
+      "MPLX",
+      "WES",
+      "KMI"
+    ],
+    "water": [
+      "XYL",
+      "IEX",
+      "DOV"
+    ]
+  },
+  "VIST": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "KMI"
+    ],
+    "offtake": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ]
   }
 }
