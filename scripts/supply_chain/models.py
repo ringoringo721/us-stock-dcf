@@ -3447,6 +3447,20 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與房產資訊流量。", "summary_en": "Search, social, and housing-info traffic."},
         ],
     },
+    # Batch 23 — factory-built / modular homes (not site-built DHI pad; not F&B CD-v1)
+    "manufactured-housing-v1": {
+        "label_zh": "製造／組合住宅價值鏈",
+        "label_en": "Manufactured / modular housing value chain",
+        "description_zh": "結構材 → 飾面／系統 → 交屋物流 → 消費／住宅融資 → 購屋流量。",
+        "description_en": "Structural supply → finishes/systems → delivery logistics → consumer/housing finance → homebuyer traffic.",
+        "stages": [
+            {"id": "lumber-structural", "order": 1, "label_zh": "木材／結構供應", "label_en": "Lumber / structural supply", "summary_zh": "木材、結構板與建材經銷貨源。", "summary_en": "Lumber, panels, and building-products distributor supply."},
+            {"id": "finishes-systems", "order": 2, "label_zh": "飾面／建築系統", "label_en": "Finishes / building systems", "summary_zh": "隔熱、五金與塗料飾面。", "summary_en": "Insulation, fixtures, and coatings."},
+            {"id": "logistics", "order": 3, "label_zh": "交屋／重貨物流", "label_en": "Delivery / heavy logistics", "summary_zh": "工廠至基地的重貨配送。", "summary_en": "Factory-to-site heavy delivery."},
+            {"id": "finance", "order": 4, "label_zh": "消費／住宅融資", "label_en": "Consumer / housing finance", "summary_zh": "車貸式／消費金融與銀行按揭鄰近。", "summary_en": "Consumer finance and mortgage-bank adjacency."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與房產資訊流量。", "summary_en": "Search, social, and housing-info traffic."},
+        ],
+    },
     "installed-building-products-v1": {
         "label_zh": "安裝建材承包價值鏈",
         "label_en": "Installed building products value chain",
@@ -4785,6 +4799,9 @@ TICKER_MODEL: dict[str, str] = {
     "PHM": "residential-homebuilder-v1",
     "NVR": "residential-homebuilder-v1",
     "TOL": "residential-homebuilder-v1",
+    # Batch 23 — manufactured/modular homes (not site-built; not F&B CD-v1)
+    "CVCO": "manufactured-housing-v1",
+    "SKY": "manufactured-housing-v1",
     "IBP": "installed-building-products-v1",
     "BLDR": "building-products-distribution-v1",
     "QXO": "building-products-distribution-v1",
