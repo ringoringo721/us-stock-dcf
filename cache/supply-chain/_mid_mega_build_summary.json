@@ -1,10 +1,11 @@
 {
   "midTotal": 152,
-  "written": 1,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CTAS"
+    "CMI",
+    "PCAR"
   ],
   "dryRun": false,
   "date": "2026-11-29",
