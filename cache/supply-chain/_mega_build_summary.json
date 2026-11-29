@@ -1,12 +1,9 @@
 {
-  "megaTotal": 162,
-  "excludedAAPL": true,
-  "written": 2,
-  "failures": [],
-  "tickers": [
-    "YPF",
-    "PBR-A"
+  "written": [
+    "GOOG",
+    "META",
+    "AMZN"
   ],
-  "dryRun": false,
-  "date": "2026-11-29"
+  "date": "2026-11-29",
+  "note": "Batch 16 platform mega stage∩rival fix"
 }

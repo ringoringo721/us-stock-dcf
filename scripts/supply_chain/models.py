@@ -4448,6 +4448,10 @@ TICKER_MODEL: dict[str, str] = {
     "PDD": "ecommerce-retail-v1",
     "JD": "ecommerce-retail-v1",
     "VIPS": "ecommerce-retail-v1",
+    # Batch 16 — platform mega; GOOG Class C seed (universe lists GOOGL)
+    "GOOG": "internet-platform-v1",
+    "META": "internet-platform-v1",
+    # AMZN stays ecommerce-retail-v1 (fulfillment/last-mile); cloud rivals stay rivals-only
     # Mid-mega ($50–100B) specialty overrides
     "TEL": "hardware-value-chain-v1",  # TE Connectivity — components, not fabless silicon
     "ASX": "semiconductor-osat-v1",  # ASE — OSAT / advanced packaging (not foundry)

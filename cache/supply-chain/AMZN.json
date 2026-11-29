@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ticker": "AMZN",
-  "name_en": "Amazon.com, Inc.",
+  "name_en": "Amazon.com",
   "name_zh": "亞馬遜",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mega-cap ≥$100B expansion. Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates and spot review on NVDA/MSFT/JPM. Preview-before-merge.",
@@ -36,25 +36,25 @@
       "players": [
         {
           "ticker": "PG",
-          "name_en": "The Procter & Gamble Company",
-          "name_zh": "寶潔",
-          "role_zh": "寶潔：品牌／賣家供應代表性玩家",
-          "role_en": "The Procter & Gamble Company: representative player in Brands / seller supply",
+          "name_en": "Procter & Gamble",
+          "name_zh": "寶僑",
+          "role_zh": "寶僑：品牌／賣家供應代表性玩家",
+          "role_en": "Procter & Gamble: representative player in Brands / seller supply",
           "exchange": "NYSE"
         },
         {
           "ticker": "SONY",
-          "name_en": "Sony Group Corporation",
+          "name_en": "Sony",
           "name_zh": "索尼",
           "role_zh": "索尼：品牌／賣家供應代表性玩家",
-          "role_en": "Sony Group Corporation: representative player in Brands / seller supply",
+          "role_en": "Sony: representative player in Brands / seller supply",
           "exchange": "NYSE"
         },
         {
           "ticker": "NKE",
           "name_en": "Nike",
-          "name_zh": "耐克",
-          "role_zh": "耐克：品牌／賣家供應代表性玩家",
+          "name_zh": "耐吉",
+          "role_zh": "耐吉：品牌／賣家供應代表性玩家",
           "role_en": "Nike: representative player in Brands / seller supply",
           "exchange": "NYSE"
         }
@@ -70,18 +70,18 @@
       "players": [
         {
           "ticker": "PLD",
-          "name_en": "Prologis, Inc.",
+          "name_en": "Prologis",
           "name_zh": "普洛斯 (Prologis)",
           "role_zh": "普洛斯 (Prologis)：倉儲／履約代表性玩家",
-          "role_en": "Prologis, Inc.: representative player in Warehousing / fulfillment",
+          "role_en": "Prologis: representative player in Warehousing / fulfillment",
           "exchange": "NYSE"
         },
         {
           "ticker": "EQIX",
-          "name_en": "Equinix, Inc.",
+          "name_en": "Equinix",
           "name_zh": "Equinix",
           "role_zh": "Equinix：倉儲／履約代表性玩家",
-          "role_en": "Equinix, Inc.: representative player in Warehousing / fulfillment",
+          "role_en": "Equinix: representative player in Warehousing / fulfillment",
           "exchange": "NASDAQ"
         },
         {
@@ -104,26 +104,26 @@
       "players": [
         {
           "ticker": "V",
-          "name_en": "Visa Inc.",
+          "name_en": "Visa",
           "name_zh": "威士卡",
           "role_zh": "威士卡：支付／金融代表性玩家",
-          "role_en": "Visa Inc.: representative player in Payments / fintech",
+          "role_en": "Visa: representative player in Payments / fintech",
           "exchange": "NYSE"
         },
         {
           "ticker": "MA",
-          "name_en": "Mastercard Incorporated",
+          "name_en": "Mastercard",
           "name_zh": "萬事達卡",
           "role_zh": "萬事達卡：支付／金融代表性玩家",
-          "role_en": "Mastercard Incorporated: representative player in Payments / fintech",
+          "role_en": "Mastercard: representative player in Payments / fintech",
           "exchange": "NYSE"
         },
         {
           "ticker": "AXP",
-          "name_en": "American Express Company",
+          "name_en": "American Express",
           "name_zh": "美國運通",
           "role_zh": "美國運通：支付／金融代表性玩家",
-          "role_en": "American Express Company: representative player in Payments / fintech",
+          "role_en": "American Express: representative player in Payments / fintech",
           "exchange": "NYSE"
         }
       ]
@@ -137,28 +137,28 @@
       "summary_en": "Search, social, retail media.",
       "players": [
         {
-          "ticker": "GOOG",
-          "name_en": "Alphabet Inc.",
-          "name_zh": "Alphabet（Google）",
-          "role_zh": "Alphabet（Google）：流量／廣告獲客代表性玩家",
-          "role_en": "Alphabet Inc.: representative player in Traffic / ad acquisition",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "META",
-          "name_en": "Meta Platforms, Inc.",
-          "name_zh": "Meta (臉書)",
-          "role_zh": "Meta (臉書)：流量／廣告獲客代表性玩家",
-          "role_en": "Meta Platforms, Inc.: representative player in Traffic / ad acquisition",
+          "ticker": "TTD",
+          "name_en": "Trade Desk",
+          "name_zh": "Trade Desk",
+          "role_zh": "Trade Desk：流量／廣告獲客代表性玩家",
+          "role_en": "Trade Desk: representative player in Traffic / ad acquisition",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "APP",
-          "name_en": "AppLovin Corporation",
+          "name_en": "AppLovin",
           "name_zh": "AppLovin",
           "role_zh": "AppLovin：流量／廣告獲客代表性玩家",
-          "role_en": "AppLovin Corporation: representative player in Traffic / ad acquisition",
+          "role_en": "AppLovin: representative player in Traffic / ad acquisition",
           "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "SNAP",
+          "name_en": "Snap",
+          "name_zh": "Snap",
+          "role_zh": "Snap：流量／廣告獲客代表性玩家",
+          "role_en": "Snap: representative player in Traffic / ad acquisition",
+          "exchange": "NYSE"
         }
       ]
     },
@@ -173,25 +173,25 @@
         {
           "ticker": "UPS",
           "name_en": "United Parcel Service",
-          "name_zh": "聯合包裹",
-          "role_zh": "聯合包裹：最後一哩／宅配代表性玩家",
+          "name_zh": "優比速",
+          "role_zh": "優比速：最後一哩／宅配代表性玩家",
           "role_en": "United Parcel Service: representative player in Last-mile delivery",
           "exchange": "NYSE"
         },
         {
           "ticker": "FDX",
           "name_en": "FedEx",
-          "name_zh": "FedEx",
-          "role_zh": "FedEx：最後一哩／宅配代表性玩家",
+          "name_zh": "聯邦快遞",
+          "role_zh": "聯邦快遞：最後一哩／宅配代表性玩家",
           "role_en": "FedEx: representative player in Last-mile delivery",
           "exchange": "NYSE"
         },
         {
           "ticker": "UNP",
-          "name_en": "Union Pacific Corporation",
-          "name_zh": "聯合太平洋",
-          "role_zh": "聯合太平洋：最後一哩／宅配代表性玩家",
-          "role_en": "Union Pacific Corporation: representative player in Last-mile delivery",
+          "name_en": "Union Pacific",
+          "name_zh": "聯合太平洋鐵路",
+          "role_zh": "聯合太平洋鐵路：最後一哩／宅配代表性玩家",
+          "role_en": "Union Pacific: representative player in Last-mile delivery",
           "exchange": "NYSE"
         }
       ]
@@ -200,15 +200,15 @@
   "competitors": [
     {
       "ticker": "WMT",
-      "name_en": "Walmart Inc.",
+      "name_en": "Walmart",
       "name_zh": "沃爾瑪",
       "basis_zh": "美國綜合零售／電商對手",
       "basis_en": "US general merchandise/e-comm rival",
-      "exchange": "NASDAQ"
+      "exchange": "NYSE"
     },
     {
       "ticker": "COST",
-      "name_en": "Costco Wholesale Corporation",
+      "name_en": "Costco Wholesale",
       "name_zh": "好市多",
       "basis_zh": "倉儲會員／零售對手",
       "basis_en": "Warehouse club/retail rival",
@@ -216,7 +216,7 @@
     },
     {
       "ticker": "MSFT",
-      "name_en": "Microsoft Corporation",
+      "name_en": "Microsoft",
       "name_zh": "微軟",
       "basis_zh": "雲端（AWS vs Azure）對手",
       "basis_en": "Cloud (AWS vs Azure) rival",
@@ -224,7 +224,7 @@
     },
     {
       "ticker": "GOOG",
-      "name_en": "Alphabet Inc.",
+      "name_en": "Alphabet",
       "name_zh": "Alphabet（Google）",
       "basis_zh": "雲／廣告／購物入口競爭",
       "basis_en": "Cloud/ads/shopping-entry competition",
@@ -232,7 +232,7 @@
     },
     {
       "ticker": "BABA",
-      "name_en": "Alibaba Group Holding Limited",
+      "name_en": "Alibaba",
       "name_zh": "阿里巴巴",
       "basis_zh": "全球電商競爭",
       "basis_en": "Global e-comm competition",

@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ticker": "META",
-  "name_en": "Meta Platforms, Inc.",
+  "name_en": "Meta Platforms",
   "name_zh": "Meta (臉書)",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mega-cap ≥$100B expansion. Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates and spot review on NVDA/MSFT/JPM. Preview-before-merge.",
@@ -36,26 +36,26 @@
       "players": [
         {
           "ticker": "EQIX",
-          "name_en": "Equinix, Inc.",
+          "name_en": "Equinix",
           "name_zh": "Equinix",
           "role_zh": "Equinix：雲端／網路基礎設施代表性玩家",
-          "role_en": "Equinix, Inc.: representative player in Cloud / network infrastructure",
+          "role_en": "Equinix: representative player in Cloud / network infrastructure",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "ANET",
-          "name_en": "Arista Networks, Inc.",
+          "name_en": "Arista Networks",
           "name_zh": "Arista 網路",
           "role_zh": "Arista 網路：雲端／網路基礎設施代表性玩家",
-          "role_en": "Arista Networks, Inc.: representative player in Cloud / network infrastructure",
+          "role_en": "Arista Networks: representative player in Cloud / network infrastructure",
           "exchange": "NYSE"
         },
         {
           "ticker": "NVDA",
-          "name_en": "NVIDIA Corporation",
+          "name_en": "NVIDIA",
           "name_zh": "輝達",
           "role_zh": "輝達：雲端／網路基礎設施代表性玩家",
-          "role_en": "NVIDIA Corporation: representative player in Cloud / network infrastructure",
+          "role_en": "NVIDIA: representative player in Cloud / network infrastructure",
           "exchange": "NASDAQ"
         }
       ]
@@ -69,27 +69,27 @@
       "summary_en": "Media, music, short-form, creator tools.",
       "players": [
         {
-          "ticker": "NFLX",
-          "name_en": "Netflix, Inc.",
-          "name_zh": "網飛",
-          "role_zh": "網飛：內容／創作者生態代表性玩家",
-          "role_en": "Netflix, Inc.: representative player in Content / creator ecosystem",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SPOT",
-          "name_en": "Spotify Technology S.A.",
-          "name_zh": "Spotify",
-          "role_zh": "Spotify：內容／創作者生態代表性玩家",
-          "role_en": "Spotify Technology S.A.: representative player in Content / creator ecosystem",
+          "ticker": "RBLX",
+          "name_en": "Roblox",
+          "name_zh": "Roblox",
+          "role_zh": "Roblox：內容／創作者生態代表性玩家",
+          "role_en": "Roblox: representative player in Content / creator ecosystem",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DIS",
-          "name_en": "The Walt Disney Company",
-          "name_zh": "迪士尼",
-          "role_zh": "迪士尼：內容／創作者生態代表性玩家",
-          "role_en": "The Walt Disney Company: representative player in Content / creator ecosystem",
+          "ticker": "TTWO",
+          "name_en": "Take-Two",
+          "name_zh": "Take-Two 互動",
+          "role_zh": "Take-Two 互動：內容／創作者生態代表性玩家",
+          "role_en": "Take-Two: representative player in Content / creator ecosystem",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "U",
+          "name_en": "Unity Software",
+          "name_zh": "Unity",
+          "role_zh": "Unity：內容／創作者生態代表性玩家",
+          "role_en": "Unity Software: representative player in Content / creator ecosystem",
           "exchange": "NYSE"
         }
       ]
@@ -97,34 +97,34 @@
     {
       "id": "ads",
       "order": 3,
-      "label_zh": "廣告／資料變現",
+      "label_zh": "廣告／數據變現",
       "label_en": "Ads / data monetization",
       "summary_zh": "廣告科技與測量夥伴。",
       "summary_en": "Ad-tech and measurement partners.",
       "players": [
         {
-          "ticker": "GOOG",
-          "name_en": "Alphabet Inc.",
-          "name_zh": "Alphabet（Google）",
-          "role_zh": "Alphabet（Google）：廣告／資料變現代表性玩家",
-          "role_en": "Alphabet Inc.: representative player in Ads / data monetization",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "TTD",
-          "name_en": "Trade Desk",
-          "name_zh": "Trade Desk",
-          "role_zh": "Trade Desk：廣告／資料變現代表性玩家",
-          "role_en": "Trade Desk: representative player in Ads / data monetization",
-          "exchange": "NASDAQ"
-        },
-        {
           "ticker": "APP",
-          "name_en": "AppLovin Corporation",
+          "name_en": "AppLovin",
           "name_zh": "AppLovin",
-          "role_zh": "AppLovin：廣告／資料變現代表性玩家",
-          "role_en": "AppLovin Corporation: representative player in Ads / data monetization",
+          "role_zh": "AppLovin：廣告／數據變現代表性玩家",
+          "role_en": "AppLovin: representative player in Ads / data monetization",
           "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "RDDT",
+          "name_en": "Reddit",
+          "name_zh": "Reddit",
+          "role_zh": "Reddit：廣告／數據變現代表性玩家",
+          "role_en": "Reddit: representative player in Ads / data monetization",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PINS",
+          "name_en": "Pinterest",
+          "name_zh": "Pinterest",
+          "role_zh": "Pinterest：廣告／數據變現代表性玩家",
+          "role_en": "Pinterest: representative player in Ads / data monetization",
+          "exchange": "NYSE"
         }
       ]
     },
@@ -138,10 +138,10 @@
       "players": [
         {
           "ticker": "AAPL",
-          "name_en": "Apple Inc.",
+          "name_en": "Apple",
           "name_zh": "蘋果",
           "role_zh": "蘋果：裝置／作業系統入口代表性玩家",
-          "role_en": "Apple Inc.: representative player in Devices / OS entry points",
+          "role_en": "Apple: representative player in Devices / OS entry points",
           "exchange": "NASDAQ"
         },
         {
@@ -155,10 +155,10 @@
         },
         {
           "ticker": "QCOM",
-          "name_en": "QUALCOMM Incorporated",
+          "name_en": "Qualcomm",
           "name_zh": "高通",
           "role_zh": "高通：裝置／作業系統入口代表性玩家",
-          "role_en": "QUALCOMM Incorporated: representative player in Devices / OS entry points",
+          "role_en": "Qualcomm: representative player in Devices / OS entry points",
           "exchange": "NASDAQ"
         }
       ]
@@ -173,26 +173,26 @@
       "players": [
         {
           "ticker": "V",
-          "name_en": "Visa Inc.",
+          "name_en": "Visa",
           "name_zh": "威士卡",
           "role_zh": "威士卡：支付／商務閉環代表性玩家",
-          "role_en": "Visa Inc.: representative player in Payments / commerce loop",
+          "role_en": "Visa: representative player in Payments / commerce loop",
           "exchange": "NYSE"
         },
         {
           "ticker": "MA",
-          "name_en": "Mastercard Incorporated",
+          "name_en": "Mastercard",
           "name_zh": "萬事達卡",
           "role_zh": "萬事達卡：支付／商務閉環代表性玩家",
-          "role_en": "Mastercard Incorporated: representative player in Payments / commerce loop",
+          "role_en": "Mastercard: representative player in Payments / commerce loop",
           "exchange": "NYSE"
         },
         {
           "ticker": "SHOP",
-          "name_en": "Shopify Inc.",
+          "name_en": "Shopify",
           "name_zh": "Shopify",
           "role_zh": "Shopify：支付／商務閉環代表性玩家",
-          "role_en": "Shopify Inc.: representative player in Payments / commerce loop",
+          "role_en": "Shopify: representative player in Payments / commerce loop",
           "exchange": "NASDAQ"
         }
       ]
@@ -201,7 +201,7 @@
   "competitors": [
     {
       "ticker": "GOOG",
-      "name_en": "Alphabet Inc.",
+      "name_en": "Alphabet",
       "name_zh": "Alphabet（Google）",
       "basis_zh": "數位廣告對手",
       "basis_en": "Digital advertising rival",
@@ -219,13 +219,13 @@
       "ticker": "TTD",
       "name_en": "Trade Desk",
       "name_zh": "Trade Desk",
-      "basis_zh": "程式化廣告預算競爭",
+      "basis_zh": "程序化廣告預算競爭",
       "basis_en": "Programmatic ad-budget competition",
       "exchange": "NASDAQ"
     },
     {
       "ticker": "AMZN",
-      "name_en": "Amazon.com, Inc.",
+      "name_en": "Amazon.com",
       "name_zh": "亞馬遜",
       "basis_zh": "零售媒體廣告競爭",
       "basis_en": "Retail media ads competition",
