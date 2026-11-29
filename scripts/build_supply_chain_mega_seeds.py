@@ -398,6 +398,11 @@ STAGE_TICKER_ALIAS: dict[str, str] = {
     "SJW": "HTO",
     "GOLD": "B",  # Barrick Gold → Barrick Mining
 }
+# Dual-class / alias tickers missing from us_universe screener — borrow peer row mcap.
+# GOOG Class C is not in the universe (GOOGL is); quotes still emit GOOG on traffic stages.
+MCAP_TICKER_ALIAS: dict[str, str] = {
+    "GOOG": "GOOGL",
+}
 STAGE_TICKER_BANNED = {
     "SPCX",
     "MAXR",
@@ -718,6 +723,10 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
     for t in ordered:
         price, prev, chg, as_of = chart_change_and_close(t)
         mcap = mcap_millions.get(t)
+        if mcap is None:
+            alias = MCAP_TICKER_ALIAS.get(t)
+            if alias:
+                mcap = mcap_millions.get(alias)
         quotes[t] = {
             "ticker": t,
             "price": price,
