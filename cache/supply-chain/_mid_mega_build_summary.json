@@ -1,17 +1,11 @@
 {
   "midTotal": 152,
-  "written": 8,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "WMB",
     "EPD",
-    "KMI",
-    "TRP",
-    "LNG",
-    "TRGP",
-    "MPLX",
-    "OKE"
+    "MPLX"
   ],
   "dryRun": false,
   "date": "2026-11-29",

@@ -4190,6 +4190,17 @@ MODELS: dict[str, dict] = {
             {"id": "offtake", "order": 3, "label_zh": "公用承銷", "label_en": "Utility offtake", "summary_zh": "電氣公用終端承銷。", "summary_en": "Electric/gas utility offtakers."},
         ],
     },
+    "energy-midstream-crude-v1": {
+        "label_zh": "原油／NGL 中游管輸價值鏈",
+        "label_en": "Crude / NGL midstream value chain",
+        "description_zh": "管線裝備 → E&P shipper → 煉廠承銷。同業中游只列對手；勿把煉廠標成公用。",
+        "description_en": "Pipeline equipment → E&P shippers → refiner offtake. Peer midstream stays rivals only — refiners are not utilities.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "管線／壓縮裝備", "label_en": "Pipeline / compression equipment", "summary_zh": "鋼材、壓縮與過程控制裝備。", "summary_en": "Steel, compression, and process-control gear."},
+            {"id": "shippers", "order": 2, "label_zh": "E&P 託運客戶", "label_en": "E&P shipper customers", "summary_zh": "上游產量託運客戶（非中游對手）。", "summary_en": "Upstream volume shippers — not midstream rivals."},
+            {"id": "offtake", "order": 3, "label_zh": "煉廠承銷", "label_en": "Refiner offtake", "summary_zh": "獨立煉廠原油／NGL 承銷客戶。", "summary_en": "Independent refiners as crude/NGL offtakers."},
+        ],
+    },
     "energy-refining-v1": {
         "label_zh": "獨立煉廠價值鏈",
         "label_en": "Independent refining value chain",
@@ -4733,21 +4744,21 @@ TICKER_MODEL: dict[str, str] = {
     "CNX": "energy-gas-ep-v1",  # Appalachian gas E&P entrant ≥$5B — not oil integrated pad
     # Batch 11 — midstream cascade (DCF-195); basin-fit shippers/offtake via overrides
     "WMB": "energy-midstream-v1",
-    "EPD": "energy-midstream-v1",
+    "EPD": "energy-midstream-crude-v1",  # crude/NGL → refiner offtake labels (not utility)
     "KMI": "energy-midstream-v1",
     "TRP": "energy-midstream-v1",
     "LNG": "energy-midstream-v1",
-    "TRGP": "energy-midstream-v1",
-    "MPLX": "energy-midstream-v1",
+    "TRGP": "energy-midstream-v1",  # G&P/NGL systems; offtake stays utilities in this tip
+    "MPLX": "energy-midstream-crude-v1",
     "OKE": "energy-midstream-v1",
     "VG": "energy-midstream-v1",
     "CQP": "energy-midstream-v1",
-    "PBA": "energy-midstream-v1",
-    "WES": "energy-midstream-v1",
-    "PAA": "energy-midstream-v1",
+    "PBA": "energy-midstream-crude-v1",
+    "WES": "energy-midstream-crude-v1",
+    "PAA": "energy-midstream-crude-v1",
     "DTM": "energy-midstream-v1",
     "AM": "energy-midstream-v1",
-    "HESM": "energy-midstream-v1",
+    "HESM": "energy-midstream-crude-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

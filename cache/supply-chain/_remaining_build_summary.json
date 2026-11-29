@@ -2,17 +2,13 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 8,
+  "written": 4,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "VG",
-    "CQP",
     "PBA",
     "WES",
     "PAA",
-    "DTM",
-    "AM",
     "HESM"
   ],
   "dryRun": false,

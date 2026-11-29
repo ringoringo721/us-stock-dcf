@@ -11,20 +11,20 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "energy-midstream-v1",
+    "modelId": "energy-midstream-crude-v1",
     "references": [
-      "Industry model `energy-midstream-v1`",
+      "Industry model `energy-midstream-crude-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "energy-midstream-v1",
-    "label_zh": "油氣中游管輸價值鏈",
-    "label_en": "Oil & gas midstream value chain",
-    "description_zh": "管線裝備 → E&P shipper → 公用承銷。同業中游只列對手。",
-    "description_en": "Pipeline equipment → E&P shippers → utility offtake. Peer midstream stays rivals only."
+    "id": "energy-midstream-crude-v1",
+    "label_zh": "原油／NGL 中游管輸價值鏈",
+    "label_en": "Crude / NGL midstream value chain",
+    "description_zh": "管線裝備 → E&P shipper → 煉廠承銷。同業中游只列對手；勿把煉廠標成公用。",
+    "description_en": "Pipeline equipment → E&P shippers → refiner offtake. Peer midstream stays rivals only — refiners are not utilities."
   },
   "stages": [
     {
@@ -98,33 +98,33 @@
     {
       "id": "offtake",
       "order": 3,
-      "label_zh": "公用承銷",
-      "label_en": "Utility offtake",
-      "summary_zh": "電氣公用終端承銷。",
-      "summary_en": "Electric/gas utility offtakers.",
+      "label_zh": "煉廠承銷",
+      "label_en": "Refiner offtake",
+      "summary_zh": "獨立煉廠原油／NGL 承銷客戶。",
+      "summary_en": "Independent refiners as crude/NGL offtakers.",
       "players": [
         {
           "ticker": "VLO",
           "name_en": "Valero",
           "name_zh": "瓦萊羅能源",
-          "role_zh": "瓦萊羅能源：公用承銷代表性玩家",
-          "role_en": "Valero: representative player in Utility offtake",
+          "role_zh": "瓦萊羅能源：煉廠承銷代表性玩家",
+          "role_en": "Valero: representative player in Refiner offtake",
           "exchange": "NYSE"
         },
         {
           "ticker": "PSX",
           "name_en": "Phillips 66",
           "name_zh": "菲利普斯66",
-          "role_zh": "菲利普斯66：公用承銷代表性玩家",
-          "role_en": "Phillips 66: representative player in Utility offtake",
+          "role_zh": "菲利普斯66：煉廠承銷代表性玩家",
+          "role_en": "Phillips 66: representative player in Refiner offtake",
           "exchange": "NYSE"
         },
         {
           "ticker": "MPC",
           "name_en": "Marathon Petroleum",
           "name_zh": "馬拉松原油",
-          "role_zh": "馬拉松原油：公用承銷代表性玩家",
-          "role_en": "Marathon Petroleum: representative player in Utility offtake",
+          "role_zh": "馬拉松原油：煉廠承銷代表性玩家",
+          "role_en": "Marathon Petroleum: representative player in Refiner offtake",
           "exchange": "NYSE"
         }
       ]
