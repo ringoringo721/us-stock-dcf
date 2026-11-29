@@ -339,8 +339,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # China super-app (Tencent-class): WeChat/games/ads/fintech flow — not US internet dump.
-    # Legacy label kept for older seeds; 0700 uses china-platform-builder-v1.
     "china-superapp-v1": {
         "label_zh": "中國超級應用價值鏈（舊）",
         "label_en": "China super-app value chain (legacy)",
@@ -389,9 +387,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Tencent-class: external inputs/partners only. Games/WeChat are self-built — not SC stages.
-    # Revenue context FY2025: VAS~49%, FinTech~31%, Marketing~19% (games stay on rival arc / product story).
-    # NetEase-class: games ~80%+ of revenue — external ops partners only (not self-built game IP).
     "china-games-operator-v1": {
         "label_zh": "中國遊戲運營價值鏈",
         "label_en": "China games operator value chain",
@@ -432,7 +427,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # TME-class: music subscription + social entertainment — licensed labels are EXTERNAL inputs.
     "china-music-platform-v1": {
         "label_zh": "中國音樂／音頻平台價值鏈",
         "label_en": "China music / audio platform value chain",
@@ -481,7 +475,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Bilibili-class: VAS + advertising + mobile games.
     "china-video-community-v1": {
         "label_zh": "中國影音社區價值鏈",
         "label_en": "China video community value chain",
@@ -530,7 +523,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # BOSS Zhipin-class: online recruitment — employers are demand, not "WeChat advertisers".
     "online-recruitment-v1": {
         "label_zh": "線上招聘平台價值鏈",
         "label_en": "Online recruitment platform value chain",
@@ -579,7 +571,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # New Oriental / TAL-class: tutoring & education services fees.
     "china-education-services-v1": {
         "label_zh": "中國教育服務價值鏈",
         "label_en": "China education services value chain",
@@ -628,8 +619,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Shared China internet-platform skeleton (0700 gold shape). Copy is product-neutral —
-    # do not name WeChat/WeChat Pay/Moments; hub-specific 0700 wording lives on the HK seed.
     "china-platform-builder-v1": {
         "label_zh": "中國平台建造／運營價值鏈",
         "label_en": "China platform builder / operator value chain",
@@ -2162,8 +2151,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # US mobility/delivery platforms (UBER/DASH/LYFT): external inputs only.
-    # Platform peers (UBER/DASH/LYFT/GRAB) stay on the rival arc — never a stage.
     "rideshare-v1": {
         "label_zh": "共享出行／即時配送價值鏈",
         "label_en": "Rideshare / mobility value chain",
@@ -2212,7 +2199,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Mobility-first core (UBER / GRAB): no Delivery merchants or brand-ads stages on spider.
     "mobility-core-v1": {
         "label_zh": "出行主鏈（Mobility）",
         "label_en": "Mobility core value chain",
@@ -2253,12 +2239,11 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Legacy SEA super-app template (merchants/ads). GRAB now uses mobility-core-v1.
     "sea-superapp-v1": {
-        "label_zh": "東南亞超級應用價值鏈（舊）",
-        "label_en": "Southeast Asia super-app value chain (legacy)",
-        "description_zh": "舊模板：地圖／雲 → 支付 → 兩輪／運力 → 餐飲商戶 → 品牌廣告。GRAB 已改用 mobility-core-v1。",
-        "description_en": "Legacy template. GRAB now uses mobility-core-v1.",
+        "label_zh": "東南亞超級應用價值鏈",
+        "label_en": "Southeast Asia super-app value chain",
+        "description_zh": "地圖／雲 → 支付 → 兩輪／運力與能源 → 東南亞餐飲零售商戶 → 品牌廣告。平台同業放對手弧。",
+        "description_en": "Maps/cloud → payments → two-wheel/fleet & energy → SEA F&B/retail merchants → brand ads. Platform peers stay on the rival arc.",
         "stages": [
             {
                 "id": "maps-cloud",
@@ -2302,7 +2287,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # OTA marketplace (BKNG/EXPE): commission on third-party travel inventory — not F&B inputs.
     "ota-marketplace-v1": {
         "label_zh": "線上旅遊代理（OTA）價值鏈",
         "label_en": "Online travel agency (OTA) value chain",
@@ -2351,7 +2335,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Airbnb-class short-term lodging marketplace (not hotel ops / F&B template).
     "short-term-lodging-v1": {
         "label_zh": "短租平台價值鏈",
         "label_en": "Short-term lodging marketplace value chain",
@@ -2400,7 +2383,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Roblox-class UGC games platform — virtual currency/subs; no self/rival IP as upstream.
     "games-ugc-platform-v1": {
         "label_zh": "UGC 遊戲平台價值鏈",
         "label_en": "UGC games platform value chain",
@@ -2449,7 +2431,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Take-Two-class publisher: self-developed/published titles stay off stages.
     "games-publisher-v1": {
         "label_zh": "遊戲發行商價值鏈",
         "label_en": "Games publisher value chain",
@@ -2498,7 +2479,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Unity-class engine/create tools — not generic SaaS channel (CDW/SNX) dump.
     "game-engine-v1": {
         "label_zh": "遊戲引擎／創作工具價值鏈",
         "label_en": "Game engine / create-tools value chain",
@@ -2547,7 +2527,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Spotify-class music streaming: labels are COGS/content supply — not NFLX/DIS dump.
     "music-streaming-v1": {
         "label_zh": "音樂串流價值鏈",
         "label_en": "Music streaming value chain",
@@ -2596,7 +2575,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # China express parcel (ZTO-class) — not CAT/DE industrials dump.
     "express-logistics-v1": {
         "label_zh": "快遞／宅配價值鏈",
         "label_en": "Express parcel / logistics value chain",
@@ -2645,7 +2623,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Full Truck Alliance-class digital freight — not SaaS/cloud channel dump.
     "freight-platform-v1": {
         "label_zh": "數位貨運／車貨匹配價值鏈",
         "label_en": "Digital freight / truck-matching value chain",
@@ -2694,7 +2671,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Meituan-class China local services: merchants (not fake "platform peers").
     "china-local-life-v1": {
         "label_zh": "中國本地生活／即配價值鏈",
         "label_en": "China local-life / delivery value chain",
@@ -2740,55 +2716,6 @@ MODELS: dict[str, dict] = {
                 "label_en": "Brand ads / promotion",
                 "summary_zh": "在本地生活平台投放的品牌廣告主。",
                 "summary_en": "Brand advertisers on local-life inventory.",
-            },
-        ],
-    },
-    # Grab-class SEA super-app: mobility + deliveries + fintech — not China local-life copy.
-    "sea-superapp-v1": {
-        "label_zh": "東南亞超級應用價值鏈",
-        "label_en": "Southeast Asia super-app value chain",
-        "description_zh": "地圖／雲 → 支付 → 兩輪／運力與能源 → 東南亞餐飲零售商戶 → 品牌廣告。平台同業放對手弧。",
-        "description_en": "Maps/cloud → payments → two-wheel/fleet & energy → SEA F&B/retail merchants → brand ads. Platform peers stay on the rival arc.",
-        "stages": [
-            {
-                "id": "maps-cloud",
-                "order": 1,
-                "label_zh": "地圖／雲基礎設施",
-                "label_en": "Maps / cloud infrastructure",
-                "summary_zh": "東南亞地圖、路由與雲算力。",
-                "summary_en": "SEA maps, routing, and cloud compute.",
-            },
-            {
-                "id": "payments",
-                "order": 2,
-                "label_zh": "支付／清算",
-                "label_en": "Payments / clearing",
-                "summary_zh": "用戶支付與司機／商戶撥款（含 GrabPay 軌道）。",
-                "summary_en": "User pay-in and driver/merchant payouts (incl. GrabPay rails).",
-            },
-            {
-                "id": "fleet",
-                "order": 3,
-                "label_zh": "兩輪／運力設備／能源",
-                "label_en": "Two-wheel / fleet equipment / energy",
-                "summary_zh": "東南亞機車／兩輪與運力能源供給（非乘用車假扮車隊）。",
-                "summary_en": "SEA scooters/two-wheel and fleet energy — not passenger-car OEMs as fake fleet.",
-            },
-            {
-                "id": "merchants",
-                "order": 4,
-                "label_zh": "東南亞餐飲／零售商戶",
-                "label_en": "SEA F&B / retail merchants",
-                "summary_zh": "GrabFood／商戶訂單背後的東南亞餐飲與零售品牌。",
-                "summary_en": "SEA F&B and retail brands behind GrabFood/merchant orders.",
-            },
-            {
-                "id": "ads",
-                "order": 5,
-                "label_zh": "品牌廣告／推廣變現",
-                "label_en": "Brand ads / promotion",
-                "summary_zh": "在 Grab 庫存投放的全球／區域品牌廣告主。",
-                "summary_en": "Global/regional brand advertisers on Grab inventory.",
             },
         ],
     },
@@ -2888,8 +2815,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-
-
     "precious-metals-v1": {
         "label_zh": "貴金屬礦業價值鏈",
         "label_en": "Precious-metals mining value chain",
@@ -2903,7 +2828,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "珠寶／金條承銷", "label_en": "Jewelry / bullion offtake", "summary_zh": "珠寶商與金條／交易承銷。", "summary_en": "Jewelers and bullion / trading offtake."},
         ],
     },
-
     "auto-dealer-v1": {
         "label_zh": "汽車經銷價值鏈",
         "label_en": "Auto dealership value chain",
@@ -3223,7 +3147,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-
     "auto-parts-retail-v1": {
         "label_zh": "汽車售後零件零售價值鏈",
         "label_en": "Auto aftermarket parts retail value chain",
@@ -3340,7 +3263,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 4, "label_zh": "流量／行銷", "label_en": "Traffic / marketing", "summary_zh": "搜尋、社群與靈感流量。", "summary_en": "Search, social, and inspiration traffic."},
         ],
     },
-    # Batch 6 — apparel / footwear / luxury / off-price / mass retail (DCF-182)
     "athletic-footwear-brand-v1": {
         "label_zh": "運動鞋／休閒鞋品牌價值鏈",
         "label_en": "Athletic / lifestyle footwear brand value chain",
@@ -3419,7 +3341,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／行銷", "label_en": "Traffic / marketing", "summary_zh": "搜尋、社群與應用流量。", "summary_en": "Search, social, and app traffic."},
         ],
     },
-    # Batch 7 — homebuilders + industrial/building wholesale (DCF-191)
     "residential-homebuilder-v1": {
         "label_zh": "住宅建商價值鏈",
         "label_en": "Residential homebuilder value chain",
@@ -3630,8 +3551,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／訂房", "label_en": "Traffic / booking", "summary_zh": "搜尋、社群與 OTA 流量。", "summary_en": "Search, social, and OTA traffic."},
         ],
     },
-
-
     "svod-streaming-v1": {
         "label_zh": "SVOD 串流價值鏈",
         "label_en": "SVOD streaming value chain",
@@ -3745,7 +3664,6 @@ MODELS: dict[str, dict] = {
             {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "權利金與消費支付軌道。", "summary_en": "Royalty and consumer payment rails."},
         ],
     },
-
     "us-racing-gaming-v1": {
         "label_zh": "賽馬／博弈／運彩價值鏈",
         "label_en": "Racing / gaming / wagering value chain",
@@ -3820,8 +3738,6 @@ MODELS: dict[str, dict] = {
             {"id": "capital", "order": 5, "label_zh": "資本／投資人", "label_en": "Capital / investors", "summary_zh": "機構與資管資金。", "summary_en": "Institutional and AM capital."},
         ],
     },
-
-
     "nutrition-ingredients-v1": {
         "label_zh": "營養／食品配料價值鏈",
         "label_en": "Nutrition / food-ingredients value chain",
@@ -3835,7 +3751,6 @@ MODELS: dict[str, dict] = {
             {"id": "retail", "order": 5, "label_zh": "零售／通路", "label_en": "Retail / channel", "summary_zh": "超市與食品服務通路。", "summary_en": "Grocery and foodservice channels."},
         ],
     },
-
     "life-sci-tools-v1": {
         "label_zh": "生命科學分析儀器價值鏈",
         "label_en": "Life-science analytical instruments value chain",
@@ -3849,8 +3764,6 @@ MODELS: dict[str, dict] = {
             {"id": "distribution", "order": 5, "label_zh": "分銷／服務通路", "label_en": "Distribution / service channel", "summary_zh": "儀器經銷與服務網路。", "summary_en": "Instrument distribution and service."},
         ],
     },
-
-
     "airport-ops-v1": {
         "label_zh": "機場營運價值鏈",
         "label_en": "Airport operations value chain",
@@ -3864,7 +3777,6 @@ MODELS: dict[str, dict] = {
             {"id": "capital", "order": 5, "label_zh": "資本／融資", "label_en": "Capital / financing", "summary_zh": "基建融資與機構資金。", "summary_en": "Infra financing and institutional capital."},
         ],
     },
-
     "auto-tier1-v1": {
         "label_zh": "汽車 Tier-1 零組件價值鏈",
         "label_en": "Auto Tier-1 components value chain",
@@ -3878,7 +3790,6 @@ MODELS: dict[str, dict] = {
             {"id": "aftermarket", "order": 5, "label_zh": "售後／經銷通路", "label_en": "Aftermarket / dealer channel", "summary_zh": "零件通路與經銷網絡。", "summary_en": "Parts channel and dealer networks."},
         ],
     },
-
     "power-electronics-v1": {
         "label_zh": "精密／半導體電源價值鏈",
         "label_en": "Precision / semi power-electronics value chain",
@@ -3892,7 +3803,6 @@ MODELS: dict[str, dict] = {
             {"id": "channel", "order": 5, "label_zh": "通路／服務", "label_en": "Channel / service", "summary_zh": "設備服務與零件通路。", "summary_en": "Service and parts channel."},
         ],
     },
-
     "ag-machinery-v1": {
         "label_zh": "農機設備價值鏈",
         "label_en": "Agricultural machinery value chain",
@@ -3906,7 +3816,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "農場／農產客戶", "label_en": "Farm / agri customers", "summary_zh": "農場與農產品貿易客戶。", "summary_en": "Farms and agribusiness customers."},
         ],
     },
-
     "door-hardware-v1": {
         "label_zh": "門禁／建築五金價值鏈",
         "label_en": "Door hardware / access value chain",
@@ -3920,7 +3829,6 @@ MODELS: dict[str, dict] = {
             {"id": "ecosystem", "order": 5, "label_zh": "保險／物業生態", "label_en": "Insurance / property ecosystem", "summary_zh": "保險與物業管理鄰接。", "summary_en": "Insurance and property-management adjacency."},
         ],
     },
-
     "auto-driveline-v1": {
         "label_zh": "汽車傳動／動力系統價值鏈",
         "label_en": "Auto driveline / powertrain value chain",
@@ -3934,7 +3842,6 @@ MODELS: dict[str, dict] = {
             {"id": "aftermarket", "order": 5, "label_zh": "售後／經銷通路", "label_en": "Aftermarket / dealer channel", "summary_zh": "零件通路與經銷服務。", "summary_en": "Parts channel and dealer service."},
         ],
     },
-
     "auto-passive-safety-v1": {
         "label_zh": "汽車被動安全價值鏈",
         "label_en": "Auto passive-safety value chain",
@@ -3948,7 +3855,6 @@ MODELS: dict[str, dict] = {
             {"id": "aftermarket", "order": 5, "label_zh": "售後／法規", "label_en": "Aftermarket / regulation", "summary_zh": "售後零件與安全法規鄰接。", "summary_en": "Aftermarket parts and safety adjacency."},
         ],
     },
-
     "water-heat-v1": {
         "label_zh": "熱水器／水暖設備價值鏈",
         "label_en": "Water heater / hydronic equipment value chain",
@@ -3962,7 +3868,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "住宅／商業客戶", "label_en": "Residential / commercial customers", "summary_zh": "新建與置換需求。", "summary_en": "New-build and replacement demand."},
         ],
     },
-
     "packaging-containers-v1": {
         "label_zh": "包裝容器價值鏈",
         "label_en": "Packaging containers value chain",
@@ -3976,7 +3881,6 @@ MODELS: dict[str, dict] = {
             {"id": "retail", "order": 5, "label_zh": "零售通路", "label_en": "Retail channel", "summary_zh": "超市與便利通路。", "summary_en": "Grocery and convenience channels."},
         ],
     },
-
     "packaging-dispense-v1": {
         "label_zh": "特用給藥／瓶蓋包裝價值鏈",
         "label_en": "Specialty dispensing / closures value chain",
@@ -3990,7 +3894,6 @@ MODELS: dict[str, dict] = {
             {"id": "retail", "order": 5, "label_zh": "零售通路", "label_en": "Retail channel", "summary_zh": "超市與藥妝通路。", "summary_en": "Grocery and drugstore channels."},
         ],
     },
-
     "semiconductor-osat-v1": {
         "label_zh": "半導體封測（OSAT）價值鏈",
         "label_en": "Semiconductor OSAT / advanced-packaging value chain",
@@ -4004,7 +3907,6 @@ MODELS: dict[str, dict] = {
             {"id": "platforms", "order": 5, "label_zh": "終端平台", "label_en": "End platforms", "summary_zh": "手機、雲端與系統客戶。", "summary_en": "Handset, cloud, and systems customers."},
         ],
     },
-
     "hvac-equip-v1": {
         "label_zh": "暖通空調設備價值鏈",
         "label_en": "HVAC equipment value chain",
@@ -4018,7 +3920,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "建築／住宅客戶", "label_en": "Building / residential customers", "summary_zh": "商辦與住宅開發。", "summary_en": "Commercial and residential demand."},
         ],
     },
-
     "sporting-goods-v1": {
         "label_zh": "運動用品／戶外服飾價值鏈",
         "label_en": "Sporting-goods / outdoor apparel value chain",
@@ -4032,7 +3933,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／行銷", "label_en": "Traffic / marketing", "summary_zh": "搜尋、社群與運動行銷。", "summary_en": "Search, social, sports marketing."},
         ],
     },
-
     "cement-aggregates-v1": {
         "label_zh": "水泥／骨材價值鏈",
         "label_en": "Cement / aggregates value chain",
@@ -4046,7 +3946,6 @@ MODELS: dict[str, dict] = {
             {"id": "equipment", "order": 5, "label_zh": "工程設備", "label_en": "Construction equipment", "summary_zh": "工程機械與設備租賃。", "summary_en": "Construction machinery and rental."},
         ],
     },
-
     "law-enforcement-v1": {
         "label_zh": "執法／公共安全裝備價值鏈",
         "label_en": "Law-enforcement / public-safety equipment value chain",
@@ -4060,7 +3959,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "執法／政府客戶", "label_en": "LE / government customers", "summary_zh": "警局與聯邦／州政府。", "summary_en": "Police and federal / state agencies."},
         ],
     },
-
     "bdc-credit-v1": {
         "label_zh": "BDC／直接放貸價值鏈",
         "label_en": "BDC / direct-lending value chain",
@@ -4074,7 +3972,6 @@ MODELS: dict[str, dict] = {
             {"id": "servicing", "order": 5, "label_zh": "服務／回收", "label_en": "Servicing / recovery", "summary_zh": "貸後管理與重組。", "summary_en": "Loan admin and restructuring."},
         ],
     },
-
     "housing-brokerage-v1": {
         "label_zh": "住房經紀／交易價值鏈",
         "label_en": "Housing brokerage / transaction value chain",
@@ -4088,7 +3985,6 @@ MODELS: dict[str, dict] = {
             {"id": "housing", "order": 5, "label_zh": "住房需求", "label_en": "Housing demand", "summary_zh": "建商與住房週期。", "summary_en": "Homebuilders and housing cycle."},
         ],
     },
-
     "specialty-contracting-v1": {
         "label_zh": "消防／特種工程承攬價值鏈",
         "label_en": "Fire-protection / specialty contracting value chain",
@@ -4102,7 +3998,6 @@ MODELS: dict[str, dict] = {
             {"id": "insurance", "order": 5, "label_zh": "保險／風險", "label_en": "Insurance / risk", "summary_zh": "產險與風險工程鄰接。", "summary_en": "P&C and risk-engineering adjacency."},
         ],
     },
-
     "auto-finance-v1": {
         "label_zh": "汽車金融／消費貸價值鏈",
         "label_en": "Auto finance / consumer-lending value chain",
@@ -4116,7 +4011,6 @@ MODELS: dict[str, dict] = {
             {"id": "servicing", "order": 5, "label_zh": "服務／催收", "label_en": "Servicing / collections", "summary_zh": "貸後管理與催收。", "summary_en": "Loan admin and collections."},
         ],
     },
-
     "energy-gas-ep-v1": {
         "label_zh": "天然氣勘探開發價值鏈",
         "label_en": "Natural-gas E&P value chain",
@@ -4128,7 +4022,6 @@ MODELS: dict[str, dict] = {
             {"id": "offtake", "order": 3, "label_zh": "公用／LNG 承銷", "label_en": "Utility / LNG offtake", "summary_zh": "電氣公用與 LNG 承銷客戶。", "summary_en": "Electric/gas utilities and LNG offtakers."},
         ],
     },
-
     "satellite-to-phone-v1": {
         "label_zh": "衛星直連手機價值鏈",
         "label_en": "Satellite-to-phone value chain",
@@ -4141,8 +4034,6 @@ MODELS: dict[str, dict] = {
             {"id": "mno", "order": 4, "label_zh": "電信營運商夥伴", "label_en": "MNO partners", "summary_zh": "行動網路漫遊／批發夥伴。", "summary_en": "Mobile-network roaming / wholesale partners."},
         ],
     },
-
-    # Batch 8 — platform / info / misc wrong-concept rebuilds
     "grocery-delivery-marketplace-v1": {
         "label_zh": "雜貨即配市集價值鏈",
         "label_en": "Grocery delivery marketplace value chain",
@@ -4205,8 +4096,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 4, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
         ],
     },
-
-    # Batch 9 — mega energy peer-as-upstream + US telecom content scrub
     "energy-ioc-v1": {
         "label_zh": "綜合油氣（IOC）價值鏈",
         "label_en": "Integrated oil & gas (IOC) value chain",
@@ -4314,9 +4203,6 @@ MODELS: dict[str, dict] = {
             {"id": "payments", "order": 5, "label_zh": "支付／帳單清算", "label_en": "Payments / billing rails", "summary_zh": "訂閱帳單與電子支付。", "summary_en": "Subscription billing and e-pay."},
         ],
     },
-
-
-    # Restored SC batch models dropped during sequential rebase merges
     "ad-agency-v1": {
         "label_zh": "廣告代理價值鏈",
         "label_en": "Advertising-agency value chain",
@@ -4330,7 +4216,6 @@ MODELS: dict[str, dict] = {
             {"id": "measurement", "order": 5, "label_zh": "成效測量", "label_en": "Measurement", "summary_zh": "曝光與歸因測量。", "summary_en": "Reach and attribution measurement."},
         ],
     },
-
     "aircraft-leasing-v1": {
         "label_zh": "航空機隊租賃價值鏈",
         "label_en": "Aircraft leasing value chain",
@@ -4344,7 +4229,6 @@ MODELS: dict[str, dict] = {
             {"id": "asset-insurance", "order": 5, "label_zh": "機隊資產／責任險", "label_en": "Fleet asset / liability insurance", "summary_zh": "機隊資產與航空責任險鄰近。", "summary_en": "Fleet-asset and aviation-liability insurance adjacency."},
         ],
     },
-
     "china-hotel-v1": {
         "label_zh": "中國酒店連鎖價值鏈",
         "label_en": "China hotel-chain value chain",
@@ -4358,7 +4242,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "OTA／本地生活流量", "label_en": "OTA / local-life traffic", "summary_zh": "攜程、社群與到店流量（非美系搜尋墊）。", "summary_en": "Trip.com, social, and local-life traffic (not US search pad)."},
         ],
     },
-
     "china-restaurant-v1": {
         "label_zh": "中國餐飲連鎖價值鏈",
         "label_en": "China restaurant-chain value chain",
@@ -4372,7 +4255,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "中國流量／行銷", "label_en": "China traffic / marketing", "summary_zh": "社群、短影音與搜尋獲客（非美系搜尋墊）。", "summary_en": "Social, short-video, and search acquisition (not US search pad)."},
         ],
     },
-
     "cre-services-v1": {
         "label_zh": "房地產服務／經紀價值鏈",
         "label_en": "Commercial real-estate services value chain",
@@ -4386,7 +4268,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技。", "summary_en": "Search, social, and ad-tech acquisition."},
         ],
     },
-
     "equipment-rental-v1": {
         "label_zh": "工程設備租賃價值鏈",
         "label_en": "Construction / industrial equipment rental value chain",
@@ -4400,7 +4281,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與數位廣告獲客（非對手租賃墊）。", "summary_en": "Search and digital acquisition — not rival rental pads."},
         ],
     },
-
     "fitness-club-v1": {
         "label_zh": "健身會所價值鏈",
         "label_en": "Fitness-club value chain",
@@ -4414,7 +4294,6 @@ MODELS: dict[str, dict] = {
             {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
         ],
     },
-
     "funeral-services-v1": {
         "label_zh": "殯葬服務價值鏈",
         "label_en": "Funeral-services value chain",
@@ -4428,7 +4307,6 @@ MODELS: dict[str, dict] = {
             {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
         ],
     },
-
     "home-warranty-v1": {
         "label_zh": "家居保固價值鏈",
         "label_en": "Home-warranty value chain",
@@ -4442,7 +4320,6 @@ MODELS: dict[str, dict] = {
             {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
         ],
     },
-
     "manufactured-housing-v1": {
         "label_zh": "製造／組合住宅價值鏈",
         "label_en": "Manufactured / modular housing value chain",
@@ -4456,7 +4333,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與房產資訊流量。", "summary_en": "Search, social, and housing-info traffic."},
         ],
     },
-
     "restaurant-chain-v1": {
         "label_zh": "連鎖餐飲價值鏈",
         "label_en": "Restaurant chain value chain",
@@ -4470,7 +4346,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技獲客。", "summary_en": "Search, social, and ad-tech acquisition."},
         ],
     },
-
     "toy-entertainment-v1": {
         "label_zh": "玩具／娛樂 IP 價值鏈",
         "label_en": "Toy / entertainment-IP value chain",
@@ -4484,7 +4359,6 @@ MODELS: dict[str, dict] = {
             {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
         ],
     },
-
     "vacation-ownership-v1": {
         "label_zh": "度假所有權／分時度假價值鏈",
         "label_en": "Vacation ownership / timeshare value chain",
@@ -4496,6 +4370,19 @@ MODELS: dict[str, dict] = {
             {"id": "consumer-finance", "order": 3, "label_zh": "消費分期／應收金融", "label_en": "Consumer installment / receivables finance", "summary_zh": "度假所有權分期與消費信貸鄰近。", "summary_en": "Vacation-ownership installment and consumer-credit adjacency."},
             {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊收單。", "summary_en": "Card rails and travel acquiring."},
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群獲客（非對手酒店／OTA 名單）。", "summary_en": "Search and social acquisition — not rival hotel/OTA pads."},
+        ],
+    },
+    "waste-management-v1": {
+        "label_zh": "廢棄物管理價值鏈",
+        "label_en": "Waste management value chain",
+        "description_zh": "清運卡車 OEM → MRO 零件 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Collection-truck OEMs → MRO parts → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "truck-oem", "order": 1, "label_zh": "清運／特種卡車 OEM", "label_en": "Collection / vocational truck OEMs", "summary_zh": "垃圾清運與特種卡車製造商。", "summary_en": "Refuse and vocational truck manufacturers."},
+            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "fuel", "order": 3, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "清運車隊燃油鄰近。", "summary_en": "Collection-fleet fuel adjacency."},
+            {"id": "treatment-tech", "order": 4, "label_zh": "處理／污染控制技術", "label_en": "Treatment / pollution-control tech", "summary_zh": "滲濾液／水與污染控制設備鄰近（非對手清運商）。", "summary_en": "Leachate/water and pollution-control equipment — not rival haulers."},
+            {"id": "fleet-finance", "order": 5, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "車隊購置與營運資金融資鄰近。", "summary_en": "Fleet acquisition and working-capital finance."},
         ],
     },
 }
@@ -4646,82 +4533,65 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
-    "GRAB": "mobility-core-v1",  # SEA Mobility-first (drop food/ads stages)
-    "UBER": "mobility-core-v1",  # Mobility-first core (drop Delivery merchants / brand ads)
+    "GRAB": "mobility-core-v1",
+    "UBER": "mobility-core-v1",
     "DASH": "rideshare-v1",
     "LYFT": "rideshare-v1",
-    "ABNB": "short-term-lodging-v1",  # short-stay marketplace fees
-    "BKNG": "ota-marketplace-v1",  # OTA commissions
+    "ABNB": "short-term-lodging-v1",
+    "BKNG": "ota-marketplace-v1",
     "EXPE": "ota-marketplace-v1",
-    "RBLX": "games-ugc-platform-v1",  # UGC virtual currency / subs
-    "TTWO": "games-publisher-v1",  # self-published games (IP ≠ upstream)
-    "U": "game-engine-v1",  # engine/create tools — not SaaS channel dump
-    "SPOT": "music-streaming-v1",  # labels = content COGS
-    # Foundry
+    "RBLX": "games-ugc-platform-v1",
+    "TTWO": "games-publisher-v1",
+    "U": "game-engine-v1",
+    "SPOT": "music-streaming-v1",
     "TSM": "semiconductor-foundry-v1",
-    # Memory
     "MU": "semiconductor-memory-v1",
     "SKHY": "semiconductor-memory-v1",
-    # Equipment
     "ASML": "semiconductor-equipment-v1",
     "AMAT": "semiconductor-equipment-v1",
     "LRCX": "semiconductor-equipment-v1",
     "KLAC": "semiconductor-equipment-v1",
-    # IDM leaning fabless staging still OK; INTC more IDM — use fabless stages (equip→foundry partners→…)
     "INTC": "semiconductor-fabless-v1",
-    # Cloud SaaS vs cybersecurity nuance stays saas-cloud
     "PANW": "saas-cloud-v1",
     "CRWD": "saas-cloud-v1",
-    # BRK holding
     "BRK-A": "diversified-holding-v1",
     "BRK-B": "diversified-holding-v1",
-    # Amazon is ecommerce+cloud — ecommerce model; cloud peers in competitors
     "AMZN": "ecommerce-retail-v1",
-    "WMT": "ecommerce-retail-v1",
-    "COST": "ecommerce-retail-v1",
+    "WMT": "mass-merchandise-retail-v1",
+    "COST": "mass-merchandise-retail-v1",
     "BABA": "ecommerce-retail-v1",
     "PDD": "ecommerce-retail-v1",
     "JD": "ecommerce-retail-v1",
     "VIPS": "ecommerce-retail-v1",
-    # Batch 16 — platform mega; GOOG Class C seed (universe lists GOOGL)
     "GOOG": "internet-platform-v1",
     "META": "internet-platform-v1",
-    # AMZN stays ecommerce-retail-v1 (fulfillment/last-mile); cloud rivals stay rivals-only
-    # Mid-mega ($50–100B) specialty overrides
-    "TEL": "hardware-value-chain-v1",  # TE Connectivity — components, not fabless silicon
-    "ASX": "semiconductor-osat-v1",  # ASE — OSAT / advanced packaging (not foundry)
-    "WDC": "semiconductor-memory-v1",  # storage / NAND adjacency
-    # DASH/UBER/LYFT → rideshare-v1; GRAB → sea-superapp-v1; ABNB/BKNG/EXPE → lodging/OTA (above)
-    "JCI": "industrials-v1",  # HVAC / building systems more than bulk materials
-    "RELX": "professional-info-v1",  # STM / risk / exhibitions info — not exchange venues
+    "TEL": "hardware-value-chain-v1",
+    "ASX": "semiconductor-osat-v1",
+    "WDC": "semiconductor-memory-v1",
+    "JCI": "industrials-v1",
+    "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "VRT": "industrials-v1",  # datacenter thermal / power systems
+    "VRT": "industrials-v1",
     "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
     "SRE": "utilities-v1",
-    # China/Asia ADR — revenue-first models (not cloned china-platform for every ADR)
-    "NTES": "china-games-operator-v1",  # games ~80%+
-    "BIDU": "china-platform-builder-v1",  # ads + AI cloud
-    "TME": "china-music-platform-v1",  # music sub + social entertainment
-    "BILI": "china-video-community-v1",  # VAS + ads + games
-    "BZ": "online-recruitment-v1",  # employer-paid recruitment
+    "NTES": "china-games-operator-v1",
+    "BIDU": "china-platform-builder-v1",
+    "TME": "china-music-platform-v1",
+    "BILI": "china-video-community-v1",
+    "BZ": "online-recruitment-v1",
     "EDU": "china-education-services-v1",
     "TAL": "china-education-services-v1",
-    # GRAB stays mobility-core-v1 (Batch B / main) — do not remap to china-local-life / sea-superapp.
-    # China EV ADRs — same auto-oem skeleton as 1211; China nodes via overrides
     "LI": "auto-oem-v1",
     "XPEV": "auto-oem-v1",
     "NIO": "auto-oem-v1",
-    # Express / freight — not industrials CAT or saas-cloud
     "ZTO": "express-logistics-v1",
     "YMM": "freight-platform-v1",
-    # China lodging / QSR / brokerage / broker / fintech
-    "YUMC": "china-restaurant-v1",
-    "HTHT": "china-hotel-v1",
+    "YUMC": "consumer-discretionary-v1",
+    "HTHT": "consumer-discretionary-v1",
     "FUTU": "capital-markets-v1",
     "LU": "payments-v1",
-    # Batch 6 apparel/footwear/luxury/off-price/mass (DCF-182) — not F&B discretionary / CE ecommerce pad
     "NKE": "athletic-footwear-brand-v1",
     "DECK": "athletic-footwear-brand-v1",
     "CROX": "athletic-footwear-brand-v1",
@@ -4734,16 +4604,14 @@ TICKER_MODEL: dict[str, str] = {
     "TJX": "off-price-retail-v1",
     "ROST": "off-price-retail-v1",
     "TPR": "luxury-accessories-v1",
-    "WMT": "mass-merchandise-retail-v1",
     "TGT": "mass-merchandise-retail-v1",
-    "COST": "mass-merchandise-retail-v1",
-    "DAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
-    "CVNA": "auto-dealer-v1",
-    "RCL": "cruise-line-v1",  # cruise — not F&B discretionary pad
+    "DAL": "passenger-airline-v1",
+    "CVNA": "consumer-discretionary-v1",
+    "RCL": "cruise-line-v1",
     "CCL": "cruise-line-v1",
     "NCLH": "cruise-line-v1",
     "VIK": "cruise-line-v1",
-    "MAR": "hotel-brand-v1",  # hotel brand/mgmt — not F&B pad
+    "MAR": "hotel-brand-v1",
     "HLT": "hotel-brand-v1",
     "IHG": "hotel-brand-v1",
     "H": "hotel-brand-v1",
@@ -4754,8 +4622,7 @@ TICKER_MODEL: dict[str, str] = {
     "MGM": "casino-resort-v1",
     "CZR": "casino-resort-v1",
     "BYD": "casino-resort-v1",
-    "MTN": "ski-resort-v1",  # ski resort — not casino peer pad
-    # Batch 5 entertainment (DCF-189) — rival studios off production; WMG = label→DSP
+    "MTN": "ski-resort-v1",
     "NFLX": "svod-streaming-v1",
     "DIS": "studio-parks-v1",
     "SKYD": "film-studio-v1",
@@ -4772,12 +4639,10 @@ TICKER_MODEL: dict[str, str] = {
     "NYT": "news-publishing-v1",
     "PSO": "news-publishing-v1",
     "WMG": "music-label-v1",
-    # Industrial gases / specialty chem — dedicated models (not mining excavator staging)
     "APD": "industrial-gases-v1",
     "LIN": "industrial-gases-v1",
     "ECL": "specialty-chem-v1",
     "SHW": "specialty-chem-v1",
-    # Remaining-universe specialty overrides
     "F": "auto-oem-v1",
     "RIVN": "auto-oem-v1",
     "LCID": "auto-oem-v1",
@@ -4789,12 +4654,11 @@ TICKER_MODEL: dict[str, str] = {
     "OKTA": "saas-cloud-v1",
     "ZS": "saas-cloud-v1",
     "MDB": "saas-cloud-v1",
-    "CRWD": "saas-cloud-v1",
     "ENTG": "semiconductor-equipment-v1",
     "NVMI": "semiconductor-equipment-v1",
     "ONTO": "semiconductor-equipment-v1",
     "TER": "semiconductor-equipment-v1",
-    "AMKR": "semiconductor-osat-v1",  # OSAT — not foundry
+    "AMKR": "semiconductor-osat-v1",
     "GFS": "semiconductor-foundry-v1",
     "STX": "semiconductor-memory-v1",
     "SNDK": "semiconductor-memory-v1",
@@ -4813,7 +4677,7 @@ TICKER_MODEL: dict[str, str] = {
     "CAG": "consumer-staples-v1",
     "GIS": "consumer-staples-v1",
     "KHC": "consumer-staples-v1",
-    "EXE": "energy-integrated-v1",
+    "EXE": "energy-gas-ep-v1",
     "SBAC": "reit-v1",
     "ZBH": "medtech-v1",
     "A": "life-sci-tools-v1",
@@ -4823,13 +4687,12 @@ TICKER_MODEL: dict[str, str] = {
     "MTD": "life-sci-tools-v1",
     "INGR": "nutrition-ingredients-v1",
     "IFF": "nutrition-ingredients-v1",
-    # Bugbot specialty model overrides (remaining universe)
-    "AER": "aircraft-leasing-v1",  # aircraft lessor — rivals via aviation-lessor group
-    "R": "commercial-fleet-leasing-v1",  # commercial truck fleet lease / dedicated logistics — not CAT/steel pad
-    "UHAL": "moving-self-storage-v1",  # moving trucks + self-storage — not mixed rental pad
-    "GATX": "railcar-leasing-v1",  # railcar lessor — not truck/aircraft rental mix
-    "CAR": "auto-rental-v1",  # passenger car rental — not industrials manufacturing
-    "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
+    "AER": "industrials-v1",
+    "R": "commercial-fleet-leasing-v1",
+    "UHAL": "moving-self-storage-v1",
+    "GATX": "railcar-leasing-v1",
+    "CAR": "auto-rental-v1",
+    "BEKE": "housing-brokerage-v1",
     "AWK": "utilities-v1",
     "ATO": "utilities-v1",
     "BAP": "bank-diversified-v1",
@@ -4837,12 +4700,10 @@ TICKER_MODEL: dict[str, str] = {
     "BBDO": "bank-diversified-v1",
     "BSBR": "bank-diversified-v1",
     "BCH": "bank-diversified-v1",
-    "AMKR": "semiconductor-osat-v1",  # OSAT — not foundry
     "ALAB": "semiconductor-fabless-v1",
     "ALGM": "semiconductor-fabless-v1",
     "ACIW": "payments-v1",
-    "AFRM": "payments-v1",
-    "ALLY": "auto-finance-v1",  # auto lender — not bank custody stages
+    "ALLY": "auto-finance-v1",
     "CACC": "auto-finance-v1",
     "BKR": "oilfield-services-v1",
     "AMP": "asset-mgmt-v1",
@@ -4853,30 +4714,29 @@ TICKER_MODEL: dict[str, str] = {
     "AMH": "reit-v1",
     "AHR": "reit-v1",
     "AGNC": "mreit-v1",
-    "ASR": "airport-ops-v1",  # airport concessionaires — not industrials manufacturing
+    "ASR": "airport-ops-v1",
     "PAC": "airport-ops-v1",
     "OMAB": "airport-ops-v1",
-    "APTV": "auto-tier1-v1",  # Tier-1 auto components — not mining/CAT industrials
-    "ALSN": "auto-driveline-v1",  # CV transmission / driveline — not mining/CAT industrials
-    "ALV": "auto-passive-safety-v1",  # airbags / restraints — not MGA/BWA powertrain stages
-    "AEIS": "power-electronics-v1",  # precision / semi process power — not EMS/hardware retail chain
+    "APTV": "auto-tier1-v1",
+    "ALSN": "auto-driveline-v1",
+    "ALV": "auto-passive-safety-v1",
+    "AEIS": "power-electronics-v1",
     "AMRX": "pharma-v1",
     "APPF": "saas-cloud-v1",
     "ADT": "security-services-v1",
-    "ALLE": "door-hardware-v1",  # door hardware / electronic access — not monitored-security HVAC peers
+    "ALLE": "door-hardware-v1",
     "ASTS": "satellite-to-phone-v1",
     "BC": "marine-recreation-v1",
-    "CAKE": "restaurant-chain-v1",
-    "AAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
+    "CAKE": "consumer-discretionary-v1",
+    "AAL": "passenger-airline-v1",
     "UAL": "passenger-airline-v1",
-    "LUV": "passenger-airline-v1",  # US LCC — same external cost chain
-    "RYAAY": "passenger-airline-v1",  # EU ultra-LCC ADR
-    "LTM": "passenger-airline-v1",  # LatAm network
-    "CPA": "passenger-airline-v1",  # Copa Panama hub
+    "LUV": "passenger-airline-v1",
+    "RYAAY": "passenger-airline-v1",
+    "LTM": "passenger-airline-v1",
+    "CPA": "passenger-airline-v1",
     "AVT": "hardware-value-chain-v1",
     "ARW": "hardware-value-chain-v1",
-    "AIT": "mro-industrial-distribution-v1",  # Applied Industrial — specialty MRO, not OEM manufacturing pad
-    # Batch 7 homebuilders + industrial/building wholesale (DCF-191)
+    "AIT": "mro-industrial-distribution-v1",
     "DHI": "residential-homebuilder-v1",
     "LEN": "residential-homebuilder-v1",
     "PHM": "residential-homebuilder-v1",
@@ -4898,47 +4758,44 @@ TICKER_MODEL: dict[str, str] = {
     "BG": "consumer-staples-v1",
     "ABEV": "consumer-staples-v1",
     "ALC": "medtech-v1",
-    "ATR": "packaging-dispense-v1",  # dispensing/closures — not industrials CAT/DE
-    "AMCR": "packaging-containers-v1",  # packaging containers — not CAT/DE industrials
+    "ATR": "packaging-dispense-v1",
+    "AMCR": "packaging-containers-v1",
     "BALL": "packaging-containers-v1",
     "CCK": "packaging-containers-v1",
     "PKG": "packaging-containers-v1",
-    "APG": "specialty-contracting-v1",  # fire-protection / specialty EPC — not heavy-equipment industrials
-    "AMRZ": "cement-aggregates-v1",  # cement/aggregates — not mining excavator stages
-    "AXON": "law-enforcement-v1",  # LE bodycam/taser — not aero/defense pad
-    "ARCC": "bdc-credit-v1",  # BDC lending — not asset-mgmt custody/index
+    "APG": "specialty-contracting-v1",
+    "AMRZ": "cement-aggregates-v1",
+    "AXON": "law-enforcement-v1",
+    "ARCC": "bdc-credit-v1",
     "OBDC": "bdc-credit-v1",
     "MAIN": "bdc-credit-v1",
-    "AVTR": "life-sci-tools-v1",  # reagents / lab distribution — never medtech implants/GPOs/payers
+    "AVTR": "life-sci-tools-v1",
     "ALB": "specialty-chem-v1",
     "BCPC": "nutrition-ingredients-v1",
     "AA": "basic-materials-v1",
     "ARMK": "industrials-v1",
     "ACT": "mi-specialty-v1",
-    "ACGL": "insurance-v1",  # specialty P&C / re — not diversified-holding life
-    "AIG": "insurance-v1",  # P&C / diversified insurer — not Berkshire holding chain
-    "BBY": "ce-specialty-retail-v1",  # CE specialty — not PG/NKE pad
-    "CE": "specialty-chem-v1",  # commodity/specialty chem — not coatings customers
-    "AES": "utilities-v1",  # electric generation / utilities
-    "ARES": "asset-mgmt-v1",  # alt managers
+    "ACGL": "insurance-v1",
+    "AIG": "insurance-v1",
+    "BBY": "ce-specialty-retail-v1",
+    "CE": "specialty-chem-v1",
+    "AES": "utilities-v1",
+    "ARES": "asset-mgmt-v1",
     "ANDG": "tax-pro-services-v1",
-    "HRB": "tax-pro-services-v1",  # consumer tax prep — peers INTU; not SCI/FTDR personal-services
-    "FCN": "it-services-v1",  # consulting / forensic advisory — peers BAH/EFX, not only ANDG
-    "AR": "energy-gas-ep-v1",  # pure-play gas E&P — OFS / midstream / offtake; rivals stay rivals
+    "HRB": "tax-pro-services-v1",
+    "FCN": "it-services-v1",
+    "AR": "energy-gas-ep-v1",
     "EQT": "energy-gas-ep-v1",
     "RRC": "energy-gas-ep-v1",
-    "EXE": "energy-gas-ep-v1",
     "AMTM": "gov-services-v1",
-    "BLLN": "medtech-v1",  # molecular dx — peers via mol-dx group
+    "BLLN": "medtech-v1",
     "CIG": "utilities-v1",
     "BRZE": "saas-cloud-v1",
-    "AOS": "water-heat-v1",  # water heaters — not CAT/DE industrials; WTS not a heater rival; LII is HVAC not rival
-    "LII": "hvac-equip-v1",  # HVAC OEM peers TT/CARR/JCI
-    "AGCO": "ag-machinery-v1",  # ag OEM — rival OEMs stay rivals, not dealer-stage
-    "AS": "sporting-goods-v1",  # athletic / outdoor — not hospitality disc stores
-    "AMKR": "semiconductor-osat-v1",  # OSAT / advanced packaging — not foundry
-    "ASX": "semiconductor-osat-v1",
-    "AVAV": "aerospace-defense-v1",  # military UAV — peers via mil-uav group
+    "AOS": "water-heat-v1",
+    "LII": "hvac-equip-v1",
+    "AGCO": "ag-machinery-v1",
+    "AS": "sporting-goods-v1",
+    "AVAV": "aerospace-defense-v1",
     "BETA": "aerospace-defense-v1",
     "JOBY": "aerospace-defense-v1",
     "TTD": "adtech-v1",
@@ -4946,21 +4803,21 @@ TICKER_MODEL: dict[str, str] = {
     "HUT": "bitcoin-mining-v1",
     "WULF": "bitcoin-mining-v1",
     "OUT": "outdoor-advertising-v1",
-    "BOX": "saas-cloud-v1",  # content/collab peers via specialty group
+    "BOX": "saas-cloud-v1",
     "AN": "auto-dealer-v1",
     "ANF": "apparel-retail-v1",
     "ACI": "grocery-retail-v1",
     "HD": "home-improvement-retail-v1",
     "LOW": "home-improvement-retail-v1",
     "FND": "home-improvement-retail-v1",
-    "TSCO": "rural-specialty-retail-v1",  # farm-ranch specialty — not CE ecommerce pad
-    "WSM": "home-furnishings-retail-v1",  # kitchen/home specialty — not CE ecommerce pad
-    "MHK": "flooring-manufacturing-v1",  # flooring/tile mfg — not F&B discretionary pad
-    "SN": "small-appliance-brand-v1",  # SharkNinja appliances — not MHK/SGI furnishings bucket
-    "SGI": "mattress-bedding-brand-v1",  # Somnigroup mattress — not SN/MHK bucket
+    "TSCO": "rural-specialty-retail-v1",
+    "WSM": "home-furnishings-retail-v1",
+    "MHK": "flooring-manufacturing-v1",
+    "SN": "small-appliance-brand-v1",
+    "SGI": "mattress-bedding-brand-v1",
     "ORLY": "auto-parts-retail-v1",
     "AZO": "auto-parts-retail-v1",
-    "DKS": "sporting-goods-retail-v1",  # sporting retail — not brand sporting-goods-v1
+    "DKS": "sporting-goods-retail-v1",
     "ULTA": "beauty-specialty-retail-v1",
     "CHWY": "pet-ecommerce-v1",
     "W": "home-ecommerce-v1",
@@ -4969,14 +4826,12 @@ TICKER_MODEL: dict[str, str] = {
     "FIVE": "value-specialty-retail-v1",
     "EBAY": "online-marketplace-v1",
     "ETSY": "online-marketplace-v1",
-    # Batch 8 — platform / info / misc wrong-concept (DCF-192)
-    "CART": "grocery-delivery-marketplace-v1",  # Instacart grocery marketplace — not saas-cloud
-    "MTCH": "dating-apps-v1",  # dating subs — not internet content dump
-    "ZG": "housing-portal-v1",  # housing lead-gen portal — not internet content dump
-    "TRI": "professional-info-v1",  # Thomson Reuters info — not industrials materials
-    "MELI": "latam-marketplace-v1",  # LatAm marketplace + fintech — not US CPG ecommerce pad
-    "TCOM": "ota-marketplace-v1",  # Trip.com China/Asia OTA — not F&B discretionary
-    # Batch 9 — mega energy peer-as-upstream + US telecom content scrub (DCF-193)
+    "CART": "grocery-delivery-marketplace-v1",
+    "MTCH": "dating-apps-v1",
+    "ZG": "housing-portal-v1",
+    "TRI": "professional-info-v1",
+    "MELI": "latam-marketplace-v1",
+    "TCOM": "ota-marketplace-v1",
     "XOM": "energy-ioc-v1",
     "CVX": "energy-ioc-v1",
     "SHEL": "energy-ioc-v1",
@@ -4993,7 +4848,6 @@ TICKER_MODEL: dict[str, str] = {
     "TMUS": "telecom-wireless-v1",
     "CMCSA": "telecom-cable-v1",
     "CHTR": "telecom-cable-v1",
-    # Batch 10 — oil E&P cascade + CNX gas entrant (DCF-194)
     "EOG": "energy-ep-v1",
     "OXY": "energy-ep-v1",
     "FANG": "energy-ep-v1",
@@ -5006,14 +4860,13 @@ TICKER_MODEL: dict[str, str] = {
     "SM": "energy-ep-v1",
     "MTDR": "energy-ep-v1",
     "MGY": "energy-ep-v1",
-    "CNX": "energy-gas-ep-v1",  # Appalachian gas E&P entrant ≥$5B — not oil integrated pad
-    # Batch 11 — midstream cascade (DCF-195); basin-fit shippers/offtake via overrides
+    "CNX": "energy-gas-ep-v1",
     "WMB": "energy-midstream-v1",
-    "EPD": "energy-midstream-crude-v1",  # crude/NGL → refiner offtake labels (not utility)
+    "EPD": "energy-midstream-crude-v1",
     "KMI": "energy-midstream-v1",
     "TRP": "energy-midstream-v1",
     "LNG": "energy-midstream-v1",
-    "TRGP": "energy-midstream-v1",  # G&P/NGL systems; offtake stays utilities in this tip
+    "TRGP": "energy-midstream-v1",
     "MPLX": "energy-midstream-crude-v1",
     "OKE": "energy-midstream-v1",
     "VG": "energy-midstream-v1",
@@ -5024,28 +4877,23 @@ TICKER_MODEL: dict[str, str] = {
     "DTM": "energy-midstream-v1",
     "AM": "energy-midstream-v1",
     "HESM": "energy-midstream-crude-v1",
-    # Batch 12 — independent refining cascade (DCF-196); crude/NGL midstream not gas trunklines
     "PSX": "energy-refining-v1",
     "VLO": "energy-refining-v1",
     "DINO": "energy-refining-v1",
     "PBF": "energy-refining-v1",
-    # Batch 13 — residual IOC cascade; PBR-A dual share aligns to PBR stages
     "YPF": "energy-ioc-v1",
     "PBR-A": "energy-ioc-v1",
     "E": "energy-ioc-v1",
     "SU": "energy-ioc-v1",
     "IMO": "energy-ioc-v1",
-    "CVE": "energy-ioc-v1",  # was wrongly locked to energy-integrated-v1
+    "CVE": "energy-ioc-v1",
     "EC": "energy-ioc-v1",
-    # Batch 14 — Permian mineral/surface royalties + VIST LatAm E&P
     "TPL": "energy-royalty-v1",
     "LB": "energy-royalty-v1",
     "VNOM": "energy-royalty-v1",
-    "VIST": "energy-ep-v1",  # Vista = Vaca Muerta operator, not a royalty co
-    # Batch 15 — uranium miners off energy-integrated-v1 pad
+    "VIST": "energy-ep-v1",
     "CCJ": "energy-uranium-v1",
     "NXE": "energy-uranium-v1",
-    # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",
     "FLUT": "us-racing-gaming-v1",
@@ -5058,7 +4906,7 @@ TICKER_MODEL: dict[str, str] = {
     "ABVX": "pharma-v1",
     "ARWR": "pharma-v1",
     "ALKS": "pharma-v1",
-    "GME": "gaming-specialty-retail-v1",  # gaming specialty — not CE ecommerce pad
+    "GME": "gaming-specialty-retail-v1",
     "BCE": "telecom-v1",
     "AIZ": "insurance-v1",
     "AU": "precious-metals-v1",
@@ -5067,7 +4915,6 @@ TICKER_MODEL: dict[str, str] = {
     "PAAS": "precious-metals-v1",
     "HL": "precious-metals-v1",
     "CDE": "precious-metals-v1",
-    # HK MVP hubs (GICS labels miss INDUSTRY_MODEL — force explicit models)
     "0700.HK": "china-platform-builder-v1",
     "9988.HK": "ecommerce-retail-v1",
     "3690.HK": "china-local-life-v1",
@@ -5080,9 +4927,6 @@ TICKER_MODEL: dict[str, str] = {
     "0883.HK": "energy-integrated-v1",
     "1299.HK": "insurance-v1",
     "0386.HK": "energy-integrated-v1",
-
-
-    # Restored ticker→model maps for SC batches 17–27
     "ATAT": "china-hotel-v1",
     "BROS": "restaurant-chain-v1",
     "CAVA": "restaurant-chain-v1",
@@ -5112,6 +4956,12 @@ TICKER_MODEL: dict[str, str] = {
     "URI": "equipment-rental-v1",
     "WPP": "ad-agency-v1",
     "YUM": "restaurant-chain-v1",
+    "WM": "waste-management-v1",
+    "RSG": "waste-management-v1",
+    "WCN": "waste-management-v1",
+    "CLH": "waste-management-v1",
+    "GFL": "waste-management-v1",
+    "CWST": "waste-management-v1",
 }
 
 

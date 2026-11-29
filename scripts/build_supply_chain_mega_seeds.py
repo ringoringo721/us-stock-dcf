@@ -416,6 +416,7 @@ STAGE_TICKER_BANNED = {
     "BERY",
     "EVRI",  # Everi acquired by Apollo/IGT Jul 2025 — delisted
     "TPX",  # Tempur Sealy → Somnigroup (SGI); delisted
+    "SRCL",  # Stericycle acquired by WM — delisted
 }
 
 # Same-issuer dual listings (TWSE/ADR etc.) — never stage+rival the same issuer.
