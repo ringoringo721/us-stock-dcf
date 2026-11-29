@@ -2991,6 +2991,60 @@
       "PINS"
     ]
   },
+  "china-restaurant-v1": {
+    "inputs": [
+      "2319.HK",
+      "0322.HK",
+      "0151.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "2618.HK"
+    ],
+    "stores": [
+      "0144.HK",
+      "1109.HK",
+      "0688.HK"
+    ],
+    "payments": [
+      "0005.HK",
+      "1398.HK",
+      "6060.HK"
+    ],
+    "traffic": [
+      "0700.HK",
+      "1024.HK",
+      "9888.HK"
+    ]
+  },
+  "china-hotel-v1": {
+    "inputs": [
+      "ECL",
+      "KMB",
+      "1044.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "stores": [
+      "1109.HK",
+      "0688.HK",
+      "0960.HK"
+    ],
+    "payments": [
+      "0005.HK",
+      "1398.HK",
+      "6060.HK"
+    ],
+    "traffic": [
+      "TCOM",
+      "0700.HK",
+      "3690.HK"
+    ]
+  },
   "cruise-line-v1": {
     "marine-fuel": [
       "XOM",

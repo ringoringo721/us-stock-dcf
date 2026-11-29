@@ -1,39 +1,39 @@
 {
   "version": 1,
   "ticker": "HTHT",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "basis": "lastTradingDayCloseVsPriorClose",
   "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions). Missing tickers stay null. No live FMP per pageview.",
   "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
   "quotes": {
     "HTHT": {
       "ticker": "HTHT",
-      "price": 50.39,
-      "previousClose": 49.95,
-      "changePct": 0.881,
-      "mcap": 15677.0,
+      "price": 52.59,
+      "previousClose": 51.73,
+      "changePct": 1.662,
+      "mcap": 16171.8,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "2319.HK": {
-      "ticker": "2319.HK",
-      "price": 19.32,
-      "previousClose": 18.15,
-      "changePct": 6.446,
-      "mcap": null,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
+    "ECL": {
+      "ticker": "ECL",
+      "price": 311.67,
+      "previousClose": 308.89,
+      "changePct": 0.9,
+      "mcap": 87413.4,
+      "currency": "USD",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0322.HK": {
-      "ticker": "0322.HK",
-      "price": 12.46,
-      "previousClose": 12.04,
-      "changePct": 3.488,
-      "mcap": null,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
+    "KMB": {
+      "ticker": "KMB",
+      "price": 109.11,
+      "previousClose": 109.45,
+      "changePct": -0.311,
+      "mcap": 36287.7,
+      "currency": "USD",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "1044.HK": {
@@ -128,22 +128,22 @@
     },
     "6060.HK": {
       "ticker": "6060.HK",
-      "price": 9.84,
-      "previousClose": 9.81,
-      "changePct": 0.306,
+      "price": 8.57,
+      "previousClose": 8.04,
+      "changePct": 6.592,
       "mcap": null,
       "currency": "HKD",
-      "asOf": "2026-11-10",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "TCOM": {
       "ticker": "TCOM",
-      "price": 43.58,
-      "previousClose": 43.21,
-      "changePct": 0.856,
-      "mcap": 28822.0,
+      "price": 40.69,
+      "previousClose": 40.88,
+      "changePct": -0.465,
+      "mcap": 26431.6,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0700.HK": {
@@ -166,44 +166,34 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "MAR": {
-      "ticker": "MAR",
-      "price": 423.16,
-      "previousClose": 424.66,
-      "changePct": -0.353,
-      "mcap": 107242.9,
+    "ATAT": {
+      "ticker": "ATAT",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": 5654.6,
       "currency": "USD",
-      "asOf": "2026-11-13",
-      "source": "FMP historical-price-eod via cache/price_charts"
+      "asOf": null,
+      "source": null
     },
-    "HLT": {
-      "ticker": "HLT",
-      "price": 373.09,
-      "previousClose": 372.73,
-      "changePct": 0.097,
-      "mcap": 83779.6,
+    "ABNB": {
+      "ticker": "ABNB",
+      "price": 179.16,
+      "previousClose": 172.15,
+      "changePct": 4.072,
+      "mcap": 106912.3,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "IHG": {
       "ticker": "IHG",
-      "price": 179.93,
-      "previousClose": 178.43,
-      "changePct": 0.841,
-      "mcap": 26097.1,
+      "price": 176.55,
+      "previousClose": 175.44,
+      "changePct": 0.633,
+      "mcap": 25643.2,
       "currency": "USD",
-      "asOf": "2026-11-13",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "ABNB": {
-      "ticker": "ABNB",
-      "price": 186.78,
-      "previousClose": 181.13,
-      "changePct": 3.119,
-      "mcap": 113763.3,
-      "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

@@ -3025,8 +3025,8 @@
   },
   "HTHT": {
     "inputs": [
-      "2319.HK",
-      "0322.HK",
+      "ECL",
+      "KMB",
       "1044.HK"
     ],
     "logistics": [
@@ -5642,6 +5642,33 @@
       "V",
       "MA",
       "SHOP"
+    ]
+  },
+  "ATAT": {
+    "inputs": [
+      "ECL",
+      "KMB",
+      "1044.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "stores": [
+      "1109.HK",
+      "0688.HK",
+      "0960.HK"
+    ],
+    "payments": [
+      "0005.HK",
+      "1398.HK",
+      "6060.HK"
+    ],
+    "traffic": [
+      "TCOM",
+      "0700.HK",
+      "3690.HK"
     ]
   }
 }
