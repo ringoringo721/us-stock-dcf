@@ -4557,12 +4557,12 @@ MODELS: dict[str, dict] = {
     "us-truck-oem-v1": {
         "label_zh": "美國商用卡車／引擎 OEM 價值鏈",
         "label_en": "US commercial truck / engine OEM value chain",
-        "description_zh": "材料 → 動力總成零件 → 輪胎／底盤 → 車隊客戶 → 支付清算。同業卡車／引擎 OEM 對手只進對手弧（非 EMR／HON 工業巨頭墊）。",
-        "description_en": "Materials → powertrain parts → tires / chassis → fleet customers → payment settlement. Peer truck / engine OEM rivals stay rivals only — not an EMR/HON industrial conglomerate pad.",
+        "description_zh": "材料 → 動力總成零件 → 底盤／安全／座椅 → 車隊客戶 → 支付清算。同業卡車／引擎 OEM 對手只進對手弧（非 EMR／HON 工業巨頭墊）。",
+        "description_en": "Materials → powertrain parts → chassis / safety / seating → fleet customers → payment settlement. Peer truck / engine OEM rivals stay rivals only — not an EMR/HON industrial conglomerate pad.",
         "stages": [
             {"id": "materials", "order": 1, "label_zh": "鋼／鋁／化工材料", "label_en": "Steel / metals / chemicals", "summary_zh": "車體與結構材料。", "summary_en": "Body and structural materials."},
             {"id": "powertrain-parts", "order": 2, "label_zh": "動力總成零件", "label_en": "Powertrain parts", "summary_zh": "渦輪／電控／傳動鄰近零件。", "summary_en": "Turbo, electronics, and drivetrain adjacency."},
-            {"id": "tires-chassis", "order": 3, "label_zh": "輪胎／底盤件", "label_en": "Tires / chassis", "summary_zh": "安全／底盤與座椅供應。", "summary_en": "Safety, chassis, and seating supply."},
+            {"id": "chassis-safety", "order": 3, "label_zh": "底盤／安全／座椅", "label_en": "Chassis / safety / seating", "summary_zh": "安全系統、底盤與座椅供應。", "summary_en": "Safety systems, chassis, and seating supply."},
             {"id": "fleet-customers", "order": 4, "label_zh": "車隊／貨運客戶", "label_en": "Fleet / freight customers", "summary_zh": "快遞／鐵路等大型車隊客戶（非對手）。", "summary_en": "Express and rail fleet customers — not rivals."},
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "設備融資結算與卡清算鄰近。", "summary_en": "Equipment settlement and card-rail adjacency."},
         ],

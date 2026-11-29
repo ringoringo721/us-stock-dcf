@@ -23,8 +23,8 @@
     "id": "us-truck-oem-v1",
     "label_zh": "美國商用卡車／引擎 OEM 價值鏈",
     "label_en": "US commercial truck / engine OEM value chain",
-    "description_zh": "材料 → 動力總成零件 → 輪胎／底盤 → 車隊客戶 → 支付清算。同業卡車／引擎 OEM 對手只進對手弧（非 EMR／HON 工業巨頭墊）。",
-    "description_en": "Materials → powertrain parts → tires / chassis → fleet customers → payment settlement. Peer truck / engine OEM rivals stay rivals only — not an EMR/HON industrial conglomerate pad."
+    "description_zh": "材料 → 動力總成零件 → 底盤／安全／座椅 → 車隊客戶 → 支付清算。同業卡車／引擎 OEM 對手只進對手弧（非 EMR／HON 工業巨頭墊）。",
+    "description_en": "Materials → powertrain parts → chassis / safety / seating → fleet customers → payment settlement. Peer truck / engine OEM rivals stay rivals only — not an EMR/HON industrial conglomerate pad."
   },
   "stages": [
     {
@@ -96,35 +96,35 @@
       ]
     },
     {
-      "id": "tires-chassis",
+      "id": "chassis-safety",
       "order": 3,
-      "label_zh": "輪胎／底盤件",
-      "label_en": "Tires / chassis",
-      "summary_zh": "安全／底盤與座椅供應。",
-      "summary_en": "Safety, chassis, and seating supply.",
+      "label_zh": "底盤／安全／座椅",
+      "label_en": "Chassis / safety / seating",
+      "summary_zh": "安全系統、底盤與座椅供應。",
+      "summary_en": "Safety systems, chassis, and seating supply.",
       "players": [
         {
           "ticker": "ALV",
           "name_en": "Autoliv",
           "name_zh": "Autoliv",
-          "role_zh": "Autoliv：輪胎／底盤件代表性玩家",
-          "role_en": "Autoliv: representative player in Tires / chassis",
+          "role_zh": "Autoliv：底盤／安全／座椅代表性玩家",
+          "role_en": "Autoliv: representative player in Chassis / safety / seating",
           "exchange": "NYSE"
         },
         {
           "ticker": "MGA",
           "name_en": "Magna International",
           "name_zh": "Magna",
-          "role_zh": "Magna：輪胎／底盤件代表性玩家",
-          "role_en": "Magna International: representative player in Tires / chassis",
+          "role_zh": "Magna：底盤／安全／座椅代表性玩家",
+          "role_en": "Magna International: representative player in Chassis / safety / seating",
           "exchange": "NYSE"
         },
         {
           "ticker": "LEA",
           "name_en": "Lear",
           "name_zh": "Lear",
-          "role_zh": "Lear：輪胎／底盤件代表性玩家",
-          "role_en": "Lear: representative player in Tires / chassis",
+          "role_zh": "Lear：底盤／安全／座椅代表性玩家",
+          "role_en": "Lear: representative player in Chassis / safety / seating",
           "exchange": "NYSE"
         }
       ]
