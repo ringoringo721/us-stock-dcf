@@ -8431,5 +8431,22 @@
     "name_en": "Champion Homes",
     "name_zh": "Champion Homes",
     "exchange": "NYSE"
+  },
+  "TNL": {
+    "name_en": "Travel + Leisure",
+    "name_zh": "Travel + Leisure",
+    "exchange": "NYSE"
+  },
+  "VAC": {
+    "name_en": "Marriott Vacations",
+    "name_zh": "Marriott Vacations",
+    "exchange": "NYSE",
+    "listedInApp": false
+  },
+  "HGV": {
+    "name_en": "Hilton Grand Vacations",
+    "name_zh": "Hilton Grand Vacations",
+    "exchange": "NYSE",
+    "listedInApp": false
   }
 }
