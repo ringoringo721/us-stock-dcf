@@ -8,13 +8,13 @@
   "quotes": {
     "CAR": {
       "ticker": "CAR",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
+      "price": 144.54,
+      "previousClose": 141.82,
+      "changePct": 1.918,
       "mcap": 5105.9,
       "currency": "USD",
-      "asOf": null,
-      "source": null
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
     },
     "F": {
       "ticker": "F",
