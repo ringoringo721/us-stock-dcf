@@ -2,18 +2,11 @@
   "bandMin": 0.0,
   "bandMax": 1000000000000.0,
   "bandTotal": 1334,
-  "written": 8,
+  "written": 1,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "OMC",
-    "LAMR",
-    "HAS",
-    "LTH",
-    "SCI",
-    "FTDR",
-    "WPP",
-    "OUT"
+    "FTDR"
   ],
   "dryRun": false,
   "date": "2026-11-29",

@@ -36,12 +36,12 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "PH": {
-      "ticker": "PH",
-      "price": 912.36,
-      "previousClose": 897.9,
-      "changePct": 1.61,
-      "mcap": 115045.9,
+    "LII": {
+      "ticker": "LII",
+      "price": 350.04,
+      "previousClose": 349.97,
+      "changePct": 0.02,
+      "mcap": 11974.3,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
