@@ -3,7 +3,7 @@
   "ticker": "CHRW",
   "name_en": "C.H. Robinson Worldwide",
   "name_zh": "C.H. Robinson",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,188 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-freight-broker-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-freight-broker-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-freight-broker-v1",
+    "label_zh": "美國貨代／貨運經紀價值鏈",
+    "label_en": "US freight brokerage / forwarding value chain",
+    "description_zh": "航空幹線 → 鐵路聯運 → 零售貨主 → IT 導入 → 支付清算。同業貨代／經紀／3PL 對手只進對手弧（非 CAT／鋼材墊；非 UPS／FDX 快遞弧）。",
+    "description_en": "Air linehaul → rail intermodal → retail shippers → IT implementation → payment settlement. Peer forwarder / broker / 3PL rivals stay rivals only — not a CAT/steel pad and not a UPS/FDX express arc."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "air-linehaul",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "航空／幹線運力",
+      "label_en": "Air / linehaul capacity",
+      "summary_zh": "航空貨運運力鄰近。",
+      "summary_en": "Air-cargo capacity adjacency.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "DAL",
+          "name_en": "Delta Air Lines",
+          "name_zh": "達美航空",
+          "role_zh": "達美航空：航空／幹線運力代表性玩家",
+          "role_en": "Delta Air Lines: representative player in Air / linehaul capacity",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "UAL",
+          "name_en": "United Airlines",
+          "name_zh": "聯合航空",
+          "role_zh": "聯合航空：航空／幹線運力代表性玩家",
+          "role_en": "United Airlines: representative player in Air / linehaul capacity",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "LUV",
+          "name_en": "Southwest Airlines Co.",
+          "name_zh": "西南航空",
+          "role_zh": "西南航空：航空／幹線運力代表性玩家",
+          "role_en": "Southwest Airlines Co.: representative player in Air / linehaul capacity",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "rail-intermodal",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "鐵路聯運",
+      "label_en": "Rail intermodal",
+      "summary_zh": "一級鐵路聯運鄰近（非對手）。",
+      "summary_en": "Class I intermodal adjacency — not rivals.",
       "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
-      "players": [
-        {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
-        },
         {
           "ticker": "UNP",
           "name_en": "Union Pacific",
           "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "role_zh": "聯合太平洋鐵路：鐵路聯運代表性玩家",
+          "role_en": "Union Pacific: representative player in Rail intermodal",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "CSX",
+          "name_en": "CSX",
+          "name_zh": "CSX",
+          "role_zh": "CSX：鐵路聯運代表性玩家",
+          "role_en": "CSX: representative player in Rail intermodal",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "NSC",
+          "name_en": "Norfolk Southern",
+          "name_zh": "諾福克南方",
+          "role_zh": "諾福克南方：鐵路聯運代表性玩家",
+          "role_en": "Norfolk Southern: representative player in Rail intermodal",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "shippers",
+      "order": 3,
+      "label_zh": "零售／出貨貨主",
+      "label_en": "Retail / shipper customers",
+      "summary_zh": "大型零售出貨客戶。",
+      "summary_en": "Large retail shippers.",
+      "players": [
+        {
+          "ticker": "WMT",
+          "name_en": "Walmart",
+          "name_zh": "沃爾瑪",
+          "role_zh": "沃爾瑪：零售／出貨貨主代表性玩家",
+          "role_en": "Walmart: representative player in Retail / shipper customers",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "TGT",
+          "name_en": "Target",
+          "name_zh": "目標百貨 (Target)",
+          "role_zh": "目標百貨 (Target)：零售／出貨貨主代表性玩家",
+          "role_en": "Target: representative player in Retail / shipper customers",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "COST",
+          "name_en": "Costco Wholesale",
+          "name_zh": "好市多",
+          "role_zh": "好市多：零售／出貨貨主代表性玩家",
+          "role_en": "Costco Wholesale: representative player in Retail / shipper customers",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "it-services",
+      "order": 4,
+      "label_zh": "IT 導入／整合",
+      "label_en": "IT implementation / integration",
+      "summary_zh": "運輸管理與系統整合服務。",
+      "summary_en": "TMS and systems-integration services.",
+      "players": [
+        {
+          "ticker": "ACN",
+          "name_en": "Accenture",
+          "name_zh": "埃森哲",
+          "role_zh": "埃森哲：IT 導入／整合代表性玩家",
+          "role_en": "Accenture: representative player in IT implementation / integration",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "IBM",
+          "name_en": "IBM",
+          "name_zh": "IBM",
+          "role_zh": "IBM：IT 導入／整合代表性玩家",
+          "role_en": "IBM: representative player in IT implementation / integration",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "CTSH",
+          "name_en": "Cognizant",
+          "name_zh": "高知特",
+          "role_zh": "高知特：IT 導入／整合代表性玩家",
+          "role_en": "Cognizant: representative player in IT implementation / integration",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "settlement",
+      "order": 5,
+      "label_zh": "支付／清算",
+      "label_en": "Payments / settlement",
+      "summary_zh": "運費結算與卡清算鄰近。",
+      "summary_en": "Freight settlement and card-rail adjacency.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／清算代表性玩家",
+          "role_en": "Visa: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／清算代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付／清算代表性玩家",
+          "role_en": "American Express: representative player in Payments / settlement",
           "exchange": "NYSE"
         }
       ]
@@ -200,44 +200,36 @@
   ],
   "competitors": [
     {
-      "ticker": "UPS",
-      "name_en": "United Parcel Service",
-      "name_zh": "優比速",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
+      "ticker": "EXPD",
+      "name_en": "Expeditors",
+      "name_zh": "Expeditors",
+      "basis_zh": "美國貨代／貨運經紀對手",
+      "basis_en": "US freight forwarder / broker rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "FDX",
-      "name_en": "FedEx",
-      "name_zh": "聯邦快遞",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
+      "ticker": "GXO",
+      "name_en": "GXO Logistics",
+      "name_zh": "GXO Logistics",
+      "basis_zh": "合約物流／3PL 鄰近對手",
+      "basis_en": "Contract logistics / 3PL adjacency rival",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "AMZN",
-      "name_en": "Amazon.com",
-      "name_zh": "亞馬遜",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
-      "exchange": "NASDAQ"
     },
     {
       "ticker": "JBHT",
       "name_en": "J.B. Hunt Transport Services",
       "name_zh": "J.B. Hunt",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
+      "basis_zh": "聯運／綜合貨運鄰近對手",
+      "basis_en": "Intermodal / integrated freight adjacency rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "ODFL",
-      "name_en": "Old Dominion Freight Line",
-      "name_zh": "Old Dominion",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
-      "exchange": "NASDAQ"
+      "ticker": "XPO",
+      "name_en": "XPO Logistics",
+      "name_zh": "XPO Logistics",
+      "basis_zh": "卡車／貨運鄰近對手",
+      "basis_en": "Trucking / freight adjacency rival",
+      "exchange": "NYSE"
     }
   ]
 }

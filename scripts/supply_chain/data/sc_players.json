@@ -4431,5 +4431,32 @@
       "TRU",
       "FICO"
     ]
+  },
+  "us-freight-broker-v1": {
+    "air-linehaul": [
+      "DAL",
+      "UAL",
+      "LUV"
+    ],
+    "rail-intermodal": [
+      "UNP",
+      "CSX",
+      "NSC"
+    ],
+    "shippers": [
+      "WMT",
+      "TGT",
+      "COST"
+    ],
+    "it-services": [
+      "ACN",
+      "IBM",
+      "CTSH"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }
