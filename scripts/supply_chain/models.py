@@ -4385,6 +4385,19 @@ MODELS: dict[str, dict] = {
             {"id": "fleet-finance", "order": 5, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "車隊購置與營運資金融資鄰近。", "summary_en": "Fleet acquisition and working-capital finance."},
         ],
     },
+    "class-i-railroad-v1": {
+        "label_zh": "一級鐵路營運價值鏈",
+        "label_en": "Class I railroad value chain",
+        "description_zh": "軌道設備 → 燃油 → MRO 零件 → 貨主 → 車隊金融。同業一級鐵路對手只進對手弧（非 CAT／鋼材工業墊；非 UPS 快遞）。",
+        "description_en": "Rail equipment → fuel → MRO parts → shippers → fleet finance. Peer Class I railroads stay rivals only — not a CAT/steel industrials pad, not parcel express.",
+        "stages": [
+            {"id": "rail-equipment", "order": 1, "label_zh": "軌道設備／系統", "label_en": "Rail equipment / systems", "summary_zh": "機車、制動與軌道系統設備（非對手一級鐵路）。", "summary_en": "Locomotive, brake, and rail-systems equipment — not rival Class I carriers."},
+            {"id": "fuel", "order": 2, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "鐵路機車柴油與能源鄰近。", "summary_en": "Locomotive diesel and energy adjacency."},
+            {"id": "parts-mro", "order": 3, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "shippers", "order": 4, "label_zh": "貨主／大宗客戶", "label_en": "Shippers / bulk customers", "summary_zh": "化工、礦產與農產貨主鄰近。", "summary_en": "Chemicals, minerals, and ag shipper adjacency."},
+            {"id": "fleet-finance", "order": 5, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "機車車隊與營運資金融資鄰近。", "summary_en": "Locomotive fleet and working-capital finance."},
+        ],
+    },
 }
 
 
@@ -4962,6 +4975,11 @@ TICKER_MODEL: dict[str, str] = {
     "CLH": "waste-management-v1",
     "GFL": "waste-management-v1",
     "CWST": "waste-management-v1",
+    "UNP": "class-i-railroad-v1",
+    "CSX": "class-i-railroad-v1",
+    "NSC": "class-i-railroad-v1",
+    "CP": "class-i-railroad-v1",
+    "CNI": "class-i-railroad-v1",
 }
 
 

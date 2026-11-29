@@ -4242,5 +4242,32 @@
       "JPM",
       "USB"
     ]
+  },
+  "class-i-railroad-v1": {
+    "rail-equipment": [
+      "WAB",
+      "CAT",
+      "HON"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "EMR"
+    ],
+    "shippers": [
+      "DOW",
+      "FCX",
+      "ADM"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ]
   }
 }
