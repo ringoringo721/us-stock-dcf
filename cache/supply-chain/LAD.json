@@ -3,7 +3,7 @@
   "ticker": "LAD",
   "name_en": "Lithia Motors",
   "name_zh": "Lithia Motors",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -37,10 +37,10 @@
       "players": [
         {
           "ticker": "TM",
-          "name_en": "Toyota Motor",
+          "name_en": "Toyota",
           "name_zh": "豐田",
           "role_zh": "豐田：整車 OEM代表性玩家",
-          "role_en": "Toyota Motor: representative player in Auto OEMs",
+          "role_en": "Toyota: representative player in Auto OEMs",
           "exchange": "NYSE"
         },
         {
@@ -120,11 +120,11 @@
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "AAP",
-          "name_en": "Advance Auto Parts",
-          "name_zh": "Advance Auto Parts",
-          "role_zh": "Advance Auto Parts：零件／售後代表性玩家",
-          "role_en": "Advance Auto Parts: representative player in Parts / aftersales",
+          "ticker": "GPC",
+          "name_en": "Genuine Parts",
+          "name_zh": "GPC／NAPA",
+          "role_zh": "GPC／NAPA：零件／售後代表性玩家",
+          "role_en": "Genuine Parts: representative player in Parts / aftersales",
           "exchange": "NYSE"
         }
       ]
@@ -219,14 +219,6 @@
       "ticker": "AN",
       "name_en": "AutoNation",
       "name_zh": "AutoNation",
-      "basis_zh": "汽車零售對手",
-      "basis_en": "Auto retail rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "GPI",
-      "name_en": "Group 1 Automotive",
-      "name_zh": "GPI",
       "basis_zh": "汽車零售對手",
       "basis_en": "Auto retail rival",
       "exchange": "NYSE"

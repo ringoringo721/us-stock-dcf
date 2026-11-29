@@ -4533,7 +4533,7 @@ TICKER_MODEL: dict[str, str] = {
     "TGT": "mass-merchandise-retail-v1",
     "COST": "mass-merchandise-retail-v1",
     "DAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
-    "CVNA": "consumer-discretionary-v1",
+    "CVNA": "auto-dealer-v1",  # online/physical auto retail — not F&B discretionary pad
     "RCL": "cruise-line-v1",  # cruise — not F&B discretionary pad
     "CCL": "cruise-line-v1",
     "NCLH": "cruise-line-v1",

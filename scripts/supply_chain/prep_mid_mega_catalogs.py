@@ -750,7 +750,7 @@ PEER_GROUPS: list[tuple[str, list[str], str, str]] = [
     ("disc-hotel", ["HLT", "MAR", "H", "IHG", "ABNB"], "飯店對手", "Hotel rival"),
     ("disc-apparel", ["NKE", "LULU", "DECK", "UAA", "ADDYY"], "運動鞋服對手", "Athletic apparel rival"),
     ("disc-air", ["DAL", "UAL", "AAL", "LUV", "ALK"], "航空公司對手", "Airline rival"),
-    ("disc-auto-deal", ["CVNA", "KMX", "AN", "GPI", "PAG"], "汽車零售對手", "Auto retail rival"),
+    ("disc-auto-deal", ["CVNA", "KMX", "AN", "PAG", "LAD"], "汽車零售對手", "Auto retail rival"),
     ("disc-delivery", ["DASH", "UBER", "LYFT"], "共享出行／即時配送對手", "Rideshare / mobility rival"),  # not AMZN/ABNB
     ("auto-oem", ["GM", "F", "TM", "TSLA", "HMC", "RACE", "1211.HK"], "整車對手", "Auto OEM rival"),
     ("auto-luxury", ["RACE", "TM", "GM", "BMW.DE", "MBG.DE", "TSLA"], "超跑／豪華車對手", "Supercar / luxury OEM rival"),

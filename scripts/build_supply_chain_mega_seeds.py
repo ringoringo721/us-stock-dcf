@@ -399,7 +399,7 @@ STAGE_TICKER_ALIAS: dict[str, str] = {
     "GOLD": "B",  # Barrick Gold → Barrick Mining
 }
 # Dual-class / alias tickers missing from us_universe screener — borrow peer row mcap.
-# GOOG Class C is not in the universe (GOOGL is); rival chips still emit GOOG.
+# GOOG Class C is not in the universe (GOOGL is); rival/marketing chips still emit GOOG.
 MCAP_TICKER_ALIAS: dict[str, str] = {
     "GOOG": "GOOGL",
 }
