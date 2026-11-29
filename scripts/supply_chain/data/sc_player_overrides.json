@@ -4420,9 +4420,9 @@
   },
   "MPC": {
     "midstream": [
-      "ENB",
-      "KMI",
-      "WMB"
+      "MPLX",
+      "EPD",
+      "ENB"
     ],
     "process-tech": [
       "HON",
@@ -5032,6 +5032,94 @@
       "VLO",
       "PSX",
       "MPC"
+    ]
+  },
+  "PSX": {
+    "midstream": [
+      "EPD",
+      "PAA",
+      "PBA"
+    ],
+    "process-tech": [
+      "HON",
+      "EMR",
+      "DD"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "CASY",
+      "MUSA",
+      "COST"
+    ]
+  },
+  "VLO": {
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "process-tech": [
+      "EMR",
+      "HON",
+      "DD"
+    ],
+    "customers": [
+      "UAL",
+      "DAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "MUSA",
+      "COST",
+      "CASY"
+    ]
+  },
+  "DINO": {
+    "midstream": [
+      "PBA",
+      "ENB",
+      "PAA"
+    ],
+    "process-tech": [
+      "DD",
+      "HON",
+      "EMR"
+    ],
+    "customers": [
+      "UNP",
+      "DAL",
+      "UAL"
+    ],
+    "retail-channel": [
+      "CASY",
+      "COST",
+      "MUSA"
+    ]
+  },
+  "PBF": {
+    "midstream": [
+      "EPD",
+      "KMI",
+      "PAA"
+    ],
+    "process-tech": [
+      "HON",
+      "DD",
+      "EMR"
+    ],
+    "customers": [
+      "DAL",
+      "UNP",
+      "UAL"
+    ],
+    "retail-channel": [
+      "COST",
+      "CASY",
+      "MUSA"
     ]
   }
 }

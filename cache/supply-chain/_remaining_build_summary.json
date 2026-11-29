@@ -2,14 +2,12 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 4,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "PBA",
-    "WES",
-    "PAA",
-    "HESM"
+    "DINO",
+    "PBF"
   ],
   "dryRun": false,
   "date": "2026-11-29",

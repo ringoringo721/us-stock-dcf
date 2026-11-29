@@ -3644,9 +3644,9 @@
   },
   "energy-refining-v1": {
     "midstream": [
-      "ENB",
-      "KMI",
-      "WMB"
+      "EPD",
+      "PAA",
+      "MPLX"
     ],
     "process-tech": [
       "HON",

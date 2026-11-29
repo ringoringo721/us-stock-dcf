@@ -16,32 +16,32 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
+    "MPLX": {
+      "ticker": "MPLX",
+      "price": 56.58,
+      "previousClose": 56.28,
+      "changePct": 0.533,
+      "mcap": 57317.2,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "EPD": {
+      "ticker": "EPD",
+      "price": 36.28,
+      "previousClose": 36.06,
+      "changePct": 0.61,
+      "mcap": 78241.6,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
     "ENB": {
       "ticker": "ENB",
       "price": 47.03,
       "previousClose": 46.95,
       "changePct": 0.17,
       "mcap": 104824.6,
-      "currency": "USD",
-      "asOf": "2026-11-27",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "KMI": {
-      "ticker": "KMI",
-      "price": 32.07,
-      "previousClose": 31.69,
-      "changePct": 1.199,
-      "mcap": 71442.8,
-      "currency": "USD",
-      "asOf": "2026-11-27",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "WMB": {
-      "ticker": "WMB",
-      "price": 67.13,
-      "previousClose": 66.45,
-      "changePct": 1.023,
-      "mcap": 83925.9,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
@@ -156,6 +156,16 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
+    "DINO": {
+      "ticker": "DINO",
+      "price": 86.87,
+      "previousClose": 85.76,
+      "changePct": 1.294,
+      "mcap": 14887.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
     "XOM": {
       "ticker": "XOM",
       "price": 160.18,
@@ -172,16 +182,6 @@
       "previousClose": 210.95,
       "changePct": 0.711,
       "mcap": 414543.8,
-      "currency": "USD",
-      "asOf": "2026-11-27",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "SHEL": {
-      "ticker": "SHEL",
-      "price": 95.47,
-      "previousClose": 94.13,
-      "changePct": 1.424,
-      "mcap": 269720.4,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"

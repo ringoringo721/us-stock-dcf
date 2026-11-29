@@ -23,40 +23,40 @@
     "id": "energy-refining-v1",
     "label_zh": "獨立煉廠價值鏈",
     "label_en": "Independent refining value chain",
-    "description_zh": "原油中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手。",
-    "description_en": "Crude midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only."
+    "description_zh": "原油／NGL 中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手；氣幹線不上原料段。",
+    "description_en": "Crude/NGL midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only — gas trunklines stay off feedstock."
   },
   "stages": [
     {
       "id": "midstream",
       "order": 1,
-      "label_zh": "原油中游／管輸",
-      "label_en": "Crude midstream / pipelines",
-      "summary_zh": "原油與原料管輸夥伴。",
-      "summary_en": "Crude and feedstock pipeline partners.",
+      "label_zh": "原油／NGL 中游管輸",
+      "label_en": "Crude / NGL midstream pipelines",
+      "summary_zh": "原油／NGL 管輸夥伴（非氣幹線）。",
+      "summary_en": "Crude/NGL pipeline partners — not gas trunklines.",
       "players": [
+        {
+          "ticker": "MPLX",
+          "name_en": "MPLX Lp",
+          "name_zh": "MPLX Lp",
+          "role_zh": "MPLX Lp：原油／NGL 中游管輸代表性玩家",
+          "role_en": "MPLX Lp: representative player in Crude / NGL midstream pipelines",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "EPD",
+          "name_en": "Enterprise Products Partners L.P.",
+          "name_zh": "企業產品合夥",
+          "role_zh": "企業產品合夥：原油／NGL 中游管輸代表性玩家",
+          "role_en": "Enterprise Products Partners L.P.: representative player in Crude / NGL midstream pipelines",
+          "exchange": "NYSE"
+        },
         {
           "ticker": "ENB",
           "name_en": "Enbridge Inc.",
           "name_zh": "恩橋公司",
-          "role_zh": "恩橋公司：原油中游／管輸代表性玩家",
-          "role_en": "Enbridge Inc.: representative player in Crude midstream / pipelines",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "KMI",
-          "name_en": "Kinder Morgan",
-          "name_zh": "金德摩根",
-          "role_zh": "金德摩根：原油中游／管輸代表性玩家",
-          "role_en": "Kinder Morgan: representative player in Crude midstream / pipelines",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "WMB",
-          "name_en": "Williams",
-          "name_zh": "威廉斯公司",
-          "role_zh": "威廉斯公司：原油中游／管輸代表性玩家",
-          "role_en": "Williams: representative player in Crude midstream / pipelines",
+          "role_zh": "恩橋公司：原油／NGL 中游管輸代表性玩家",
+          "role_en": "Enbridge Inc.: representative player in Crude / NGL midstream pipelines",
           "exchange": "NYSE"
         }
       ]
@@ -182,6 +182,14 @@
       "exchange": "NYSE"
     },
     {
+      "ticker": "DINO",
+      "name_en": "HF Sinclair",
+      "name_zh": "HF Sinclair",
+      "basis_zh": "煉廠對手",
+      "basis_en": "Refining rival",
+      "exchange": "NYSE"
+    },
+    {
       "ticker": "XOM",
       "name_en": "Exxonmobil",
       "name_zh": "埃克森美孚",
@@ -193,14 +201,6 @@
       "ticker": "CVX",
       "name_en": "Chevron",
       "name_zh": "雪佛龍",
-      "basis_zh": "煉化對手",
-      "basis_en": "Refining / integrated rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "SHEL",
-      "name_en": "Shell",
-      "name_zh": "殼牌",
       "basis_zh": "煉化對手",
       "basis_en": "Refining / integrated rival",
       "exchange": "NYSE"

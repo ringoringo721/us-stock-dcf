@@ -4204,10 +4204,10 @@ MODELS: dict[str, dict] = {
     "energy-refining-v1": {
         "label_zh": "獨立煉廠價值鏈",
         "label_en": "Independent refining value chain",
-        "description_zh": "原油中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手。",
-        "description_en": "Crude midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only.",
+        "description_zh": "原油／NGL 中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手；氣幹線不上原料段。",
+        "description_en": "Crude/NGL midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only — gas trunklines stay off feedstock.",
         "stages": [
-            {"id": "midstream", "order": 1, "label_zh": "原油中游／管輸", "label_en": "Crude midstream / pipelines", "summary_zh": "原油與原料管輸夥伴。", "summary_en": "Crude and feedstock pipeline partners."},
+            {"id": "midstream", "order": 1, "label_zh": "原油／NGL 中游管輸", "label_en": "Crude / NGL midstream pipelines", "summary_zh": "原油／NGL 管輸夥伴（非氣幹線）。", "summary_en": "Crude/NGL pipeline partners — not gas trunklines."},
             {"id": "process-tech", "order": 2, "label_zh": "煉製過程技術", "label_en": "Refining process technology", "summary_zh": "過程控制、自動化與化學助劑。", "summary_en": "Process control, automation, and treating chem."},
             {"id": "customers", "order": 3, "label_zh": "航煤／工業客戶", "label_en": "Jet / industrial customers", "summary_zh": "航空與貨運燃料客戶。", "summary_en": "Aviation and freight fuel customers."},
             {"id": "retail-channel", "order": 4, "label_zh": "燃料零售通路", "label_en": "Fuel retail channel", "summary_zh": "便利店／加油與倉儲燃料通路。", "summary_en": "C-store/fuel and warehouse fuel channels."},
@@ -4759,6 +4759,11 @@ TICKER_MODEL: dict[str, str] = {
     "DTM": "energy-midstream-v1",
     "AM": "energy-midstream-v1",
     "HESM": "energy-midstream-crude-v1",
+    # Batch 12 — independent refining cascade (DCF-196); crude/NGL midstream not gas trunklines
+    "PSX": "energy-refining-v1",
+    "VLO": "energy-refining-v1",
+    "DINO": "energy-refining-v1",
+    "PBF": "energy-refining-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

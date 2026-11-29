@@ -1,11 +1,12 @@
 {
   "midTotal": 152,
-  "written": 2,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "EPD",
-    "MPLX"
+    "MPC",
+    "PSX",
+    "VLO"
   ],
   "dryRun": false,
   "date": "2026-11-29",

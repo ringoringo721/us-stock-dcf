@@ -2845,17 +2845,17 @@
       "Refining rival"
     ],
     [
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
       "XOM",
       "煉化對手",
       "Refining / integrated rival"
     ],
     [
       "CVX",
-      "煉化對手",
-      "Refining / integrated rival"
-    ],
-    [
-      "SHEL",
       "煉化對手",
       "Refining / integrated rival"
     ]
@@ -4342,28 +4342,28 @@
   "VLO": [
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PBF",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "CVX",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "ICE": [
@@ -4396,28 +4396,28 @@
   "PSX": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PBF",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "XOM",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "NET": [
@@ -16616,28 +16616,28 @@
   "DINO": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "PBF",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "CVE",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "LDOS": [
@@ -25284,28 +25284,28 @@
   "PBF": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "ASR": [
