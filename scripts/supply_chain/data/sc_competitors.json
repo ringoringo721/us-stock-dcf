@@ -3784,29 +3784,24 @@
   ],
   "DE": [
     [
-      "CAT",
-      "農機／工程機械對手",
-      "Ag/construction machinery rival"
-    ],
-    [
-      "CNHI",
-      "農機對手",
-      "Ag machinery rival"
+      "CNH",
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
     ],
     [
       "AGCO",
-      "農機對手",
-      "Ag machinery rival"
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
     ],
     [
-      "PCAR",
-      "重型設備相關競爭",
-      "Heavy equipment-related competition"
+      "CAT",
+      "工程／農機鄰近對手",
+      "Construction / ag adjacency rival"
     ],
     [
-      "ETN",
-      "電氣化競爭",
-      "Electrification competition"
+      "OSK",
+      "專用車／設備 OEM 鄰近對手",
+      "Specialty vehicle / equipment OEM adjacency rival"
     ]
   ],
   "GEV": [
@@ -18086,29 +18081,24 @@
   ],
   "CNH": [
     [
-      "AGCO",
-      "農機對手",
-      "Agricultural machinery rival"
-    ],
-    [
       "DE",
-      "農機對手",
-      "Agricultural machinery rival"
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
     ],
     [
-      "CMI",
-      "動力總成／重卡對手",
-      "Powertrain / heavy truck rival"
-    ],
-    [
-      "PCAR",
-      "動力總成／重卡對手",
-      "Powertrain / heavy truck rival"
+      "AGCO",
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
     ],
     [
       "CAT",
-      "動力總成／重卡對手",
-      "Powertrain / heavy truck rival"
+      "工程／農機鄰近對手",
+      "Construction / ag adjacency rival"
+    ],
+    [
+      "OSK",
+      "專用車／設備 OEM 鄰近對手",
+      "Specialty vehicle / equipment OEM adjacency rival"
     ]
   ],
   "WCC": [
@@ -25866,13 +25856,23 @@
   "AGCO": [
     [
       "DE",
-      "農機對手",
-      "Agricultural machinery rival"
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
     ],
     [
       "CNH",
-      "農機對手",
-      "Agricultural machinery rival"
+      "農機 OEM 對手",
+      "Ag machinery OEM rival"
+    ],
+    [
+      "CAT",
+      "工程／農機鄰近對手",
+      "Construction / ag adjacency rival"
+    ],
+    [
+      "OSK",
+      "專用車／設備 OEM 鄰近對手",
+      "Specialty vehicle / equipment OEM adjacency rival"
     ]
   ],
   "LW": [

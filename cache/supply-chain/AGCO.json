@@ -3,7 +3,7 @@
   "ticker": "AGCO",
   "name_en": "AGCO",
   "name_zh": "愛科",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -203,16 +203,32 @@
       "ticker": "DE",
       "name_en": "Deere",
       "name_zh": "強鹿公司 (Deere)",
-      "basis_zh": "農機對手",
-      "basis_en": "Agricultural machinery rival",
+      "basis_zh": "農機 OEM 對手",
+      "basis_en": "Ag machinery OEM rival",
       "exchange": "NYSE"
     },
     {
       "ticker": "CNH",
       "name_en": "CNH Industrial N.V.",
       "name_zh": "CNH",
-      "basis_zh": "農機對手",
-      "basis_en": "Agricultural machinery rival",
+      "basis_zh": "農機 OEM 對手",
+      "basis_en": "Ag machinery OEM rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "CAT",
+      "name_en": "Caterpillar",
+      "name_zh": "開拓重工",
+      "basis_zh": "工程／農機鄰近對手",
+      "basis_en": "Construction / ag adjacency rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "OSK",
+      "name_en": "Oshkosh",
+      "name_zh": "Oshkosh",
+      "basis_zh": "專用車／設備 OEM 鄰近對手",
+      "basis_en": "Specialty vehicle / equipment OEM adjacency rival",
       "exchange": "NYSE"
     }
   ]

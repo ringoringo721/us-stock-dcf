@@ -5172,6 +5172,8 @@ TICKER_MODEL: dict[str, str] = {
     "ROL": "us-facility-services-v1",
     "PCAR": "us-truck-oem-v1",
     "CMI": "us-truck-oem-v1",
+    "DE": "ag-machinery-v1",
+    "CNH": "ag-machinery-v1",
 }
 
 
