@@ -5486,12 +5486,12 @@
       "Auto retail rival"
     ],
     [
-      "PAG",
+      "GPI",
       "汽車零售對手",
       "Auto retail rival"
     ],
     [
-      "LAD",
+      "PAG",
       "汽車零售對手",
       "Auto retail rival"
     ]
@@ -9604,9 +9604,9 @@
       "Real-estate services / brokerage rival"
     ],
     [
-      "FSV",
-      "物業服務對手",
-      "Property services rival"
+      "BPYPO",
+      "房地產服務／經紀對手",
+      "Real-estate services / brokerage rival"
     ]
   ],
   "TEAM": [
@@ -16358,9 +16358,9 @@
       "Real-estate services / brokerage rival"
     ],
     [
-      "FSV",
-      "物業服務對手",
-      "Property services rival"
+      "BPYPO",
+      "房地產服務／經紀對手",
+      "Real-estate services / brokerage rival"
     ]
   ],
   "GPC": [
@@ -16654,19 +16654,14 @@
   ],
   "HAS": [
     [
-      "TTWO",
-      "玩具／娛樂 IP 對手",
-      "Toy / entertainment-IP rival"
+      "AS",
+      "休閒用品對手",
+      "Leisure products rival"
     ],
     [
-      "RBLX",
-      "玩具／娛樂 IP 對手",
-      "Toy / entertainment-IP rival"
-    ],
-    [
-      "SONY",
-      "玩具／娛樂 IP 對手",
-      "Toy / entertainment-IP rival"
+      "LTH",
+      "休閒用品對手",
+      "Leisure products rival"
     ]
   ],
   "WES": [
@@ -17033,19 +17028,24 @@
   ],
   "HTHT": [
     [
-      "ATAT",
-      "中國酒店對手",
-      "China hotel rival"
+      "MAR",
+      "飯店對手",
+      "Hotel rival"
+    ],
+    [
+      "HLT",
+      "飯店對手",
+      "Hotel rival"
+    ],
+    [
+      "IHG",
+      "飯店對手",
+      "Hotel rival"
     ],
     [
       "ABNB",
       "短租／住宿對手",
       "Short-stay / lodging rival"
-    ],
-    [
-      "IHG",
-      "國際酒店品牌對手",
-      "Global hotel-brand rival"
     ]
   ],
   "APA": [
@@ -18613,7 +18613,7 @@
       "Auto retail rival"
     ],
     [
-      "LAD",
+      "GPI",
       "汽車零售對手",
       "Auto retail rival"
     ]
@@ -21597,14 +21597,14 @@
   ],
   "LTH": [
     [
-      "MTN",
-      "高端休閒會籍對手",
-      "Premium leisure-membership rival"
+      "AS",
+      "休閒用品對手",
+      "Leisure products rival"
     ],
     [
-      "PLNT",
-      "健身會所對手",
-      "Fitness-club rival"
+      "HAS",
+      "休閒用品對手",
+      "Leisure products rival"
     ]
   ],
   "ENSG": [
@@ -22325,9 +22325,19 @@
   ],
   "SCI": [
     [
-      "CSV",
-      "殯葬服務對手",
-      "Funeral-services rival"
+      "ANDG",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
+    ],
+    [
+      "FTDR",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
+    ],
+    [
+      "HRB",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
     ]
   ],
   "HUBS": [
@@ -26583,12 +26593,12 @@
       "Auto retail rival"
     ],
     [
-      "PAG",
+      "GPI",
       "汽車零售對手",
       "Auto retail rival"
     ],
     [
-      "LAD",
+      "PAG",
       "汽車零售對手",
       "Auto retail rival"
     ]
@@ -27740,14 +27750,19 @@
   ],
   "FTDR": [
     [
-      "HD",
-      "家居維修／DIY 替代",
-      "Home-repair / DIY alternative"
+      "SCI",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
     ],
     [
-      "LOW",
-      "家居維修／DIY 替代",
-      "Home-repair / DIY alternative"
+      "ANDG",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
+    ],
+    [
+      "HRB",
+      "Personal Products & Services產品／市場對手",
+      "Personal Products & Services product/market rival"
     ]
   ],
   "VNO": [
@@ -27790,6 +27805,11 @@
     ],
     [
       "AN",
+      "汽車零售對手",
+      "Auto retail rival"
+    ],
+    [
+      "GPI",
       "汽車零售對手",
       "Auto retail rival"
     ],
@@ -30064,12 +30084,12 @@
       "Auto retail rival"
     ],
     [
-      "PAG",
+      "GPI",
       "汽車零售對手",
       "Auto retail rival"
     ],
     [
-      "LAD",
+      "PAG",
       "汽車零售對手",
       "Auto retail rival"
     ]
@@ -33674,6 +33694,20 @@
       "IHG",
       "國際酒店品牌對手",
       "Global hotel-brand rival"
+    ]
+  ],
+  "CVCO": [
+    [
+      "SKY",
+      "製造／組合住宅對手",
+      "Manufactured / modular-housing rival"
+    ]
+  ],
+  "SKY": [
+    [
+      "CVCO",
+      "製造／組合住宅對手",
+      "Manufactured / modular-housing rival"
     ]
   ]
 }
