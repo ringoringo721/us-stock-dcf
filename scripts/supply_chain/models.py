@@ -4375,11 +4375,11 @@ MODELS: dict[str, dict] = {
     "waste-management-v1": {
         "label_zh": "廢棄物管理價值鏈",
         "label_en": "Waste management value chain",
-        "description_zh": "清運卡車 OEM → MRO 零件 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
-        "description_en": "Collection-truck OEMs → MRO parts → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad.",
+        "description_zh": "清運／特種卡車製造商 → MRO 零件／動力 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Collection / vocational truck makers → MRO parts / powertrain → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad.",
         "stages": [
-            {"id": "truck-oem", "order": 1, "label_zh": "清運／特種卡車 OEM", "label_en": "Collection / vocational truck OEMs", "summary_zh": "垃圾清運與特種卡車製造商。", "summary_en": "Refuse and vocational truck manufacturers."},
-            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "truck-oem", "order": 1, "label_zh": "清運／特種卡車製造商", "label_en": "Collection / vocational truck makers", "summary_zh": "垃圾清運底盤與特種卡車製造商（非發動機專廠）。", "summary_en": "Refuse chassis and vocational truck makers — not engine-only suppliers."},
+            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件／動力", "label_en": "Parts / MRO / powertrain", "summary_zh": "車隊保養零件、MRO 通路與動力總成鄰近。", "summary_en": "Fleet-maintenance parts, MRO, and powertrain adjacency."},
             {"id": "fuel", "order": 3, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "清運車隊燃油鄰近。", "summary_en": "Collection-fleet fuel adjacency."},
             {"id": "treatment-tech", "order": 4, "label_zh": "處理／污染控制技術", "label_en": "Treatment / pollution-control tech", "summary_zh": "滲濾液／水與污染控制設備鄰近（非對手清運商）。", "summary_en": "Leachate/water and pollution-control equipment — not rival haulers."},
             {"id": "fleet-finance", "order": 5, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "車隊購置與營運資金融資鄰近。", "summary_en": "Fleet acquisition and working-capital finance."},

@@ -36,12 +36,12 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "CMI": {
-      "ticker": "CMI",
-      "price": 431.16,
-      "previousClose": 420.72,
-      "changePct": 2.481,
-      "mcap": 59102.6,
+    "F": {
+      "ticker": "F",
+      "price": 12.33,
+      "previousClose": 12.17,
+      "changePct": 1.315,
+      "mcap": 49236.4,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
@@ -66,12 +66,12 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "EMR": {
-      "ticker": "EMR",
-      "price": 162.29,
-      "previousClose": 157.23,
-      "changePct": 3.218,
-      "mcap": 89032.3,
+    "CMI": {
+      "ticker": "CMI",
+      "price": 431.16,
+      "previousClose": 420.72,
+      "changePct": 2.481,
+      "mcap": 59102.6,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"

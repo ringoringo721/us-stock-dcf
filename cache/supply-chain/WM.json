@@ -23,40 +23,40 @@
     "id": "waste-management-v1",
     "label_zh": "廢棄物管理價值鏈",
     "label_en": "Waste management value chain",
-    "description_zh": "清運卡車 OEM → MRO 零件 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
-    "description_en": "Collection-truck OEMs → MRO parts → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad."
+    "description_zh": "清運／特種卡車製造商 → MRO 零件／動力 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
+    "description_en": "Collection / vocational truck makers → MRO parts / powertrain → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad."
   },
   "stages": [
     {
       "id": "truck-oem",
       "order": 1,
-      "label_zh": "清運／特種卡車 OEM",
-      "label_en": "Collection / vocational truck OEMs",
-      "summary_zh": "垃圾清運與特種卡車製造商。",
-      "summary_en": "Refuse and vocational truck manufacturers.",
+      "label_zh": "清運／特種卡車製造商",
+      "label_en": "Collection / vocational truck makers",
+      "summary_zh": "垃圾清運底盤與特種卡車製造商（非發動機專廠）。",
+      "summary_en": "Refuse chassis and vocational truck makers — not engine-only suppliers.",
       "players": [
         {
           "ticker": "PCAR",
           "name_en": "PACCAR",
           "name_zh": "Paccar",
-          "role_zh": "Paccar：清運／特種卡車 OEM代表性玩家",
-          "role_en": "PACCAR: representative player in Collection / vocational truck OEMs",
+          "role_zh": "Paccar：清運／特種卡車製造商代表性玩家",
+          "role_en": "PACCAR: representative player in Collection / vocational truck makers",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "OSK",
           "name_en": "Oshkosh",
           "name_zh": "Oshkosh",
-          "role_zh": "Oshkosh：清運／特種卡車 OEM代表性玩家",
-          "role_en": "Oshkosh: representative player in Collection / vocational truck OEMs",
+          "role_zh": "Oshkosh：清運／特種卡車製造商代表性玩家",
+          "role_en": "Oshkosh: representative player in Collection / vocational truck makers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "CMI",
-          "name_en": "Cummins",
-          "name_zh": "康明斯",
-          "role_zh": "康明斯：清運／特種卡車 OEM代表性玩家",
-          "role_en": "Cummins: representative player in Collection / vocational truck OEMs",
+          "ticker": "F",
+          "name_en": "Ford",
+          "name_zh": "福特",
+          "role_zh": "福特：清運／特種卡車製造商代表性玩家",
+          "role_en": "Ford: representative player in Collection / vocational truck makers",
           "exchange": "NYSE"
         }
       ]
@@ -64,33 +64,33 @@
     {
       "id": "parts-mro",
       "order": 2,
-      "label_zh": "MRO／零件",
-      "label_en": "Parts / MRO",
-      "summary_zh": "車隊保養工業零件與 MRO 通路。",
-      "summary_en": "Fleet-maintenance industrial parts and MRO.",
+      "label_zh": "MRO／零件／動力",
+      "label_en": "Parts / MRO / powertrain",
+      "summary_zh": "車隊保養零件、MRO 通路與動力總成鄰近。",
+      "summary_en": "Fleet-maintenance parts, MRO, and powertrain adjacency.",
       "players": [
         {
           "ticker": "GWW",
           "name_en": "Grainger",
           "name_zh": "固安捷",
-          "role_zh": "固安捷：MRO／零件代表性玩家",
-          "role_en": "Grainger: representative player in Parts / MRO",
+          "role_zh": "固安捷：MRO／零件／動力代表性玩家",
+          "role_en": "Grainger: representative player in Parts / MRO / powertrain",
           "exchange": "NYSE"
         },
         {
           "ticker": "FAST",
           "name_en": "Fastenal",
           "name_zh": "Fastenal",
-          "role_zh": "Fastenal：MRO／零件代表性玩家",
-          "role_en": "Fastenal: representative player in Parts / MRO",
+          "role_zh": "Fastenal：MRO／零件／動力代表性玩家",
+          "role_en": "Fastenal: representative player in Parts / MRO / powertrain",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：MRO／零件代表性玩家",
-          "role_en": "Emerson: representative player in Parts / MRO",
+          "ticker": "CMI",
+          "name_en": "Cummins",
+          "name_zh": "康明斯",
+          "role_zh": "康明斯：MRO／零件／動力代表性玩家",
+          "role_en": "Cummins: representative player in Parts / MRO / powertrain",
           "exchange": "NYSE"
         }
       ]
