@@ -6466,7 +6466,7 @@
       "Equipment rental rival"
     ],
     [
-      "HEES",
+      "HRI",
       "工程設備租賃對手",
       "Equipment rental rival"
     ]
@@ -11067,7 +11067,7 @@
       "Equipment rental rival"
     ],
     [
-      "HEES",
+      "HRI",
       "工程設備租賃對手",
       "Equipment rental rival"
     ]
@@ -32477,28 +32477,13 @@
   "HRI": [
     [
       "URI",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "工程設備租賃對手",
+      "Equipment rental rival"
     ],
     [
       "SUNB",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "AER",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "R",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "UHAL",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "工程設備租賃對手",
+      "Equipment rental rival"
     ]
   ],
   "REYN": [

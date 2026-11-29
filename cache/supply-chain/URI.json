@@ -208,13 +208,12 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "HEES",
-      "name_en": "H&E Equipment",
-      "name_zh": "H&E Equipment",
+      "ticker": "HRI",
+      "name_en": "Herc",
+      "name_zh": "Herc",
       "basis_zh": "工程設備租賃對手",
       "basis_en": "Equipment rental rival",
-      "exchange": "NYSE",
-      "listedInApp": false
+      "exchange": "NYSE"
     }
   ]
 }

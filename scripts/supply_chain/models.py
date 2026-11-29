@@ -4772,6 +4772,7 @@ TICKER_MODEL: dict[str, str] = {
     "AER": "industrials-v1",  # aircraft lessor — rivals via aviation-lessor group
     "URI": "equipment-rental-v1",  # construction equipment rental — not CAT/DE industrials pad
     "SUNB": "equipment-rental-v1",
+    "HRI": "equipment-rental-v1",  # Herc — live peer after HEES delisting (H&E acquired Jun 2025)
     "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
     # Batch 18 CRE / brokerage / property services — off consumer-discretionary pad
     "CBRE": "cre-services-v1",

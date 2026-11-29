@@ -176,15 +176,15 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "HEES": {
-      "ticker": "HEES",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
+    "HRI": {
+      "ticker": "HRI",
+      "price": 144.96,
+      "previousClose": 136.64,
+      "changePct": 6.089,
       "mcap": null,
       "currency": "USD",
-      "asOf": null,
-      "source": null
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
     }
   }
 }
