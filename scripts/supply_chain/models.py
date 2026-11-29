@@ -4528,6 +4528,19 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
         ],
     },
+    "us-remarketing-auction-v1": {
+        "label_zh": "美國再銷售／拍賣價值鏈",
+        "label_en": "US remarketing / auction value chain",
+        "description_zh": "保險全損 → 運輸物流 → 零件整修 → 經銷買家 → 支付清算。同業拍賣／線上市場對手只進對手弧（非 CTAS 設施服務；非 CAT／鋼材墊）。",
+        "description_en": "Insurance total-loss → transport logistics → parts reconditioning → dealer buyers → payment settlement. Peer auction / online-marketplace rivals stay rivals only — not a CTAS facility-services arc and not a CAT/steel pad.",
+        "stages": [
+            {"id": "insurance-total-loss", "order": 1, "label_zh": "保險／全損", "label_en": "Insurance / total-loss", "summary_zh": "車險全損供給拍賣庫存。", "summary_en": "Auto insurers feed salvage inventory."},
+            {"id": "transport-logistics", "order": 2, "label_zh": "運輸物流", "label_en": "Transport logistics", "summary_zh": "拖運／零擔／鐵路銜接。", "summary_en": "Tow, LTL, and rail adjacency."},
+            {"id": "parts-reconditioning", "order": 3, "label_zh": "零件／整修", "label_en": "Parts / reconditioning", "summary_zh": "售後零件與整修供應。", "summary_en": "Aftermarket parts and reconditioning supply."},
+            {"id": "dealer-buyers", "order": 4, "label_zh": "經銷／買家", "label_en": "Dealer buyers", "summary_zh": "經銷商與再銷售買家。", "summary_en": "Dealer and remarketing buyers."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "拍賣結算與卡清算鄰近。", "summary_en": "Auction settlement and card-rail adjacency."},
+        ],
+    },
 }
 
 
@@ -5127,6 +5140,8 @@ TICKER_MODEL: dict[str, str] = {
     "TFII": "us-truckload-v1",
     "MATX": "us-jones-act-marine-v1",
     "KEX": "us-jones-act-marine-v1",
+    "CPRT": "us-remarketing-auction-v1",
+    "RBA": "us-remarketing-auction-v1",
 }
 
 
