@@ -5427,5 +5427,59 @@
       "PEG",
       "VST"
     ]
+  },
+  "SBUX": {
+    "foodservice-dist": [
+      "SYY",
+      "USFD",
+      "PFGC"
+    ],
+    "beverage-cpg": [
+      "KO",
+      "MNST",
+      "CELH"
+    ],
+    "merchant-tech": [
+      "TOST",
+      "DASH",
+      "UBER"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
+  },
+  "BROS": {
+    "foodservice-dist": [
+      "SYY",
+      "USFD",
+      "PFGC"
+    ],
+    "beverage-cpg": [
+      "KO",
+      "MNST",
+      "CELH"
+    ],
+    "merchant-tech": [
+      "TOST",
+      "DASH",
+      "UBER"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
   }
 }

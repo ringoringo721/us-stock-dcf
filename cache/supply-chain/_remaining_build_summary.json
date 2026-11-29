@@ -1,13 +1,21 @@
 {
   "bandMin": 0.0,
-  "bandMax": 50000000000.0,
-  "bandTotal": 1035,
-  "written": 2,
+  "bandMax": 1000000000000.0,
+  "bandTotal": 1334,
+  "written": 10,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CCJ",
-    "NXE"
+    "CMG",
+    "YUM",
+    "DRI",
+    "QSR",
+    "TXRH",
+    "DPZ",
+    "EAT",
+    "BROS",
+    "CAVA",
+    "CAKE"
   ],
   "dryRun": false,
   "date": "2026-11-29",

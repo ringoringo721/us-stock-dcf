@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ticker": "SBUX",
-  "name_en": "Starbucks Corporation",
+  "name_en": "Starbucks",
   "name_zh": "星巴克",
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mega-cap ≥$100B expansion. Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates and spot review on NVDA/MSFT/JPM. Preview-before-merge.",
@@ -11,119 +11,119 @@
     "notes_en": "Industry value-chain template plus curated rivals for the US mcap≥$100B batch. No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "consumer-discretionary-v1",
+    "modelId": "restaurant-chain-v1",
     "references": [
-      "Industry model `consumer-discretionary-v1`",
+      "Industry model `restaurant-chain-v1`",
       "cache/us_universe.json marketCap ≥ USD 100B screen",
       "AAPL curated seed shape on main (schema reference)"
     ]
   },
   "model": {
-    "id": "consumer-discretionary-v1",
-    "label_zh": "非必需消費／餐旅價值鏈",
-    "label_en": "Consumer discretionary / hospitality value chain",
-    "description_zh": "原料／商品 → 物流 → 門市／平台 → 支付 → 行銷流量。",
-    "description_en": "Inputs/goods → logistics → stores/platforms → payments → marketing traffic."
+    "id": "restaurant-chain-v1",
+    "label_zh": "連鎖餐飲價值鏈",
+    "label_en": "Restaurant chain value chain",
+    "description_zh": "餐飲食材配送 → 飲料 CPG → POS／外送科技 → 支付 → 流量。對手餐廳不上階段；非球鞋／迪士尼／酒店 peer 墊。",
+    "description_en": "Foodservice distribution → beverage CPG → POS/delivery tech → payments → traffic. Peer restaurants stay rivals only — not sneaker/Disney/hotel peer pads."
   },
   "stages": [
     {
-      "id": "inputs",
+      "id": "foodservice-dist",
       "order": 1,
-      "label_zh": "原料／商品供應",
-      "label_en": "Inputs / merchandise supply",
-      "summary_zh": "食材、商品與授權 IP。",
-      "summary_en": "Food, goods, licensed IP.",
+      "label_zh": "餐飲食材配送",
+      "label_en": "Foodservice distribution",
+      "summary_zh": "冷鏈與餐飲批發配送。",
+      "summary_en": "Cold-chain and foodservice wholesale distributors.",
       "players": [
         {
-          "ticker": "ADM",
-          "name_en": "Archer-Daniels-Midland Company",
-          "name_zh": "阿徹丹尼爾斯米德蘭",
-          "role_zh": "阿徹丹尼爾斯米德蘭：原料／商品供應代表性玩家",
-          "role_en": "Archer-Daniels-Midland Company: representative player in Inputs / merchandise supply",
+          "ticker": "SYY",
+          "name_en": "Sysco",
+          "name_zh": "Sysco",
+          "role_zh": "Sysco：餐飲食材配送代表性玩家",
+          "role_en": "Sysco: representative player in Foodservice distribution",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NKE",
-          "name_en": "Nike",
-          "name_zh": "耐克",
-          "role_zh": "耐克：原料／商品供應代表性玩家",
-          "role_en": "Nike: representative player in Inputs / merchandise supply",
+          "ticker": "USFD",
+          "name_en": "US Foods",
+          "name_zh": "US Foods",
+          "role_zh": "US Foods：餐飲食材配送代表性玩家",
+          "role_en": "US Foods: representative player in Foodservice distribution",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DIS",
-          "name_en": "The Walt Disney Company",
-          "name_zh": "迪士尼",
-          "role_zh": "迪士尼：原料／商品供應代表性玩家",
-          "role_en": "The Walt Disney Company: representative player in Inputs / merchandise supply",
+          "ticker": "PFGC",
+          "name_en": "Performance Food Co",
+          "name_zh": "PFGC",
+          "role_zh": "PFGC：餐飲食材配送代表性玩家",
+          "role_en": "Performance Food Co: representative player in Foodservice distribution",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "logistics",
+      "id": "beverage-cpg",
       "order": 2,
-      "label_zh": "物流／冷鏈",
-      "label_en": "Logistics / cold chain",
-      "summary_zh": "配送與庫存網路。",
-      "summary_en": "Distribution and inventory.",
+      "label_zh": "飲料 CPG",
+      "label_en": "Beverage CPG",
+      "summary_zh": "碳酸／機能飲料供應（RTD 對手只列 rival）。",
+      "summary_en": "Soft-drink / functional beverage supply (RTD rivals stay rivals-only).",
       "players": [
         {
-          "ticker": "UPS",
-          "name_en": "United Parcel Service",
-          "name_zh": "聯合包裹",
-          "role_zh": "聯合包裹：物流／冷鏈代表性玩家",
-          "role_en": "United Parcel Service: representative player in Logistics / cold chain",
+          "ticker": "KO",
+          "name_en": "Coca-Cola",
+          "name_zh": "可口可樂",
+          "role_zh": "可口可樂：飲料 CPG代表性玩家",
+          "role_en": "Coca-Cola: representative player in Beverage CPG",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FDX",
-          "name_en": "FedEx",
-          "name_zh": "FedEx",
-          "role_zh": "FedEx：物流／冷鏈代表性玩家",
-          "role_en": "FedEx: representative player in Logistics / cold chain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "UNP",
-          "name_en": "Union Pacific Corporation",
-          "name_zh": "聯合太平洋",
-          "role_zh": "聯合太平洋：物流／冷鏈代表性玩家",
-          "role_en": "Union Pacific Corporation: representative player in Logistics / cold chain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "stores",
-      "order": 3,
-      "label_zh": "門市／數位平台",
-      "label_en": "Stores / digital platforms",
-      "summary_zh": "直營、加盟與 App。",
-      "summary_en": "Owned, franchise, apps.",
-      "players": [
-        {
-          "ticker": "MCD",
-          "name_en": "McDonald's Corporation",
-          "name_zh": "麥當勞",
-          "role_zh": "麥當勞：門市／數位平台代表性玩家",
-          "role_en": "McDonald's Corporation: representative player in Stores / digital platforms",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "MAR",
-          "name_en": "Marriott International, Inc.",
-          "name_zh": "萬豪",
-          "role_zh": "萬豪：門市／數位平台代表性玩家",
-          "role_en": "Marriott International, Inc.: representative player in Stores / digital platforms",
+          "ticker": "MNST",
+          "name_en": "Monster Beverage",
+          "name_zh": "怪獸飲料 (Monster)",
+          "role_zh": "怪獸飲料 (Monster)：飲料 CPG代表性玩家",
+          "role_en": "Monster Beverage: representative player in Beverage CPG",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "ADM",
-          "name_en": "Archer-Daniels-Midland Company",
-          "name_zh": "阿徹丹尼爾斯米德蘭",
-          "role_zh": "阿徹丹尼爾斯米德蘭：門市／數位平台代表性玩家",
-          "role_en": "Archer-Daniels-Midland Company: representative player in Stores / digital platforms",
+          "ticker": "CELH",
+          "name_en": "Celsius",
+          "name_zh": "Celsius",
+          "role_zh": "Celsius：飲料 CPG代表性玩家",
+          "role_en": "Celsius: representative player in Beverage CPG",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "merchant-tech",
+      "order": 3,
+      "label_zh": "POS／外送科技",
+      "label_en": "POS / delivery tech",
+      "summary_zh": "餐廳 POS 與外送市集通路。",
+      "summary_en": "Restaurant POS and delivery marketplace channels.",
+      "players": [
+        {
+          "ticker": "TOST",
+          "name_en": "Toast",
+          "name_zh": "Toast",
+          "role_zh": "Toast：POS／外送科技代表性玩家",
+          "role_en": "Toast: representative player in POS / delivery tech",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "DASH",
+          "name_en": "DoorDash",
+          "name_zh": "DoorDash",
+          "role_zh": "DoorDash：POS／外送科技代表性玩家",
+          "role_en": "DoorDash: representative player in POS / delivery tech",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "UBER",
+          "name_en": "Uber",
+          "name_zh": "Uber",
+          "role_zh": "Uber：POS／外送科技代表性玩家",
+          "role_en": "Uber: representative player in POS / delivery tech",
           "exchange": "NYSE"
         }
       ]
@@ -131,33 +131,33 @@
     {
       "id": "payments",
       "order": 4,
-      "label_zh": "支付／忠誠",
-      "label_en": "Payments / loyalty",
-      "summary_zh": "卡支付與會員體系。",
-      "summary_en": "Card rails and loyalty.",
+      "label_zh": "支付／金融",
+      "label_en": "Payments / fintech",
+      "summary_zh": "卡組織與餐飲收單。",
+      "summary_en": "Card rails and restaurant acquiring.",
       "players": [
         {
           "ticker": "V",
-          "name_en": "Visa Inc.",
+          "name_en": "Visa",
           "name_zh": "威士卡",
-          "role_zh": "威士卡：支付／忠誠代表性玩家",
-          "role_en": "Visa Inc.: representative player in Payments / loyalty",
+          "role_zh": "威士卡：支付／金融代表性玩家",
+          "role_en": "Visa: representative player in Payments / fintech",
           "exchange": "NYSE"
         },
         {
           "ticker": "MA",
-          "name_en": "Mastercard Incorporated",
+          "name_en": "Mastercard",
           "name_zh": "萬事達卡",
-          "role_zh": "萬事達卡：支付／忠誠代表性玩家",
-          "role_en": "Mastercard Incorporated: representative player in Payments / loyalty",
+          "role_zh": "萬事達卡：支付／金融代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / fintech",
           "exchange": "NYSE"
         },
         {
           "ticker": "AXP",
-          "name_en": "American Express Company",
+          "name_en": "American Express",
           "name_zh": "美國運通",
-          "role_zh": "美國運通：支付／忠誠代表性玩家",
-          "role_en": "American Express Company: representative player in Payments / loyalty",
+          "role_zh": "美國運通：支付／金融代表性玩家",
+          "role_en": "American Express: representative player in Payments / fintech",
           "exchange": "NYSE"
         }
       ]
@@ -165,33 +165,33 @@
     {
       "id": "traffic",
       "order": 5,
-      "label_zh": "行銷／流量",
-      "label_en": "Marketing / traffic",
-      "summary_zh": "搜尋、社群與旅遊 OTA。",
-      "summary_en": "Search, social, travel OTAs.",
+      "label_zh": "流量／獲客",
+      "label_en": "Traffic / acquisition",
+      "summary_zh": "搜尋、社群與廣告科技獲客。",
+      "summary_en": "Search, social, and ad-tech acquisition.",
       "players": [
         {
           "ticker": "GOOG",
-          "name_en": "Alphabet Inc.",
+          "name_en": "Alphabet",
           "name_zh": "Alphabet（Google）",
-          "role_zh": "Alphabet（Google）：行銷／流量代表性玩家",
-          "role_en": "Alphabet Inc.: representative player in Marketing / traffic",
+          "role_zh": "Alphabet（Google）：流量／獲客代表性玩家",
+          "role_en": "Alphabet: representative player in Traffic / acquisition",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "META",
-          "name_en": "Meta Platforms, Inc.",
+          "name_en": "Meta Platforms",
           "name_zh": "Meta (臉書)",
-          "role_zh": "Meta (臉書)：行銷／流量代表性玩家",
-          "role_en": "Meta Platforms, Inc.: representative player in Marketing / traffic",
+          "role_zh": "Meta (臉書)：流量／獲客代表性玩家",
+          "role_en": "Meta Platforms: representative player in Traffic / acquisition",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "BKNG",
-          "name_en": "Booking Holdings Inc.",
-          "name_zh": "Booking 控股",
-          "role_zh": "Booking 控股：行銷／流量代表性玩家",
-          "role_en": "Booking Holdings Inc.: representative player in Marketing / traffic",
+          "ticker": "APP",
+          "name_en": "AppLovin",
+          "name_zh": "AppLovin",
+          "role_zh": "AppLovin：流量／獲客代表性玩家",
+          "role_en": "AppLovin: representative player in Traffic / acquisition",
           "exchange": "NASDAQ"
         }
       ]
@@ -200,7 +200,7 @@
   "competitors": [
     {
       "ticker": "MCD",
-      "name_en": "McDonald's Corporation",
+      "name_en": "McDonald's",
       "name_zh": "麥當勞",
       "basis_zh": "咖啡／快捷場合對手",
       "basis_en": "Coffee/QSR occasion rival",
@@ -232,7 +232,7 @@
     },
     {
       "ticker": "PEP",
-      "name_en": "PepsiCo, Inc.",
+      "name_en": "PepsiCo",
       "name_zh": "百事",
       "basis_zh": "即飲咖啡飲料競爭",
       "basis_en": "RTD coffee beverage competition",
