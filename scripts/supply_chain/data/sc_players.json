@@ -4485,5 +4485,32 @@
       "FAST",
       "EMR"
     ]
+  },
+  "us-truckload-v1": {
+    "truck-oem": [
+      "PCAR",
+      "OSK",
+      "F"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "shippers": [
+      "WMT",
+      "TGT",
+      "COST"
+    ],
+    "rail-intermodal": [
+      "UNP",
+      "CSX",
+      "NSC"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "EMR"
+    ]
   }
 }
