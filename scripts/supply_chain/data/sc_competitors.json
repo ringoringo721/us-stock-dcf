@@ -4851,29 +4851,24 @@
   ],
   "TT": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "JCI",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CARR",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "LII",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "ROK",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "AAON",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ]
   ],
   "CDNS": [
@@ -5352,23 +5347,23 @@
   "JCI": [
     [
       "TT",
-      "暖通空調對手",
-      "HVAC rival"
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
       "CARR",
-      "暖通空調對手",
-      "HVAC rival"
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "HON",
-      "暖通空調對手",
-      "HVAC rival"
+      "LII",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "EMR",
-      "暖通空調對手",
-      "HVAC rival"
+      "AAON",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ]
   ],
   "PWR": [
@@ -9033,23 +9028,23 @@
   "CARR": [
     [
       "TT",
-      "暖通空調對手",
-      "HVAC rival"
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
       "JCI",
-      "暖通空調對手",
-      "HVAC rival"
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "HON",
-      "暖通空調對手",
-      "HVAC rival"
+      "LII",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "EMR",
-      "暖通空調對手",
-      "HVAC rival"
+      "AAON",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
     ]
   ],
   "FER": [
@@ -20691,6 +20686,11 @@
     ],
     [
       "JCI",
+      "暖通空調設備對手",
+      "HVAC equipment rival"
+    ],
+    [
+      "AAON",
       "暖通空調設備對手",
       "HVAC equipment rival"
     ]

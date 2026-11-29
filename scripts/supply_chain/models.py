@@ -4594,7 +4594,7 @@ TICKER_MODEL: dict[str, str] = {
     "TEL": "hardware-value-chain-v1",
     "ASX": "semiconductor-osat-v1",
     "WDC": "semiconductor-memory-v1",
-    "JCI": "industrials-v1",
+    "JCI": "hvac-equip-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
     "VRT": "industrials-v1",
@@ -4995,6 +4995,8 @@ TICKER_MODEL: dict[str, str] = {
     "CNI": "class-i-railroad-v1",
     "UPS": "us-express-parcel-v1",
     "FDX": "us-express-parcel-v1",
+    "TT": "hvac-equip-v1",
+    "CARR": "hvac-equip-v1",
 }
 
 
