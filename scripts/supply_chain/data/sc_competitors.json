@@ -6461,18 +6461,13 @@
   ],
   "URI": [
     [
+      "SUNB",
+      "工程設備租賃對手",
+      "Equipment rental rival"
+    ],
+    [
       "HEES",
-      "設備租賃對手",
-      "Equipment rental rival"
-    ],
-    [
-      "CAT",
-      "設備租賃對手",
-      "Equipment rental rival"
-    ],
-    [
-      "DE",
-      "設備租賃對手",
+      "工程設備租賃對手",
       "Equipment rental rival"
     ]
   ],
@@ -11068,28 +11063,13 @@
   "SUNB": [
     [
       "URI",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "工程設備租賃對手",
+      "Equipment rental rival"
     ],
     [
-      "AER",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "R",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "UHAL",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "GATX",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "HEES",
+      "工程設備租賃對手",
+      "Equipment rental rival"
     ]
   ],
   "MTB": [

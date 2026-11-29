@@ -3123,7 +3123,8 @@
   "HEES": {
     "name_en": "H&E Equipment",
     "name_zh": "H&E Equipment",
-    "exchange": "OTC"
+    "exchange": "NYSE",
+    "listedInApp": false
   },
   "HOOD": {
     "name_en": "Robinhood",

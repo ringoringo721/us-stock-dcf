@@ -1294,6 +1294,20 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    # United Rentals / Sunbelt — equipment rental to contractors (not CAT/DE manufacturing pad).
+    "equipment-rental-v1": {
+        "label_zh": "工程設備租賃價值鏈",
+        "label_en": "Construction / industrial equipment rental value chain",
+        "description_zh": "設備 OEM → MRO 零件 → 車隊金融 → 重貨物流 → 流量。同業租賃對手只進對手弧（CAT／DE 是供應不是對手）。",
+        "description_en": "Equipment OEMs → MRO parts → fleet finance → heavy logistics → traffic. Peer rental fleets stay rivals only — CAT/DE are suppliers, not rivals.",
+        "stages": [
+            {"id": "equipment-oem", "order": 1, "label_zh": "工程設備 OEM", "label_en": "Equipment OEMs", "summary_zh": "承包商常用工程／起重設備製造商。", "summary_en": "Construction and lift equipment manufacturers."},
+            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "fleet-finance", "order": 3, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "設備車隊與營運資金融資鄰近。", "summary_en": "Fleet and working-capital finance adjacency."},
+            {"id": "logistics", "order": 4, "label_zh": "重貨物流", "label_en": "Heavy logistics", "summary_zh": "設備調撥與重貨運輸。", "summary_en": "Equipment repositioning and heavy haul."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與數位廣告獲客（非對手租賃墊）。", "summary_en": "Search and digital acquisition — not rival rental pads."},
+        ],
+    },
     "aerospace-defense-v1": {
         "label_zh": "航太防務價值鏈",
         "label_en": "Aerospace & defense value chain",
@@ -4756,6 +4770,8 @@ TICKER_MODEL: dict[str, str] = {
     "IFF": "nutrition-ingredients-v1",
     # Bugbot specialty model overrides (remaining universe)
     "AER": "industrials-v1",  # aircraft lessor — rivals via aviation-lessor group
+    "URI": "equipment-rental-v1",  # construction equipment rental — not CAT/DE industrials pad
+    "SUNB": "equipment-rental-v1",
     "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
     # Batch 18 CRE / brokerage / property services — off consumer-discretionary pad
     "CBRE": "cre-services-v1",

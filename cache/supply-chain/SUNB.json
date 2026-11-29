@@ -3,197 +3,197 @@
   "ticker": "SUNB",
   "name_en": "Sunbelt Rentals",
   "name_zh": "Sunbelt Rentals",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
-    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
+    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$1000B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
     "notes_zh": "本頁為產業價值鏈模板＋人工策展競爭對手的種子資料（美股剩餘市值＜500億美元批次，接續≥1,000億與500–1,000億批次）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。角色與排序依公開產業結構整理，非完整供應商名單或採購份額。競爭對手採產品／市場真實對手原則（參考 AAPL 教訓：不以跨業巨頭充當直接產品對手）。Gemini 草稿因帳單不可用，改走策展模板＋審核閘。",
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "equipment-rental-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `equipment-rental-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "equipment-rental-v1",
+    "label_zh": "工程設備租賃價值鏈",
+    "label_en": "Construction / industrial equipment rental value chain",
+    "description_zh": "設備 OEM → MRO 零件 → 車隊金融 → 重貨物流 → 流量。同業租賃對手只進對手弧（CAT／DE 是供應不是對手）。",
+    "description_en": "Equipment OEMs → MRO parts → fleet finance → heavy logistics → traffic. Peer rental fleets stay rivals only — CAT/DE are suppliers, not rivals."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "equipment-oem",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
-      "players": [
-        {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "components",
-      "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
-      "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "工程設備 OEM",
+      "label_en": "Equipment OEMs",
+      "summary_zh": "承包商常用工程／起重設備製造商。",
+      "summary_en": "Construction and lift equipment manufacturers.",
       "players": [
         {
           "ticker": "CAT",
           "name_en": "Caterpillar",
           "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "role_zh": "開拓重工：工程設備 OEM代表性玩家",
+          "role_en": "Caterpillar: representative player in Equipment OEMs",
           "exchange": "NYSE"
         },
         {
           "ticker": "DE",
           "name_en": "Deere",
           "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
+          "role_zh": "強鹿公司 (Deere)：工程設備 OEM代表性玩家",
+          "role_en": "Deere: representative player in Equipment OEMs",
           "exchange": "NYSE"
         },
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "ticker": "TEX",
+          "name_en": "Terex",
+          "name_zh": "Terex",
+          "role_zh": "Terex：工程設備 OEM代表性玩家",
+          "role_en": "Terex: representative player in Equipment OEMs",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "id": "parts-mro",
+      "order": 2,
+      "label_zh": "MRO／零件",
+      "label_en": "Parts / MRO",
+      "summary_zh": "車隊保養工業零件與 MRO 通路。",
+      "summary_en": "Fleet-maintenance industrial parts and MRO.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "FAST",
+          "name_en": "Fastenal",
+          "name_zh": "Fastenal",
+          "role_zh": "Fastenal：MRO／零件代表性玩家",
+          "role_en": "Fastenal: representative player in Parts / MRO",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "GWW",
+          "name_en": "Grainger",
+          "name_zh": "固安捷",
+          "role_zh": "固安捷：MRO／零件代表性玩家",
+          "role_en": "Grainger: representative player in Parts / MRO",
           "exchange": "NYSE"
         },
+        {
+          "ticker": "EMR",
+          "name_en": "Emerson",
+          "name_zh": "艾默生",
+          "role_zh": "艾默生：MRO／零件代表性玩家",
+          "role_en": "Emerson: representative player in Parts / MRO",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "fleet-finance",
+      "order": 3,
+      "label_zh": "車隊／營運金融",
+      "label_en": "Fleet / working-capital finance",
+      "summary_zh": "設備車隊與營運資金融資鄰近。",
+      "summary_en": "Fleet and working-capital finance adjacency.",
+      "players": [
+        {
+          "ticker": "BAC",
+          "name_en": "Bank of America",
+          "name_zh": "美國銀行",
+          "role_zh": "美國銀行：車隊／營運金融代表性玩家",
+          "role_en": "Bank of America: representative player in Fleet / working-capital finance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM",
+          "name_en": "JPMorgan Chase & Co.",
+          "name_zh": "摩根大通",
+          "role_zh": "摩根大通：車隊／營運金融代表性玩家",
+          "role_en": "JPMorgan Chase & Co.: representative player in Fleet / working-capital finance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "USB",
+          "name_en": "U.S. Bancorp",
+          "name_zh": "美國合眾銀行",
+          "role_zh": "美國合眾銀行：車隊／營運金融代表性玩家",
+          "role_en": "U.S. Bancorp: representative player in Fleet / working-capital finance",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 4,
+      "label_zh": "重貨物流",
+      "label_en": "Heavy logistics",
+      "summary_zh": "設備調撥與重貨運輸。",
+      "summary_en": "Equipment repositioning and heavy haul.",
+      "players": [
         {
           "ticker": "UNP",
           "name_en": "Union Pacific",
           "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "role_zh": "聯合太平洋鐵路：重貨物流代表性玩家",
+          "role_en": "Union Pacific: representative player in Heavy logistics",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
+          "ticker": "ODFL",
+          "name_en": "Old Dominion Freight Line",
+          "name_zh": "Old Dominion",
+          "role_zh": "Old Dominion：重貨物流代表性玩家",
+          "role_en": "Old Dominion Freight Line: representative player in Heavy logistics",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "JBHT",
+          "name_en": "J.B. Hunt Transport Services",
+          "name_zh": "J.B. Hunt",
+          "role_zh": "J.B. Hunt：重貨物流代表性玩家",
+          "role_en": "J.B. Hunt Transport Services: representative player in Heavy logistics",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "order": 5,
+      "label_zh": "流量／獲客",
+      "label_en": "Traffic / acquisition",
+      "summary_zh": "搜尋與數位廣告獲客（非對手租賃墊）。",
+      "summary_en": "Search and digital acquisition — not rival rental pads.",
+      "players": [
+        {
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：流量／獲客代表性玩家",
+          "role_en": "Alphabet: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：流量／獲客代表性玩家",
+          "role_en": "Meta Platforms: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "APP",
+          "name_en": "AppLovin",
+          "name_zh": "AppLovin",
+          "role_zh": "AppLovin：流量／獲客代表性玩家",
+          "role_en": "AppLovin: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
         }
       ]
     }
@@ -203,41 +203,18 @@
       "ticker": "URI",
       "name_en": "United Rentals",
       "name_zh": "United Rentals",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
+      "basis_zh": "工程設備租賃對手",
+      "basis_en": "Equipment rental rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "AER",
-      "name_en": "AerCap",
-      "name_zh": "AerCap",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "R",
-      "name_en": "Ryder System",
-      "name_zh": "Ryder System",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "UHAL",
-      "name_en": "U-Haul",
-      "name_zh": "U-Haul",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "GATX",
-      "name_en": "GATX Corporation",
-      "name_zh": "GATX",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
+      "ticker": "HEES",
+      "name_en": "H&E Equipment",
+      "name_zh": "H&E Equipment",
+      "basis_zh": "工程設備租賃對手",
+      "basis_en": "Equipment rental rival",
+      "exchange": "NYSE",
+      "listedInApp": false
     }
   ]
 }
