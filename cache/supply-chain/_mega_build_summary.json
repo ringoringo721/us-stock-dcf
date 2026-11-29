@@ -1,11 +1,9 @@
 {
-  "megaTotal": 162,
-  "excludedAAPL": true,
-  "written": 1,
-  "failures": [],
-  "tickers": [
-    "TMUS"
+  "written": [
+    "GOOG",
+    "META",
+    "AMZN"
   ],
-  "dryRun": false,
-  "date": "2026-11-29"
+  "date": "2026-11-29",
+  "note": "Batch 16 platform mega stage∩rival fix"
 }

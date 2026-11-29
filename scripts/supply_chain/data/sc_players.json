@@ -3644,9 +3644,9 @@
   },
   "energy-refining-v1": {
     "midstream": [
-      "ENB",
-      "KMI",
-      "WMB"
+      "EPD",
+      "PAA",
+      "MPLX"
     ],
     "process-tech": [
       "HON",
@@ -3662,6 +3662,45 @@
       "CASY",
       "MUSA",
       "COST"
+    ]
+  },
+  "energy-royalty-v1": {
+    "title": [
+      "FNF",
+      "FAF",
+      "ORI"
+    ],
+    "operators": [
+      "FANG",
+      "OXY",
+      "PR"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "water": [
+      "XYL",
+      "PNR",
+      "WMS"
+    ]
+  },
+  "energy-uranium-v1": {
+    "equipment": [
+      "CAT",
+      "IR",
+      "PH"
+    ],
+    "engineering": [
+      "FLR",
+      "J",
+      "ACM"
+    ],
+    "utilities": [
+      "CEG",
+      "EXC",
+      "PEG"
     ]
   },
   "telecom-wireless-v1": {

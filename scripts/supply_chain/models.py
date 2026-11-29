@@ -4204,13 +4204,36 @@ MODELS: dict[str, dict] = {
     "energy-refining-v1": {
         "label_zh": "獨立煉廠價值鏈",
         "label_en": "Independent refining value chain",
-        "description_zh": "原油中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手。",
-        "description_en": "Crude midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only.",
+        "description_zh": "原油／NGL 中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手；氣幹線不上原料段。",
+        "description_en": "Crude/NGL midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only — gas trunklines stay off feedstock.",
         "stages": [
-            {"id": "midstream", "order": 1, "label_zh": "原油中游／管輸", "label_en": "Crude midstream / pipelines", "summary_zh": "原油與原料管輸夥伴。", "summary_en": "Crude and feedstock pipeline partners."},
+            {"id": "midstream", "order": 1, "label_zh": "原油／NGL 中游管輸", "label_en": "Crude / NGL midstream pipelines", "summary_zh": "原油／NGL 管輸夥伴（非氣幹線）。", "summary_en": "Crude/NGL pipeline partners — not gas trunklines."},
             {"id": "process-tech", "order": 2, "label_zh": "煉製過程技術", "label_en": "Refining process technology", "summary_zh": "過程控制、自動化與化學助劑。", "summary_en": "Process control, automation, and treating chem."},
             {"id": "customers", "order": 3, "label_zh": "航煤／工業客戶", "label_en": "Jet / industrial customers", "summary_zh": "航空與貨運燃料客戶。", "summary_en": "Aviation and freight fuel customers."},
             {"id": "retail-channel", "order": 4, "label_zh": "燃料零售通路", "label_en": "Fuel retail channel", "summary_zh": "便利店／加油與倉儲燃料通路。", "summary_en": "C-store/fuel and warehouse fuel channels."},
+        ],
+    },
+    "energy-royalty-v1": {
+        "label_zh": "礦權／地表權利金價值鏈",
+        "label_en": "Mineral / surface royalty value chain",
+        "description_zh": "產權保險 → 作業者承租客戶 → 地役／接管中游 → 水源／產水裝備。同業權利金／地表只列對手；作業者是客戶不是對手。",
+        "description_en": "Title insurance → operator lessees → easement/takeaway midstream → water/produced-water gear. Peer royalty/surface names stay rivals only — operators are customers, not rivals.",
+        "stages": [
+            {"id": "title", "order": 1, "label_zh": "產權／權利保險", "label_en": "Title / rights insurance", "summary_zh": "礦權與地表產權保險／權利審查。", "summary_en": "Mineral and surface title insurance / rights review."},
+            {"id": "operators", "order": 2, "label_zh": "作業者承租／用水客戶", "label_en": "Operator lessee / water customers", "summary_zh": "Permian 作業者為租約與水源客戶（非權利金對手）。", "summary_en": "Permian operators as lease and water customers — not royalty rivals."},
+            {"id": "midstream", "order": 3, "label_zh": "地役／接管中游", "label_en": "Easement / takeaway midstream", "summary_zh": "管線地役與產量接管中游。", "summary_en": "Pipeline easements and production takeaway midstream."},
+            {"id": "water", "order": 4, "label_zh": "水源／產水裝備", "label_en": "Source / produced-water equipment", "summary_zh": "水源、產水處置與流體裝備。", "summary_en": "Source water, produced-water handling, and fluid gear."},
+        ],
+    },
+    "energy-uranium-v1": {
+        "label_zh": "鈾礦開採價值鏈",
+        "label_en": "Uranium mining value chain",
+        "description_zh": "採礦／選廠裝備 → 工程承包 → 核電公用客戶。同業鈾礦只列對手；油氣 IOC／油服不上階段。",
+        "description_en": "Mine/mill equipment → engineering contractors → nuclear utility customers. Peer uranium miners stay rivals only — oil IOCs/OFS stay off stages.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "採礦／選廠裝備", "label_en": "Mine / mill equipment", "summary_zh": "地下／露天採礦與選廠裝備。", "summary_en": "Underground/surface mining and mill equipment."},
+            {"id": "engineering", "order": 2, "label_zh": "礦場／選廠工程", "label_en": "Mine / mill engineering", "summary_zh": "礦建、選廠與核燃料鄰近工程承包。", "summary_en": "Mine build, mill, and nuclear-adjacent engineering contractors."},
+            {"id": "utilities", "order": 3, "label_zh": "核電公用客戶", "label_en": "Nuclear utility customers", "summary_zh": "核電運營公用／IPP 鈾燃料客戶。", "summary_en": "Nuclear-operating utilities/IPPs as uranium fuel customers."},
         ],
     },
     "telecom-wireless-v1": {
@@ -4425,6 +4448,10 @@ TICKER_MODEL: dict[str, str] = {
     "PDD": "ecommerce-retail-v1",
     "JD": "ecommerce-retail-v1",
     "VIPS": "ecommerce-retail-v1",
+    # Batch 16 — platform mega; GOOG Class C seed (universe lists GOOGL)
+    "GOOG": "internet-platform-v1",
+    "META": "internet-platform-v1",
+    # AMZN stays ecommerce-retail-v1 (fulfillment/last-mile); cloud rivals stay rivals-only
     # Mid-mega ($50–100B) specialty overrides
     "TEL": "hardware-value-chain-v1",  # TE Connectivity — components, not fabless silicon
     "ASX": "semiconductor-osat-v1",  # ASE — OSAT / advanced packaging (not foundry)
@@ -4551,7 +4578,6 @@ TICKER_MODEL: dict[str, str] = {
     "CAG": "consumer-staples-v1",
     "GIS": "consumer-staples-v1",
     "KHC": "consumer-staples-v1",
-    "CVE": "energy-integrated-v1",
     "EXE": "energy-integrated-v1",
     "SBAC": "reit-v1",
     "ZBH": "medtech-v1",
@@ -4759,6 +4785,27 @@ TICKER_MODEL: dict[str, str] = {
     "DTM": "energy-midstream-v1",
     "AM": "energy-midstream-v1",
     "HESM": "energy-midstream-crude-v1",
+    # Batch 12 — independent refining cascade (DCF-196); crude/NGL midstream not gas trunklines
+    "PSX": "energy-refining-v1",
+    "VLO": "energy-refining-v1",
+    "DINO": "energy-refining-v1",
+    "PBF": "energy-refining-v1",
+    # Batch 13 — residual IOC cascade; PBR-A dual share aligns to PBR stages
+    "YPF": "energy-ioc-v1",
+    "PBR-A": "energy-ioc-v1",
+    "E": "energy-ioc-v1",
+    "SU": "energy-ioc-v1",
+    "IMO": "energy-ioc-v1",
+    "CVE": "energy-ioc-v1",  # was wrongly locked to energy-integrated-v1
+    "EC": "energy-ioc-v1",
+    # Batch 14 — Permian mineral/surface royalties + VIST LatAm E&P
+    "TPL": "energy-royalty-v1",
+    "LB": "energy-royalty-v1",
+    "VNOM": "energy-royalty-v1",
+    "VIST": "energy-ep-v1",  # Vista = Vaca Muerta operator, not a royalty co
+    # Batch 15 — uranium miners off energy-integrated-v1 pad
+    "CCJ": "energy-uranium-v1",
+    "NXE": "energy-uranium-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

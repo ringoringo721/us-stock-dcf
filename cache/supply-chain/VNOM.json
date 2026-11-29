@@ -3,7 +3,7 @@
   "ticker": "VNOM",
   "name_en": "Viper Energy",
   "name_zh": "Viper Energy",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,86 +11,86 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "energy-integrated-v1",
+    "modelId": "energy-royalty-v1",
     "references": [
-      "Industry model `energy-integrated-v1`",
+      "Industry model `energy-royalty-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "energy-integrated-v1",
-    "label_zh": "綜合油氣價值鏈",
-    "label_en": "Integrated oil & gas value chain",
-    "description_zh": "油服／設備 → 上游開採 → 中游管輸 → 煉製化工 → 零售／航煤客戶。",
-    "description_en": "Oilfield services → upstream → midstream → refining/chem → retail/jet customers."
+    "id": "energy-royalty-v1",
+    "label_zh": "礦權／地表權利金價值鏈",
+    "label_en": "Mineral / surface royalty value chain",
+    "description_zh": "產權保險 → 作業者承租客戶 → 地役／接管中游 → 水源／產水裝備。同業權利金／地表只列對手；作業者是客戶不是對手。",
+    "description_en": "Title insurance → operator lessees → easement/takeaway midstream → water/produced-water gear. Peer royalty/surface names stay rivals only — operators are customers, not rivals."
   },
   "stages": [
     {
-      "id": "services",
+      "id": "title",
       "order": 1,
-      "label_zh": "油服／設備",
-      "label_en": "Oilfield services / equipment",
-      "summary_zh": "鑽完井與油田服務。",
-      "summary_en": "Drilling and oilfield services.",
+      "label_zh": "產權／權利保險",
+      "label_en": "Title / rights insurance",
+      "summary_zh": "礦權與地表產權保險／權利審查。",
+      "summary_en": "Mineral and surface title insurance / rights review.",
       "players": [
         {
-          "ticker": "SLB",
-          "name_en": "Schlumberger",
-          "name_zh": "斯倫貝謝",
-          "role_zh": "斯倫貝謝：油服／設備代表性玩家",
-          "role_en": "Schlumberger: representative player in Oilfield services / equipment",
+          "ticker": "ORI",
+          "name_en": "Old Republic International",
+          "name_zh": "Old Republic",
+          "role_zh": "Old Republic：產權／權利保險代表性玩家",
+          "role_en": "Old Republic International: representative player in Title / rights insurance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "HAL",
-          "name_en": "Halliburton",
-          "name_zh": "哈里伯頓",
-          "role_zh": "哈里伯頓：油服／設備代表性玩家",
-          "role_en": "Halliburton: representative player in Oilfield services / equipment",
+          "ticker": "FNF",
+          "name_en": "Fidelity National Financial",
+          "name_zh": "Fidelity National",
+          "role_zh": "Fidelity National：產權／權利保險代表性玩家",
+          "role_en": "Fidelity National Financial: representative player in Title / rights insurance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "BKR",
-          "name_en": "Baker Hughes",
-          "name_zh": "貝克休斯",
-          "role_zh": "貝克休斯：油服／設備代表性玩家",
-          "role_en": "Baker Hughes: representative player in Oilfield services / equipment",
-          "exchange": "NASDAQ"
+          "ticker": "FAF",
+          "name_en": "First American Financial",
+          "name_zh": "First American",
+          "role_zh": "First American：產權／權利保險代表性玩家",
+          "role_en": "First American Financial: representative player in Title / rights insurance",
+          "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "upstream",
+      "id": "operators",
       "order": 2,
-      "label_zh": "上游勘探開發",
-      "label_en": "Upstream E&P",
-      "summary_zh": "勘探開發與權益油。",
-      "summary_en": "Exploration and production.",
+      "label_zh": "作業者承租／用水客戶",
+      "label_en": "Operator lessee / water customers",
+      "summary_zh": "Permian 作業者為租約與水源客戶（非權利金對手）。",
+      "summary_en": "Permian operators as lease and water customers — not royalty rivals.",
       "players": [
         {
-          "ticker": "COP",
-          "name_en": "ConocoPhillips",
-          "name_zh": "康菲石油",
-          "role_zh": "康菲石油：上游勘探開發代表性玩家",
-          "role_en": "ConocoPhillips: representative player in Upstream E&P",
+          "ticker": "FANG",
+          "name_en": "Diamondback Energy",
+          "name_zh": "Diamondback",
+          "role_zh": "Diamondback：作業者承租／用水客戶代表性玩家",
+          "role_en": "Diamondback Energy: representative player in Operator lessee / water customers",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "DVN",
+          "name_en": "Devon Energy",
+          "name_zh": "Devon",
+          "role_zh": "Devon：作業者承租／用水客戶代表性玩家",
+          "role_en": "Devon Energy: representative player in Operator lessee / water customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "EOG",
-          "name_en": "EOG Resources",
-          "name_zh": "EOG 能源",
-          "role_zh": "EOG 能源：上游勘探開發代表性玩家",
-          "role_en": "EOG Resources: representative player in Upstream E&P",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "OXY",
-          "name_en": "Occidental",
-          "name_zh": "西方石油",
-          "role_zh": "西方石油：上游勘探開發代表性玩家",
-          "role_en": "Occidental: representative player in Upstream E&P",
+          "ticker": "MTDR",
+          "name_en": "Matador Resources",
+          "name_zh": "Matador Resources",
+          "role_zh": "Matador Resources：作業者承租／用水客戶代表性玩家",
+          "role_en": "Matador Resources: representative player in Operator lessee / water customers",
           "exchange": "NYSE"
         }
       ]
@@ -98,101 +98,67 @@
     {
       "id": "midstream",
       "order": 3,
-      "label_zh": "中游管輸／液化",
-      "label_en": "Midstream / LNG",
-      "summary_zh": "管線、儲運與 LNG。",
-      "summary_en": "Pipelines, storage, LNG.",
+      "label_zh": "地役／接管中游",
+      "label_en": "Easement / takeaway midstream",
+      "summary_zh": "管線地役與產量接管中游。",
+      "summary_en": "Pipeline easements and production takeaway midstream.",
       "players": [
         {
-          "ticker": "ENB",
-          "name_en": "Enbridge Inc.",
-          "name_zh": "恩橋公司",
-          "role_zh": "恩橋公司：中游管輸／液化代表性玩家",
-          "role_en": "Enbridge Inc.: representative player in Midstream / LNG",
+          "ticker": "MPLX",
+          "name_en": "MPLX Lp",
+          "name_zh": "MPLX Lp",
+          "role_zh": "MPLX Lp：地役／接管中游代表性玩家",
+          "role_en": "MPLX Lp: representative player in Easement / takeaway midstream",
           "exchange": "NYSE"
-        },
-        {
-          "ticker": "PAA",
-          "name_en": "Plains All American Pipeline, L.P.",
-          "name_zh": "PAA",
-          "role_zh": "PAA：中游管輸／液化代表性玩家",
-          "role_en": "Plains All American Pipeline, L.P.: representative player in Midstream / LNG",
-          "exchange": "NASDAQ"
         },
         {
           "ticker": "WES",
           "name_en": "Western Midstream Partners, LP",
           "name_zh": "WES",
-          "role_zh": "WES：中游管輸／液化代表性玩家",
-          "role_en": "Western Midstream Partners, LP: representative player in Midstream / LNG",
+          "role_zh": "WES：地役／接管中游代表性玩家",
+          "role_en": "Western Midstream Partners, LP: representative player in Easement / takeaway midstream",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "KMI",
+          "name_en": "Kinder Morgan",
+          "name_zh": "金德摩根",
+          "role_zh": "金德摩根：地役／接管中游代表性玩家",
+          "role_en": "Kinder Morgan: representative player in Easement / takeaway midstream",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "refining",
+      "id": "water",
       "order": 4,
-      "label_zh": "煉製／化工",
-      "label_en": "Refining / chemicals",
-      "summary_zh": "煉廠與石化下游。",
-      "summary_en": "Refineries and downstream chem.",
+      "label_zh": "水源／產水裝備",
+      "label_en": "Source / produced-water equipment",
+      "summary_zh": "水源、產水處置與流體裝備。",
+      "summary_en": "Source water, produced-water handling, and fluid gear.",
       "players": [
         {
-          "ticker": "MPC",
-          "name_en": "Marathon Petroleum",
-          "name_zh": "馬拉松原油",
-          "role_zh": "馬拉松原油：煉製／化工代表性玩家",
-          "role_en": "Marathon Petroleum: representative player in Refining / chemicals",
+          "ticker": "XYL",
+          "name_en": "Xylem",
+          "name_zh": "賽萊默 (Xylem)",
+          "role_zh": "賽萊默 (Xylem)：水源／產水裝備代表性玩家",
+          "role_en": "Xylem: representative player in Source / produced-water equipment",
           "exchange": "NYSE"
         },
         {
-          "ticker": "VLO",
-          "name_en": "Valero",
-          "name_zh": "瓦萊羅能源",
-          "role_zh": "瓦萊羅能源：煉製／化工代表性玩家",
-          "role_en": "Valero: representative player in Refining / chemicals",
+          "ticker": "IEX",
+          "name_en": "IDEX",
+          "name_zh": "IDEX",
+          "role_zh": "IDEX：水源／產水裝備代表性玩家",
+          "role_en": "IDEX: representative player in Source / produced-water equipment",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PSX",
-          "name_en": "Phillips 66",
-          "name_zh": "菲利普斯66",
-          "role_zh": "菲利普斯66：煉製／化工代表性玩家",
-          "role_en": "Phillips 66: representative player in Refining / chemicals",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "marketing",
-      "order": 5,
-      "label_zh": "零售／航煤／工業客戶",
-      "label_en": "Retail / jet / industrial customers",
-      "summary_zh": "加油站、航空與工業用戶。",
-      "summary_en": "Fuel retail, aviation, industrials.",
-      "players": [
-        {
-          "ticker": "DAL",
-          "name_en": "Delta Air Lines",
-          "name_zh": "達美航空",
-          "role_zh": "達美航空：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Delta Air Lines: representative player in Retail / jet / industrial customers",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Caterpillar: representative player in Retail / jet / industrial customers",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：零售／航煤／工業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Retail / jet / industrial customers",
+          "ticker": "DOV",
+          "name_en": "Dover",
+          "name_zh": "Dover",
+          "role_zh": "Dover：水源／產水裝備代表性玩家",
+          "role_en": "Dover: representative player in Source / produced-water equipment",
           "exchange": "NYSE"
         }
       ]
@@ -200,43 +166,19 @@
   ],
   "competitors": [
     {
-      "ticker": "WMB",
-      "name_en": "Williams",
-      "name_zh": "威廉斯公司",
-      "basis_zh": "中游管線／天然氣對手",
-      "basis_en": "Midstream / gas infrastructure rival",
+      "ticker": "TPL",
+      "name_en": "Texas Pacific Land",
+      "name_zh": "Texas Pacific Land",
+      "basis_zh": "Permian 地表／礦權權利金對手",
+      "basis_en": "Permian surface / mineral-royalty rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "EPD",
-      "name_en": "Enterprise Products Partners L.P.",
-      "name_zh": "企業產品合夥",
-      "basis_zh": "中游管線／天然氣對手",
-      "basis_en": "Midstream / gas infrastructure rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "KMI",
-      "name_en": "Kinder Morgan",
-      "name_zh": "金德摩根",
-      "basis_zh": "中游管線／天然氣對手",
-      "basis_en": "Midstream / gas infrastructure rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "OKE",
-      "name_en": "ONEOK",
-      "name_zh": "ONEOK",
-      "basis_zh": "中游管線／天然氣對手",
-      "basis_en": "Midstream / gas infrastructure rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "TRP",
-      "name_en": "TC Energy",
-      "name_zh": "TC Energy",
-      "basis_zh": "中游管線／天然氣對手",
-      "basis_en": "Midstream / gas infrastructure rival",
+      "ticker": "LB",
+      "name_en": "LandBridge LLC",
+      "name_zh": "LandBridge LLC",
+      "basis_zh": "Permian 地表／權利金對手",
+      "basis_en": "Permian surface / royalty rival",
       "exchange": "NYSE"
     }
   ]

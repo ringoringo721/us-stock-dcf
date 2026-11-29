@@ -2678,29 +2678,29 @@
   ],
   "PBR-A": [
     [
-      "PBR",
-      "油氣產品對手",
-      "Oil & gas product rival"
-    ],
-    [
       "XOM",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "綜合石油對手",
+      "Integrated oil rival"
     ],
     [
       "CVX",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "綜合石油對手",
+      "Integrated oil rival"
     ],
     [
       "SHEL",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "綜合石油對手",
+      "Integrated oil rival"
     ],
     [
       "BP",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
+      "EQNR",
+      "綜合石油對手",
+      "Integrated oil rival"
     ]
   ],
   "BP": [
@@ -2845,17 +2845,17 @@
       "Refining rival"
     ],
     [
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
       "XOM",
       "煉化對手",
       "Refining / integrated rival"
     ],
     [
       "CVX",
-      "煉化對手",
-      "Refining / integrated rival"
-    ],
-    [
-      "SHEL",
       "煉化對手",
       "Refining / integrated rival"
     ]
@@ -4342,28 +4342,28 @@
   "VLO": [
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PBF",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "CVX",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "ICE": [
@@ -4396,28 +4396,28 @@
   "PSX": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PBF",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "XOM",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "NET": [
@@ -5253,12 +5253,17 @@
   ],
   "E": [
     [
-      "SU",
+      "SHEL",
       "綜合石油對手",
       "Integrated oil rival"
     ],
     [
-      "IMO",
+      "TTE",
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
+      "BP",
       "綜合石油對手",
       "Integrated oil rival"
     ],
@@ -5268,12 +5273,7 @@
       "Integrated oil rival"
     ],
     [
-      "CVX",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "SHEL",
+      "EQNR",
       "綜合石油對手",
       "Integrated oil rival"
     ]
@@ -5498,7 +5498,7 @@
   ],
   "SU": [
     [
-      "E",
+      "CVE",
       "綜合石油對手",
       "Integrated oil rival"
     ],
@@ -5508,17 +5508,17 @@
       "Integrated oil rival"
     ],
     [
+      "CNQ",
+      "油砂／加國上游對手",
+      "Oil-sands / Canadian upstream rival"
+    ],
+    [
       "XOM",
       "綜合石油對手",
       "Integrated oil rival"
     ],
     [
       "CVX",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "SHEL",
       "綜合石油對手",
       "Integrated oil rival"
     ]
@@ -7032,14 +7032,19 @@
   ],
   "IMO": [
     [
-      "E",
+      "SU",
       "綜合石油對手",
       "Integrated oil rival"
     ],
     [
-      "SU",
+      "CVE",
       "綜合石油對手",
       "Integrated oil rival"
+    ],
+    [
+      "CNQ",
+      "油砂／加國上游對手",
+      "Oil-sands / Canadian upstream rival"
     ],
     [
       "XOM",
@@ -7048,11 +7053,6 @@
     ],
     [
       "CVX",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "SHEL",
       "綜合石油對手",
       "Integrated oil rival"
     ]
@@ -7922,11 +7922,6 @@
   ],
   "CVE": [
     [
-      "E",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
       "SU",
       "綜合石油對手",
       "Integrated oil rival"
@@ -7935,6 +7930,11 @@
       "IMO",
       "綜合石油對手",
       "Integrated oil rival"
+    ],
+    [
+      "CNQ",
+      "油砂／加國上游對手",
+      "Oil-sands / Canadian upstream rival"
     ],
     [
       "XOM",
@@ -10861,17 +10861,7 @@
   ],
   "EC": [
     [
-      "E",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "SU",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "IMO",
+      "PBR",
       "綜合石油對手",
       "Integrated oil rival"
     ],
@@ -10882,6 +10872,16 @@
     ],
     [
       "CVX",
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
+      "E",
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
+      "EQNR",
       "綜合石油對手",
       "Integrated oil rival"
     ]
@@ -15275,29 +15275,14 @@
   ],
   "TPL": [
     [
-      "EOG",
-      "上游勘探開發對手",
-      "E&P rival"
+      "LB",
+      "Permian 地表／權利金對手",
+      "Permian surface / royalty rival"
     ],
     [
-      "OXY",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "FANG",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "COP",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "DVN",
-      "上游勘探開發對手",
-      "E&P rival"
+      "VNOM",
+      "Permian 礦權權利金對手",
+      "Permian mineral-royalty rival"
     ]
   ],
   "WWD": [
@@ -16616,28 +16601,28 @@
   "DINO": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "PBF",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "CVE",
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "LDOS": [
@@ -17508,17 +17493,7 @@
   ],
   "YPF": [
     [
-      "E",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "SU",
-      "綜合石油對手",
-      "Integrated oil rival"
-    ],
-    [
-      "IMO",
+      "PBR",
       "綜合石油對手",
       "Integrated oil rival"
     ],
@@ -17528,7 +17503,17 @@
       "Integrated oil rival"
     ],
     [
+      "E",
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
       "CVX",
+      "綜合石油對手",
+      "Integrated oil rival"
+    ],
+    [
+      "EQNR",
       "綜合石油對手",
       "Integrated oil rival"
     ]
@@ -17988,29 +17973,14 @@
   ],
   "VNOM": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "TPL",
+      "Permian 地表／礦權權利金對手",
+      "Permian surface / mineral-royalty rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "LB",
+      "Permian 地表／權利金對手",
+      "Permian surface / royalty rival"
     ]
   ],
   "CHRW": [
@@ -25284,28 +25254,28 @@
   "PBF": [
     [
       "VLO",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PSX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "MPC",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉廠對手",
+      "Refining rival"
+    ],
+    [
+      "DINO",
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "XOM",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
-    ],
-    [
-      "CVX",
-      "煉油／行銷對手",
-      "Refining / marketing rival"
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "ASR": [
@@ -29867,29 +29837,29 @@
   ],
   "VIST": [
     [
-      "EOG",
-      "上游勘探開發對手",
-      "E&P rival"
+      "YPF",
+      "Vaca Muerta／阿根廷上游對手",
+      "Vaca Muerta / Argentina upstream rival"
     ],
     [
-      "OXY",
-      "上游勘探開發對手",
-      "E&P rival"
+      "EC",
+      "拉美油氣對手",
+      "Latin America oil & gas rival"
     ],
     [
-      "FANG",
-      "上游勘探開發對手",
-      "E&P rival"
+      "PBR",
+      "拉美油氣對手",
+      "Latin America oil & gas rival"
     ],
     [
-      "COP",
-      "上游勘探開發對手",
-      "E&P rival"
+      "APA",
+      "國際 E&P 對手",
+      "International E&P rival"
     ],
     [
-      "DVN",
-      "上游勘探開發對手",
-      "E&P rival"
+      "OVV",
+      "國際 E&P 對手",
+      "International E&P rival"
     ]
   ],
   "RDNT": [
@@ -32759,29 +32729,14 @@
   ],
   "LB": [
     [
-      "EOG",
-      "上游勘探開發對手",
-      "E&P rival"
+      "TPL",
+      "Permian 地表／權利金對手",
+      "Permian surface / royalty rival"
     ],
     [
-      "OXY",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "FANG",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "COP",
-      "上游勘探開發對手",
-      "E&P rival"
-    ],
-    [
-      "DVN",
-      "上游勘探開發對手",
-      "E&P rival"
+      "VNOM",
+      "Permian 礦權權利金對手",
+      "Permian mineral-royalty rival"
     ]
   ],
   "INSW": [
@@ -33039,28 +32994,8 @@
   "CCJ": [
     [
       "NXE",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "XOM",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "CVX",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "SHEL",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "TTE",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
+      "鈾礦產品／市場對手",
+      "Uranium mining product/market rival"
     ]
   ],
   "VLTO": [
@@ -33404,28 +33339,8 @@
   "NXE": [
     [
       "CCJ",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "XOM",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "CVX",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "SHEL",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
-    ],
-    [
-      "TTE",
-      "Uranium產品／市場對手",
-      "Uranium product/market rival"
+      "鈾礦產品／市場對手",
+      "Uranium mining product/market rival"
     ]
   ],
   "MSA": [

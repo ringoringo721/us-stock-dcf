@@ -141,18 +141,18 @@
       "CSCO"
     ],
     "content": [
-      "NFLX",
-      "SPOT",
-      "DIS"
+      "ADBE",
+      "RBLX",
+      "TTWO"
     ],
     "ads": [
       "TTD",
       "APP",
-      "META"
+      "PINS"
     ],
     "devices": [
-      "AAPL",
-      "005930.KS",
+      "DELL",
+      "HPQ",
       "SONY"
     ],
     "commerce": [
@@ -168,14 +168,14 @@
       "NVDA"
     ],
     "content": [
-      "NFLX",
-      "SPOT",
-      "DIS"
+      "RBLX",
+      "TTWO",
+      "U"
     ],
     "ads": [
-      "GOOG",
-      "TTD",
-      "APP"
+      "APP",
+      "RDDT",
+      "PINS"
     ],
     "devices": [
       "AAPL",
@@ -205,9 +205,9 @@
       "AXP"
     ],
     "traffic": [
-      "GOOG",
-      "META",
-      "APP"
+      "TTD",
+      "APP",
+      "SNAP"
     ],
     "lastmile": [
       "UPS",
@@ -4420,9 +4420,9 @@
   },
   "MPC": {
     "midstream": [
-      "ENB",
-      "KMI",
-      "WMB"
+      "MPLX",
+      "EPD",
+      "ENB"
     ],
     "process-tech": [
       "HON",
@@ -5032,6 +5032,400 @@
       "VLO",
       "PSX",
       "MPC"
+    ]
+  },
+  "PSX": {
+    "midstream": [
+      "EPD",
+      "PAA",
+      "PBA"
+    ],
+    "process-tech": [
+      "HON",
+      "EMR",
+      "DD"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "CASY",
+      "MUSA",
+      "COST"
+    ]
+  },
+  "VLO": {
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "process-tech": [
+      "EMR",
+      "HON",
+      "DD"
+    ],
+    "customers": [
+      "UAL",
+      "DAL",
+      "UNP"
+    ],
+    "retail-channel": [
+      "MUSA",
+      "COST",
+      "CASY"
+    ]
+  },
+  "DINO": {
+    "midstream": [
+      "PBA",
+      "ENB",
+      "PAA"
+    ],
+    "process-tech": [
+      "DD",
+      "HON",
+      "EMR"
+    ],
+    "customers": [
+      "UNP",
+      "DAL",
+      "UAL"
+    ],
+    "retail-channel": [
+      "CASY",
+      "COST",
+      "MUSA"
+    ]
+  },
+  "PBF": {
+    "midstream": [
+      "EPD",
+      "KMI",
+      "PAA"
+    ],
+    "process-tech": [
+      "HON",
+      "DD",
+      "EMR"
+    ],
+    "customers": [
+      "DAL",
+      "UNP",
+      "UAL"
+    ],
+    "retail-channel": [
+      "COST",
+      "CASY",
+      "MUSA"
+    ]
+  },
+  "YPF": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "PAA",
+      "EPD"
+    ],
+    "chemicals": [
+      "DOW",
+      "LYB",
+      "DD"
+    ],
+    "equipment": [
+      "CAT",
+      "HON",
+      "GEV"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ]
+  },
+  "PBR-A": {
+    "services": [
+      "BKR",
+      "HAL",
+      "SLB"
+    ],
+    "midstream": [
+      "WMB",
+      "PAA",
+      "KMI"
+    ],
+    "chemicals": [
+      "DD",
+      "LIN",
+      "DOW"
+    ],
+    "equipment": [
+      "CAT",
+      "IR",
+      "GEV"
+    ],
+    "customers": [
+      "UAL",
+      "FDX",
+      "CSX"
+    ]
+  },
+  "E": {
+    "services": [
+      "HAL",
+      "SLB",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "chemicals": [
+      "LYB",
+      "DOW",
+      "APD"
+    ],
+    "equipment": [
+      "GEV",
+      "HON",
+      "IR"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "NSC"
+    ]
+  },
+  "SU": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "ENB",
+      "TRP",
+      "PBA"
+    ],
+    "chemicals": [
+      "LIN",
+      "APD",
+      "DD"
+    ],
+    "equipment": [
+      "CAT",
+      "HON",
+      "ETN"
+    ],
+    "customers": [
+      "UNP",
+      "CNI",
+      "DAL"
+    ]
+  },
+  "IMO": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "TRP",
+      "ENB",
+      "EPD"
+    ],
+    "chemicals": [
+      "APD",
+      "LIN",
+      "DOW"
+    ],
+    "equipment": [
+      "HON",
+      "CAT",
+      "GEV"
+    ],
+    "customers": [
+      "UNP",
+      "DAL",
+      "FDX"
+    ]
+  },
+  "CVE": {
+    "services": [
+      "BKR",
+      "SLB",
+      "HAL"
+    ],
+    "midstream": [
+      "PBA",
+      "ENB",
+      "PAA"
+    ],
+    "chemicals": [
+      "DD",
+      "LYB",
+      "LIN"
+    ],
+    "equipment": [
+      "ETN",
+      "CAT",
+      "HON"
+    ],
+    "customers": [
+      "DAL",
+      "UNP",
+      "UAL"
+    ]
+  },
+  "EC": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "PAA",
+      "ENB",
+      "WMB"
+    ],
+    "chemicals": [
+      "DOW",
+      "DD",
+      "LYB"
+    ],
+    "equipment": [
+      "CAT",
+      "GEV",
+      "HON"
+    ],
+    "customers": [
+      "UAL",
+      "DAL",
+      "UNP"
+    ]
+  },
+  "TPL": {
+    "title": [
+      "FNF",
+      "FAF",
+      "ORI"
+    ],
+    "operators": [
+      "FANG",
+      "OXY",
+      "PR"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "MPLX"
+    ],
+    "water": [
+      "XYL",
+      "PNR",
+      "WMS"
+    ]
+  },
+  "LB": {
+    "title": [
+      "FAF",
+      "ORI",
+      "FNF"
+    ],
+    "operators": [
+      "DVN",
+      "PR",
+      "OXY"
+    ],
+    "midstream": [
+      "EPD",
+      "PAA",
+      "WES"
+    ],
+    "water": [
+      "PNR",
+      "WMS",
+      "IEX"
+    ]
+  },
+  "VNOM": {
+    "title": [
+      "ORI",
+      "FNF",
+      "FAF"
+    ],
+    "operators": [
+      "FANG",
+      "DVN",
+      "MTDR"
+    ],
+    "midstream": [
+      "MPLX",
+      "WES",
+      "KMI"
+    ],
+    "water": [
+      "XYL",
+      "IEX",
+      "DOV"
+    ]
+  },
+  "VIST": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "PAA",
+      "EPD",
+      "KMI"
+    ],
+    "offtake": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ]
+  },
+  "CCJ": {
+    "equipment": [
+      "CAT",
+      "IR",
+      "PH"
+    ],
+    "engineering": [
+      "FLR",
+      "J",
+      "ACM"
+    ],
+    "utilities": [
+      "CEG",
+      "EXC",
+      "PEG"
+    ]
+  },
+  "NXE": {
+    "equipment": [
+      "IR",
+      "CAT",
+      "DOV"
+    ],
+    "engineering": [
+      "J",
+      "BWXT",
+      "FLR"
+    ],
+    "utilities": [
+      "EXC",
+      "PEG",
+      "VST"
     ]
   }
 }
