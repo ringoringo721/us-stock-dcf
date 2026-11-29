@@ -3757,29 +3757,24 @@
   ],
   "CAT": [
     [
+      "TEX",
+      "工程設備 OEM 對手",
+      "Construction equipment OEM rival"
+    ],
+    [
       "DE",
-      "工程／農機對手",
-      "Construction/ag machinery rival"
+      "農機／工程鄰近對手",
+      "Ag / construction adjacency rival"
     ],
     [
-      "PCAR",
-      "重型設備／卡車相關競爭",
-      "Heavy equipment/truck-related competition"
+      "OSK",
+      "專用車／設備 OEM 鄰近對手",
+      "Specialty vehicle / equipment OEM adjacency rival"
     ],
     [
-      "ETN",
-      "電氣化與動力管理競爭",
-      "Electrification & power-mgmt competition"
-    ],
-    [
-      "CMI",
-      "引擎／動力系統對手",
-      "Engine/powertrain rival"
-    ],
-    [
-      "HON",
-      "工業自動化競爭",
-      "Industrial automation competition"
+      "CNH",
+      "農機／工程鄰近對手",
+      "Ag / construction adjacency rival"
     ]
   ],
   "DE": [
@@ -29044,29 +29039,24 @@
   ],
   "TEX": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CAT",
+      "工程設備 OEM 對手",
+      "Construction equipment OEM rival"
     ],
     [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "DE",
+      "農機／工程鄰近對手",
+      "Ag / construction adjacency rival"
     ],
     [
-      "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "OSK",
+      "專用車／設備 OEM 鄰近對手",
+      "Specialty vehicle / equipment OEM adjacency rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CNH",
+      "農機／工程鄰近對手",
+      "Ag / construction adjacency rival"
     ]
   ],
   "HESM": [

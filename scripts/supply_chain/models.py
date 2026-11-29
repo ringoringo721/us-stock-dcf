@@ -3803,6 +3803,55 @@ MODELS: dict[str, dict] = {
             {"id": "channel", "order": 5, "label_zh": "通路／服務", "label_en": "Channel / service", "summary_zh": "設備服務與零件通路。", "summary_en": "Service and parts channel."},
         ],
     },
+
+    "us-construction-equip-v1": {
+        "label_zh": "工程／採礦設備",
+        "label_en": "Construction / mining equipment",
+        "description_zh": "土方、採礦與起重設備 OEM：材料→動力／液壓件→電控→經銷／租賃→工程與礦業客戶。",
+        "description_en": "Earthmoving, mining, and lifting equipment OEMs: materials → power/hydraulics → controls → dealers/rental → construction and mining customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "動力／液壓件",
+                "label_en": "Powertrain / hydraulics",
+                "summary_zh": "引擎、液壓與傳動零件。",
+                "summary_en": "Engines, hydraulics, and drivetrain parts.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "機電控制與工業自動化。",
+                "summary_en": "Machine controls and industrial automation.",
+            },
+            {
+                "id": "dealers",
+                "order": 4,
+                "label_zh": "經銷／設備租賃",
+                "label_en": "Dealers / equipment rental",
+                "summary_zh": "設備經銷與租賃通路。",
+                "summary_en": "Equipment dealers and rental channels.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "工程／礦業客戶",
+                "label_en": "Construction / mining customers",
+                "summary_zh": "基建、建材與採礦終端。",
+                "summary_en": "Infrastructure, aggregates, and mining end markets.",
+            },
+        ],
+    },
     "ag-machinery-v1": {
         "label_zh": "農機設備價值鏈",
         "label_en": "Agricultural machinery value chain",
@@ -4715,6 +4764,8 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "CAT": "us-construction-equip-v1",  # construction/mining OEM — not industrials pad
+    "TEX": "us-construction-equip-v1",  # Terex construction equipment
     "GRAB": "mobility-core-v1",
     "UBER": "mobility-core-v1",
     "DASH": "rideshare-v1",

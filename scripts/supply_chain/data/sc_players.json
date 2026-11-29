@@ -4620,5 +4620,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-construction-equip-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "CMI",
+      "PH",
+      "ETN"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "EMR"
+    ],
+    "dealers": [
+      "URI",
+      "FAST",
+      "GWW"
+    ],
+    "customers": [
+      "VMC",
+      "MLM",
+      "FCX"
+    ]
   }
 }
