@@ -4036,6 +4036,19 @@ MODELS: dict[str, dict] = {
         ],
     },
 
+    "cre-services-v1": {
+        "label_zh": "房地產服務／經紀價值鏈",
+        "label_en": "Commercial real-estate services value chain",
+        "description_zh": "物業科技 SaaS → 資本市場 → 產險 → 支付 → 流量。對手經紀／數據台不上階段；非 F&B／酒店消費墊。",
+        "description_en": "Proptech SaaS → capital markets → P&C insurance → payments → traffic. Peer brokers/data platforms stay rivals only — not F&B/hotel discretionary pads.",
+        "stages": [
+            {"id": "proptech-saas", "order": 1, "label_zh": "物業科技 SaaS", "label_en": "Proptech SaaS", "summary_zh": "經紀／物業軟體工具（非對手數據台）。", "summary_en": "Brokerage/property software tools — not rival data platforms."},
+            {"id": "capital-markets", "order": 2, "label_zh": "資本市場／融資", "label_en": "Capital markets / financing", "summary_zh": "交易融資與投行／銀行。", "summary_en": "Deal financing and investment/commercial banks."},
+            {"id": "insurance", "order": 3, "label_zh": "產險／風險", "label_en": "P&C insurance / risk", "summary_zh": "商辦產險與風險鄰近。", "summary_en": "Commercial P&C and risk adjacency."},
+            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與收單。", "summary_en": "Card rails and acquiring."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技。", "summary_en": "Search, social, and ad-tech acquisition."},
+        ],
+    },
     "housing-brokerage-v1": {
         "label_zh": "住房經紀／交易價值鏈",
         "label_en": "Housing brokerage / transaction value chain",
@@ -4617,6 +4630,12 @@ TICKER_MODEL: dict[str, str] = {
     # Bugbot specialty model overrides (remaining universe)
     "AER": "industrials-v1",  # aircraft lessor — rivals via aviation-lessor group
     "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
+    # Batch 18 CRE / brokerage / property services — off consumer-discretionary pad
+    "CBRE": "cre-services-v1",
+    "JLL": "cre-services-v1",
+    "CSGP": "cre-services-v1",
+    "COMP": "cre-services-v1",
+    "FSV": "cre-services-v1",
     "AWK": "utilities-v1",
     "ATO": "utilities-v1",
     "BAP": "bank-diversified-v1",
@@ -4876,6 +4895,37 @@ HUB_STAGE_SUMMARY_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         "gaming-systems": {
             "summary_zh": "外部角子機、HRM 與賭桌系統供應商（自有 Exacta／United Tote 不進此階段）。",
             "summary_en": "External slot, HRM, and table systems (owned Exacta/United Tote stay off this stage).",
+        },
+    },
+    # Batch 18 — hub player overrides that reshape stage meaning (keep stage ids stable)
+    "FSV": {
+        "proptech-saas": {
+            "label_zh": "設施／清潔供應",
+            "label_en": "Facility / cleaning supplies",
+            "summary_zh": "物業清潔、制服與害蟲防治供應（非經紀 SaaS）。",
+            "summary_en": "Property cleaning, uniforms, and pest-control supply — not brokerage SaaS.",
+        },
+    },
+    "CSGP": {
+        "proptech-saas": {
+            "label_zh": "雲／機房基礎設施",
+            "label_en": "Cloud / data-center infra",
+            "summary_zh": "雲與資料中心基礎設施（CRE 數據平台運轉）。",
+            "summary_en": "Cloud and data-center infrastructure for the CRE data platform.",
+        },
+        "capital-markets": {
+            "label_zh": "金融數據／市場基礎設施",
+            "label_en": "Financial data / market infra",
+            "summary_zh": "金融數據與交易所基礎設施鄰近（非投行融資墊）。",
+            "summary_en": "Financial-data and exchange-infra adjacency — not investment-bank financing pads.",
+        },
+    },
+    "COMP": {
+        "capital-markets": {
+            "label_zh": "按揭／交易銀行",
+            "label_en": "Mortgage / transaction banks",
+            "summary_zh": "住宅按揭與交易結算銀行。",
+            "summary_en": "Residential mortgage and transaction banks.",
         },
     },
 }

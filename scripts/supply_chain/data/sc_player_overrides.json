@@ -5481,5 +5481,86 @@
       "META",
       "APP"
     ]
+  },
+  "CSGP": {
+    "proptech-saas": [
+      "MSFT",
+      "ORCL",
+      "EQIX"
+    ],
+    "capital-markets": [
+      "SPGI",
+      "MCO",
+      "ICE"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "TRV"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "META",
+      "APP",
+      "PINS"
+    ]
+  },
+  "COMP": {
+    "proptech-saas": [
+      "ADBE",
+      "CRM",
+      "APPF"
+    ],
+    "capital-markets": [
+      "BAC",
+      "JPM",
+      "WFC"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "TRV"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "META",
+      "APP",
+      "PINS"
+    ]
+  },
+  "FSV": {
+    "proptech-saas": [
+      "ECL",
+      "CTAS",
+      "ROL"
+    ],
+    "capital-markets": [
+      "JPM",
+      "BAC",
+      "GS"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "TRV"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "META",
+      "APP",
+      "PINS"
+    ]
   }
 }

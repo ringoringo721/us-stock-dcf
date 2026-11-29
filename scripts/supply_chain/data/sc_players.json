@@ -1726,6 +1726,33 @@
       "SYF"
     ]
   },
+  "cre-services-v1": {
+    "proptech-saas": [
+      "ADBE",
+      "CRM",
+      "APPF"
+    ],
+    "capital-markets": [
+      "JPM",
+      "BAC",
+      "GS"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "TRV"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "META",
+      "APP",
+      "PINS"
+    ]
+  },
   "housing-brokerage-v1": {
     "traffic": [
       "GOOG",
