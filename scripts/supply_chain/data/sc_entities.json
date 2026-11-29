@@ -441,7 +441,7 @@
   },
   "UNP": {
     "name_en": "Union Pacific",
-    "name_zh": "聯合太平洋",
+    "name_zh": "聯合太平洋鐵路",
     "exchange": "NYSE"
   },
   "TMUS": {
@@ -1071,7 +1071,7 @@
   },
   "CSX": {
     "name_en": "CSX",
-    "name_zh": "CSX 鐵路",
+    "name_zh": "CSX",
     "exchange": "NASDAQ"
   },
   "NSC": {
@@ -1081,7 +1081,7 @@
   },
   "WM": {
     "name_en": "Waste Management",
-    "name_zh": "Waste Management",
+    "name_zh": "廢品管理 (Waste Management)",
     "exchange": "NYSE"
   },
   "RSG": {
@@ -1997,12 +1997,12 @@
   },
   "TT": {
     "name_en": "Trane Technologies",
-    "name_zh": "Trane Technologies",
+    "name_zh": "特靈科技",
     "exchange": "NYSE"
   },
   "CARR": {
     "name_en": "Carrier",
-    "name_zh": "Carrier",
+    "name_zh": "開利",
     "exchange": "NYSE"
   },
   "JCI": {
@@ -2012,7 +2012,7 @@
   },
   "IR": {
     "name_en": "Ingersoll Rand",
-    "name_zh": "Ingersoll Rand",
+    "name_zh": "英格索蘭",
     "exchange": "NYSE"
   },
   "XYL": {
@@ -3396,8 +3396,8 @@
     "exchange": "NYSE"
   },
   "CWST": {
-    "name_en": "Casella Waste Systems",
-    "name_zh": "Casella Waste",
+    "name_en": "Casella",
+    "name_zh": "Casella",
     "exchange": "NASDAQ"
   },
   "SRCL": {
@@ -3692,7 +3692,7 @@
   },
   "FIX": {
     "name_en": "Comfort Systems USA",
-    "name_zh": "Comfort Systems USA",
+    "name_zh": "Comfort Systems",
     "exchange": "NYSE"
   },
   "COIN": {
@@ -4122,7 +4122,7 @@
   },
   "AMCR": {
     "name_en": "Amcor",
-    "name_zh": "安姆科",
+    "name_zh": "Amcor",
     "exchange": "NYSE"
   },
   "BALL": {
@@ -4337,7 +4337,7 @@
   },
   "FDXF": {
     "name_en": "FedEx Freight Holding",
-    "name_zh": "聯邦快遞貨運控股",
+    "name_zh": "FDXF",
     "exchange": "NYSE"
   },
   "FTAI": {
@@ -4367,7 +4367,7 @@
   },
   "IP": {
     "name_en": "International Paper",
-    "name_zh": "國際紙業",
+    "name_zh": "IP",
     "exchange": "NYSE"
   },
   "SUZ": {
@@ -5197,7 +5197,7 @@
   },
   "LII": {
     "name_en": "Lennox",
-    "name_zh": "Lennox",
+    "name_zh": "聯諾",
     "exchange": "NYSE"
   },
   "CR": {
@@ -5437,7 +5437,7 @@
   },
   "R": {
     "name_en": "Ryder System",
-    "name_zh": "Ryder",
+    "name_zh": "Ryder System",
     "exchange": "NYSE"
   },
   "PODD": {
@@ -5521,7 +5521,7 @@
     "exchange": "NASDAQ"
   },
   "UHAL": {
-    "name_en": "U-Haul Holding",
+    "name_en": "U-Haul",
     "name_zh": "U-Haul",
     "exchange": "NYSE"
   },
@@ -7227,7 +7227,7 @@
   },
   "MOD": {
     "name_en": "Modine Manufacturing",
-    "name_zh": "Modine Manufacturing",
+    "name_zh": "Modine",
     "exchange": "NYSE"
   },
   "KLAR": {
@@ -8465,5 +8465,10 @@
     "name_zh": "Greenbrier",
     "exchange": "NYSE",
     "listedInApp": false
+  },
+  "AAON": {
+    "name_en": "AAON",
+    "name_zh": "AAON",
+    "exchange": "NASDAQ"
   }
 }

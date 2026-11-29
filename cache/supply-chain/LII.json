@@ -2,8 +2,8 @@
   "version": 1,
   "ticker": "LII",
   "name_en": "Lennox",
-  "name_zh": "Lennox",
-  "updatedAt": "2026-11-20",
+  "name_zh": "聯諾",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -106,8 +106,8 @@
         {
           "ticker": "MOD",
           "name_en": "Modine Manufacturing",
-          "name_zh": "Modine Manufacturing",
-          "role_zh": "Modine Manufacturing：HVAC 製造代表性玩家",
+          "name_zh": "Modine",
+          "role_zh": "Modine：HVAC 製造代表性玩家",
           "role_en": "Modine Manufacturing: representative player in HVAC manufacturing",
           "exchange": "NYSE"
         },
@@ -122,8 +122,8 @@
         {
           "ticker": "IR",
           "name_en": "Ingersoll Rand",
-          "name_zh": "Ingersoll Rand",
-          "role_zh": "Ingersoll Rand：HVAC 製造代表性玩家",
+          "name_zh": "英格索蘭",
+          "role_zh": "英格索蘭：HVAC 製造代表性玩家",
           "role_en": "Ingersoll Rand: representative player in HVAC manufacturing",
           "exchange": "NYSE"
         }
@@ -148,8 +148,8 @@
         {
           "ticker": "FIX",
           "name_en": "Comfort Systems USA",
-          "name_zh": "Comfort Systems USA",
-          "role_zh": "Comfort Systems USA：批發／安裝通路代表性玩家",
+          "name_zh": "Comfort Systems",
+          "role_zh": "Comfort Systems：批發／安裝通路代表性玩家",
           "role_en": "Comfort Systems USA: representative player in Wholesale / install channel",
           "exchange": "NYSE"
         },
@@ -202,7 +202,7 @@
     {
       "ticker": "TT",
       "name_en": "Trane Technologies",
-      "name_zh": "Trane Technologies",
+      "name_zh": "特靈科技",
       "basis_zh": "暖通空調設備對手",
       "basis_en": "HVAC equipment rival",
       "exchange": "NYSE"
@@ -210,7 +210,7 @@
     {
       "ticker": "CARR",
       "name_en": "Carrier",
-      "name_zh": "Carrier",
+      "name_zh": "開利",
       "basis_zh": "暖通空調設備對手",
       "basis_en": "HVAC equipment rival",
       "exchange": "NYSE"
@@ -222,6 +222,14 @@
       "basis_zh": "暖通空調設備對手",
       "basis_en": "HVAC equipment rival",
       "exchange": "NYSE"
+    },
+    {
+      "ticker": "AAON",
+      "name_en": "AAON",
+      "name_zh": "AAON",
+      "basis_zh": "暖通空調設備對手",
+      "basis_en": "HVAC equipment rival",
+      "exchange": "NASDAQ"
     }
   ]
 }
