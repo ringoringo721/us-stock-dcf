@@ -512,6 +512,33 @@
       "NEE"
     ]
   },
+  "equipment-rental-v1": {
+    "equipment-oem": [
+      "CAT",
+      "DE",
+      "TEX"
+    ],
+    "parts-mro": [
+      "FAST",
+      "GWW",
+      "EMR"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "JBHT"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
+  },
   "aerospace-defense-v1": {
     "materials": [
       "DD",
