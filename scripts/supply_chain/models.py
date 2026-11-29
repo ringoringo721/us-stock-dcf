@@ -4450,6 +4450,19 @@ MODELS: dict[str, dict] = {
             {"id": "power-offtake", "order": 5, "label_zh": "電力供應", "label_en": "Power offtake", "summary_zh": "公用與獨立發電鄰近。", "summary_en": "Utility and IPP adjacency."},
         ],
     },
+    "us-ltl-trucking-v1": {
+        "label_zh": "美國零擔卡車價值鏈",
+        "label_en": "US LTL trucking value chain",
+        "description_zh": "卡車製造 → 燃油 → 零售貨主 → 鐵路聯運 → 零件／MRO。同業零擔／卡運對手只進對手弧（非 CAT／鋼材墊；非 UPS／FDX 快遞弧）。",
+        "description_en": "Truck manufacturing → fuel → retail shippers → rail intermodal → parts / MRO. Peer LTL / trucking rivals stay rivals only — not a CAT/steel pad and not a UPS/FDX express arc.",
+        "stages": [
+            {"id": "truck-oem", "order": 1, "label_zh": "卡車製造商", "label_en": "Truck manufacturers", "summary_zh": "重卡與商用車製造。", "summary_en": "Heavy-duty and commercial truck manufacturing."},
+            {"id": "fuel", "order": 2, "label_zh": "燃油", "label_en": "Fuel", "summary_zh": "柴油與車隊燃油鄰近。", "summary_en": "Diesel and fleet-fuel adjacency."},
+            {"id": "shippers", "order": 3, "label_zh": "零售／出貨貨主", "label_en": "Retail / shipper customers", "summary_zh": "大型零售出貨客戶。", "summary_en": "Large retail shippers."},
+            {"id": "rail-intermodal", "order": 4, "label_zh": "鐵路聯運", "label_en": "Rail intermodal", "summary_zh": "一級鐵路聯運鄰近（非對手）。", "summary_en": "Class I intermodal adjacency — not rivals."},
+            {"id": "parts-mro", "order": 5, "label_zh": "零件／維修耗材", "label_en": "Parts / MRO", "summary_zh": "工業零件與 MRO 通路。", "summary_en": "Industrial parts and MRO channels."},
+        ],
+    },
 }
 
 
@@ -4637,7 +4650,7 @@ TICKER_MODEL: dict[str, str] = {
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
     "VRT": "industrials-v1",
-    "BE": "stationary-fuel-cell-v1",
+    "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
     "SRE": "utilities-v1",
@@ -5037,6 +5050,9 @@ TICKER_MODEL: dict[str, str] = {
     "TT": "hvac-equip-v1",
     "CARR": "hvac-equip-v1",
     "WAB": "rail-equipment-v1",
+    "ODFL": "us-ltl-trucking-v1",
+    "XPO": "us-ltl-trucking-v1",
+    "SAIA": "us-ltl-trucking-v1",
 }
 
 
