@@ -4551,7 +4551,6 @@ TICKER_MODEL: dict[str, str] = {
     "CAG": "consumer-staples-v1",
     "GIS": "consumer-staples-v1",
     "KHC": "consumer-staples-v1",
-    "CVE": "energy-integrated-v1",
     "EXE": "energy-integrated-v1",
     "SBAC": "reit-v1",
     "ZBH": "medtech-v1",
@@ -4764,6 +4763,14 @@ TICKER_MODEL: dict[str, str] = {
     "VLO": "energy-refining-v1",
     "DINO": "energy-refining-v1",
     "PBF": "energy-refining-v1",
+    # Batch 13 — residual IOC cascade; PBR-A dual share aligns to PBR stages
+    "YPF": "energy-ioc-v1",
+    "PBR-A": "energy-ioc-v1",
+    "E": "energy-ioc-v1",
+    "SU": "energy-ioc-v1",
+    "IMO": "energy-ioc-v1",
+    "CVE": "energy-ioc-v1",  # was wrongly locked to energy-integrated-v1
+    "EC": "energy-ioc-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

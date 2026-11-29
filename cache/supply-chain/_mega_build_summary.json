@@ -1,10 +1,11 @@
 {
   "megaTotal": 162,
   "excludedAAPL": true,
-  "written": 1,
+  "written": 2,
   "failures": [],
   "tickers": [
-    "TMUS"
+    "YPF",
+    "PBR-A"
   ],
   "dryRun": false,
   "date": "2026-11-29"

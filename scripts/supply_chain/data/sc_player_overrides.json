@@ -5121,5 +5121,194 @@
       "CASY",
       "MUSA"
     ]
+  },
+  "YPF": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "PAA",
+      "EPD"
+    ],
+    "chemicals": [
+      "DOW",
+      "LYB",
+      "DD"
+    ],
+    "equipment": [
+      "CAT",
+      "HON",
+      "GEV"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "UNP"
+    ]
+  },
+  "PBR-A": {
+    "services": [
+      "BKR",
+      "HAL",
+      "SLB"
+    ],
+    "midstream": [
+      "WMB",
+      "PAA",
+      "KMI"
+    ],
+    "chemicals": [
+      "DD",
+      "LIN",
+      "DOW"
+    ],
+    "equipment": [
+      "CAT",
+      "IR",
+      "GEV"
+    ],
+    "customers": [
+      "UAL",
+      "FDX",
+      "CSX"
+    ]
+  },
+  "E": {
+    "services": [
+      "HAL",
+      "SLB",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "chemicals": [
+      "LYB",
+      "DOW",
+      "APD"
+    ],
+    "equipment": [
+      "GEV",
+      "HON",
+      "IR"
+    ],
+    "customers": [
+      "DAL",
+      "UAL",
+      "NSC"
+    ]
+  },
+  "SU": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "ENB",
+      "TRP",
+      "PBA"
+    ],
+    "chemicals": [
+      "LIN",
+      "APD",
+      "DD"
+    ],
+    "equipment": [
+      "CAT",
+      "HON",
+      "ETN"
+    ],
+    "customers": [
+      "UNP",
+      "CNI",
+      "DAL"
+    ]
+  },
+  "IMO": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "TRP",
+      "ENB",
+      "EPD"
+    ],
+    "chemicals": [
+      "APD",
+      "LIN",
+      "DOW"
+    ],
+    "equipment": [
+      "HON",
+      "CAT",
+      "GEV"
+    ],
+    "customers": [
+      "UNP",
+      "DAL",
+      "FDX"
+    ]
+  },
+  "CVE": {
+    "services": [
+      "BKR",
+      "SLB",
+      "HAL"
+    ],
+    "midstream": [
+      "PBA",
+      "ENB",
+      "PAA"
+    ],
+    "chemicals": [
+      "DD",
+      "LYB",
+      "LIN"
+    ],
+    "equipment": [
+      "ETN",
+      "CAT",
+      "HON"
+    ],
+    "customers": [
+      "DAL",
+      "UNP",
+      "UAL"
+    ]
+  },
+  "EC": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "PAA",
+      "ENB",
+      "WMB"
+    ],
+    "chemicals": [
+      "DOW",
+      "DD",
+      "LYB"
+    ],
+    "equipment": [
+      "CAT",
+      "GEV",
+      "HON"
+    ],
+    "customers": [
+      "UAL",
+      "DAL",
+      "UNP"
+    ]
   }
 }
