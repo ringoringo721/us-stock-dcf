@@ -1,15 +1,12 @@
 {
   "bandMin": 0.0,
-  "bandMax": 50000000000.0,
-  "bandTotal": 1035,
-  "written": 4,
+  "bandMax": 1000000000000.0,
+  "bandTotal": 1334,
+  "written": 1,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "PAG",
-    "KMX",
-    "LAD",
-    "AN"
+    "FTDR"
   ],
   "dryRun": false,
   "date": "2026-11-29",

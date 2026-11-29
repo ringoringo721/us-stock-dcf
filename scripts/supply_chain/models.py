@@ -2788,6 +2788,72 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    # Batch 21 — creative/media agencies (not DSP/adtech; not F&B discretionary pad)
+    "ad-agency-v1": {
+        "label_zh": "廣告代理價值鏈",
+        "label_en": "Advertising-agency value chain",
+        "description_zh": "品牌客戶 → 媒體版位 → 數據／身分 → 創意工具 → 成效測量。",
+        "description_en": "Brand advertisers → media inventory → data/identity → creative tools → measurement.",
+        "stages": [
+            {"id": "advertisers", "order": 1, "label_zh": "品牌廣告主", "label_en": "Brand advertisers", "summary_zh": "消費品牌客戶 brief／預算。", "summary_en": "CPG and brand client briefs/budgets."},
+            {"id": "media", "order": 2, "label_zh": "媒體版位", "label_en": "Media inventory", "summary_zh": "搜尋、社群與零售媒體版位。", "summary_en": "Search, social, and retail media inventory."},
+            {"id": "data", "order": 3, "label_zh": "數據／身分", "label_en": "Data / identity", "summary_zh": "受眾數據與身分圖譜。", "summary_en": "Audience data and identity graphs."},
+            {"id": "creative-tools", "order": 4, "label_zh": "創意／製作工具", "label_en": "Creative / production tools", "summary_zh": "設計軟體與行銷服務平台。", "summary_en": "Design software and marketing-services platforms."},
+            {"id": "measurement", "order": 5, "label_zh": "成效測量", "label_en": "Measurement", "summary_zh": "曝光與歸因測量。", "summary_en": "Reach and attribution measurement."},
+        ],
+    },
+    "toy-entertainment-v1": {
+        "label_zh": "玩具／娛樂 IP 價值鏈",
+        "label_en": "Toy / entertainment-IP value chain",
+        "description_zh": "塑料／化工原料 → 娛樂授權 → 零售通路 → 支付 → 行銷獲客。",
+        "description_en": "Plastics/chemicals → entertainment licensing → retail → payments → marketing.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "塑料／化工原料", "label_en": "Plastics / chemicals", "summary_zh": "玩具塑料與化學原料。", "summary_en": "Toy plastics and chemical inputs."},
+            {"id": "licensing", "order": 2, "label_zh": "娛樂授權", "label_en": "Entertainment licensing", "summary_zh": "影視／串流 IP 授權夥伴。", "summary_en": "Film/stream IP licensing partners."},
+            {"id": "retail", "order": 3, "label_zh": "零售通路", "label_en": "Retail", "summary_zh": "量販與電商玩具通路。", "summary_en": "Mass and e-comm toy channels."},
+            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
+            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
+        ],
+    },
+    "fitness-club-v1": {
+        "label_zh": "健身會所價值鏈",
+        "label_en": "Fitness-club value chain",
+        "description_zh": "據點／地主 → 設備／暖通 → 營運供應 → 支付 → 行銷獲客。",
+        "description_en": "Sites/landlords → equipment/HVAC → facility ops → payments → marketing.",
+        "stages": [
+            {"id": "sites", "order": 1, "label_zh": "據點／地主", "label_en": "Sites / landlords", "summary_zh": "商場與零售地產據點。", "summary_en": "Mall and retail-site landlords."},
+            {"id": "equipment", "order": 2, "label_zh": "設備／暖通", "label_en": "Equipment / HVAC", "summary_zh": "會所設備與樓宇系統。", "summary_en": "Club equipment and building systems."},
+            {"id": "ops", "order": 3, "label_zh": "營運供應", "label_en": "Facility ops", "summary_zh": "清潔、制服與設施服務。", "summary_en": "Cleaning, uniforms, facility services."},
+            {"id": "payments", "order": 4, "label_zh": "支付／會籍", "label_en": "Payments / membership", "summary_zh": "會籍扣款與卡支付。", "summary_en": "Membership billing and card rails."},
+            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
+        ],
+    },
+    "funeral-services-v1": {
+        "label_zh": "殯葬服務價值鏈",
+        "label_en": "Funeral-services value chain",
+        "description_zh": "預需壽險 → 設施服務 → 物流 → 支付 → 行銷獲客。",
+        "description_en": "Preneed life insurance → facility services → logistics → payments → marketing.",
+        "stages": [
+            {"id": "preneed-insurance", "order": 1, "label_zh": "預需壽險", "label_en": "Preneed life insurance", "summary_zh": "預需合約與壽險信託。", "summary_en": "Preneed contracts and life-insurance trusts."},
+            {"id": "facilities", "order": 2, "label_zh": "設施服務", "label_en": "Facility services", "summary_zh": "清潔、設施與營運供應。", "summary_en": "Cleaning and facility-ops supply."},
+            {"id": "logistics", "order": 3, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "運輸與物流網路。", "summary_en": "Transport and logistics networks."},
+            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
+            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
+        ],
+    },
+    "home-warranty-v1": {
+        "label_zh": "家居保固價值鏈",
+        "label_en": "Home-warranty value chain",
+        "description_zh": "暖通／設備 OEM → 產險資本 → 軟體營運 → 支付 → 行銷獲客。",
+        "description_en": "HVAC/equipment OEMs → P&C capital → ops software → payments → marketing.",
+        "stages": [
+            {"id": "equipment-oem", "order": 1, "label_zh": "暖通／設備 OEM", "label_en": "HVAC / equipment OEMs", "summary_zh": "受保固的家電與暖通設備。", "summary_en": "Covered appliances and HVAC equipment."},
+            {"id": "insurance", "order": 2, "label_zh": "產險／資本", "label_en": "P&C / capital", "summary_zh": "產險與風險資本鄰近。", "summary_en": "P&C and risk-capital adjacency."},
+            {"id": "software", "order": 3, "label_zh": "軟體／工單", "label_en": "Software / work orders", "summary_zh": "派工與客戶軟體。", "summary_en": "Dispatch and customer software."},
+            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
+            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
+        ],
+    },
     "tax-pro-services-v1": {
         "label_zh": "稅務／專業服務價值鏈",
         "label_en": "Tax / professional-services value chain",
@@ -4429,7 +4495,7 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
     ("Technology", "Solar"): "industrials-v1",
     ("Technology", "Electronics & Computer Distribution"): "hardware-value-chain-v1",
     ("Communication Services", "Publishing"): "entertainment-v1",
-    ("Communication Services", "Advertising Agencies"): "consumer-discretionary-v1",  # agencies, not platforms
+    ("Communication Services", "Advertising Agencies"): "ad-agency-v1",  # holding agencies — not DSP/adtech
     ("Energy", "Oil & Gas Drilling"): "energy-integrated-v1",
     ("Energy", "Uranium"): "energy-integrated-v1",
     ("Energy", "Coal"): "energy-integrated-v1",
@@ -4732,6 +4798,14 @@ TICKER_MODEL: dict[str, str] = {
     "ARES": "asset-mgmt-v1",  # alt managers
     "ANDG": "tax-pro-services-v1",
     "HRB": "tax-pro-services-v1",  # consumer tax prep — peers INTU; not SCI/FTDR personal-services
+    # Batch 21 — residual CD-v1 / wrong-concept splits
+    "OMC": "ad-agency-v1",
+    "WPP": "ad-agency-v1",
+    "LAMR": "outdoor-advertising-v1",  # billboard REIT — not tower/proptech reit-v1
+    "HAS": "toy-entertainment-v1",  # toys/IP — not fitness/sporting leisure pad
+    "LTH": "fitness-club-v1",  # premium gyms — not toy/sporting leisure pad
+    "SCI": "funeral-services-v1",  # deathcare — not tax/home-warranty personal-services
+    "FTDR": "home-warranty-v1",  # home warranties — not funeral/tax
     "FCN": "it-services-v1",  # consulting / forensic advisory — peers BAH/EFX, not only ANDG
     "AR": "energy-gas-ep-v1",  # pure-play gas E&P — OFS / midstream / offtake; rivals stay rivals
     "EQT": "energy-gas-ep-v1",

@@ -16654,14 +16654,19 @@
   ],
   "HAS": [
     [
-      "AS",
-      "休閒用品對手",
-      "Leisure products rival"
+      "TTWO",
+      "玩具／娛樂 IP 對手",
+      "Toy / entertainment-IP rival"
     ],
     [
-      "LTH",
-      "休閒用品對手",
-      "Leisure products rival"
+      "RBLX",
+      "玩具／娛樂 IP 對手",
+      "Toy / entertainment-IP rival"
+    ],
+    [
+      "SONY",
+      "玩具／娛樂 IP 對手",
+      "Toy / entertainment-IP rival"
     ]
   ],
   "WES": [
@@ -21597,14 +21602,14 @@
   ],
   "LTH": [
     [
-      "AS",
-      "休閒用品對手",
-      "Leisure products rival"
+      "MTN",
+      "高端休閒會籍對手",
+      "Premium leisure-membership rival"
     ],
     [
-      "HAS",
-      "休閒用品對手",
-      "Leisure products rival"
+      "PLNT",
+      "健身會所對手",
+      "Fitness-club rival"
     ]
   ],
   "ENSG": [
@@ -22325,19 +22330,9 @@
   ],
   "SCI": [
     [
-      "ANDG",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
-    ],
-    [
-      "FTDR",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
-    ],
-    [
-      "HRB",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
+      "CSV",
+      "殯葬服務對手",
+      "Funeral-services rival"
     ]
   ],
   "HUBS": [
@@ -27750,19 +27745,14 @@
   ],
   "FTDR": [
     [
-      "SCI",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
+      "HD",
+      "家居維修／DIY 替代",
+      "Home-repair / DIY alternative"
     ],
     [
-      "ANDG",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
-    ],
-    [
-      "HRB",
-      "Personal Products & Services產品／市場對手",
-      "Personal Products & Services product/market rival"
+      "LOW",
+      "家居維修／DIY 替代",
+      "Home-repair / DIY alternative"
     ]
   ],
   "VNO": [

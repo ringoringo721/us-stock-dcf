@@ -1042,12 +1042,147 @@
     "agencies": [
       "OMC",
       "WPP",
-      "DIS"
+      "ACN"
     ],
     "measurement": [
       "GOOG",
       "META",
       "TRU"
+    ]
+  },
+  "ad-agency-v1": {
+    "advertisers": [
+      "KO",
+      "PEP",
+      "NKE"
+    ],
+    "media": [
+      "GOOG",
+      "META",
+      "AMZN"
+    ],
+    "data": [
+      "TRU",
+      "ORCL",
+      "IBM"
+    ],
+    "creative-tools": [
+      "ADBE",
+      "CRM",
+      "ACN"
+    ],
+    "measurement": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
+  },
+  "toy-entertainment-v1": {
+    "materials": [
+      "DD",
+      "DOW",
+      "EMN"
+    ],
+    "licensing": [
+      "DIS",
+      "NFLX",
+      "CMCSA"
+    ],
+    "retail": [
+      "WMT",
+      "TGT",
+      "AMZN"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "marketing": [
+      "GOOG",
+      "META",
+      "AMZN"
+    ]
+  },
+  "fitness-club-v1": {
+    "sites": [
+      "SPG",
+      "KIM",
+      "O"
+    ],
+    "equipment": [
+      "JCI",
+      "CARR",
+      "TT"
+    ],
+    "ops": [
+      "CTAS",
+      "ECL",
+      "ROL"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "marketing": [
+      "GOOG",
+      "META",
+      "AMZN"
+    ]
+  },
+  "funeral-services-v1": {
+    "preneed-insurance": [
+      "MET",
+      "PRU",
+      "AIG"
+    ],
+    "facilities": [
+      "CTAS",
+      "ECL",
+      "ROL"
+    ],
+    "logistics": [
+      "UPS",
+      "FDX",
+      "UNP"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "marketing": [
+      "GOOG",
+      "META",
+      "AMZN"
+    ]
+  },
+  "home-warranty-v1": {
+    "equipment-oem": [
+      "CARR",
+      "TT",
+      "LII"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "TRV"
+    ],
+    "software": [
+      "MSFT",
+      "ORCL",
+      "CRM"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "marketing": [
+      "GOOG",
+      "META",
+      "AMZN"
     ]
   },
   "tax-pro-services-v1": {
