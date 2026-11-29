@@ -5418,28 +5418,23 @@
   "UPS": [
     [
       "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "美國快遞／綜合貨運對手",
+      "US express / integrated freight rival"
     ],
     [
       "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "最後一哩／電商物流對手",
+      "Last-mile / e-commerce logistics rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "綜合貨運鄰近對手",
+      "Integrated freight adjacency rival"
     ],
     [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "XPO",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "FDXF",
+      "快遞貨運／FedEx Freight 鄰近對手",
+      "Express freight / FedEx Freight adjacency rival"
     ]
   ],
   "TRV": [
@@ -6043,28 +6038,23 @@
   "FDX": [
     [
       "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "美國快遞／綜合貨運對手",
+      "US express / integrated freight rival"
     ],
     [
       "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "最後一哩／電商物流對手",
+      "Last-mile / e-commerce logistics rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "綜合貨運鄰近對手",
+      "Integrated freight adjacency rival"
     ],
     [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "XPO",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "FDXF",
+      "快遞貨運／FedEx Freight 鄰近對手",
+      "Express freight / FedEx Freight adjacency rival"
     ]
   ],
   "TGT": [
