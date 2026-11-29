@@ -4404,5 +4404,32 @@
       "FAST",
       "EMR"
     ]
+  },
+  "us-payroll-hcm-v1": {
+    "cloud-infra": [
+      "MSFT",
+      "AMZN",
+      "ORCL"
+    ],
+    "payment-rails": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "banks": [
+      "JPM",
+      "BAC",
+      "WFC"
+    ],
+    "it-services": [
+      "ACN",
+      "IBM",
+      "CTSH"
+    ],
+    "employment-data": [
+      "EFX",
+      "TRU",
+      "FIS"
+    ]
   }
 }
