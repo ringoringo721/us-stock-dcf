@@ -3258,12 +3258,14 @@
   "PLUG": {
     "name_en": "Plug Power",
     "name_zh": "Plug Power",
-    "exchange": "OTC"
+    "exchange": "OTC",
+    "listedInApp": false
   },
   "FCEL": {
     "name_en": "FuelCell Energy",
     "name_zh": "FuelCell Energy",
-    "exchange": "OTC"
+    "exchange": "OTC",
+    "listedInApp": false
   },
   "CTAS": {
     "name_en": "Cintas",
