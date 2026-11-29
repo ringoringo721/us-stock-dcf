@@ -156,12 +156,12 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "FIS": {
-      "ticker": "FIS",
-      "price": 28.21,
-      "previousClose": 27.64,
-      "changePct": 2.062,
-      "mcap": 14541.4,
+    "FICO": {
+      "ticker": "FICO",
+      "price": 708.57,
+      "previousClose": 699.81,
+      "changePct": 1.252,
+      "mcap": 15149.9,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"

@@ -4473,7 +4473,7 @@ MODELS: dict[str, dict] = {
             {"id": "payment-rails", "order": 2, "label_zh": "支付軌道", "label_en": "Payment rails", "summary_zh": "薪資發放與卡清算鄰近。", "summary_en": "Payroll disbursement and card-settlement adjacency."},
             {"id": "banks", "order": 3, "label_zh": "商業銀行", "label_en": "Commercial banks", "summary_zh": "ACH／稅款代繳銀行鄰近。", "summary_en": "ACH and tax-remittance bank adjacency."},
             {"id": "it-services", "order": 4, "label_zh": "IT 導入／整合", "label_en": "IT implementation / integration", "summary_zh": "系統導入與整合服務。", "summary_en": "Implementation and systems-integration services."},
-            {"id": "employment-data", "order": 5, "label_zh": "就業／徵信資料", "label_en": "Employment / credit data", "summary_zh": "就業驗證與薪資相關資料鄰近。", "summary_en": "Employment verification and payroll-adjacent data."},
+            {"id": "employment-data", "order": 5, "label_zh": "就業／徵信資料", "label_en": "Employment / credit data", "summary_zh": "就業驗證與徵信／信用評分資料鄰近（非銀行支付處理）。", "summary_en": "Employment verification and credit-bureau / scoring data — not bank payment processors."},
         ],
     },
 }

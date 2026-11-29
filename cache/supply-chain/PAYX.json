@@ -168,8 +168,8 @@
       "order": 5,
       "label_zh": "就業／徵信資料",
       "label_en": "Employment / credit data",
-      "summary_zh": "就業驗證與薪資相關資料鄰近。",
-      "summary_en": "Employment verification and payroll-adjacent data.",
+      "summary_zh": "就業驗證與徵信／信用評分資料鄰近（非銀行支付處理）。",
+      "summary_en": "Employment verification and credit-bureau / scoring data — not bank payment processors.",
       "players": [
         {
           "ticker": "EFX",
@@ -188,11 +188,11 @@
           "exchange": "NYSE"
         },
         {
-          "ticker": "FIS",
-          "name_en": "FIS",
-          "name_zh": "FIS",
-          "role_zh": "FIS：就業／徵信資料代表性玩家",
-          "role_en": "FIS: representative player in Employment / credit data",
+          "ticker": "FICO",
+          "name_en": "Fair Isaac",
+          "name_zh": "費埃哲 (FICO)",
+          "role_zh": "費埃哲 (FICO)：就業／徵信資料代表性玩家",
+          "role_en": "Fair Isaac: representative player in Employment / credit data",
           "exchange": "NYSE"
         }
       ]
