@@ -3893,28 +3893,23 @@
   "UNP": [
     [
       "CSX",
-      "美國一級鐵路對手",
-      "US Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "NSC",
-      "美國一級鐵路對手",
-      "US Class I rail rival"
-    ],
-    [
-      "CNI",
-      "北美鐵路對手",
-      "North America rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CP",
-      "北美鐵路對手",
-      "North America rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
-      "UPS",
-      "貨運替代壓力",
-      "Freight modal substitute"
+      "CNI",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ]
   ],
   "BHP": [
@@ -4678,23 +4673,23 @@
   "CSX": [
     [
       "UNP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "NSC",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CNI",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ]
   ],
   "EMR": [
@@ -5525,24 +5520,24 @@
   ],
   "CP": [
     [
-      "CSX",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "UNP",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
-      "UNP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "CSX",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "NSC",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CNI",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ]
   ],
   "WMB": [
@@ -5797,24 +5792,24 @@
   ],
   "CNI": [
     [
-      "CSX",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "UNP",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
-      "UNP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "CSX",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "NSC",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ]
   ],
   "BCS": [
@@ -6101,24 +6096,24 @@
   ],
   "NSC": [
     [
-      "CSX",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "UNP",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
-      "UNP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "CSX",
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CP",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ],
     [
       "CNI",
-      "北美一級鐵路對手",
-      "North America Class I rail rival"
+      "一級鐵路營運對手",
+      "Class I railroad rival"
     ]
   ],
   "MFC": [
