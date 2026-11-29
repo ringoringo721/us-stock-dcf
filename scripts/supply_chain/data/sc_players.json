@@ -2776,6 +2776,33 @@
       "AXP"
     ]
   },
+  "restaurant-chain-v1": {
+    "foodservice-dist": [
+      "SYY",
+      "USFD",
+      "PFGC"
+    ],
+    "beverage-cpg": [
+      "PEP",
+      "KO",
+      "MNST"
+    ],
+    "merchant-tech": [
+      "TOST",
+      "DASH",
+      "UBER"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
+  },
   "hotel-brand-v1": {
     "property-ops-supplies": [
       "PG",

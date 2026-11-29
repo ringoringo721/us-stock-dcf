@@ -1,9 +1,12 @@
 {
-  "written": [
-    "GOOG",
-    "META",
-    "AMZN"
+  "megaTotal": 162,
+  "excludedAAPL": true,
+  "written": 2,
+  "failures": [],
+  "tickers": [
+    "MCD",
+    "SBUX"
   ],
-  "date": "2026-11-29",
-  "note": "Batch 16 platform mega stage∩rival fix"
+  "dryRun": false,
+  "date": "2026-11-29"
 }

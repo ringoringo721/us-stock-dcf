@@ -3483,6 +3483,19 @@ MODELS: dict[str, dict] = {
             {"id": "payments", "order": 6, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊支付軌道。", "summary_en": "Card rails and travel payment rails."},
         ],
     },
+    "restaurant-chain-v1": {
+        "label_zh": "連鎖餐飲價值鏈",
+        "label_en": "Restaurant chain value chain",
+        "description_zh": "餐飲食材配送 → 飲料 CPG → POS／外送科技 → 支付 → 流量。對手餐廳不上階段；非球鞋／迪士尼／酒店 peer 墊。",
+        "description_en": "Foodservice distribution → beverage CPG → POS/delivery tech → payments → traffic. Peer restaurants stay rivals only — not sneaker/Disney/hotel peer pads.",
+        "stages": [
+            {"id": "foodservice-dist", "order": 1, "label_zh": "餐飲食材配送", "label_en": "Foodservice distribution", "summary_zh": "冷鏈與餐飲批發配送。", "summary_en": "Cold-chain and foodservice wholesale distributors."},
+            {"id": "beverage-cpg", "order": 2, "label_zh": "飲料 CPG", "label_en": "Beverage CPG", "summary_zh": "碳酸／機能飲料供應（RTD 對手只列 rival）。", "summary_en": "Soft-drink / functional beverage supply (RTD rivals stay rivals-only)."},
+            {"id": "merchant-tech", "order": 3, "label_zh": "POS／外送科技", "label_en": "POS / delivery tech", "summary_zh": "餐廳 POS 與外送市集通路。", "summary_en": "Restaurant POS and delivery marketplace channels."},
+            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與餐飲收單。", "summary_en": "Card rails and restaurant acquiring."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技獲客。", "summary_en": "Search, social, and ad-tech acquisition."},
+        ],
+    },
     "hotel-brand-v1": {
         "label_zh": "酒店品牌／管理價值鏈",
         "label_en": "Hotel brand / management value chain",
@@ -4508,6 +4521,19 @@ TICKER_MODEL: dict[str, str] = {
     "CCL": "cruise-line-v1",
     "NCLH": "cruise-line-v1",
     "VIK": "cruise-line-v1",
+    # Batch 17 restaurants — off consumer-discretionary peer-as-stage pad
+    "MCD": "restaurant-chain-v1",
+    "SBUX": "restaurant-chain-v1",
+    "CMG": "restaurant-chain-v1",
+    "YUM": "restaurant-chain-v1",
+    "QSR": "restaurant-chain-v1",
+    "DRI": "restaurant-chain-v1",
+    "DPZ": "restaurant-chain-v1",
+    "TXRH": "restaurant-chain-v1",
+    "EAT": "restaurant-chain-v1",
+    "BROS": "restaurant-chain-v1",
+    "CAVA": "restaurant-chain-v1",
+    "CAKE": "restaurant-chain-v1",
     "MAR": "hotel-brand-v1",  # hotel brand/mgmt — not F&B pad
     "HLT": "hotel-brand-v1",
     "IHG": "hotel-brand-v1",
@@ -4627,7 +4653,6 @@ TICKER_MODEL: dict[str, str] = {
     "ALLE": "door-hardware-v1",  # door hardware / electronic access — not monitored-security HVAC peers
     "ASTS": "satellite-to-phone-v1",
     "BC": "marine-recreation-v1",
-    "CAKE": "consumer-discretionary-v1",
     "AAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
     "UAL": "passenger-airline-v1",
     "LUV": "passenger-airline-v1",  # US LCC — same external cost chain
