@@ -4541,6 +4541,19 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "拍賣結算與卡清算鄰近。", "summary_en": "Auction settlement and card-rail adjacency."},
         ],
     },
+    "us-facility-services-v1": {
+        "label_zh": "美國設施／制服服務價值鏈",
+        "label_en": "US facility / uniform services value chain",
+        "description_zh": "清潔化學 → 餐飲配送 → 不動產客戶 → 人力／薪資 → 支付清算。同業設施／制服服務對手只進對手弧（非 CAT／鋼材墊）。",
+        "description_en": "Cleaning chemicals → food distribution → CRE customers → workforce / payroll → payment settlement. Peer facility / uniform-service rivals stay rivals only — not a CAT/steel pad.",
+        "stages": [
+            {"id": "cleaning-chems", "order": 1, "label_zh": "清潔化學", "label_en": "Cleaning chemicals", "summary_zh": "設施清潔與消毒化學品。", "summary_en": "Facility cleaning and sanitation chemicals."},
+            {"id": "food-distribution", "order": 2, "label_zh": "餐飲配送", "label_en": "Food distribution", "summary_zh": "餐飲外包供應鄰近。", "summary_en": "Foodservice distribution adjacency."},
+            {"id": "cre-customers", "order": 3, "label_zh": "不動產客戶", "label_en": "CRE customers", "summary_zh": "商業地產與工業倉儲客戶。", "summary_en": "Commercial real estate and industrial CRE customers."},
+            {"id": "workforce-payroll", "order": 4, "label_zh": "人力／薪資", "label_en": "Workforce / payroll", "summary_zh": "大規模勞動力與薪資處理鄰近。", "summary_en": "Large-scale workforce and payroll adjacency."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "服務結算與卡清算鄰近。", "summary_en": "Service settlement and card-rail adjacency."},
+        ],
+    },
 }
 
 
@@ -4929,7 +4942,7 @@ TICKER_MODEL: dict[str, str] = {
     "ALB": "specialty-chem-v1",
     "BCPC": "nutrition-ingredients-v1",
     "AA": "basic-materials-v1",
-    "ARMK": "industrials-v1",
+    "ARMK": "us-facility-services-v1",
     "ACT": "mi-specialty-v1",
     "ACGL": "insurance-v1",
     "AIG": "insurance-v1",
@@ -5142,6 +5155,8 @@ TICKER_MODEL: dict[str, str] = {
     "KEX": "us-jones-act-marine-v1",
     "CPRT": "us-remarketing-auction-v1",
     "RBA": "us-remarketing-auction-v1",
+    "CTAS": "us-facility-services-v1",
+    "ROL": "us-facility-services-v1",
 }
 
 
