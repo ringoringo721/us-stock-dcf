@@ -2,12 +2,10 @@
   "bandMin": 0.0,
   "bandMax": 1000000000000.0,
   "bandTotal": 1334,
-  "written": 5,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CBRE",
-    "JLL",
     "CSGP",
     "COMP",
     "FSV"

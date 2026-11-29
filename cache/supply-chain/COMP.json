@@ -73,24 +73,24 @@
           "ticker": "BAC",
           "name_en": "Bank of America",
           "name_zh": "美國銀行",
-          "role_zh": "美國銀行：資本市場／融資代表性玩家",
-          "role_en": "Bank of America: representative player in Capital markets / financing",
+          "role_zh": "美國銀行：按揭／交易銀行代表性玩家",
+          "role_en": "Bank of America: representative player in Mortgage / transaction banks",
           "exchange": "NYSE"
         },
         {
           "ticker": "JPM",
           "name_en": "JPMorgan Chase & Co.",
           "name_zh": "摩根大通",
-          "role_zh": "摩根大通：資本市場／融資代表性玩家",
-          "role_en": "JPMorgan Chase & Co.: representative player in Capital markets / financing",
+          "role_zh": "摩根大通：按揭／交易銀行代表性玩家",
+          "role_en": "JPMorgan Chase & Co.: representative player in Mortgage / transaction banks",
           "exchange": "NYSE"
         },
         {
           "ticker": "WFC",
           "name_en": "Wells Fargo",
           "name_zh": "富國銀行",
-          "role_zh": "富國銀行：資本市場／融資代表性玩家",
-          "role_en": "Wells Fargo: representative player in Capital markets / financing",
+          "role_zh": "富國銀行：按揭／交易銀行代表性玩家",
+          "role_en": "Wells Fargo: representative player in Mortgage / transaction banks",
           "exchange": "NYSE"
         }
       ]

@@ -39,24 +39,24 @@
           "ticker": "MSFT",
           "name_en": "Microsoft",
           "name_zh": "微軟",
-          "role_zh": "微軟：物業科技 SaaS代表性玩家",
-          "role_en": "Microsoft: representative player in Proptech SaaS",
+          "role_zh": "微軟：雲／機房基礎設施代表性玩家",
+          "role_en": "Microsoft: representative player in Cloud / data-center infra",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "ORCL",
           "name_en": "Oracle",
           "name_zh": "甲骨文",
-          "role_zh": "甲骨文：物業科技 SaaS代表性玩家",
-          "role_en": "Oracle: representative player in Proptech SaaS",
+          "role_zh": "甲骨文：雲／機房基礎設施代表性玩家",
+          "role_en": "Oracle: representative player in Cloud / data-center infra",
           "exchange": "NYSE"
         },
         {
           "ticker": "EQIX",
           "name_en": "Equinix",
           "name_zh": "Equinix",
-          "role_zh": "Equinix：物業科技 SaaS代表性玩家",
-          "role_en": "Equinix: representative player in Proptech SaaS",
+          "role_zh": "Equinix：雲／機房基礎設施代表性玩家",
+          "role_en": "Equinix: representative player in Cloud / data-center infra",
           "exchange": "NASDAQ"
         }
       ]
@@ -73,24 +73,24 @@
           "ticker": "SPGI",
           "name_en": "S&P Global",
           "name_zh": "標普全球",
-          "role_zh": "標普全球：資本市場／融資代表性玩家",
-          "role_en": "S&P Global: representative player in Capital markets / financing",
+          "role_zh": "標普全球：金融數據／市場基礎設施代表性玩家",
+          "role_en": "S&P Global: representative player in Financial data / market infra",
           "exchange": "NYSE"
         },
         {
           "ticker": "MCO",
           "name_en": "Moody's",
           "name_zh": "穆迪評級",
-          "role_zh": "穆迪評級：資本市場／融資代表性玩家",
-          "role_en": "Moody's: representative player in Capital markets / financing",
+          "role_zh": "穆迪評級：金融數據／市場基礎設施代表性玩家",
+          "role_en": "Moody's: representative player in Financial data / market infra",
           "exchange": "NYSE"
         },
         {
           "ticker": "ICE",
           "name_en": "ICE",
           "name_zh": "洲際交易所",
-          "role_zh": "洲際交易所：資本市場／融資代表性玩家",
-          "role_en": "ICE: representative player in Capital markets / financing",
+          "role_zh": "洲際交易所：金融數據／市場基礎設施代表性玩家",
+          "role_en": "ICE: representative player in Financial data / market infra",
           "exchange": "NYSE"
         }
       ]
