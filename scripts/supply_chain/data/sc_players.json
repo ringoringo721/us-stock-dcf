@@ -3625,6 +3625,23 @@
       "SO"
     ]
   },
+  "energy-midstream-crude-v1": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "COP",
+      "EOG",
+      "OXY"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
   "energy-refining-v1": {
     "midstream": [
       "ENB",

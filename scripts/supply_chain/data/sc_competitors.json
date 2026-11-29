@@ -5547,56 +5547,56 @@
   ],
   "WMB": [
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "KMI",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "EPD",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRGP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "ENB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "EPD": [
     [
       "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "PAA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "MPLX",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRGP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "ITW": [
@@ -6381,28 +6381,28 @@
   "KMI": [
     [
       "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRGP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "ENB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "TDG": [
@@ -6527,29 +6527,29 @@
   ],
   "TRP": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "ENB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "PBA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRGP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "ALL": [
@@ -7233,83 +7233,83 @@
   ],
   "LNG": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "VG",
+      "LNG 液化／出口對手",
+      "LNG liquefaction / export rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "OKE",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "TRGP": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
       "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WES",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "PAA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "MPLX": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "EPD",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "PAA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "WES",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "OXY": [
@@ -7457,28 +7457,28 @@
   "OKE": [
     [
       "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "EPD",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRGP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "TRP",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "PCAR": [
@@ -11866,29 +11866,29 @@
   ],
   "VG": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "LNG",
+      "LNG 液化／出口對手",
+      "LNG liquefaction / export rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "OKE",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "TCOM": [
@@ -12094,29 +12094,29 @@
   ],
   "PBA": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "ENB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "KMI",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "EPD",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "WRB": [
@@ -12197,29 +12197,29 @@
   ],
   "CQP": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "VG",
+      "LNG 液化／出口對手",
+      "LNG liquefaction / export rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WMB",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "OKE",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "FOXA": [
@@ -16446,29 +16446,29 @@
   ],
   "PAA": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "EPD",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WES",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "MPLX",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "TRGP",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "NVR": [
@@ -16681,29 +16681,29 @@
   ],
   "WES": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "PAA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "TRGP",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
+      "MPLX",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "AM",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "SBS": [
@@ -20800,28 +20800,28 @@
   "DTM": [
     [
       "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "AM",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "DECK": [
@@ -23880,29 +23880,29 @@
   ],
   "AM": [
     [
+      "DTM",
+      "中游管輸對手",
+      "Midstream pipeline rival"
+    ],
+    [
       "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WES",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "TRGP",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
-    ],
-    [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "MTCH": [
@@ -29286,29 +29286,29 @@
   ],
   "HESM": [
     [
-      "WMB",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "PAA",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "EPD",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "WES",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "KMI",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "DTM",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "OKE",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "TRGP",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
-      "TRP",
-      "中游管線／天然氣對手",
-      "Midstream / gas infrastructure rival"
+      "AM",
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ]
   ],
   "HGTY": [

@@ -1729,30 +1729,20 @@
     ]
   },
   "AM": {
-    "services": [
-      "SLB",
-      "HAL",
-      "BKR"
+    "equipment": [
+      "EMR",
+      "NUE",
+      "PH"
     ],
-    "upstream": [
-      "COP",
-      "EOG",
-      "OXY"
+    "shippers": [
+      "AR",
+      "RRC",
+      "CNX"
     ],
-    "midstream": [
-      "ENB",
-      "PAA",
-      "WES"
-    ],
-    "refining": [
-      "MPC",
-      "VLO",
-      "PSX"
-    ],
-    "marketing": [
-      "DAL",
-      "CAT",
-      "UNP"
+    "offtake": [
+      "DUK",
+      "NEE",
+      "SO"
     ]
   },
   "BB": {
@@ -4787,6 +4777,261 @@
       "DUK",
       "NEE",
       "LNG"
+    ]
+  },
+  "WMB": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "CNX",
+      "EQT",
+      "AR"
+    ],
+    "offtake": [
+      "NEE",
+      "DUK",
+      "SO"
+    ]
+  },
+  "EPD": {
+    "equipment": [
+      "PH",
+      "NUE",
+      "EMR"
+    ],
+    "shippers": [
+      "FANG",
+      "PR",
+      "EOG"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "KMI": {
+    "equipment": [
+      "EMR",
+      "NUE",
+      "PH"
+    ],
+    "shippers": [
+      "EOG",
+      "COP",
+      "OXY"
+    ],
+    "offtake": [
+      "DUK",
+      "NEE",
+      "SO"
+    ]
+  },
+  "TRP": {
+    "equipment": [
+      "NUE",
+      "EMR",
+      "PH"
+    ],
+    "shippers": [
+      "CNQ",
+      "COP",
+      "EOG"
+    ],
+    "offtake": [
+      "SO",
+      "NEE",
+      "DUK"
+    ]
+  },
+  "LNG": {
+    "equipment": [
+      "PH",
+      "EMR",
+      "NUE"
+    ],
+    "shippers": [
+      "COP",
+      "EQT",
+      "OXY"
+    ],
+    "offtake": [
+      "NEE",
+      "SO",
+      "DUK"
+    ]
+  },
+  "TRGP": {
+    "equipment": [
+      "EMR",
+      "PH",
+      "NUE"
+    ],
+    "shippers": [
+      "FANG",
+      "PR",
+      "MTDR"
+    ],
+    "offtake": [
+      "DUK",
+      "SO",
+      "NEE"
+    ]
+  },
+  "MPLX": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "EOG",
+      "CNX",
+      "PR"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "OKE": {
+    "equipment": [
+      "PH",
+      "EMR",
+      "NUE"
+    ],
+    "shippers": [
+      "OVV",
+      "DVN",
+      "PR"
+    ],
+    "offtake": [
+      "SO",
+      "DUK",
+      "NEE"
+    ]
+  },
+  "VG": {
+    "equipment": [
+      "EMR",
+      "NUE",
+      "PH"
+    ],
+    "shippers": [
+      "EQT",
+      "COP",
+      "EOG"
+    ],
+    "offtake": [
+      "SO",
+      "NEE",
+      "DUK"
+    ]
+  },
+  "CQP": {
+    "equipment": [
+      "NUE",
+      "EMR",
+      "PH"
+    ],
+    "shippers": [
+      "COP",
+      "EOG",
+      "CNX"
+    ],
+    "offtake": [
+      "DUK",
+      "SO",
+      "NEE"
+    ]
+  },
+  "PBA": {
+    "equipment": [
+      "PH",
+      "NUE",
+      "EMR"
+    ],
+    "shippers": [
+      "CNQ",
+      "COP",
+      "SU"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "WES": {
+    "equipment": [
+      "EMR",
+      "PH",
+      "NUE"
+    ],
+    "shippers": [
+      "OXY",
+      "FANG",
+      "PR"
+    ],
+    "offtake": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ]
+  },
+  "PAA": {
+    "equipment": [
+      "NUE",
+      "PH",
+      "EMR"
+    ],
+    "shippers": [
+      "FANG",
+      "PR",
+      "DVN"
+    ],
+    "offtake": [
+      "PSX",
+      "MPC",
+      "VLO"
+    ]
+  },
+  "DTM": {
+    "equipment": [
+      "PH",
+      "EMR",
+      "NUE"
+    ],
+    "shippers": [
+      "CNX",
+      "EQT",
+      "RRC"
+    ],
+    "offtake": [
+      "NEE",
+      "DUK",
+      "SO"
+    ]
+  },
+  "HESM": {
+    "equipment": [
+      "NUE",
+      "EMR",
+      "PH"
+    ],
+    "shippers": [
+      "CHRD",
+      "SM",
+      "DVN"
+    ],
+    "offtake": [
+      "VLO",
+      "PSX",
+      "MPC"
     ]
   }
 }
