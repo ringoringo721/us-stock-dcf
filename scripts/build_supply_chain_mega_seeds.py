@@ -399,7 +399,7 @@ STAGE_TICKER_ALIAS: dict[str, str] = {
     "GOLD": "B",  # Barrick Gold → Barrick Mining
 }
 # Dual-class / alias tickers missing from us_universe screener — borrow peer row mcap.
-# GOOG Class C is not in the universe (GOOGL is); quotes still emit GOOG on traffic stages.
+# GOOG Class C is not in the universe (GOOGL is); rival chips still emit GOOG.
 MCAP_TICKER_ALIAS: dict[str, str] = {
     "GOOG": "GOOGL",
 }
@@ -549,25 +549,12 @@ def build_seed(
         # Never backfill from global entity walk (AAPL scrap). Leave thin if short
         # after hub exclusion — only curated same-stage peers stay.
         picked = picked[:3]
-        # Resolve hub label/summary overrides BEFORE player_role so role copy
-        # matches the stage header shown on the page (CSGP/FSV/COMP Bugbot).
-        summary_zh = stage_meta["summary_zh"]
-        summary_en = stage_meta["summary_en"]
-        label_zh = stage_meta["label_zh"]
-        label_en = stage_meta["label_en"]
-        hub_sum = (HUB_STAGE_SUMMARY_OVERRIDES.get(ticker) or {}).get(sid) or {}
-        if hub_sum.get("summary_zh"):
-            summary_zh = hub_sum["summary_zh"]
-        if hub_sum.get("summary_en"):
-            summary_en = hub_sum["summary_en"]
-        if hub_sum.get("label_zh"):
-            label_zh = hub_sum["label_zh"]
-        if hub_sum.get("label_en"):
-            label_en = hub_sum["label_en"]
         players = []
         for pt in picked:
             pe = resolve_entity(pt, entities, universe_by_ticker)
-            role_zh, role_en = player_role(label_zh, label_en, pe["name_zh"], pe["name_en"])
+            role_zh, role_en = player_role(
+                stage_meta["label_zh"], stage_meta["label_en"], pe["name_zh"], pe["name_en"]
+            )
             # Entity may set listedInApp: false to opt out of the US-exchange
             # heuristic (below screener floor but still NYSE/NASDAQ — not in-app).
             ent_listed = pe.get("listedInApp")
@@ -587,12 +574,19 @@ def build_seed(
                     **({"listedInApp": False} if not is_listed else {}),
                 }
             )
+        summary_zh = stage_meta["summary_zh"]
+        summary_en = stage_meta["summary_en"]
+        hub_sum = (HUB_STAGE_SUMMARY_OVERRIDES.get(ticker) or {}).get(sid) or {}
+        if hub_sum.get("summary_zh"):
+            summary_zh = hub_sum["summary_zh"]
+        if hub_sum.get("summary_en"):
+            summary_en = hub_sum["summary_en"]
         stages.append(
             {
                 "id": sid,
                 "order": stage_meta["order"],
-                "label_zh": traditionalize(label_zh),
-                "label_en": label_en,
+                "label_zh": traditionalize(stage_meta["label_zh"]),
+                "label_en": stage_meta["label_en"],
                 "summary_zh": traditionalize(summary_zh),
                 "summary_en": summary_en,
                 "players": players,

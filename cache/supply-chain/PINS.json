@@ -3,10 +3,10 @@
   "ticker": "PINS",
   "name_en": "Pinterest",
   "name_zh": "Pinterest",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
-    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
+    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$1000B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
     "notes_zh": "本頁為產業價值鏈模板＋人工策展競爭對手的種子資料（美股剩餘市值＜500億美元批次，接續≥1,000億與500–1,000億批次）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。角色與排序依公開產業結構整理，非完整供應商名單或採購份額。競爭對手採產品／市場真實對手原則（參考 AAPL 教訓：不以跨業巨頭充當直接產品對手）。Gemini 草稿因帳單不可用，改走策展模板＋審核閘。",
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
@@ -66,31 +66,31 @@
       "order": 2,
       "label_zh": "內容／創作者生態",
       "label_en": "Content / creator ecosystem",
-      "summary_zh": "媒體、音樂、短影音與創作者工具。",
-      "summary_en": "Media, music, short-form, creator tools.",
+      "summary_zh": "創作者工具與 UGC 鄰近（串流片庫對手只列 rival）。",
+      "summary_en": "Creator tools and UGC adjacency — streaming libraries stay rivals-only.",
       "players": [
         {
-          "ticker": "NFLX",
-          "name_en": "Netflix",
-          "name_zh": "網飛",
-          "role_zh": "網飛：內容／創作者生態代表性玩家",
-          "role_en": "Netflix: representative player in Content / creator ecosystem",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SPOT",
-          "name_en": "Spotify Technology S.A.",
-          "name_zh": "Spotify",
-          "role_zh": "Spotify：內容／創作者生態代表性玩家",
-          "role_en": "Spotify Technology S.A.: representative player in Content / creator ecosystem",
+          "ticker": "RBLX",
+          "name_en": "Roblox",
+          "name_zh": "Roblox",
+          "role_zh": "Roblox：內容／創作者生態代表性玩家",
+          "role_en": "Roblox: representative player in Content / creator ecosystem",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DIS",
-          "name_en": "Walt Disney",
-          "name_zh": "迪士尼",
-          "role_zh": "迪士尼：內容／創作者生態代表性玩家",
-          "role_en": "Walt Disney: representative player in Content / creator ecosystem",
+          "ticker": "TTWO",
+          "name_en": "Take-Two",
+          "name_zh": "Take-Two 互動",
+          "role_zh": "Take-Two 互動：內容／創作者生態代表性玩家",
+          "role_en": "Take-Two: representative player in Content / creator ecosystem",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "U",
+          "name_en": "Unity Software",
+          "name_zh": "Unity",
+          "role_zh": "Unity：內容／創作者生態代表性玩家",
+          "role_en": "Unity Software: representative player in Content / creator ecosystem",
           "exchange": "NYSE"
         }
       ]
@@ -120,11 +120,11 @@
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "SNAP",
-          "name_en": "Snap",
-          "name_zh": "Snap",
-          "role_zh": "Snap：廣告／數據變現代表性玩家",
-          "role_en": "Snap: representative player in Ads / data monetization",
+          "ticker": "RDDT",
+          "name_en": "Reddit",
+          "name_zh": "Reddit",
+          "role_zh": "Reddit：廣告／數據變現代表性玩家",
+          "role_en": "Reddit: representative player in Ads / data monetization",
           "exchange": "NYSE"
         }
       ]
@@ -157,8 +157,8 @@
         {
           "ticker": "SONY",
           "name_en": "Sony",
-          "name_zh": "Sony",
-          "role_zh": "Sony：裝置／作業系統入口代表性玩家",
+          "name_zh": "索尼",
+          "role_zh": "索尼：裝置／作業系統入口代表性玩家",
           "role_en": "Sony: representative player in Devices / OS entry points",
           "exchange": "NYSE"
         }
@@ -218,7 +218,7 @@
     },
     {
       "ticker": "SPOT",
-      "name_en": "Spotify Technology S.A.",
+      "name_en": "Spotify",
       "name_zh": "Spotify",
       "basis_zh": "網路內容／搜尋對手",
       "basis_en": "Internet content / search rival",
