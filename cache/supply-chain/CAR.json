@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "ticker": "CAR",
+  "name_en": "Avis Budget Group",
+  "name_zh": "Avis Budget",
+  "updatedAt": "2026-11-29",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
+    "notes_zh": "本頁為產業價值鏈模板＋人工策展競爭對手的種子資料（美股剩餘市值＜500億美元批次，接續≥1,000億與500–1,000億批次）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。角色與排序依公開產業結構整理，非完整供應商名單或採購份額。競爭對手採產品／市場真實對手原則（參考 AAPL 教訓：不以跨業巨頭充當直接產品對手）。Gemini 草稿因帳單不可用，改走策展模板＋審核閘。",
+    "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
+    "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
+    "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
+    "modelId": "auto-rental-v1",
+    "references": [
+      "Industry model `auto-rental-v1`",
+      "AAPL curated seed shape on main (schema reference)",
+      "cache/us_universe.json screen: remaining US listings without supply-chain seed",
+      "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
+    ]
+  },
+  "model": {
+    "id": "auto-rental-v1",
+    "label_zh": "乘用車租賃價值鏈",
+    "label_en": "Passenger auto rental value chain",
+    "description_zh": "汽車 OEM → 燃油 → 保險 → 支付 → 流量。同業租車對手只進對手弧。",
+    "description_en": "Auto OEMs → fuel → insurance → payments → traffic. Peer car-rental fleets stay rivals only."
+  },
+  "stages": [
+    {
+      "id": "auto-oem",
+      "order": 1,
+      "label_zh": "汽車 OEM",
+      "label_en": "Auto OEMs",
+      "summary_zh": "乘用車製造商（租賃車隊來源）。",
+      "summary_en": "Passenger-vehicle OEMs that supply rental fleets.",
+      "players": [
+        {
+          "ticker": "F",
+          "name_en": "Ford",
+          "name_zh": "福特",
+          "role_zh": "福特：汽車 OEM代表性玩家",
+          "role_en": "Ford: representative player in Auto OEMs",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "GM",
+          "name_en": "General Motors",
+          "name_zh": "通用汽車",
+          "role_zh": "通用汽車：汽車 OEM代表性玩家",
+          "role_en": "General Motors: representative player in Auto OEMs",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "HMC",
+          "name_en": "Honda",
+          "name_zh": "本田",
+          "role_zh": "本田：汽車 OEM代表性玩家",
+          "role_en": "Honda: representative player in Auto OEMs",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "fuel",
+      "order": 2,
+      "label_zh": "燃油／能源",
+      "label_en": "Fuel / energy",
+      "summary_zh": "車隊燃油鄰近。",
+      "summary_en": "Fleet-fuel adjacency.",
+      "players": [
+        {
+          "ticker": "XOM",
+          "name_en": "Exxonmobil",
+          "name_zh": "埃克森美孚",
+          "role_zh": "埃克森美孚：燃油／能源代表性玩家",
+          "role_en": "Exxonmobil: representative player in Fuel / energy",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "CVX",
+          "name_en": "Chevron",
+          "name_zh": "雪佛龍",
+          "role_zh": "雪佛龍：燃油／能源代表性玩家",
+          "role_en": "Chevron: representative player in Fuel / energy",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "SHEL",
+          "name_en": "Shell",
+          "name_zh": "殼牌",
+          "role_zh": "殼牌：燃油／能源代表性玩家",
+          "role_en": "Shell: representative player in Fuel / energy",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "order": 3,
+      "label_zh": "車險／責任險",
+      "label_en": "Auto / liability insurance",
+      "summary_zh": "租賃車隊車險與責任險鄰近。",
+      "summary_en": "Rental-fleet auto and liability insurance.",
+      "players": [
+        {
+          "ticker": "CB",
+          "name_en": "Chubb",
+          "name_zh": "安達保險",
+          "role_zh": "安達保險：車險／責任險代表性玩家",
+          "role_en": "Chubb: representative player in Auto / liability insurance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PGR",
+          "name_en": "Progressive",
+          "name_zh": "前進保險",
+          "role_zh": "前進保險：車險／責任險代表性玩家",
+          "role_en": "Progressive: representative player in Auto / liability insurance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "ALL",
+          "name_en": "Allstate",
+          "name_zh": "全州保險",
+          "role_zh": "全州保險：車險／責任險代表性玩家",
+          "role_en": "Allstate: representative player in Auto / liability insurance",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 4,
+      "label_zh": "支付／訂金",
+      "label_en": "Payments / deposits",
+      "summary_zh": "租車訂金與卡支付鄰近。",
+      "summary_en": "Rental deposits and card payments.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／訂金代表性玩家",
+          "role_en": "Visa: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／訂金代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付／訂金代表性玩家",
+          "role_en": "American Express: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "order": 5,
+      "label_zh": "流量／獲客",
+      "label_en": "Traffic / acquisition",
+      "summary_zh": "搜尋、廣告與旅遊訂房流量鄰近。",
+      "summary_en": "Search, ads, and travel-booking traffic adjacency.",
+      "players": [
+        {
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：流量／獲客代表性玩家",
+          "role_en": "Alphabet: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：流量／獲客代表性玩家",
+          "role_en": "Meta Platforms: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "BKNG",
+          "name_en": "Booking",
+          "name_zh": "Booking 控股",
+          "role_zh": "Booking 控股：流量／獲客代表性玩家",
+          "role_en": "Booking: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "HTZ",
+      "name_en": "Hertz Global Holdings",
+      "name_zh": "Hertz",
+      "basis_zh": "乘用車租賃對手",
+      "basis_en": "Passenger car rental rival",
+      "exchange": "NASDAQ",
+      "listedInApp": false
+    },
+    {
+      "ticker": "UHAL",
+      "name_en": "U-Haul Holding",
+      "name_zh": "U-Haul",
+      "basis_zh": "消費端車輛／搬家租賃鄰近對手",
+      "basis_en": "Consumer vehicle / moving rental adjacent rival",
+      "exchange": "NYSE"
+    }
+  ]
+}

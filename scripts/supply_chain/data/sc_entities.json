@@ -5437,7 +5437,7 @@
   },
   "R": {
     "name_en": "Ryder System",
-    "name_zh": "Ryder System",
+    "name_zh": "Ryder",
     "exchange": "NYSE"
   },
   "PODD": {
@@ -5521,7 +5521,7 @@
     "exchange": "NASDAQ"
   },
   "UHAL": {
-    "name_en": "U-Haul",
+    "name_en": "U-Haul Holding",
     "name_zh": "U-Haul",
     "exchange": "NYSE"
   },
@@ -7358,8 +7358,7 @@
   "AL": {
     "name_en": "Air Lease",
     "name_zh": "Air Lease",
-    "exchange": "NYSE",
-    "listedInApp": false
+    "exchange": "NYSE"
   },
   "EQR": {
     "name_en": "Equity Residential",
@@ -8442,6 +8441,28 @@
   "HGV": {
     "name_en": "Hilton Grand Vacations",
     "name_zh": "Hilton Grand Vacations",
+    "exchange": "NYSE",
+    "listedInApp": false
+  },
+  "HEES": {
+    "name_en": "H&E Equipment",
+    "name_zh": "H&E Equipment",
+    "exchange": "OTC"
+  },
+  "CAR": {
+    "name_en": "Avis Budget Group",
+    "name_zh": "Avis Budget",
+    "exchange": "NASDAQ"
+  },
+  "HTZ": {
+    "name_en": "Hertz Global Holdings",
+    "name_zh": "Hertz",
+    "exchange": "NASDAQ",
+    "listedInApp": false
+  },
+  "GBX": {
+    "name_en": "The Greenbrier Companies",
+    "name_zh": "Greenbrier",
     "exchange": "NYSE",
     "listedInApp": false
   }

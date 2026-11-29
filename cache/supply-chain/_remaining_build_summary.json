@@ -1,12 +1,13 @@
 {
   "bandMin": 0.0,
-  "bandMax": 1000000000000.0,
-  "bandTotal": 1334,
-  "written": 1,
+  "bandMax": 50000000000.0,
+  "bandTotal": 1035,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "AER"
+    "UHAL",
+    "CAR"
   ],
   "dryRun": false,
   "date": "2026-11-29",
