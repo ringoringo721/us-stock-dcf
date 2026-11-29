@@ -4717,6 +4717,20 @@ TICKER_MODEL: dict[str, str] = {
     "TMUS": "telecom-wireless-v1",
     "CMCSA": "telecom-cable-v1",
     "CHTR": "telecom-cable-v1",
+    # Batch 10 — oil E&P cascade + CNX gas entrant (DCF-194)
+    "EOG": "energy-ep-v1",
+    "OXY": "energy-ep-v1",
+    "FANG": "energy-ep-v1",
+    "DVN": "energy-ep-v1",
+    "WDS": "energy-ep-v1",
+    "APA": "energy-ep-v1",
+    "OVV": "energy-ep-v1",
+    "PR": "energy-ep-v1",
+    "CHRD": "energy-ep-v1",
+    "SM": "energy-ep-v1",
+    "MTDR": "energy-ep-v1",
+    "MGY": "energy-ep-v1",
+    "CNX": "energy-gas-ep-v1",  # Appalachian gas E&P entrant ≥$5B — not oil integrated pad
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

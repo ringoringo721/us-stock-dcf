@@ -2,11 +2,12 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 1,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CHTR"
+    "CHRD",
+    "MTDR"
   ],
   "dryRun": false,
   "date": "2026-11-29",
