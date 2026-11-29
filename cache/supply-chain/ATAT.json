@@ -36,22 +36,20 @@
       "summary_en": "Housekeeping and personal-care adjacency.",
       "players": [
         {
-          "ticker": "2319.HK",
-          "name_en": "Mengniu",
-          "name_zh": "蒙牛",
-          "role_zh": "蒙牛：清潔／個護耗材代表性玩家",
-          "role_en": "Mengniu: representative player in Cleaning / personal-care supplies",
-          "exchange": "HKEX",
-          "listedInApp": false
+          "ticker": "ECL",
+          "name_en": "Ecolab",
+          "name_zh": "藝康集團",
+          "role_zh": "藝康集團：清潔／個護耗材代表性玩家",
+          "role_en": "Ecolab: representative player in Cleaning / personal-care supplies",
+          "exchange": "NYSE"
         },
         {
-          "ticker": "0322.HK",
-          "name_en": "Tingyi",
-          "name_zh": "康師傅",
-          "role_zh": "康師傅：清潔／個護耗材代表性玩家",
-          "role_en": "Tingyi: representative player in Cleaning / personal-care supplies",
-          "exchange": "HKEX",
-          "listedInApp": false
+          "ticker": "KMB",
+          "name_en": "Kimberly-Clark",
+          "name_zh": "金百利克拉克",
+          "role_zh": "金百利克拉克：清潔／個護耗材代表性玩家",
+          "role_en": "Kimberly-Clark: representative player in Cleaning / personal-care supplies",
+          "exchange": "NASDAQ"
         },
         {
           "ticker": "1044.HK",
