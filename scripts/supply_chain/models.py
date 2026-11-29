@@ -310,8 +310,8 @@ MODELS: dict[str, dict] = {
                 "order": 2,
                 "label_zh": "內容／創作者生態",
                 "label_en": "Content / creator ecosystem",
-                "summary_zh": "媒體、音樂、短影音與創作者工具。",
-                "summary_en": "Media, music, short-form, creator tools.",
+                "summary_zh": "創作者工具與 UGC 鄰近（串流片庫對手只列 rival）。",
+                "summary_en": "Creator tools and UGC adjacency — streaming libraries stay rivals-only.",
             },
             {
                 "id": "ads",
@@ -4477,6 +4477,10 @@ TICKER_MODEL: dict[str, str] = {
     # Batch 16 — platform mega; GOOG Class C seed (universe lists GOOGL)
     "GOOG": "internet-platform-v1",
     "META": "internet-platform-v1",
+    # Batch 19 — social platforms; drop streaming pad content (SPOT stage∩rival)
+    "SNAP": "internet-platform-v1",
+    "PINS": "internet-platform-v1",
+    "RDDT": "internet-platform-v1",
     # AMZN stays ecommerce-retail-v1 (fulfillment/last-mile); cloud rivals stay rivals-only
     # Mid-mega ($50–100B) specialty overrides
     "TEL": "hardware-value-chain-v1",  # TE Connectivity — components, not fabless silicon

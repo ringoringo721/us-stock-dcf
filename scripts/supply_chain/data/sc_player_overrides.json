@@ -5562,5 +5562,86 @@
       "APP",
       "PINS"
     ]
+  },
+  "SNAP": {
+    "infra": [
+      "EQIX",
+      "ANET",
+      "CSCO"
+    ],
+    "content": [
+      "ADBE",
+      "RBLX",
+      "TTWO"
+    ],
+    "ads": [
+      "TTD",
+      "APP",
+      "PINS"
+    ],
+    "devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "commerce": [
+      "V",
+      "MA",
+      "SHOP"
+    ]
+  },
+  "PINS": {
+    "infra": [
+      "EQIX",
+      "ANET",
+      "CSCO"
+    ],
+    "content": [
+      "RBLX",
+      "TTWO",
+      "U"
+    ],
+    "ads": [
+      "TTD",
+      "APP",
+      "RDDT"
+    ],
+    "devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "commerce": [
+      "V",
+      "MA",
+      "SHOP"
+    ]
+  },
+  "RDDT": {
+    "infra": [
+      "EQIX",
+      "ANET",
+      "CSCO"
+    ],
+    "content": [
+      "RBLX",
+      "TTWO",
+      "U"
+    ],
+    "ads": [
+      "TTD",
+      "APP",
+      "PINS"
+    ],
+    "devices": [
+      "AAPL",
+      "005930.KS",
+      "SONY"
+    ],
+    "commerce": [
+      "V",
+      "MA",
+      "SHOP"
+    ]
   }
 }
