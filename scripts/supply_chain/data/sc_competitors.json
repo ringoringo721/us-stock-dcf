@@ -11605,29 +11605,24 @@
   ],
   "CPRT": [
     [
-      "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "RBA",
+      "再銷售／工業拍賣對手",
+      "Remarketing / industrial auction rival"
     ],
     [
-      "ARMK",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "EBAY",
+      "線上再銷售市場合鄰對手",
+      "Online remarketing marketplace adjacency rival"
     ],
     [
-      "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "CVNA",
+      "線上汽車再銷售鄰近對手",
+      "Online auto remarketing adjacency rival"
     ],
     [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "URI",
+      "設備租賃／再銷售鄰近對手",
+      "Equipment rental / remarketing adjacency rival"
     ]
   ],
   "DG": [
@@ -15945,29 +15940,24 @@
   ],
   "RBA": [
     [
-      "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "CPRT",
+      "再銷售／車輛拍賣對手",
+      "Remarketing / vehicle auction rival"
     ],
     [
-      "ARMK",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "URI",
+      "設備租賃／再銷售鄰近對手",
+      "Equipment rental / remarketing adjacency rival"
     ],
     [
-      "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "EBAY",
+      "線上再銷售市場合鄰對手",
+      "Online remarketing marketplace adjacency rival"
     ],
     [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "R",
+      "商用車租賃／再銷售鄰近對手",
+      "Commercial vehicle rental / remarketing adjacency rival"
     ]
   ],
   "CRCL": [

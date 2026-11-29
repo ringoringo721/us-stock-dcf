@@ -3,7 +3,7 @@
   "ticker": "CPRT",
   "name_en": "Copart",
   "name_zh": "科帕特 (Copart)",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,188 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-remarketing-auction-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-remarketing-auction-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-remarketing-auction-v1",
+    "label_zh": "美國再銷售／拍賣價值鏈",
+    "label_en": "US remarketing / auction value chain",
+    "description_zh": "保險全損 → 運輸物流 → 零件整修 → 經銷買家 → 支付清算。同業拍賣／線上市場對手只進對手弧（非 CTAS 設施服務；非 CAT／鋼材墊）。",
+    "description_en": "Insurance total-loss → transport logistics → parts reconditioning → dealer buyers → payment settlement. Peer auction / online-marketplace rivals stay rivals only — not a CTAS facility-services arc and not a CAT/steel pad."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "insurance-total-loss",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "保險／全損",
+      "label_en": "Insurance / total-loss",
+      "summary_zh": "車險全損供給拍賣庫存。",
+      "summary_en": "Auto insurers feed salvage inventory.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "PGR",
+          "name_en": "Progressive",
+          "name_zh": "前進保險",
+          "role_zh": "前進保險：保險／全損代表性玩家",
+          "role_en": "Progressive: representative player in Insurance / total-loss",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "ticker": "CB",
+          "name_en": "Chubb",
+          "name_zh": "安達保險",
+          "role_zh": "安達保險：保險／全損代表性玩家",
+          "role_en": "Chubb: representative player in Insurance / total-loss",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "TRV",
+          "name_en": "Travelers",
+          "name_zh": "旅行者保險",
+          "role_zh": "旅行者保險：保險／全損代表性玩家",
+          "role_en": "Travelers: representative player in Insurance / total-loss",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "transport-logistics",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "運輸物流",
+      "label_en": "Transport logistics",
+      "summary_zh": "拖運／零擔／鐵路銜接。",
+      "summary_en": "Tow, LTL, and rail adjacency.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
+          "ticker": "ODFL",
+          "name_en": "Old Dominion Freight Line",
+          "name_zh": "Old Dominion",
+          "role_zh": "Old Dominion：運輸物流代表性玩家",
+          "role_en": "Old Dominion Freight Line: representative player in Transport logistics",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
+          "ticker": "JBHT",
+          "name_en": "J.B. Hunt Transport Services",
+          "name_zh": "J.B. Hunt",
+          "role_zh": "J.B. Hunt：運輸物流代表性玩家",
+          "role_en": "J.B. Hunt Transport Services: representative player in Transport logistics",
           "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
-      "players": [
-        {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
         },
         {
           "ticker": "UNP",
           "name_en": "Union Pacific",
           "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "role_zh": "聯合太平洋鐵路：運輸物流代表性玩家",
+          "role_en": "Union Pacific: representative player in Transport logistics",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "parts-reconditioning",
+      "order": 3,
+      "label_zh": "零件／整修",
+      "label_en": "Parts / reconditioning",
+      "summary_zh": "售後零件與整修供應。",
+      "summary_en": "Aftermarket parts and reconditioning supply.",
+      "players": [
+        {
+          "ticker": "GPC",
+          "name_en": "Genuine Parts",
+          "name_zh": "GPC／NAPA",
+          "role_zh": "GPC／NAPA：零件／整修代表性玩家",
+          "role_en": "Genuine Parts: representative player in Parts / reconditioning",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "ORLY",
+          "name_en": "O'Reilly",
+          "name_zh": "奧萊利汽車",
+          "role_zh": "奧萊利汽車：零件／整修代表性玩家",
+          "role_en": "O'Reilly: representative player in Parts / reconditioning",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "AZO",
+          "name_en": "AutoZone",
+          "name_zh": "汽車地帶 (AutoZone)",
+          "role_zh": "汽車地帶 (AutoZone)：零件／整修代表性玩家",
+          "role_en": "AutoZone: representative player in Parts / reconditioning",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "dealer-buyers",
+      "order": 4,
+      "label_zh": "經銷／買家",
+      "label_en": "Dealer buyers",
+      "summary_zh": "經銷商與再銷售買家。",
+      "summary_en": "Dealer and remarketing buyers.",
+      "players": [
+        {
+          "ticker": "AN",
+          "name_en": "AutoNation",
+          "name_zh": "AutoNation",
+          "role_zh": "AutoNation：經銷／買家代表性玩家",
+          "role_en": "AutoNation: representative player in Dealer buyers",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PAG",
+          "name_en": "Penske Automotive",
+          "name_zh": "Penske Automotive",
+          "role_zh": "Penske Automotive：經銷／買家代表性玩家",
+          "role_en": "Penske Automotive: representative player in Dealer buyers",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "LAD",
+          "name_en": "Lithia Motors",
+          "name_zh": "Lithia Motors",
+          "role_zh": "Lithia Motors：經銷／買家代表性玩家",
+          "role_en": "Lithia Motors: representative player in Dealer buyers",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "settlement",
+      "order": 5,
+      "label_zh": "支付／清算",
+      "label_en": "Payments / settlement",
+      "summary_zh": "拍賣結算與卡清算鄰近。",
+      "summary_en": "Auction settlement and card-rail adjacency.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／清算代表性玩家",
+          "role_en": "Visa: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／清算代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付／清算代表性玩家",
+          "role_en": "American Express: representative player in Payments / settlement",
           "exchange": "NYSE"
         }
       ]
@@ -200,43 +200,35 @@
   ],
   "competitors": [
     {
-      "ticker": "CTAS",
-      "name_en": "Cintas",
-      "name_zh": "Cintas",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
+      "ticker": "RBA",
+      "name_en": "RB Global",
+      "name_zh": "RB Global",
+      "basis_zh": "再銷售／工業拍賣對手",
+      "basis_en": "Remarketing / industrial auction rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "EBAY",
+      "name_en": "eBay",
+      "name_zh": "eBay",
+      "basis_zh": "線上再銷售市場合鄰對手",
+      "basis_en": "Online remarketing marketplace adjacency rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "ARMK",
-      "name_en": "Aramark",
-      "name_zh": "Aramark",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
+      "ticker": "CVNA",
+      "name_en": "Carvana",
+      "name_zh": "Carvana",
+      "basis_zh": "線上汽車再銷售鄰近對手",
+      "basis_en": "Online auto remarketing adjacency rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "ROL",
-      "name_en": "Rollins",
-      "name_zh": "羅林斯 (Rollins)",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "ABM",
-      "name_en": "ABM Industries",
-      "name_zh": "ABM Industries",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "UNF",
-      "name_en": "UniFirst",
-      "name_zh": "UniFirst",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
+      "ticker": "URI",
+      "name_en": "United Rentals",
+      "name_zh": "United Rentals",
+      "basis_zh": "設備租賃／再銷售鄰近對手",
+      "basis_en": "Equipment rental / remarketing adjacency rival",
       "exchange": "NYSE"
     }
   ]

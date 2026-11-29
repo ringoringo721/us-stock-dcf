@@ -4539,5 +4539,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-remarketing-auction-v1": {
+    "insurance-total-loss": [
+      "PGR",
+      "CB",
+      "TRV"
+    ],
+    "transport-logistics": [
+      "ODFL",
+      "JBHT",
+      "UNP"
+    ],
+    "parts-reconditioning": [
+      "GPC",
+      "ORLY",
+      "AZO"
+    ],
+    "dealer-buyers": [
+      "AN",
+      "PAG",
+      "LAD"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }
