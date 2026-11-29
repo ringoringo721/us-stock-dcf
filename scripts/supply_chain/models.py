@@ -4424,6 +4424,19 @@ MODELS: dict[str, dict] = {
             {"id": "fleet-finance", "order": 5, "label_zh": "車隊／設備融資", "label_en": "Fleet / equipment finance", "summary_zh": "銀行設備融資鄰近。", "summary_en": "Bank equipment-finance adjacency."},
         ],
     },
+    "datacenter-critical-power-v1": {
+        "label_zh": "數據中心關鍵電力價值鏈",
+        "label_en": "Data-center critical power value chain",
+        "description_zh": "功率元件 → 控制／自動化 → 電氣安裝通路 → 機房／雲客戶 → 電力供應。同業關鍵電力／電氣設備對手只進對手弧（非 CAT／鋼材墊；EPC 承包商屬通路）。",
+        "description_en": "Power devices → controls / automation → electrical install channel → colo / cloud customers → power offtake. Peer critical-power / electrical-equipment rivals stay rivals only — not a CAT/steel pad; EPC contractors sit on channel.",
+        "stages": [
+            {"id": "devices", "order": 1, "label_zh": "功率元件", "label_en": "Power devices", "summary_zh": "功率半導體與元件。", "summary_en": "Power semiconductors and devices."},
+            {"id": "controls", "order": 2, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "工業自動化與控制鄰近。", "summary_en": "Industrial automation and controls adjacency."},
+            {"id": "channel", "order": 3, "label_zh": "電氣安裝通路", "label_en": "Electrical install channel", "summary_zh": "電氣 EPC／機電承包安裝。", "summary_en": "Electrical EPC / mechanical-electrical contractors."},
+            {"id": "customers", "order": 4, "label_zh": "機房／雲客戶", "label_en": "Colo / cloud customers", "summary_zh": "主機代管與超大規模鄰近。", "summary_en": "Colocation and hyperscale adjacency."},
+            {"id": "power-offtake", "order": 5, "label_zh": "電力供應", "label_en": "Power offtake", "summary_zh": "獨立發電與公用電力鄰近。", "summary_en": "IPP and utility power adjacency."},
+        ],
+    },
 }
 
 
@@ -4610,7 +4623,7 @@ TICKER_MODEL: dict[str, str] = {
     "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "VRT": "industrials-v1",
+    "VRT": "datacenter-critical-power-v1",
     "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
