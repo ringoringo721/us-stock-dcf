@@ -2814,55 +2814,50 @@
   "ENB": [
     [
       "KMI",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "WMB",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "OKE",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "中游管輸對手",
+      "Midstream pipeline rival"
     ],
     [
       "LNG",
-      "油氣產品對手",
-      "Oil & gas product rival"
-    ],
-    [
-      "XOM",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "中游／液化對手",
+      "Midstream / LNG rival"
     ]
   ],
   "MPC": [
     [
       "VLO",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "PSX",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "煉廠對手",
+      "Refining rival"
     ],
     [
       "XOM",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "煉化對手",
+      "Refining / integrated rival"
     ],
     [
       "CVX",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "煉化對手",
+      "Refining / integrated rival"
     ],
     [
       "SHEL",
-      "油氣產品對手",
-      "Oil & gas product rival"
+      "煉化對手",
+      "Refining / integrated rival"
     ]
   ],
   "SPCX": [
@@ -3020,11 +3015,6 @@
       "CHTR",
       "寬頻對手",
       "Broadband rival"
-    ],
-    [
-      "DISH",
-      "無線競爭",
-      "Wireless competition"
     ]
   ],
   "T": [
@@ -3047,11 +3037,6 @@
       "CHTR",
       "寬頻對手",
       "Broadband rival"
-    ],
-    [
-      "DISH",
-      "無線競爭",
-      "Wireless competition"
     ]
   ],
   "TMUS": [
@@ -3074,11 +3059,6 @@
       "CHTR",
       "寬頻競爭",
       "Broadband competition"
-    ],
-    [
-      "DISH",
-      "無線競爭",
-      "Wireless competition"
     ]
   ],
   "PG": [
@@ -5066,11 +5046,6 @@
     ],
     [
       "TMUS",
-      "有線／寬頻對手",
-      "Cable / broadband rival"
-    ],
-    [
-      "DISH",
       "有線／寬頻對手",
       "Cable / broadband rival"
     ]
@@ -16942,11 +16917,6 @@
     ],
     [
       "TMUS",
-      "有線／寬頻對手",
-      "Cable / broadband rival"
-    ],
-    [
-      "DISH",
       "有線／寬頻對手",
       "Cable / broadband rival"
     ]

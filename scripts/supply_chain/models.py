@@ -4154,6 +4154,81 @@ MODELS: dict[str, dict] = {
         ],
     },
 
+    # Batch 9 — mega energy peer-as-upstream + US telecom content scrub
+    "energy-ioc-v1": {
+        "label_zh": "綜合油氣（IOC）價值鏈",
+        "label_en": "Integrated oil & gas (IOC) value chain",
+        "description_zh": "油服 → 第三方中游 → 石化夥伴 → 工程裝備 → 航煤／工業客戶。同業 E&P／煉廠只列對手，不進階段。",
+        "description_en": "OFS → third-party midstream → petchem partners → engineering equipment → jet/industrial customers. Peer E&P/refiners stay rivals only.",
+        "stages": [
+            {"id": "services", "order": 1, "label_zh": "油服／設備服務", "label_en": "Oilfield services", "summary_zh": "鑽完井與油田服務供應。", "summary_en": "Drilling and oilfield services."},
+            {"id": "midstream", "order": 2, "label_zh": "第三方中游管輸", "label_en": "Third-party midstream", "summary_zh": "管線、儲運與接管夥伴。", "summary_en": "Pipeline, storage, and takeaway partners."},
+            {"id": "chemicals", "order": 3, "label_zh": "石化／化學夥伴", "label_en": "Petchem / chemical partners", "summary_zh": "烯烴與基礎化學下游夥伴（非同業煉廠）。", "summary_en": "Olefins and base-chem partners — not peer refiners."},
+            {"id": "equipment", "order": 4, "label_zh": "工程／動力裝備", "label_en": "Engineering / power equipment", "summary_zh": "專案工程、動力與工業裝備。", "summary_en": "Project engineering, power, and industrial equipment."},
+            {"id": "customers", "order": 5, "label_zh": "航煤／工業客戶", "label_en": "Jet / industrial customers", "summary_zh": "航空與貨運／工業燃料客戶。", "summary_en": "Aviation and freight/industrial fuel customers."},
+        ],
+    },
+    "energy-ep-v1": {
+        "label_zh": "油氣勘探開發價值鏈",
+        "label_en": "Oil & gas E&P value chain",
+        "description_zh": "油服 → 中游集輸 → 煉廠承銷。同業 E&P／IOC 只列對手。",
+        "description_en": "OFS → midstream gathering → refiner offtake. Peer E&Ps/IOCs stay rivals only.",
+        "stages": [
+            {"id": "services", "order": 1, "label_zh": "油服／完井", "label_en": "Oilfield services / completions", "summary_zh": "鑽完井與壓裂服務。", "summary_en": "Drilling, completion, and frac services."},
+            {"id": "midstream", "order": 2, "label_zh": "中游集輸／管網", "label_en": "Midstream gathering / pipelines", "summary_zh": "集輸、處理與幹線管輸。", "summary_en": "Gathering, processing, and trunk pipelines."},
+            {"id": "offtake", "order": 3, "label_zh": "煉廠承銷", "label_en": "Refiner offtake", "summary_zh": "獨立煉廠原油／原料承銷客戶。", "summary_en": "Independent refiners as crude/feedstock customers."},
+        ],
+    },
+    "energy-midstream-v1": {
+        "label_zh": "油氣中游管輸價值鏈",
+        "label_en": "Oil & gas midstream value chain",
+        "description_zh": "管線裝備 → E&P shipper → 公用承銷。同業中游只列對手。",
+        "description_en": "Pipeline equipment → E&P shippers → utility offtake. Peer midstream stays rivals only.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "管線／壓縮裝備", "label_en": "Pipeline / compression equipment", "summary_zh": "鋼材、壓縮與過程控制裝備。", "summary_en": "Steel, compression, and process-control gear."},
+            {"id": "shippers", "order": 2, "label_zh": "E&P 託運客戶", "label_en": "E&P shipper customers", "summary_zh": "上游產量託運客戶（非中游對手）。", "summary_en": "Upstream volume shippers — not midstream rivals."},
+            {"id": "offtake", "order": 3, "label_zh": "公用承銷", "label_en": "Utility offtake", "summary_zh": "電氣公用終端承銷。", "summary_en": "Electric/gas utility offtakers."},
+        ],
+    },
+    "energy-refining-v1": {
+        "label_zh": "獨立煉廠價值鏈",
+        "label_en": "Independent refining value chain",
+        "description_zh": "原油中游 → 煉製過程技術 → 航煤／工業客戶 → 燃料零售通路。同業煉廠／IOC 只列對手。",
+        "description_en": "Crude midstream → process tech → jet/industrial customers → fuel retail channel. Peer refiners/IOCs stay rivals only.",
+        "stages": [
+            {"id": "midstream", "order": 1, "label_zh": "原油中游／管輸", "label_en": "Crude midstream / pipelines", "summary_zh": "原油與原料管輸夥伴。", "summary_en": "Crude and feedstock pipeline partners."},
+            {"id": "process-tech", "order": 2, "label_zh": "煉製過程技術", "label_en": "Refining process technology", "summary_zh": "過程控制、自動化與化學助劑。", "summary_en": "Process control, automation, and treating chem."},
+            {"id": "customers", "order": 3, "label_zh": "航煤／工業客戶", "label_en": "Jet / industrial customers", "summary_zh": "航空與貨運燃料客戶。", "summary_en": "Aviation and freight fuel customers."},
+            {"id": "retail-channel", "order": 4, "label_zh": "燃料零售通路", "label_en": "Fuel retail channel", "summary_zh": "便利店／加油與倉儲燃料通路。", "summary_en": "C-store/fuel and warehouse fuel channels."},
+        ],
+    },
+    "telecom-wireless-v1": {
+        "label_zh": "無線電信營運價值鏈",
+        "label_en": "Wireless telecom operator value chain",
+        "description_zh": "RAN 設備 → 鐵塔 → 手機 OEM → 雲／OSS → 支付。串流片庫不上游；對手只列無線／寬頻。",
+        "description_en": "RAN gear → towers → handset OEMs → cloud/OSS → payments. Streaming libraries are not upstream; rivals stay wireless/broadband only.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "網路設備／RAN", "label_en": "Network equipment / RAN", "summary_zh": "RAN、傳輸與核心網設備。", "summary_en": "RAN, transport, and core gear."},
+            {"id": "towers", "order": 2, "label_zh": "鐵塔／站址", "label_en": "Towers / sites", "summary_zh": "鐵塔與站址租賃。", "summary_en": "Tower and site leases."},
+            {"id": "devices", "order": 3, "label_zh": "終端裝置／OEM", "label_en": "Handsets / OEMs", "summary_zh": "手機與 CPE 供應。", "summary_en": "Handsets and CPE supply."},
+            {"id": "cloud-oss", "order": 4, "label_zh": "雲／OSS／BSS", "label_en": "Cloud / OSS / BSS", "summary_zh": "營運與營帳系統雲夥伴（非串流內容採購）。", "summary_en": "OSS/BSS cloud partners — not streaming content buys."},
+            {"id": "payments", "order": 5, "label_zh": "支付／帳單清算", "label_en": "Payments / billing rails", "summary_zh": "用戶帳單與電子支付軌道。", "summary_en": "Subscriber billing and e-pay rails."},
+        ],
+    },
+    "telecom-cable-v1": {
+        "label_zh": "有線寬頻營運價值鏈",
+        "label_en": "Cable broadband operator value chain",
+        "description_zh": "網路設備 → CPE → 雲／OSS → 廣告科技 → 支付。自有／授權內容≠向串流對手採購上游。",
+        "description_en": "Network gear → CPE → cloud/OSS → ad-tech → payments. Owned/licensed content is not a Netflix/Disney procurement upstream.",
+        "stages": [
+            {"id": "network-gear", "order": 1, "label_zh": "網路／光傳輸設備", "label_en": "Network / optical gear", "summary_zh": "HFC／光纖與路由交換設備。", "summary_en": "HFC/fiber and routing/switching gear."},
+            {"id": "cpe-devices", "order": 2, "label_zh": "CPE／終端", "label_en": "CPE / devices", "summary_zh": "機上盒、閘道與消費終端鄰近。", "summary_en": "Set-tops, gateways, and consumer-device adjacency."},
+            {"id": "cloud-oss", "order": 3, "label_zh": "雲／OSS／BSS", "label_en": "Cloud / OSS / BSS", "summary_zh": "寬頻營運與串流平台雲。", "summary_en": "Broadband ops and streaming-platform cloud."},
+            {"id": "ads-tech", "order": 4, "label_zh": "廣告／流量科技", "label_en": "Ads / traffic tech", "summary_zh": "影音與寬頻廣告科技夥伴。", "summary_en": "Video and broadband ad-tech partners."},
+            {"id": "payments", "order": 5, "label_zh": "支付／帳單清算", "label_en": "Payments / billing rails", "summary_zh": "訂閱帳單與電子支付。", "summary_en": "Subscription billing and e-pay."},
+        ],
+    },
+
 }
 
 
@@ -4625,6 +4700,23 @@ TICKER_MODEL: dict[str, str] = {
     "TRI": "professional-info-v1",  # Thomson Reuters info — not industrials materials
     "MELI": "latam-marketplace-v1",  # LatAm marketplace + fintech — not US CPG ecommerce pad
     "TCOM": "ota-marketplace-v1",  # Trip.com China/Asia OTA — not F&B discretionary
+    # Batch 9 — mega energy peer-as-upstream + US telecom content scrub (DCF-193)
+    "XOM": "energy-ioc-v1",
+    "CVX": "energy-ioc-v1",
+    "SHEL": "energy-ioc-v1",
+    "BP": "energy-ioc-v1",
+    "TTE": "energy-ioc-v1",
+    "PBR": "energy-ioc-v1",
+    "EQNR": "energy-ioc-v1",
+    "COP": "energy-ep-v1",
+    "CNQ": "energy-ep-v1",
+    "ENB": "energy-midstream-v1",
+    "MPC": "energy-refining-v1",
+    "T": "telecom-wireless-v1",
+    "VZ": "telecom-wireless-v1",
+    "TMUS": "telecom-wireless-v1",
+    "CMCSA": "telecom-cable-v1",
+    "CHTR": "telecom-cable-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

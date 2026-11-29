@@ -1,12 +1,15 @@
 {
-  "midTotal": 154,
-  "written": 1,
+  "midTotal": 152,
+  "written": 4,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "RELX"
+    "MPC",
+    "CNQ",
+    "EQNR",
+    "CMCSA"
   ],
   "dryRun": false,
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "chartsDir": "/agent/repos/us-stock-dcf/cache/price_charts"
 }
