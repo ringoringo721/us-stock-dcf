@@ -17033,24 +17033,19 @@
   ],
   "HTHT": [
     [
-      "MAR",
-      "飯店對手",
-      "Hotel rival"
-    ],
-    [
-      "HLT",
-      "飯店對手",
-      "Hotel rival"
-    ],
-    [
-      "IHG",
-      "飯店對手",
-      "Hotel rival"
+      "ATAT",
+      "中國酒店對手",
+      "China hotel rival"
     ],
     [
       "ABNB",
       "短租／住宿對手",
       "Short-stay / lodging rival"
+    ],
+    [
+      "IHG",
+      "國際酒店品牌對手",
+      "Global hotel-brand rival"
     ]
   ],
   "APA": [
@@ -33662,6 +33657,23 @@
       "EXE",
       "天然氣勘探開發對手",
       "Natural-gas E&P rival"
+    ]
+  ],
+  "ATAT": [
+    [
+      "HTHT",
+      "中國酒店對手",
+      "China hotel rival"
+    ],
+    [
+      "ABNB",
+      "短租／住宿對手",
+      "Short-stay / lodging rival"
+    ],
+    [
+      "IHG",
+      "國際酒店品牌對手",
+      "Global hotel-brand rival"
     ]
   ]
 }

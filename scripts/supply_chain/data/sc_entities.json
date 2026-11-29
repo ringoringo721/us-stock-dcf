@@ -2308,7 +2308,7 @@
   "DPZ": {
     "name_en": "Domino's",
     "name_zh": "Domino's",
-    "exchange": "NYSE"
+    "exchange": "NASDAQ"
   },
   "WING": {
     "name_en": "Wingstop",
@@ -8416,5 +8416,10 @@
     "name_en": "Carriage Services",
     "name_zh": "Carriage Services",
     "exchange": "NYSE"
+  },
+  "ATAT": {
+    "name_en": "Atour",
+    "name_zh": "亞朵",
+    "exchange": "NASDAQ"
   }
 }

@@ -1,19 +1,19 @@
 {
   "version": 1,
   "ticker": "YUMC",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "basis": "lastTradingDayCloseVsPriorClose",
   "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions). Missing tickers stay null. No live FMP per pageview.",
   "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
   "quotes": {
     "YUMC": {
       "ticker": "YUMC",
-      "price": 50.86,
-      "previousClose": 49.21,
-      "changePct": 3.353,
-      "mcap": 17105.8,
+      "price": 52.72,
+      "previousClose": 52.34,
+      "changePct": 0.726,
+      "mcap": 17759.3,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "2319.HK": {
@@ -128,12 +128,12 @@
     },
     "6060.HK": {
       "ticker": "6060.HK",
-      "price": 9.84,
-      "previousClose": 9.81,
-      "changePct": 0.306,
+      "price": 8.57,
+      "previousClose": 8.04,
+      "changePct": 6.592,
       "mcap": null,
       "currency": "HKD",
-      "asOf": "2026-11-10",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0700.HK": {
@@ -168,22 +168,22 @@
     },
     "MCD": {
       "ticker": "MCD",
-      "price": 271.97,
-      "previousClose": 273.63,
-      "changePct": -0.607,
-      "mcap": 195677.2,
+      "price": 282.62,
+      "previousClose": 283.5,
+      "changePct": -0.31,
+      "mcap": 199469.0,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "SBUX": {
       "ticker": "SBUX",
-      "price": 106.44,
-      "previousClose": 107.26,
-      "changePct": -0.764,
-      "mcap": 120177.9,
+      "price": 108.8,
+      "previousClose": 107.74,
+      "changePct": 0.984,
+      "mcap": 124042.9,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "6862.HK": {

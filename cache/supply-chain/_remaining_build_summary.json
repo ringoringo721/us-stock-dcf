@@ -2,11 +2,13 @@
   "bandMin": 0.0,
   "bandMax": 1000000000000.0,
   "bandTotal": 1334,
-  "written": 1,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "FTDR"
+    "YUMC",
+    "HTHT",
+    "ATAT"
   ],
   "dryRun": false,
   "date": "2026-11-29",

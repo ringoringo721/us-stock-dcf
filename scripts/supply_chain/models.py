@@ -3575,6 +3575,33 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群流量（OTA 已在通路段）。", "summary_en": "Search and social traffic (OTAs live on distribution)."},
         ],
     },
+    # Batch 22 — China-major restaurant / hotel ADRs (not US F&B discretionary pad)
+    "china-restaurant-v1": {
+        "label_zh": "中國餐飲連鎖價值鏈",
+        "label_en": "China restaurant-chain value chain",
+        "description_zh": "中港食材 → 快遞／冷鏈 → 商場地主據點 → 銀行／支付 → 中國流量獲客。",
+        "description_en": "Greater-China food inputs → express/cold-chain → mall/landlord sites → banks/payments → China traffic.",
+        "stages": [
+            {"id": "inputs", "order": 1, "label_zh": "中港食材／飲料", "label_en": "Greater-China food / beverage", "summary_zh": "乳品、方便麵與休閒食品供應。", "summary_en": "Dairy, noodles, and snack supply."},
+            {"id": "logistics", "order": 2, "label_zh": "快遞／冷鏈物流", "label_en": "Express / cold-chain logistics", "summary_zh": "中國快遞與倉配網絡。", "summary_en": "China express and fulfillment networks."},
+            {"id": "stores", "order": 3, "label_zh": "商場／地主據點", "label_en": "Mall / landlord sites", "summary_zh": "港口商場與住宅／商辦地主。", "summary_en": "Mall and residential/commercial landlords."},
+            {"id": "payments", "order": 4, "label_zh": "銀行／支付", "label_en": "Banks / payments", "summary_zh": "銀行與保險科技支付鄰近。", "summary_en": "Bank and insurtech payment adjacency."},
+            {"id": "traffic", "order": 5, "label_zh": "中國流量／行銷", "label_en": "China traffic / marketing", "summary_zh": "社群、短影音與搜尋獲客（非美系搜尋墊）。", "summary_en": "Social, short-video, and search acquisition (not US search pad)."},
+        ],
+    },
+    "china-hotel-v1": {
+        "label_zh": "中國酒店連鎖價值鏈",
+        "label_en": "China hotel-chain value chain",
+        "description_zh": "清潔／耗材 → 物流 → 中國地主 → 銀行／支付 → OTA／本地生活流量。",
+        "description_en": "Cleaning/supplies → logistics → China landlords → banks/payments → OTA/local-life traffic.",
+        "stages": [
+            {"id": "inputs", "order": 1, "label_zh": "清潔／個護耗材", "label_en": "Cleaning / personal-care supplies", "summary_zh": "客房清潔與個護耗材鄰近供應。", "summary_en": "Housekeeping and personal-care adjacency."},
+            {"id": "logistics", "order": 2, "label_zh": "物流／運力", "label_en": "Logistics / capacity", "summary_zh": "快遞與海運運力鄰近。", "summary_en": "Express and ocean capacity adjacency."},
+            {"id": "stores", "order": 3, "label_zh": "中國地主／物業", "label_en": "China landlords / property", "summary_zh": "住宅與商辦物業夥伴據點。", "summary_en": "Residential and commercial property partners."},
+            {"id": "payments", "order": 4, "label_zh": "銀行／支付", "label_en": "Banks / payments", "summary_zh": "銀行與保險科技支付鄰近。", "summary_en": "Bank and insurtech payment adjacency."},
+            {"id": "traffic", "order": 5, "label_zh": "OTA／本地生活流量", "label_en": "OTA / local-life traffic", "summary_zh": "攜程、社群與到店流量（非美系搜尋墊）。", "summary_en": "Trip.com, social, and local-life traffic (not US search pad)."},
+        ],
+    },
     "cruise-line-v1": {
         "label_zh": "郵輪價值鏈",
         "label_en": "Cruise line value chain",
@@ -4578,8 +4605,9 @@ TICKER_MODEL: dict[str, str] = {
     "ZTO": "express-logistics-v1",
     "YMM": "freight-platform-v1",
     # China lodging / QSR / brokerage / broker / fintech
-    "YUMC": "consumer-discretionary-v1",
-    "HTHT": "consumer-discretionary-v1",
+    "YUMC": "china-restaurant-v1",  # China KFC/Pizza Hut ops — not US F&B discretionary pad
+    "HTHT": "china-hotel-v1",  # H World China hotels — not US F&B pad
+    "ATAT": "china-hotel-v1",  # Atour China midscale hotels
     "FUTU": "capital-markets-v1",
     "LU": "payments-v1",
     # Batch 6 apparel/footwear/luxury/off-price/mass (DCF-182) — not F&B discretionary / CE ecommerce pad
