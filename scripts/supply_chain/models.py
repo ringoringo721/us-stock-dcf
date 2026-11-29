@@ -4731,6 +4731,23 @@ TICKER_MODEL: dict[str, str] = {
     "MTDR": "energy-ep-v1",
     "MGY": "energy-ep-v1",
     "CNX": "energy-gas-ep-v1",  # Appalachian gas E&P entrant ≥$5B — not oil integrated pad
+    # Batch 11 — midstream cascade (DCF-195); basin-fit shippers/offtake via overrides
+    "WMB": "energy-midstream-v1",
+    "EPD": "energy-midstream-v1",
+    "KMI": "energy-midstream-v1",
+    "TRP": "energy-midstream-v1",
+    "LNG": "energy-midstream-v1",
+    "TRGP": "energy-midstream-v1",
+    "MPLX": "energy-midstream-v1",
+    "OKE": "energy-midstream-v1",
+    "VG": "energy-midstream-v1",
+    "CQP": "energy-midstream-v1",
+    "PBA": "energy-midstream-v1",
+    "WES": "energy-midstream-v1",
+    "PAA": "energy-midstream-v1",
+    "DTM": "energy-midstream-v1",
+    "AM": "energy-midstream-v1",
+    "HESM": "energy-midstream-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",

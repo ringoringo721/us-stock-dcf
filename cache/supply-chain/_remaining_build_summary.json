@@ -2,12 +2,18 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 2,
+  "written": 8,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CHRD",
-    "MTDR"
+    "VG",
+    "CQP",
+    "PBA",
+    "WES",
+    "PAA",
+    "DTM",
+    "AM",
+    "HESM"
   ],
   "dryRun": false,
   "date": "2026-11-29",

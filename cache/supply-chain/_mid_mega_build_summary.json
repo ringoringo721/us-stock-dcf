@@ -1,12 +1,17 @@
 {
   "midTotal": 152,
-  "written": 3,
+  "written": 8,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "EOG",
-    "OXY",
-    "FANG"
+    "WMB",
+    "EPD",
+    "KMI",
+    "TRP",
+    "LNG",
+    "TRGP",
+    "MPLX",
+    "OKE"
   ],
   "dryRun": false,
   "date": "2026-11-29",
