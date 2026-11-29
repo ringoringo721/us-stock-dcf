@@ -6461,13 +6461,18 @@
   ],
   "URI": [
     [
-      "SUNB",
-      "工程設備租賃對手",
+      "HEES",
+      "設備租賃對手",
       "Equipment rental rival"
     ],
     [
-      "HRI",
-      "工程設備租賃對手",
+      "CAT",
+      "設備租賃對手",
+      "Equipment rental rival"
+    ],
+    [
+      "DE",
+      "設備租賃對手",
       "Equipment rental rival"
     ]
   ],
@@ -11063,13 +11068,28 @@
   "SUNB": [
     [
       "URI",
-      "工程設備租賃對手",
-      "Equipment rental rival"
+      "租賃服務對手",
+      "Rental / leasing rival"
     ],
     [
-      "HRI",
-      "工程設備租賃對手",
-      "Equipment rental rival"
+      "AER",
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "R",
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "UHAL",
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "GATX",
+      "租賃服務對手",
+      "Rental / leasing rival"
     ]
   ],
   "MTB": [
@@ -22035,29 +22055,9 @@
   ],
   "R": [
     [
-      "URI",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "SUNB",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "AER",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
       "UHAL",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "GATX",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "商用／消費車輛車隊租賃鄰近對手",
+      "Nearest listed vehicle fleet / logistics rental rival"
     ]
   ],
   "BAH": [
@@ -22501,29 +22501,14 @@
   ],
   "UHAL": [
     [
-      "URI",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "SUNB",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "AER",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
       "R",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "車輛／物流租賃鄰近對手",
+      "Vehicle / logistics rental adjacent rival"
     ],
     [
-      "GATX",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "CAR",
+      "消費端車輛租賃對手",
+      "Consumer vehicle rental rival"
     ]
   ],
   "BPOP": [
@@ -28613,29 +28598,9 @@
   ],
   "GATX": [
     [
-      "URI",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "SUNB",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "AER",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "R",
-      "租賃服務對手",
-      "Rental / leasing rival"
-    ],
-    [
-      "UHAL",
-      "租賃服務對手",
-      "Rental / leasing rival"
+      "GBX",
+      "軌道車租賃對手",
+      "Railcar lessor rival"
     ]
   ],
   "ANF": [
@@ -32477,13 +32442,28 @@
   "HRI": [
     [
       "URI",
-      "工程設備租賃對手",
-      "Equipment rental rival"
+      "租賃服務對手",
+      "Rental / leasing rival"
     ],
     [
       "SUNB",
-      "工程設備租賃對手",
-      "Equipment rental rival"
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "AER",
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "R",
+      "租賃服務對手",
+      "Rental / leasing rival"
+    ],
+    [
+      "UHAL",
+      "租賃服務對手",
+      "Rental / leasing rival"
     ]
   ],
   "REYN": [
@@ -33685,6 +33665,18 @@
       "HGV",
       "分時度假對手",
       "Vacation-ownership rival"
+    ]
+  ],
+  "CAR": [
+    [
+      "HTZ",
+      "乘用車租賃對手",
+      "Passenger car rental rival"
+    ],
+    [
+      "UHAL",
+      "消費端車輛／搬家租賃鄰近對手",
+      "Consumer vehicle / moving rental adjacent rival"
     ]
   ]
 }

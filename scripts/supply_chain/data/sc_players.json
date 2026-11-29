@@ -4107,5 +4107,113 @@
       "PGR",
       "AIG"
     ]
+  },
+  "commercial-fleet-leasing-v1": {
+    "truck-oem": [
+      "PCAR",
+      "CMI",
+      "F"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "EMR"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "APP"
+    ]
+  },
+  "moving-self-storage-v1": {
+    "truck-oem": [
+      "F",
+      "GM",
+      "PCAR"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "property-ops": [
+      "PG",
+      "CL",
+      "ECL"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "ZG"
+    ]
+  },
+  "railcar-leasing-v1": {
+    "rail-equipment": [
+      "WAB",
+      "CAT",
+      "HON"
+    ],
+    "railroad-lessees": [
+      "UNP",
+      "NSC",
+      "CSX"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "PH"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ],
+    "asset-insurance": [
+      "CB",
+      "PGR",
+      "AIG"
+    ]
+  },
+  "auto-rental-v1": {
+    "auto-oem": [
+      "F",
+      "GM",
+      "HMC"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "insurance": [
+      "CB",
+      "PGR",
+      "ALL"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "BKNG"
+    ]
   }
 }

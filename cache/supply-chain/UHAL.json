@@ -1,9 +1,9 @@
 {
   "version": 1,
   "ticker": "UHAL",
-  "name_en": "U-Haul",
+  "name_en": "U-Haul Holding",
   "name_zh": "U-Haul",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,233 +11,209 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "moving-self-storage-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `moving-self-storage-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "moving-self-storage-v1",
+    "label_zh": "搬家卡車／自助倉儲價值鏈",
+    "label_en": "Moving truck / self-storage value chain",
+    "description_zh": "輕卡 OEM → 燃油 → 物業／清潔耗材 → 支付 → 流量。同業車輛租賃對手只進對手弧。",
+    "description_en": "Light-truck OEMs → fuel → property / janitorial supplies → payments → traffic. Peer vehicle-rental rivals stay rivals only."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "truck-oem",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "輕卡／廂式 OEM",
+      "label_en": "Light-truck / van OEMs",
+      "summary_zh": "搬家廂式與輕卡製造商。",
+      "summary_en": "Moving-van and light-truck OEMs.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "F",
+          "name_en": "Ford",
+          "name_zh": "福特",
+          "role_zh": "福特：輕卡／廂式 OEM代表性玩家",
+          "role_en": "Ford: representative player in Light-truck / van OEMs",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "ticker": "GM",
+          "name_en": "General Motors",
+          "name_zh": "通用汽車",
+          "role_zh": "通用汽車：輕卡／廂式 OEM代表性玩家",
+          "role_en": "General Motors: representative player in Light-truck / van OEMs",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "PCAR",
+          "name_en": "PACCAR",
+          "name_zh": "Paccar",
+          "role_zh": "Paccar：輕卡／廂式 OEM代表性玩家",
+          "role_en": "PACCAR: representative player in Light-truck / van OEMs",
+          "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "fuel",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
-      "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "燃油／能源",
+      "label_en": "Fuel / energy",
+      "summary_zh": "車隊燃油鄰近。",
+      "summary_en": "Fleet-fuel adjacency.",
       "players": [
         {
           "ticker": "XOM",
           "name_en": "Exxonmobil",
           "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "role_zh": "埃克森美孚：燃油／能源代表性玩家",
+          "role_en": "Exxonmobil: representative player in Fuel / energy",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "CVX",
+          "name_en": "Chevron",
+          "name_zh": "雪佛龍",
+          "role_zh": "雪佛龍：燃油／能源代表性玩家",
+          "role_en": "Chevron: representative player in Fuel / energy",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "SHEL",
+          "name_en": "Shell",
+          "name_zh": "殼牌",
+          "role_zh": "殼牌：燃油／能源代表性玩家",
+          "role_en": "Shell: representative player in Fuel / energy",
           "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "property-ops",
+      "order": 3,
+      "label_zh": "物業／清潔耗材",
+      "label_en": "Property / janitorial supplies",
+      "summary_zh": "倉儲據點清潔與物業耗材鄰近。",
+      "summary_en": "Self-storage site janitorial and property-ops supplies.",
+      "players": [
+        {
+          "ticker": "PG",
+          "name_en": "Procter & Gamble",
+          "name_zh": "寶僑",
+          "role_zh": "寶僑：物業／清潔耗材代表性玩家",
+          "role_en": "Procter & Gamble: representative player in Property / janitorial supplies",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "CL",
+          "name_en": "Colgate-Palmolive",
+          "name_zh": "高露潔-棕欖",
+          "role_zh": "高露潔-棕欖：物業／清潔耗材代表性玩家",
+          "role_en": "Colgate-Palmolive: representative player in Property / janitorial supplies",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "ECL",
+          "name_en": "Ecolab",
+          "name_zh": "藝康集團",
+          "role_zh": "藝康集團：物業／清潔耗材代表性玩家",
+          "role_en": "Ecolab: representative player in Property / janitorial supplies",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 4,
+      "label_zh": "支付／訂金",
+      "label_en": "Payments / deposits",
+      "summary_zh": "租賃訂金與卡支付鄰近。",
+      "summary_en": "Rental deposits and card payments.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／訂金代表性玩家",
+          "role_en": "Visa: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／訂金代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付／訂金代表性玩家",
+          "role_en": "American Express: representative player in Payments / deposits",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "order": 5,
+      "label_zh": "流量／獲客",
+      "label_en": "Traffic / acquisition",
+      "summary_zh": "搜尋、社群與搬家／房產流量鄰近。",
+      "summary_en": "Search, social, and moving / housing traffic adjacency.",
+      "players": [
+        {
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：流量／獲客代表性玩家",
+          "role_en": "Alphabet: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：流量／獲客代表性玩家",
+          "role_en": "Meta Platforms: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "ZG",
+          "name_en": "Zillow",
+          "name_zh": "Zillow",
+          "role_zh": "Zillow：流量／獲客代表性玩家",
+          "role_en": "Zillow: representative player in Traffic / acquisition",
+          "exchange": "NASDAQ"
         }
       ]
     }
   ],
   "competitors": [
     {
-      "ticker": "URI",
-      "name_en": "United Rentals",
-      "name_zh": "United Rentals",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "SUNB",
-      "name_en": "Sunbelt Rentals",
-      "name_zh": "Sunbelt Rentals",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "AER",
-      "name_en": "AerCap",
-      "name_zh": "AerCap",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "R",
       "name_en": "Ryder System",
-      "name_zh": "Ryder System",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
+      "name_zh": "Ryder",
+      "basis_zh": "車輛／物流租賃鄰近對手",
+      "basis_en": "Vehicle / logistics rental adjacent rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "GATX",
-      "name_en": "GATX Corporation",
-      "name_zh": "GATX",
-      "basis_zh": "租賃服務對手",
-      "basis_en": "Rental / leasing rival",
-      "exchange": "NYSE"
+      "ticker": "CAR",
+      "name_en": "Avis Budget Group",
+      "name_zh": "Avis Budget",
+      "basis_zh": "消費端車輛租賃對手",
+      "basis_en": "Consumer vehicle rental rival",
+      "exchange": "NASDAQ"
     }
   ]
 }

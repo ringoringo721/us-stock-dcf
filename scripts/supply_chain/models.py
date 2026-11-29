@@ -1294,18 +1294,56 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # AerCap-class aircraft lessor (not CAT/steel industrials pad).
-    "aircraft-leasing-v1": {
-        "label_zh": "航空機隊租賃價值鏈",
-        "label_en": "Aircraft leasing value chain",
-        "description_zh": "機隊 OEM → 航材 MRO → 航司承租人 → 機隊金融 → 資產保險。同業 AL 只進對手弧。",
-        "description_en": "Fleet OEMs → parts/MRO → airline lessees → fleet finance → asset insurance. Peer lessors stay rivals only.",
+    "commercial-fleet-leasing-v1": {
+        "label_zh": "商用車隊租賃價值鏈",
+        "label_en": "Commercial fleet leasing value chain",
+        "description_zh": "卡車 OEM → MRO 零件 → 燃油 → 車隊金融 → 流量。同業車隊／搬家租賃對手只進對手弧。",
+        "description_en": "Truck OEMs → MRO parts → fuel → fleet finance → traffic. Peer fleet / moving lessors stay rivals only.",
         "stages": [
-            {"id": "fleet-oem", "order": 1, "label_zh": "機體／發動機 OEM", "label_en": "Airframe / engine OEMs", "summary_zh": "窄體／寬體機體與發動機製造商（Airbus 未進美股 ≥$5B 宇宙則不硬塞）。", "summary_en": "Narrow/widebody airframe and engine OEMs (no fake Airbus pad below US floor)."},
-            {"id": "parts-mro", "order": 2, "label_zh": "航材／系統 MRO", "label_en": "Parts / systems MRO", "summary_zh": "航材、系統與航電 MRO 鄰近。", "summary_en": "Aero parts, systems, and avionics MRO adjacency."},
-            {"id": "airline-lessees", "order": 3, "label_zh": "航司承租人", "label_en": "Airline lessees", "summary_zh": "主要航司承租客戶（非對手租賃商）。", "summary_en": "Major airline lessee customers — not rival lessors."},
-            {"id": "fleet-finance", "order": 4, "label_zh": "機隊／航空金融", "label_en": "Fleet / aviation finance", "summary_zh": "機隊購置與航空金融鄰近。", "summary_en": "Fleet acquisition and aviation-finance adjacency."},
-            {"id": "asset-insurance", "order": 5, "label_zh": "機隊資產／責任險", "label_en": "Fleet asset / liability insurance", "summary_zh": "機隊資產與航空責任險鄰近。", "summary_en": "Fleet-asset and aviation-liability insurance adjacency."},
+            {"id": "truck-oem", "order": 1, "label_zh": "卡車／動力 OEM", "label_en": "Truck / powertrain OEMs", "summary_zh": "中重卡與動力總成製造商。", "summary_en": "Medium/heavy truck and powertrain OEMs."},
+            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "fuel", "order": 3, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "柴油與車隊燃料鄰近。", "summary_en": "Diesel and fleet-fuel adjacency."},
+            {"id": "fleet-finance", "order": 4, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "車隊購置與營運資金融資鄰近。", "summary_en": "Fleet acquisition and working-capital finance."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與數位廣告獲客（非對手租賃墊）。", "summary_en": "Search and digital acquisition — not rival rental pads."},
+        ],
+    },
+    "moving-self-storage-v1": {
+        "label_zh": "搬家卡車／自助倉儲價值鏈",
+        "label_en": "Moving truck / self-storage value chain",
+        "description_zh": "輕卡 OEM → 燃油 → 物業／清潔耗材 → 支付 → 流量。同業車輛租賃對手只進對手弧。",
+        "description_en": "Light-truck OEMs → fuel → property / janitorial supplies → payments → traffic. Peer vehicle-rental rivals stay rivals only.",
+        "stages": [
+            {"id": "truck-oem", "order": 1, "label_zh": "輕卡／廂式 OEM", "label_en": "Light-truck / van OEMs", "summary_zh": "搬家廂式與輕卡製造商。", "summary_en": "Moving-van and light-truck OEMs."},
+            {"id": "fuel", "order": 2, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "車隊燃油鄰近。", "summary_en": "Fleet-fuel adjacency."},
+            {"id": "property-ops", "order": 3, "label_zh": "物業／清潔耗材", "label_en": "Property / janitorial supplies", "summary_zh": "倉儲據點清潔與物業耗材鄰近。", "summary_en": "Self-storage site janitorial and property-ops supplies."},
+            {"id": "payments", "order": 4, "label_zh": "支付／訂金", "label_en": "Payments / deposits", "summary_zh": "租賃訂金與卡支付鄰近。", "summary_en": "Rental deposits and card payments."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與搬家／房產流量鄰近。", "summary_en": "Search, social, and moving / housing traffic adjacency."},
+        ],
+    },
+    "railcar-leasing-v1": {
+        "label_zh": "軌道車租賃價值鏈",
+        "label_en": "Railcar leasing value chain",
+        "description_zh": "軌道設備 → 一級鐵路承租人 → MRO 零件 → 車隊金融 → 資產保險。同業軌道車出租對手只進對手弧。",
+        "description_en": "Rail equipment → Class I railroad lessees → MRO parts → fleet finance → asset insurance. Peer railcar lessors stay rivals only.",
+        "stages": [
+            {"id": "rail-equipment", "order": 1, "label_zh": "軌道設備／系統", "label_en": "Rail equipment / systems", "summary_zh": "軌道車輛與制動／系統設備鄰近（非對手出租商）。", "summary_en": "Rail rolling-stock and brake/systems equipment — not rival lessors."},
+            {"id": "railroad-lessees", "order": 2, "label_zh": "一級鐵路承租人", "label_en": "Class I railroad lessees", "summary_zh": "一級鐵路營運承租客戶。", "summary_en": "Class I railroad operating lessees."},
+            {"id": "parts-mro", "order": 3, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
+            {"id": "fleet-finance", "order": 4, "label_zh": "車隊／資產金融", "label_en": "Fleet / asset finance", "summary_zh": "軌道車隊購置與資產金融鄰近。", "summary_en": "Railcar fleet acquisition and asset finance."},
+            {"id": "asset-insurance", "order": 5, "label_zh": "車隊資產／責任險", "label_en": "Fleet asset / liability insurance", "summary_zh": "軌道車隊資產與責任險鄰近。", "summary_en": "Railcar fleet-asset and liability insurance."},
+        ],
+    },
+    "auto-rental-v1": {
+        "label_zh": "乘用車租賃價值鏈",
+        "label_en": "Passenger auto rental value chain",
+        "description_zh": "汽車 OEM → 燃油 → 保險 → 支付 → 流量。同業租車對手只進對手弧。",
+        "description_en": "Auto OEMs → fuel → insurance → payments → traffic. Peer car-rental fleets stay rivals only.",
+        "stages": [
+            {"id": "auto-oem", "order": 1, "label_zh": "汽車 OEM", "label_en": "Auto OEMs", "summary_zh": "乘用車製造商（租賃車隊來源）。", "summary_en": "Passenger-vehicle OEMs that supply rental fleets."},
+            {"id": "fuel", "order": 2, "label_zh": "燃油／能源", "label_en": "Fuel / energy", "summary_zh": "車隊燃油鄰近。", "summary_en": "Fleet-fuel adjacency."},
+            {"id": "insurance", "order": 3, "label_zh": "車險／責任險", "label_en": "Auto / liability insurance", "summary_zh": "租賃車隊車險與責任險鄰近。", "summary_en": "Rental-fleet auto and liability insurance."},
+            {"id": "payments", "order": 4, "label_zh": "支付／訂金", "label_en": "Payments / deposits", "summary_zh": "租車訂金與卡支付鄰近。", "summary_en": "Rental deposits and card payments."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、廣告與旅遊訂房流量鄰近。", "summary_en": "Search, ads, and travel-booking traffic adjacency."},
         ],
     },
     "aerospace-defense-v1": {
@@ -4603,7 +4641,11 @@ TICKER_MODEL: dict[str, str] = {
     "INGR": "nutrition-ingredients-v1",
     "IFF": "nutrition-ingredients-v1",
     # Bugbot specialty model overrides (remaining universe)
-    "AER": "aircraft-leasing-v1",  # aircraft lessor — not CAT/steel industrials pad
+    "AER": "industrials-v1",  # aircraft lessor — rivals via aviation-lessor group
+    "R": "commercial-fleet-leasing-v1",  # commercial truck fleet lease / dedicated logistics — not CAT/steel pad
+    "UHAL": "moving-self-storage-v1",  # moving trucks + self-storage — not mixed rental pad
+    "GATX": "railcar-leasing-v1",  # railcar lessor — not truck/aircraft rental mix
+    "CAR": "auto-rental-v1",  # passenger car rental — not industrials manufacturing
     "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
     "AWK": "utilities-v1",
     "ATO": "utilities-v1",
