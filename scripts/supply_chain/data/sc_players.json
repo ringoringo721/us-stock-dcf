@@ -4512,5 +4512,32 @@
       "FAST",
       "EMR"
     ]
+  },
+  "us-jones-act-marine-v1": {
+    "shipbuilding": [
+      "HII",
+      "GD",
+      "TXT"
+    ],
+    "bunker-fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "inland-rail": [
+      "UNP",
+      "CSX",
+      "NSC"
+    ],
+    "shippers": [
+      "WMT",
+      "TGT",
+      "COST"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }

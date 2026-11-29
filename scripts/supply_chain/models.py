@@ -4515,6 +4515,19 @@ MODELS: dict[str, dict] = {
             {"id": "parts-mro", "order": 5, "label_zh": "零件／維修耗材", "label_en": "Parts / MRO", "summary_zh": "工業零件與 MRO 通路。", "summary_en": "Industrial parts and MRO channels."},
         ],
     },
+    "us-jones-act-marine-v1": {
+        "label_zh": "美國 Jones Act／沿岸海運價值鏈",
+        "label_en": "US Jones Act / coastal marine value chain",
+        "description_zh": "造船 → 船用燃油 → 內陸鐵路 → 零售貨主 → 支付清算。同業沿岸／內河海運對手只進對手弧（非 CAT／鋼材墊；非 UPS／FDX 快遞弧；油輪僅作海運鄰近對手）。",
+        "description_en": "Shipbuilding → bunker fuel → inland rail → retail shippers → payment settlement. Peer coastal / inland marine rivals stay rivals only — not a CAT/steel pad and not a UPS/FDX express arc; tankers appear only as marine adjacency rivals.",
+        "stages": [
+            {"id": "shipbuilding", "order": 1, "label_zh": "造船／艦艇", "label_en": "Shipbuilding", "summary_zh": "商船／艦艇建造鄰近。", "summary_en": "Commercial and naval shipbuilding adjacency."},
+            {"id": "bunker-fuel", "order": 2, "label_zh": "船用燃油", "label_en": "Bunker fuel", "summary_zh": "船用燃料供應鄰近。", "summary_en": "Marine bunker fuel adjacency."},
+            {"id": "inland-rail", "order": 3, "label_zh": "內陸鐵路", "label_en": "Inland rail", "summary_zh": "港口銜接一級鐵路（非對手）。", "summary_en": "Port-connecting Class I rail — not rivals."},
+            {"id": "shippers", "order": 4, "label_zh": "零售／出貨貨主", "label_en": "Retail / shipper customers", "summary_zh": "大型零售出貨客戶。", "summary_en": "Large retail shippers."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
+        ],
+    },
 }
 
 
@@ -5112,6 +5125,8 @@ TICKER_MODEL: dict[str, str] = {
     "JBHT": "us-intermodal-v1",
     "KNX": "us-truckload-v1",
     "TFII": "us-truckload-v1",
+    "MATX": "us-jones-act-marine-v1",
+    "KEX": "us-jones-act-marine-v1",
 }
 
 

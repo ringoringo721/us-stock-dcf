@@ -28405,29 +28405,24 @@
   ],
   "KEX": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "MATX",
+      "美國沿岸／內河海運對手",
+      "US coastal / inland marine rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "FRO",
+      "海運同業鄰近對手",
+      "Marine shipping adjacency rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "INSW",
+      "海運同業鄰近對手",
+      "Marine shipping adjacency rival"
     ],
     [
-      "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "EXPD",
+      "貨代／綜合貨運鄰近對手",
+      "Freight forwarder / logistics adjacency rival"
     ]
   ],
   "NEU": [
@@ -28586,29 +28581,24 @@
   ],
   "MATX": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KEX",
+      "美國沿岸／內河海運對手",
+      "US coastal / inland marine rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "EXPD",
+      "貨代／綜合貨運鄰近對手",
+      "Freight forwarder / logistics adjacency rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "FRO",
+      "海運同業鄰近對手",
+      "Marine shipping adjacency rival"
     ],
     [
-      "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "INSW",
+      "海運同業鄰近對手",
+      "Marine shipping adjacency rival"
     ]
   ],
   "FORM": [
