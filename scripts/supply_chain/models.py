@@ -4398,6 +4398,19 @@ MODELS: dict[str, dict] = {
             {"id": "fleet-finance", "order": 5, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "機車車隊與營運資金融資鄰近。", "summary_en": "Locomotive fleet and working-capital finance."},
         ],
     },
+    "us-express-parcel-v1": {
+        "label_zh": "美國快遞包裹價值鏈",
+        "label_en": "US express parcel value chain",
+        "description_zh": "分揀自動化 → 航空運力 → 零售貨主 → 包裝耗材 → 支付清算。同業快遞對手只進對手弧（非 CAT／鋼材工業墊；ZTO 仍用港股 express 模）。",
+        "description_en": "Sortation automation → air linehaul → retail shippers → packaging → payment settlement. Peer express carriers stay rivals only — not a CAT/steel industrials pad; ZTO keeps the HK express model.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "分揀／自動化設備", "label_en": "Sortation / automation equipment", "summary_zh": "分揀線與工業自動化設備。", "summary_en": "Sortation lines and industrial automation."},
+            {"id": "linehaul", "order": 2, "label_zh": "航空／幹線運力", "label_en": "Air / linehaul capacity", "summary_zh": "航空貨運運力鄰近。", "summary_en": "Air-cargo capacity adjacency."},
+            {"id": "shippers", "order": 3, "label_zh": "零售／出貨貨主", "label_en": "Retail / shipper customers", "summary_zh": "大型零售出貨客戶（非對手快遞／AMZN 弧）。", "summary_en": "Large retail shippers — not rival express / Amazon arcs."},
+            {"id": "packaging", "order": 4, "label_zh": "包裝／耗材", "label_en": "Packaging / consumables", "summary_zh": "紙箱與包裝材料鄰近。", "summary_en": "Corrugated and packaging-materials adjacency."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "貨到付款與卡清算鄰近。", "summary_en": "COD and card-settlement adjacency."},
+        ],
+    },
 }
 
 
@@ -4980,6 +4993,8 @@ TICKER_MODEL: dict[str, str] = {
     "NSC": "class-i-railroad-v1",
     "CP": "class-i-railroad-v1",
     "CNI": "class-i-railroad-v1",
+    "UPS": "us-express-parcel-v1",
+    "FDX": "us-express-parcel-v1",
 }
 
 

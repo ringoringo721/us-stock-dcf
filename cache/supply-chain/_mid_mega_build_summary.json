@@ -1,13 +1,11 @@
 {
   "midTotal": 152,
-  "written": 4,
+  "written": 2,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CSX",
-    "CP",
-    "CNI",
-    "NSC"
+    "UPS",
+    "FDX"
   ],
   "dryRun": false,
   "date": "2026-11-29",

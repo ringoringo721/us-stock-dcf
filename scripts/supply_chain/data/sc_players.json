@@ -2391,6 +2391,33 @@
       "6060.HK"
     ]
   },
+  "us-express-parcel-v1": {
+    "equipment": [
+      "ROK",
+      "HON",
+      "ETN"
+    ],
+    "linehaul": [
+      "DAL",
+      "UAL",
+      "LUV"
+    ],
+    "shippers": [
+      "WMT",
+      "TGT",
+      "COST"
+    ],
+    "packaging": [
+      "PKG",
+      "IP",
+      "AMCR"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
+  },
   "freight-platform-v1": {
     "capacity": [
       "1211.HK",
