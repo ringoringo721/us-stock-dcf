@@ -1946,29 +1946,19 @@
   },
   "APA": {
     "services": [
+      "BKR",
       "SLB",
-      "HAL",
-      "BKR"
-    ],
-    "upstream": [
-      "PR",
-      "CHRD",
-      "MTDR"
+      "HAL"
     ],
     "midstream": [
       "ENB",
       "PAA",
-      "WES"
+      "OKE"
     ],
-    "refining": [
-      "MPC",
+    "offtake": [
+      "PSX",
       "VLO",
-      "PSX"
-    ],
-    "marketing": [
-      "DAL",
-      "CAT",
-      "UNP"
+      "MPC"
     ]
   },
   "BIP": {
@@ -4593,6 +4583,210 @@
       "MA",
       "AXP",
       "PYPL"
+    ]
+  },
+  "EOG": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "ENB",
+      "KMI",
+      "WMB"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "OXY": {
+    "services": [
+      "HAL",
+      "SLB",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "WMB",
+      "EPD"
+    ],
+    "offtake": [
+      "VLO",
+      "PSX",
+      "MPC"
+    ]
+  },
+  "FANG": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "PAA",
+      "WES",
+      "EPD"
+    ],
+    "offtake": [
+      "MPC",
+      "PSX",
+      "VLO"
+    ]
+  },
+  "DVN": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "ENB",
+      "PAA",
+      "WES"
+    ],
+    "offtake": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ]
+  },
+  "WDS": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "WMB",
+      "TRP"
+    ],
+    "offtake": [
+      "PSX",
+      "MPC",
+      "VLO"
+    ]
+  },
+  "OVV": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "KMI",
+      "ENB",
+      "TRP"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "PR": {
+    "services": [
+      "HAL",
+      "SLB",
+      "BKR"
+    ],
+    "midstream": [
+      "PAA",
+      "WES",
+      "MPLX"
+    ],
+    "offtake": [
+      "MPC",
+      "VLO",
+      "PSX"
+    ]
+  },
+  "CHRD": {
+    "services": [
+      "SLB",
+      "BKR",
+      "HAL"
+    ],
+    "midstream": [
+      "ENB",
+      "PAA",
+      "WMB"
+    ],
+    "offtake": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ]
+  },
+  "SM": {
+    "services": [
+      "BKR",
+      "HAL",
+      "SLB"
+    ],
+    "midstream": [
+      "PAA",
+      "ENB",
+      "TRGP"
+    ],
+    "offtake": [
+      "PSX",
+      "MPC",
+      "VLO"
+    ]
+  },
+  "MTDR": {
+    "services": [
+      "SLB",
+      "HAL",
+      "BKR"
+    ],
+    "midstream": [
+      "WES",
+      "PAA",
+      "HESM"
+    ],
+    "offtake": [
+      "MPC",
+      "PSX",
+      "VLO"
+    ]
+  },
+  "MGY": {
+    "services": [
+      "HAL",
+      "BKR",
+      "SLB"
+    ],
+    "midstream": [
+      "PAA",
+      "WES",
+      "DTM"
+    ],
+    "offtake": [
+      "VLO",
+      "PSX",
+      "MPC"
+    ]
+  },
+  "CNX": {
+    "services": [
+      "BKR",
+      "SLB",
+      "HAL"
+    ],
+    "midstream": [
+      "WMB",
+      "KMI",
+      "AM"
+    ],
+    "offtake": [
+      "DUK",
+      "NEE",
+      "LNG"
     ]
   }
 }

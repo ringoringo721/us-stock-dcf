@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "ticker": "CNX",
+  "updatedAt": "2026-11-29",
+  "basis": "lastTradingDayCloseVsPriorClose",
+  "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions). Missing tickers stay null. No live FMP per pageview.",
+  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
+  "quotes": {
+    "CNX": {
+      "ticker": "CNX",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": 5168.7,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
+    },
+    "BKR": {
+      "ticker": "BKR",
+      "price": 47.47,
+      "previousClose": 46.36,
+      "changePct": 2.394,
+      "mcap": 47141.4,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "SLB": {
+      "ticker": "SLB",
+      "price": 49.62,
+      "previousClose": 48.52,
+      "changePct": 2.267,
+      "mcap": 73240.6,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "HAL": {
+      "ticker": "HAL",
+      "price": 32.39,
+      "previousClose": 31.61,
+      "changePct": 2.468,
+      "mcap": 26790.6,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "WMB": {
+      "ticker": "WMB",
+      "price": 67.13,
+      "previousClose": 66.45,
+      "changePct": 1.023,
+      "mcap": 83925.9,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "KMI": {
+      "ticker": "KMI",
+      "price": 32.07,
+      "previousClose": 31.69,
+      "changePct": 1.199,
+      "mcap": 71442.8,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "AM": {
+      "ticker": "AM",
+      "price": 20.72,
+      "previousClose": 20.62,
+      "changePct": 0.485,
+      "mcap": 9787.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "DUK": {
+      "ticker": "DUK",
+      "price": 131.91,
+      "previousClose": 131.9,
+      "changePct": 0.008,
+      "mcap": 102851.3,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "NEE": {
+      "ticker": "NEE",
+      "price": 84.95,
+      "previousClose": 85.41,
+      "changePct": -0.539,
+      "mcap": 178166.1,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "LNG": {
+      "ticker": "LNG",
+      "price": 305.04,
+      "previousClose": 301.99,
+      "changePct": 1.01,
+      "mcap": 62290.4,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "EQT": {
+      "ticker": "EQT",
+      "price": 51.86,
+      "previousClose": 51.53,
+      "changePct": 0.64,
+      "mcap": 32441.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "AR": {
+      "ticker": "AR",
+      "price": 37.41,
+      "previousClose": 37.13,
+      "changePct": 0.754,
+      "mcap": 11490.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "RRC": {
+      "ticker": "RRC",
+      "price": 51.1,
+      "previousClose": 50.63,
+      "changePct": 0.928,
+      "mcap": 11941.6,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "EXE": {
+      "ticker": "EXE",
+      "price": 87.45,
+      "previousClose": 86.77,
+      "changePct": 0.784,
+      "mcap": 20197.2,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    }
+  }
+}

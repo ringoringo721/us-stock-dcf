@@ -1,13 +1,12 @@
 {
   "midTotal": 152,
-  "written": 4,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "MPC",
-    "CNQ",
-    "EQNR",
-    "CMCSA"
+    "EOG",
+    "OXY",
+    "FANG"
   ],
   "dryRun": false,
   "date": "2026-11-29",

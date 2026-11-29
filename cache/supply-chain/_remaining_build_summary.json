@@ -2,11 +2,20 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 1,
+  "written": 10,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CHTR"
+    "DVN",
+    "WDS",
+    "PR",
+    "OVV",
+    "APA",
+    "CHRD",
+    "SM",
+    "MGY",
+    "MTDR",
+    "CNX"
   ],
   "dryRun": false,
   "date": "2026-11-29",
