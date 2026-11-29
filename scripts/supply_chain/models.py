@@ -4437,6 +4437,19 @@ MODELS: dict[str, dict] = {
             {"id": "power-offtake", "order": 5, "label_zh": "電力供應", "label_en": "Power offtake", "summary_zh": "獨立發電與公用電力鄰近。", "summary_en": "IPP and utility power adjacency."},
         ],
     },
+    "stationary-fuel-cell-v1": {
+        "label_zh": "固定式燃料電池價值鏈",
+        "label_en": "Stationary fuel-cell value chain",
+        "description_zh": "工業氣體／氫鄰近 → 控制／自動化 → 電氣安裝通路 → 機房／雲客戶 → 電力供應。燃料電池同業與發電設備鄰近對手只進對手弧（非 CAT／鋼材墊）。",
+        "description_en": "Industrial gases / hydrogen adjacency → controls / automation → electrical install channel → colo / cloud customers → power offtake. Peer fuel-cell and power-equipment rivals stay rivals only — not a CAT/steel pad.",
+        "stages": [
+            {"id": "gases", "order": 1, "label_zh": "工業氣體／氫鄰近", "label_en": "Industrial gases / H2 adjacency", "summary_zh": "工業氣體與氫供應鄰近。", "summary_en": "Industrial-gas and hydrogen-supply adjacency."},
+            {"id": "controls", "order": 2, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "工業自動化與控制。", "summary_en": "Industrial automation and controls."},
+            {"id": "channel", "order": 3, "label_zh": "電氣安裝通路", "label_en": "Electrical install channel", "summary_zh": "電氣 EPC／機電承包。", "summary_en": "Electrical EPC / mechanical-electrical contractors."},
+            {"id": "customers", "order": 4, "label_zh": "機房／雲客戶", "label_en": "Colo / cloud customers", "summary_zh": "主機代管與超大規模備援鄰近。", "summary_en": "Colocation and hyperscale backup adjacency."},
+            {"id": "power-offtake", "order": 5, "label_zh": "電力供應", "label_en": "Power offtake", "summary_zh": "公用與獨立發電鄰近。", "summary_en": "Utility and IPP adjacency."},
+        ],
+    },
 }
 
 
@@ -4623,8 +4636,8 @@ TICKER_MODEL: dict[str, str] = {
     "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "VRT": "datacenter-critical-power-v1",
-    "BE": "industrials-v1",
+    "VRT": "industrials-v1",
+    "BE": "stationary-fuel-cell-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
     "SRE": "utilities-v1",

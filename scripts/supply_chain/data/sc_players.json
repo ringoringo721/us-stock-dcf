@@ -4350,5 +4350,32 @@
       "VST",
       "NEE"
     ]
+  },
+  "stationary-fuel-cell-v1": {
+    "gases": [
+      "LIN",
+      "APD",
+      "DOW"
+    ],
+    "controls": [
+      "EMR",
+      "ROK",
+      "TXN"
+    ],
+    "channel": [
+      "PWR",
+      "EME",
+      "FIX"
+    ],
+    "customers": [
+      "EQIX",
+      "DLR",
+      "META"
+    ],
+    "power-offtake": [
+      "NEE",
+      "CEG",
+      "VST"
+    ]
   }
 }
