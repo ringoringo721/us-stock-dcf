@@ -3686,6 +3686,23 @@
       "WMS"
     ]
   },
+  "energy-uranium-v1": {
+    "equipment": [
+      "CAT",
+      "IR",
+      "PH"
+    ],
+    "engineering": [
+      "FLR",
+      "J",
+      "ACM"
+    ],
+    "utilities": [
+      "CEG",
+      "EXC",
+      "PEG"
+    ]
+  },
   "telecom-wireless-v1": {
     "equipment": [
       "CSCO",

@@ -5393,5 +5393,39 @@
       "MPC",
       "PSX"
     ]
+  },
+  "CCJ": {
+    "equipment": [
+      "CAT",
+      "IR",
+      "PH"
+    ],
+    "engineering": [
+      "FLR",
+      "J",
+      "ACM"
+    ],
+    "utilities": [
+      "CEG",
+      "EXC",
+      "PEG"
+    ]
+  },
+  "NXE": {
+    "equipment": [
+      "IR",
+      "CAT",
+      "DOV"
+    ],
+    "engineering": [
+      "J",
+      "BWXT",
+      "FLR"
+    ],
+    "utilities": [
+      "EXC",
+      "PEG",
+      "VST"
+    ]
   }
 }

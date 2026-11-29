@@ -4225,6 +4225,17 @@ MODELS: dict[str, dict] = {
             {"id": "water", "order": 4, "label_zh": "水源／產水裝備", "label_en": "Source / produced-water equipment", "summary_zh": "水源、產水處置與流體裝備。", "summary_en": "Source water, produced-water handling, and fluid gear."},
         ],
     },
+    "energy-uranium-v1": {
+        "label_zh": "鈾礦開採價值鏈",
+        "label_en": "Uranium mining value chain",
+        "description_zh": "採礦／選廠裝備 → 工程承包 → 核電公用客戶。同業鈾礦只列對手；油氣 IOC／油服不上階段。",
+        "description_en": "Mine/mill equipment → engineering contractors → nuclear utility customers. Peer uranium miners stay rivals only — oil IOCs/OFS stay off stages.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "採礦／選廠裝備", "label_en": "Mine / mill equipment", "summary_zh": "地下／露天採礦與選廠裝備。", "summary_en": "Underground/surface mining and mill equipment."},
+            {"id": "engineering", "order": 2, "label_zh": "礦場／選廠工程", "label_en": "Mine / mill engineering", "summary_zh": "礦建、選廠與核燃料鄰近工程承包。", "summary_en": "Mine build, mill, and nuclear-adjacent engineering contractors."},
+            {"id": "utilities", "order": 3, "label_zh": "核電公用客戶", "label_en": "Nuclear utility customers", "summary_zh": "核電運營公用／IPP 鈾燃料客戶。", "summary_en": "Nuclear-operating utilities/IPPs as uranium fuel customers."},
+        ],
+    },
     "telecom-wireless-v1": {
         "label_zh": "無線電信營運價值鏈",
         "label_en": "Wireless telecom operator value chain",
@@ -4788,6 +4799,9 @@ TICKER_MODEL: dict[str, str] = {
     "LB": "energy-royalty-v1",
     "VNOM": "energy-royalty-v1",
     "VIST": "energy-ep-v1",  # Vista = Vaca Muerta operator, not a royalty co
+    # Batch 15 — uranium miners off energy-integrated-v1 pad
+    "CCJ": "energy-uranium-v1",
+    "NXE": "energy-uranium-v1",
     # Racing / iGaming / wagering hubs (not casino-resort hospitality pad)
     "CHDN": "us-racing-gaming-v1",
     "DKNG": "us-racing-gaming-v1",
