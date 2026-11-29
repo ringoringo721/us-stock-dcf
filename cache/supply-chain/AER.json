@@ -3,196 +3,196 @@
   "ticker": "AER",
   "name_en": "AerCap",
   "name_zh": "AerCap",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
-    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
+    "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$1000B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
     "notes_zh": "本頁為產業價值鏈模板＋人工策展競爭對手的種子資料（美股剩餘市值＜500億美元批次，接續≥1,000億與500–1,000億批次）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。角色與排序依公開產業結構整理，非完整供應商名單或採購份額。競爭對手採產品／市場真實對手原則（參考 AAPL 教訓：不以跨業巨頭充當直接產品對手）。Gemini 草稿因帳單不可用，改走策展模板＋審核閘。",
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "aircraft-leasing-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `aircraft-leasing-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "aircraft-leasing-v1",
+    "label_zh": "航空機隊租賃價值鏈",
+    "label_en": "Aircraft leasing value chain",
+    "description_zh": "機隊 OEM → 航材 MRO → 航司承租人 → 機隊金融 → 資產保險。同業 AL 只進對手弧。",
+    "description_en": "Fleet OEMs → parts/MRO → airline lessees → fleet finance → asset insurance. Peer lessors stay rivals only."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "fleet-oem",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "機體／發動機 OEM",
+      "label_en": "Airframe / engine OEMs",
+      "summary_zh": "窄體／寬體機體與發動機製造商（Airbus 未進美股 ≥$5B 宇宙則不硬塞）。",
+      "summary_en": "Narrow/widebody airframe and engine OEMs (no fake Airbus pad below US floor).",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "BA",
+          "name_en": "Boeing",
+          "name_zh": "波音公司",
+          "role_zh": "波音公司：機體／發動機 OEM代表性玩家",
+          "role_en": "Boeing: representative player in Airframe / engine OEMs",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "ticker": "GE",
+          "name_en": "GE Aerospace",
+          "name_zh": "奇異航太 (GE Aerospace)",
+          "role_zh": "奇異航太 (GE Aerospace)：機體／發動機 OEM代表性玩家",
+          "role_en": "GE Aerospace: representative player in Airframe / engine OEMs",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "RTX",
+          "name_en": "RTX Corporation",
+          "name_zh": "雷神技術",
+          "role_zh": "雷神技術：機體／發動機 OEM代表性玩家",
+          "role_en": "RTX Corporation: representative player in Airframe / engine OEMs",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "parts-mro",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "航材／系統 MRO",
+      "label_en": "Parts / systems MRO",
+      "summary_zh": "航材、系統與航電 MRO 鄰近。",
+      "summary_en": "Aero parts, systems, and avionics MRO adjacency.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
+          "ticker": "TDG",
+          "name_en": "TransDigm",
+          "name_zh": "環球透博",
+          "role_zh": "環球透博：航材／系統 MRO代表性玩家",
+          "role_en": "TransDigm: representative player in Parts / systems MRO",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
+          "ticker": "HEI",
+          "name_en": "HEICO",
+          "name_zh": "HEICO",
+          "role_zh": "HEICO：航材／系統 MRO代表性玩家",
+          "role_en": "HEICO: representative player in Parts / systems MRO",
           "exchange": "NYSE"
         },
         {
           "ticker": "HON",
           "name_en": "Honeywell",
           "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
+          "role_zh": "漢威聯合：航材／系統 MRO代表性玩家",
+          "role_en": "Honeywell: representative player in Parts / systems MRO",
           "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "dealers",
+      "id": "airline-lessees",
+      "order": 3,
+      "label_zh": "航司承租人",
+      "label_en": "Airline lessees",
+      "summary_zh": "主要航司承租客戶（非對手租賃商）。",
+      "summary_en": "Major airline lessee customers — not rival lessors.",
+      "players": [
+        {
+          "ticker": "DAL",
+          "name_en": "Delta Air Lines",
+          "name_zh": "達美航空",
+          "role_zh": "達美航空：航司承租人代表性玩家",
+          "role_en": "Delta Air Lines: representative player in Airline lessees",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "UAL",
+          "name_en": "United Airlines",
+          "name_zh": "聯合航空",
+          "role_zh": "聯合航空：航司承租人代表性玩家",
+          "role_en": "United Airlines: representative player in Airline lessees",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "LUV",
+          "name_en": "Southwest Airlines Co.",
+          "name_zh": "西南航空",
+          "role_zh": "西南航空：航司承租人代表性玩家",
+          "role_en": "Southwest Airlines Co.: representative player in Airline lessees",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "fleet-finance",
       "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "機隊／航空金融",
+      "label_en": "Fleet / aviation finance",
+      "summary_zh": "機隊購置與航空金融鄰近。",
+      "summary_en": "Fleet acquisition and aviation-finance adjacency.",
       "players": [
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "BAC",
+          "name_en": "Bank of America",
+          "name_zh": "美國銀行",
+          "role_zh": "美國銀行：機隊／航空金融代表性玩家",
+          "role_en": "Bank of America: representative player in Fleet / aviation finance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
+          "ticker": "JPM",
+          "name_en": "JPMorgan Chase & Co.",
+          "name_zh": "摩根大通",
+          "role_zh": "摩根大通：機隊／航空金融代表性玩家",
+          "role_en": "JPMorgan Chase & Co.: representative player in Fleet / aviation finance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "ticker": "USB",
+          "name_en": "U.S. Bancorp",
+          "name_zh": "美國合眾銀行",
+          "role_zh": "美國合眾銀行：機隊／航空金融代表性玩家",
+          "role_en": "U.S. Bancorp: representative player in Fleet / aviation finance",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "customers",
+      "id": "asset-insurance",
       "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "機隊資產／責任險",
+      "label_en": "Fleet asset / liability insurance",
+      "summary_zh": "機隊資產與航空責任險鄰近。",
+      "summary_en": "Fleet-asset and aviation-liability insurance adjacency.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "CB",
+          "name_en": "Chubb",
+          "name_zh": "安達保險",
+          "role_zh": "安達保險：機隊資產／責任險代表性玩家",
+          "role_en": "Chubb: representative player in Fleet asset / liability insurance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "PGR",
+          "name_en": "Progressive",
+          "name_zh": "前進保險",
+          "role_zh": "前進保險：機隊資產／責任險代表性玩家",
+          "role_en": "Progressive: representative player in Fleet asset / liability insurance",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "AIG",
+          "name_en": "AIG",
+          "name_zh": "美國國際集團",
+          "role_zh": "美國國際集團：機隊資產／責任險代表性玩家",
+          "role_en": "AIG: representative player in Fleet asset / liability insurance",
           "exchange": "NYSE"
         }
       ]
@@ -205,7 +205,8 @@
       "name_zh": "Air Lease",
       "basis_zh": "航空機隊租賃對手",
       "basis_en": "Aircraft lessor rival",
-      "exchange": "NYSE"
+      "exchange": "NYSE",
+      "listedInApp": false
     }
   ]
 }

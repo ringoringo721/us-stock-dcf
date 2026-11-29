@@ -416,7 +416,6 @@ STAGE_TICKER_BANNED = {
     "BERY",
     "EVRI",  # Everi acquired by Apollo/IGT Jul 2025 — delisted
     "TPX",  # Tempur Sealy → Somnigroup (SGI); delisted
-    "HEES",  # H&E Equipment acquired by Herc (HRI) Jun 2025 — delisted
 }
 
 # Same-issuer dual listings (TWSE/ADR etc.) — never stage+rival the same issuer.
@@ -730,6 +729,16 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             alias = MCAP_TICKER_ALIAS.get(t)
             if alias:
                 mcap = mcap_millions.get(alias)
+        # In-app / peer hubs outside the freshest screener band: borrow mcap from
+        # that ticker's own quotes cache when present (avoid null rival caps).
+        if mcap is None:
+            peer_path = CACHE_DIR / f"{t}.quotes.json"
+            if peer_path.exists():
+                try:
+                    peer = json.loads(peer_path.read_text())
+                    mcap = (peer.get("quotes") or {}).get(t, {}).get("mcap")
+                except Exception:
+                    mcap = None
         quotes[t] = {
             "ticker": t,
             "price": price,

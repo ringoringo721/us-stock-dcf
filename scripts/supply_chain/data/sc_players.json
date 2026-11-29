@@ -4080,5 +4080,32 @@
       "META",
       "PINS"
     ]
+  },
+  "aircraft-leasing-v1": {
+    "fleet-oem": [
+      "BA",
+      "GE",
+      "RTX"
+    ],
+    "parts-mro": [
+      "TDG",
+      "HEI",
+      "HON"
+    ],
+    "airline-lessees": [
+      "DAL",
+      "UAL",
+      "LUV"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ],
+    "asset-insurance": [
+      "CB",
+      "PGR",
+      "AIG"
+    ]
   }
 }

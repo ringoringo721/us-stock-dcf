@@ -310,8 +310,8 @@ MODELS: dict[str, dict] = {
                 "order": 2,
                 "label_zh": "內容／創作者生態",
                 "label_en": "Content / creator ecosystem",
-                "summary_zh": "創作者工具與 UGC 鄰近（串流片庫對手只列 rival）。",
-                "summary_en": "Creator tools and UGC adjacency — streaming libraries stay rivals-only.",
+                "summary_zh": "媒體、音樂、短影音與創作者工具。",
+                "summary_en": "Media, music, short-form, creator tools.",
             },
             {
                 "id": "ads",
@@ -1294,18 +1294,18 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # United Rentals / Sunbelt — equipment rental to contractors (not CAT/DE manufacturing pad).
-    "equipment-rental-v1": {
-        "label_zh": "工程設備租賃價值鏈",
-        "label_en": "Construction / industrial equipment rental value chain",
-        "description_zh": "設備 OEM → MRO 零件 → 車隊金融 → 重貨物流 → 流量。同業租賃對手只進對手弧（CAT／DE 是供應不是對手）。",
-        "description_en": "Equipment OEMs → MRO parts → fleet finance → heavy logistics → traffic. Peer rental fleets stay rivals only — CAT/DE are suppliers, not rivals.",
+    # AerCap-class aircraft lessor (not CAT/steel industrials pad).
+    "aircraft-leasing-v1": {
+        "label_zh": "航空機隊租賃價值鏈",
+        "label_en": "Aircraft leasing value chain",
+        "description_zh": "機隊 OEM → 航材 MRO → 航司承租人 → 機隊金融 → 資產保險。同業 AL 只進對手弧。",
+        "description_en": "Fleet OEMs → parts/MRO → airline lessees → fleet finance → asset insurance. Peer lessors stay rivals only.",
         "stages": [
-            {"id": "equipment-oem", "order": 1, "label_zh": "工程設備 OEM", "label_en": "Equipment OEMs", "summary_zh": "承包商常用工程／起重設備製造商。", "summary_en": "Construction and lift equipment manufacturers."},
-            {"id": "parts-mro", "order": 2, "label_zh": "MRO／零件", "label_en": "Parts / MRO", "summary_zh": "車隊保養工業零件與 MRO 通路。", "summary_en": "Fleet-maintenance industrial parts and MRO."},
-            {"id": "fleet-finance", "order": 3, "label_zh": "車隊／營運金融", "label_en": "Fleet / working-capital finance", "summary_zh": "設備車隊與營運資金融資鄰近。", "summary_en": "Fleet and working-capital finance adjacency."},
-            {"id": "logistics", "order": 4, "label_zh": "重貨物流", "label_en": "Heavy logistics", "summary_zh": "設備調撥與重貨運輸。", "summary_en": "Equipment repositioning and heavy haul."},
-            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與數位廣告獲客（非對手租賃墊）。", "summary_en": "Search and digital acquisition — not rival rental pads."},
+            {"id": "fleet-oem", "order": 1, "label_zh": "機體／發動機 OEM", "label_en": "Airframe / engine OEMs", "summary_zh": "窄體／寬體機體與發動機製造商（Airbus 未進美股 ≥$5B 宇宙則不硬塞）。", "summary_en": "Narrow/widebody airframe and engine OEMs (no fake Airbus pad below US floor)."},
+            {"id": "parts-mro", "order": 2, "label_zh": "航材／系統 MRO", "label_en": "Parts / systems MRO", "summary_zh": "航材、系統與航電 MRO 鄰近。", "summary_en": "Aero parts, systems, and avionics MRO adjacency."},
+            {"id": "airline-lessees", "order": 3, "label_zh": "航司承租人", "label_en": "Airline lessees", "summary_zh": "主要航司承租客戶（非對手租賃商）。", "summary_en": "Major airline lessee customers — not rival lessors."},
+            {"id": "fleet-finance", "order": 4, "label_zh": "機隊／航空金融", "label_en": "Fleet / aviation finance", "summary_zh": "機隊購置與航空金融鄰近。", "summary_en": "Fleet acquisition and aviation-finance adjacency."},
+            {"id": "asset-insurance", "order": 5, "label_zh": "機隊資產／責任險", "label_en": "Fleet asset / liability insurance", "summary_zh": "機隊資產與航空責任險鄰近。", "summary_en": "Fleet-asset and aviation-liability insurance adjacency."},
         ],
     },
     "aerospace-defense-v1": {
@@ -2802,72 +2802,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    # Batch 21 — creative/media agencies (not DSP/adtech; not F&B discretionary pad)
-    "ad-agency-v1": {
-        "label_zh": "廣告代理價值鏈",
-        "label_en": "Advertising-agency value chain",
-        "description_zh": "品牌客戶 → 媒體版位 → 數據／身分 → 創意工具 → 成效測量。",
-        "description_en": "Brand advertisers → media inventory → data/identity → creative tools → measurement.",
-        "stages": [
-            {"id": "advertisers", "order": 1, "label_zh": "品牌廣告主", "label_en": "Brand advertisers", "summary_zh": "消費品牌客戶 brief／預算。", "summary_en": "CPG and brand client briefs/budgets."},
-            {"id": "media", "order": 2, "label_zh": "媒體版位", "label_en": "Media inventory", "summary_zh": "搜尋、社群與零售媒體版位。", "summary_en": "Search, social, and retail media inventory."},
-            {"id": "data", "order": 3, "label_zh": "數據／身分", "label_en": "Data / identity", "summary_zh": "受眾數據與身分圖譜。", "summary_en": "Audience data and identity graphs."},
-            {"id": "creative-tools", "order": 4, "label_zh": "創意／製作工具", "label_en": "Creative / production tools", "summary_zh": "設計軟體與行銷服務平台。", "summary_en": "Design software and marketing-services platforms."},
-            {"id": "measurement", "order": 5, "label_zh": "成效測量", "label_en": "Measurement", "summary_zh": "曝光與歸因測量。", "summary_en": "Reach and attribution measurement."},
-        ],
-    },
-    "toy-entertainment-v1": {
-        "label_zh": "玩具／娛樂 IP 價值鏈",
-        "label_en": "Toy / entertainment-IP value chain",
-        "description_zh": "塑料／化工原料 → 娛樂授權 → 零售通路 → 支付 → 行銷獲客。",
-        "description_en": "Plastics/chemicals → entertainment licensing → retail → payments → marketing.",
-        "stages": [
-            {"id": "materials", "order": 1, "label_zh": "塑料／化工原料", "label_en": "Plastics / chemicals", "summary_zh": "玩具塑料與化學原料。", "summary_en": "Toy plastics and chemical inputs."},
-            {"id": "licensing", "order": 2, "label_zh": "娛樂授權", "label_en": "Entertainment licensing", "summary_zh": "影視／串流 IP 授權夥伴。", "summary_en": "Film/stream IP licensing partners."},
-            {"id": "retail", "order": 3, "label_zh": "零售通路", "label_en": "Retail", "summary_zh": "量販與電商玩具通路。", "summary_en": "Mass and e-comm toy channels."},
-            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
-            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
-        ],
-    },
-    "fitness-club-v1": {
-        "label_zh": "健身會所價值鏈",
-        "label_en": "Fitness-club value chain",
-        "description_zh": "據點／地主 → 設備／暖通 → 營運供應 → 支付 → 行銷獲客。",
-        "description_en": "Sites/landlords → equipment/HVAC → facility ops → payments → marketing.",
-        "stages": [
-            {"id": "sites", "order": 1, "label_zh": "據點／地主", "label_en": "Sites / landlords", "summary_zh": "商場與零售地產據點。", "summary_en": "Mall and retail-site landlords."},
-            {"id": "equipment", "order": 2, "label_zh": "設備／暖通", "label_en": "Equipment / HVAC", "summary_zh": "會所設備與樓宇系統。", "summary_en": "Club equipment and building systems."},
-            {"id": "ops", "order": 3, "label_zh": "營運供應", "label_en": "Facility ops", "summary_zh": "清潔、制服與設施服務。", "summary_en": "Cleaning, uniforms, facility services."},
-            {"id": "payments", "order": 4, "label_zh": "支付／會籍", "label_en": "Payments / membership", "summary_zh": "會籍扣款與卡支付。", "summary_en": "Membership billing and card rails."},
-            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
-        ],
-    },
-    "funeral-services-v1": {
-        "label_zh": "殯葬服務價值鏈",
-        "label_en": "Funeral-services value chain",
-        "description_zh": "預需壽險 → 設施服務 → 物流 → 支付 → 行銷獲客。",
-        "description_en": "Preneed life insurance → facility services → logistics → payments → marketing.",
-        "stages": [
-            {"id": "preneed-insurance", "order": 1, "label_zh": "預需壽險", "label_en": "Preneed life insurance", "summary_zh": "預需合約與壽險信託。", "summary_en": "Preneed contracts and life-insurance trusts."},
-            {"id": "facilities", "order": 2, "label_zh": "設施服務", "label_en": "Facility services", "summary_zh": "清潔、設施與營運供應。", "summary_en": "Cleaning and facility-ops supply."},
-            {"id": "logistics", "order": 3, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "運輸與物流網路。", "summary_en": "Transport and logistics networks."},
-            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
-            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
-        ],
-    },
-    "home-warranty-v1": {
-        "label_zh": "家居保固價值鏈",
-        "label_en": "Home-warranty value chain",
-        "description_zh": "暖通／設備 OEM → 產險資本 → 軟體營運 → 支付 → 行銷獲客。",
-        "description_en": "HVAC/equipment OEMs → P&C capital → ops software → payments → marketing.",
-        "stages": [
-            {"id": "equipment-oem", "order": 1, "label_zh": "暖通／設備 OEM", "label_en": "HVAC / equipment OEMs", "summary_zh": "受保固的家電與暖通設備。", "summary_en": "Covered appliances and HVAC equipment."},
-            {"id": "insurance", "order": 2, "label_zh": "產險／資本", "label_en": "P&C / capital", "summary_zh": "產險與風險資本鄰近。", "summary_en": "P&C and risk-capital adjacency."},
-            {"id": "software", "order": 3, "label_zh": "軟體／工單", "label_en": "Software / work orders", "summary_zh": "派工與客戶軟體。", "summary_en": "Dispatch and customer software."},
-            {"id": "payments", "order": 4, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組織支付。", "summary_en": "Card rails."},
-            {"id": "marketing", "order": 5, "label_zh": "行銷／流量", "label_en": "Marketing / traffic", "summary_zh": "搜尋與社群獲客。", "summary_en": "Search and social acquisition."},
-        ],
-    },
     "tax-pro-services-v1": {
         "label_zh": "稅務／專業服務價值鏈",
         "label_en": "Tax / professional-services value chain",
@@ -3461,20 +3395,6 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與房產資訊流量。", "summary_en": "Search, social, and housing-info traffic."},
         ],
     },
-    # Batch 23 — factory-built / modular homes (not site-built DHI pad; not F&B CD-v1)
-    "manufactured-housing-v1": {
-        "label_zh": "製造／組合住宅價值鏈",
-        "label_en": "Manufactured / modular housing value chain",
-        "description_zh": "結構材 → 飾面／系統 → 交屋物流 → 消費／住宅融資 → 購屋流量。",
-        "description_en": "Structural supply → finishes/systems → delivery logistics → consumer/housing finance → homebuyer traffic.",
-        "stages": [
-            {"id": "lumber-structural", "order": 1, "label_zh": "木材／結構供應", "label_en": "Lumber / structural supply", "summary_zh": "木材、結構板與建材經銷貨源。", "summary_en": "Lumber, panels, and building-products distributor supply."},
-            {"id": "finishes-systems", "order": 2, "label_zh": "飾面／建築系統", "label_en": "Finishes / building systems", "summary_zh": "隔熱、五金與塗料飾面。", "summary_en": "Insulation, fixtures, and coatings."},
-            {"id": "logistics", "order": 3, "label_zh": "交屋／重貨物流", "label_en": "Delivery / heavy logistics", "summary_zh": "工廠至基地的重貨配送。", "summary_en": "Factory-to-site heavy delivery."},
-            {"id": "finance", "order": 4, "label_zh": "消費／住宅融資", "label_en": "Consumer / housing finance", "summary_zh": "車貸式／消費金融與銀行按揭鄰近。", "summary_en": "Consumer finance and mortgage-bank adjacency."},
-            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與房產資訊流量。", "summary_en": "Search, social, and housing-info traffic."},
-        ],
-    },
     "installed-building-products-v1": {
         "label_zh": "安裝建材承包價值鏈",
         "label_en": "Installed building products value chain",
@@ -3577,19 +3497,6 @@ MODELS: dict[str, dict] = {
             {"id": "payments", "order": 6, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊支付軌道。", "summary_en": "Card rails and travel payment rails."},
         ],
     },
-    "restaurant-chain-v1": {
-        "label_zh": "連鎖餐飲價值鏈",
-        "label_en": "Restaurant chain value chain",
-        "description_zh": "餐飲食材配送 → 飲料 CPG → POS／外送科技 → 支付 → 流量。對手餐廳不上階段；非球鞋／迪士尼／酒店 peer 墊。",
-        "description_en": "Foodservice distribution → beverage CPG → POS/delivery tech → payments → traffic. Peer restaurants stay rivals only — not sneaker/Disney/hotel peer pads.",
-        "stages": [
-            {"id": "foodservice-dist", "order": 1, "label_zh": "餐飲食材配送", "label_en": "Foodservice distribution", "summary_zh": "冷鏈與餐飲批發配送。", "summary_en": "Cold-chain and foodservice wholesale distributors."},
-            {"id": "beverage-cpg", "order": 2, "label_zh": "飲料 CPG", "label_en": "Beverage CPG", "summary_zh": "碳酸／機能飲料供應（RTD 對手只列 rival）。", "summary_en": "Soft-drink / functional beverage supply (RTD rivals stay rivals-only)."},
-            {"id": "merchant-tech", "order": 3, "label_zh": "POS／外送科技", "label_en": "POS / delivery tech", "summary_zh": "餐廳 POS 與外送市集通路。", "summary_en": "Restaurant POS and delivery marketplace channels."},
-            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與餐飲收單。", "summary_en": "Card rails and restaurant acquiring."},
-            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技獲客。", "summary_en": "Search, social, and ad-tech acquisition."},
-        ],
-    },
     "hotel-brand-v1": {
         "label_zh": "酒店品牌／管理價值鏈",
         "label_en": "Hotel brand / management value chain",
@@ -3601,33 +3508,6 @@ MODELS: dict[str, dict] = {
             {"id": "distribution", "order": 3, "label_zh": "OTA／訂房通路", "label_en": "OTA / booking channels", "summary_zh": "線上旅行社與替代住宿通路。", "summary_en": "OTAs and alternative-stay booking channels."},
             {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊支付。", "summary_en": "Card rails and travel payments."},
             {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群流量（OTA 已在通路段）。", "summary_en": "Search and social traffic (OTAs live on distribution)."},
-        ],
-    },
-    # Batch 22 — China-major restaurant / hotel ADRs (not US F&B discretionary pad)
-    "china-restaurant-v1": {
-        "label_zh": "中國餐飲連鎖價值鏈",
-        "label_en": "China restaurant-chain value chain",
-        "description_zh": "中港食材 → 快遞／冷鏈 → 商場地主據點 → 銀行／支付 → 中國流量獲客。",
-        "description_en": "Greater-China food inputs → express/cold-chain → mall/landlord sites → banks/payments → China traffic.",
-        "stages": [
-            {"id": "inputs", "order": 1, "label_zh": "中港食材／飲料", "label_en": "Greater-China food / beverage", "summary_zh": "乳品、方便麵與休閒食品供應。", "summary_en": "Dairy, noodles, and snack supply."},
-            {"id": "logistics", "order": 2, "label_zh": "快遞／冷鏈物流", "label_en": "Express / cold-chain logistics", "summary_zh": "中國快遞與倉配網絡。", "summary_en": "China express and fulfillment networks."},
-            {"id": "stores", "order": 3, "label_zh": "商場／地主據點", "label_en": "Mall / landlord sites", "summary_zh": "港口商場與住宅／商辦地主。", "summary_en": "Mall and residential/commercial landlords."},
-            {"id": "payments", "order": 4, "label_zh": "銀行／支付", "label_en": "Banks / payments", "summary_zh": "銀行與保險科技支付鄰近。", "summary_en": "Bank and insurtech payment adjacency."},
-            {"id": "traffic", "order": 5, "label_zh": "中國流量／行銷", "label_en": "China traffic / marketing", "summary_zh": "社群、短影音與搜尋獲客（非美系搜尋墊）。", "summary_en": "Social, short-video, and search acquisition (not US search pad)."},
-        ],
-    },
-    "china-hotel-v1": {
-        "label_zh": "中國酒店連鎖價值鏈",
-        "label_en": "China hotel-chain value chain",
-        "description_zh": "清潔／耗材 → 物流 → 中國地主 → 銀行／支付 → OTA／本地生活流量。",
-        "description_en": "Cleaning/supplies → logistics → China landlords → banks/payments → OTA/local-life traffic.",
-        "stages": [
-            {"id": "inputs", "order": 1, "label_zh": "清潔／個護耗材", "label_en": "Cleaning / personal-care supplies", "summary_zh": "客房清潔與個護耗材鄰近供應。", "summary_en": "Housekeeping and personal-care adjacency."},
-            {"id": "logistics", "order": 2, "label_zh": "物流／運力", "label_en": "Logistics / capacity", "summary_zh": "快遞與海運運力鄰近。", "summary_en": "Express and ocean capacity adjacency."},
-            {"id": "stores", "order": 3, "label_zh": "中國地主／物業", "label_en": "China landlords / property", "summary_zh": "住宅與商辦物業夥伴據點。", "summary_en": "Residential and commercial property partners."},
-            {"id": "payments", "order": 4, "label_zh": "銀行／支付", "label_en": "Banks / payments", "summary_zh": "銀行與保險科技支付鄰近。", "summary_en": "Bank and insurtech payment adjacency."},
-            {"id": "traffic", "order": 5, "label_zh": "OTA／本地生活流量", "label_en": "OTA / local-life traffic", "summary_zh": "攜程、社群與到店流量（非美系搜尋墊）。", "summary_en": "Trip.com, social, and local-life traffic (not US search pad)."},
         ],
     },
     "cruise-line-v1": {
@@ -3710,20 +3590,6 @@ MODELS: dict[str, dict] = {
             {"id": "property-ops-supplies", "order": 3, "label_zh": "房務／清潔耗材", "label_en": "Property ops / cleaning supplies", "summary_zh": "住宿與物業清潔耗材。", "summary_en": "Lodging and property cleaning supplies."},
             {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊支付。", "summary_en": "Card rails and travel payments."},
             {"id": "traffic", "order": 5, "label_zh": "流量／訂房", "label_en": "Traffic / booking", "summary_zh": "搜尋、社群與 OTA 流量。", "summary_en": "Search, social, and OTA traffic."},
-        ],
-    },
-    # Travel+Leisure-class vacation ownership / timeshare (not hotel brand or F&B pad).
-    "vacation-ownership-v1": {
-        "label_zh": "度假所有權／分時度假價值鏈",
-        "label_en": "Vacation ownership / timeshare value chain",
-        "description_zh": "房務耗材 → 餐飲配送 → 消費分期金融 → 支付 → 流量。同業 VAC／HGV 只進對手弧（非酒店品牌／OTA 墊）。",
-        "description_en": "Property ops supplies → foodservice → consumer installment finance → payments → traffic. Peer timeshare clubs stay rivals only — not hotel-brand or OTA pads.",
-        "stages": [
-            {"id": "property-ops-supplies", "order": 1, "label_zh": "房務／清潔耗材", "label_en": "Property ops / cleaning supplies", "summary_zh": "俱樂部／度假屋清潔與個護耗材。", "summary_en": "Club and villa housekeeping supplies."},
-            {"id": "foodservice-dist", "order": 2, "label_zh": "餐飲配送", "label_en": "Foodservice distribution", "summary_zh": "度假村餐飲食材配送。", "summary_en": "Resort F&B foodservice distributors."},
-            {"id": "consumer-finance", "order": 3, "label_zh": "消費分期／應收金融", "label_en": "Consumer installment / receivables finance", "summary_zh": "度假所有權分期與消費信貸鄰近。", "summary_en": "Vacation-ownership installment and consumer-credit adjacency."},
-            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊收單。", "summary_en": "Card rails and travel acquiring."},
-            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群獲客（非對手酒店／OTA 名單）。", "summary_en": "Search and social acquisition — not rival hotel/OTA pads."},
         ],
     },
 
@@ -4171,19 +4037,6 @@ MODELS: dict[str, dict] = {
         ],
     },
 
-    "cre-services-v1": {
-        "label_zh": "房地產服務／經紀價值鏈",
-        "label_en": "Commercial real-estate services value chain",
-        "description_zh": "物業科技 SaaS → 資本市場 → 產險 → 支付 → 流量。對手經紀／數據台不上階段；非 F&B／酒店消費墊。",
-        "description_en": "Proptech SaaS → capital markets → P&C insurance → payments → traffic. Peer brokers/data platforms stay rivals only — not F&B/hotel discretionary pads.",
-        "stages": [
-            {"id": "proptech-saas", "order": 1, "label_zh": "物業科技 SaaS", "label_en": "Proptech SaaS", "summary_zh": "經紀／物業軟體工具（非對手數據台）。", "summary_en": "Brokerage/property software tools — not rival data platforms."},
-            {"id": "capital-markets", "order": 2, "label_zh": "資本市場／融資", "label_en": "Capital markets / financing", "summary_zh": "交易融資與投行／銀行。", "summary_en": "Deal financing and investment/commercial banks."},
-            {"id": "insurance", "order": 3, "label_zh": "產險／風險", "label_en": "P&C insurance / risk", "summary_zh": "商辦產險與風險鄰近。", "summary_en": "Commercial P&C and risk adjacency."},
-            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與收單。", "summary_en": "Card rails and acquiring."},
-            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋、社群與廣告科技。", "summary_en": "Search, social, and ad-tech acquisition."},
-        ],
-    },
     "housing-brokerage-v1": {
         "label_zh": "住房經紀／交易價值鏈",
         "label_en": "Housing brokerage / transaction value chain",
@@ -4564,7 +4417,7 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
     ("Technology", "Solar"): "industrials-v1",
     ("Technology", "Electronics & Computer Distribution"): "hardware-value-chain-v1",
     ("Communication Services", "Publishing"): "entertainment-v1",
-    ("Communication Services", "Advertising Agencies"): "ad-agency-v1",  # holding agencies — not DSP/adtech
+    ("Communication Services", "Advertising Agencies"): "consumer-discretionary-v1",  # agencies, not platforms
     ("Energy", "Oil & Gas Drilling"): "energy-integrated-v1",
     ("Energy", "Uranium"): "energy-integrated-v1",
     ("Energy", "Coal"): "energy-integrated-v1",
@@ -4612,10 +4465,6 @@ TICKER_MODEL: dict[str, str] = {
     # Batch 16 — platform mega; GOOG Class C seed (universe lists GOOGL)
     "GOOG": "internet-platform-v1",
     "META": "internet-platform-v1",
-    # Batch 19 — social platforms; drop streaming pad content (SPOT stage∩rival)
-    "SNAP": "internet-platform-v1",
-    "PINS": "internet-platform-v1",
-    "RDDT": "internet-platform-v1",
     # AMZN stays ecommerce-retail-v1 (fulfillment/last-mile); cloud rivals stay rivals-only
     # Mid-mega ($50–100B) specialty overrides
     "TEL": "hardware-value-chain-v1",  # TE Connectivity — components, not fabless silicon
@@ -4647,9 +4496,8 @@ TICKER_MODEL: dict[str, str] = {
     "ZTO": "express-logistics-v1",
     "YMM": "freight-platform-v1",
     # China lodging / QSR / brokerage / broker / fintech
-    "YUMC": "china-restaurant-v1",  # China KFC/Pizza Hut ops — not US F&B discretionary pad
-    "HTHT": "china-hotel-v1",  # H World China hotels — not US F&B pad
-    "ATAT": "china-hotel-v1",  # Atour China midscale hotels
+    "YUMC": "consumer-discretionary-v1",
+    "HTHT": "consumer-discretionary-v1",
     "FUTU": "capital-markets-v1",
     "LU": "payments-v1",
     # Batch 6 apparel/footwear/luxury/off-price/mass (DCF-182) — not F&B discretionary / CE ecommerce pad
@@ -4669,24 +4517,11 @@ TICKER_MODEL: dict[str, str] = {
     "TGT": "mass-merchandise-retail-v1",
     "COST": "mass-merchandise-retail-v1",
     "DAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
-    "CVNA": "auto-dealer-v1",  # online/physical auto retail — not F&B discretionary pad
+    "CVNA": "consumer-discretionary-v1",
     "RCL": "cruise-line-v1",  # cruise — not F&B discretionary pad
     "CCL": "cruise-line-v1",
     "NCLH": "cruise-line-v1",
     "VIK": "cruise-line-v1",
-    # Batch 17 restaurants — off consumer-discretionary peer-as-stage pad
-    "MCD": "restaurant-chain-v1",
-    "SBUX": "restaurant-chain-v1",
-    "CMG": "restaurant-chain-v1",
-    "YUM": "restaurant-chain-v1",
-    "QSR": "restaurant-chain-v1",
-    "DRI": "restaurant-chain-v1",
-    "DPZ": "restaurant-chain-v1",
-    "TXRH": "restaurant-chain-v1",
-    "EAT": "restaurant-chain-v1",
-    "BROS": "restaurant-chain-v1",
-    "CAVA": "restaurant-chain-v1",
-    "CAKE": "restaurant-chain-v1",
     "MAR": "hotel-brand-v1",  # hotel brand/mgmt — not F&B pad
     "HLT": "hotel-brand-v1",
     "IHG": "hotel-brand-v1",
@@ -4699,7 +4534,6 @@ TICKER_MODEL: dict[str, str] = {
     "CZR": "casino-resort-v1",
     "BYD": "casino-resort-v1",
     "MTN": "ski-resort-v1",  # ski resort — not casino peer pad
-    "TNL": "vacation-ownership-v1",  # timeshare / vacation ownership — not F&B CD pad
     # Batch 5 entertainment (DCF-189) — rival studios off production; WMG = label→DSP
     "NFLX": "svod-streaming-v1",
     "DIS": "studio-parks-v1",
@@ -4769,17 +4603,8 @@ TICKER_MODEL: dict[str, str] = {
     "INGR": "nutrition-ingredients-v1",
     "IFF": "nutrition-ingredients-v1",
     # Bugbot specialty model overrides (remaining universe)
-    "AER": "industrials-v1",  # aircraft lessor — rivals via aviation-lessor group
-    "URI": "equipment-rental-v1",  # construction equipment rental — not CAT/DE industrials pad
-    "SUNB": "equipment-rental-v1",
-    "HRI": "equipment-rental-v1",  # Herc — live peer after HEES delisting (H&E acquired Jun 2025)
+    "AER": "aircraft-leasing-v1",  # aircraft lessor — not CAT/steel industrials pad
     "BEKE": "housing-brokerage-v1",  # China housing brokerage — not disc hospitality
-    # Batch 18 CRE / brokerage / property services — off consumer-discretionary pad
-    "CBRE": "cre-services-v1",
-    "JLL": "cre-services-v1",
-    "CSGP": "cre-services-v1",
-    "COMP": "cre-services-v1",
-    "FSV": "cre-services-v1",
     "AWK": "utilities-v1",
     "ATO": "utilities-v1",
     "BAP": "bank-diversified-v1",
@@ -4816,6 +4641,7 @@ TICKER_MODEL: dict[str, str] = {
     "ALLE": "door-hardware-v1",  # door hardware / electronic access — not monitored-security HVAC peers
     "ASTS": "satellite-to-phone-v1",
     "BC": "marine-recreation-v1",
+    "CAKE": "consumer-discretionary-v1",
     "AAL": "passenger-airline-v1",  # network carrier — not F&B discretionary pad
     "UAL": "passenger-airline-v1",
     "LUV": "passenger-airline-v1",  # US LCC — same external cost chain
@@ -4831,9 +4657,6 @@ TICKER_MODEL: dict[str, str] = {
     "PHM": "residential-homebuilder-v1",
     "NVR": "residential-homebuilder-v1",
     "TOL": "residential-homebuilder-v1",
-    # Batch 23 — manufactured/modular homes (not site-built; not F&B CD-v1)
-    "CVCO": "manufactured-housing-v1",
-    "SKY": "manufactured-housing-v1",
     "IBP": "installed-building-products-v1",
     "BLDR": "building-products-distribution-v1",
     "QXO": "building-products-distribution-v1",
@@ -4875,14 +4698,6 @@ TICKER_MODEL: dict[str, str] = {
     "ARES": "asset-mgmt-v1",  # alt managers
     "ANDG": "tax-pro-services-v1",
     "HRB": "tax-pro-services-v1",  # consumer tax prep — peers INTU; not SCI/FTDR personal-services
-    # Batch 21 — residual CD-v1 / wrong-concept splits
-    "OMC": "ad-agency-v1",
-    "WPP": "ad-agency-v1",
-    "LAMR": "outdoor-advertising-v1",  # billboard REIT — not tower/proptech reit-v1
-    "HAS": "toy-entertainment-v1",  # toys/IP — not fitness/sporting leisure pad
-    "LTH": "fitness-club-v1",  # premium gyms — not toy/sporting leisure pad
-    "SCI": "funeral-services-v1",  # deathcare — not tax/home-warranty personal-services
-    "FTDR": "home-warranty-v1",  # home warranties — not funeral/tax
     "FCN": "it-services-v1",  # consulting / forensic advisory — peers BAH/EFX, not only ANDG
     "AR": "energy-gas-ep-v1",  # pure-play gas E&P — OFS / midstream / offtake; rivals stay rivals
     "EQT": "energy-gas-ep-v1",
@@ -5050,37 +4865,6 @@ HUB_STAGE_SUMMARY_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         "gaming-systems": {
             "summary_zh": "外部角子機、HRM 與賭桌系統供應商（自有 Exacta／United Tote 不進此階段）。",
             "summary_en": "External slot, HRM, and table systems (owned Exacta/United Tote stay off this stage).",
-        },
-    },
-    # Batch 18 — hub player overrides that reshape stage meaning (keep stage ids stable)
-    "FSV": {
-        "proptech-saas": {
-            "label_zh": "設施／清潔供應",
-            "label_en": "Facility / cleaning supplies",
-            "summary_zh": "物業清潔、制服與害蟲防治供應（非經紀 SaaS）。",
-            "summary_en": "Property cleaning, uniforms, and pest-control supply — not brokerage SaaS.",
-        },
-    },
-    "CSGP": {
-        "proptech-saas": {
-            "label_zh": "雲／機房基礎設施",
-            "label_en": "Cloud / data-center infra",
-            "summary_zh": "雲與資料中心基礎設施（CRE 數據平台運轉）。",
-            "summary_en": "Cloud and data-center infrastructure for the CRE data platform.",
-        },
-        "capital-markets": {
-            "label_zh": "金融數據／市場基礎設施",
-            "label_en": "Financial data / market infra",
-            "summary_zh": "金融數據與交易所基礎設施鄰近（非投行融資墊）。",
-            "summary_en": "Financial-data and exchange-infra adjacency — not investment-bank financing pads.",
-        },
-    },
-    "COMP": {
-        "capital-markets": {
-            "label_zh": "按揭／交易銀行",
-            "label_en": "Mortgage / transaction banks",
-            "summary_zh": "住宅按揭與交易結算銀行。",
-            "summary_en": "Residential mortgage and transaction banks.",
         },
     },
 }
