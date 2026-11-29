@@ -3,15 +3,15 @@
   "ticker": "YPF",
   "updatedAt": "2026-11-29",
   "basis": "lastTradingDayCloseVsPriorClose",
-  "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions). Missing tickers stay null. No live FMP per pageview.",
-  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
+  "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions) except YPF hub = WASO × last close (screener float was ~10× inflated). Missing tickers stay null. No live FMP per pageview.",
+  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。YPF 本檔改用加權平均股數×收盤（清單流通股曾放大約十倍）。缺資料維持 null，不造假。頁面不打即時 FMP。",
   "quotes": {
     "YPF": {
       "ticker": "YPF",
       "price": 31.85,
       "previousClose": 31.45,
       "changePct": 1.272,
-      "mcap": 125253.6,
+      "mcap": 12538.3,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
