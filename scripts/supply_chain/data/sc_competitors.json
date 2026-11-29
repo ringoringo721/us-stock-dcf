@@ -10343,29 +10343,24 @@
   ],
   "ODFL": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "SAIA",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KNX",
+      "卡車貨運／區域對手",
+      "Trucking / regional rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "XPO",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／卡車貨運鄰近對手",
+      "Intermodal / trucking adjacency rival"
     ]
   ],
   "TER": [
@@ -14657,29 +14652,24 @@
   ],
   "XPO": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "ODFL",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "SAIA",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KNX",
+      "卡車貨運／區域對手",
+      "Trucking / regional rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／卡車貨運鄰近對手",
+      "Intermodal / trucking adjacency rival"
     ]
   ],
   "PS": [
@@ -23919,29 +23909,24 @@
   ],
   "SAIA": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "ODFL",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "美國零擔／卡車貨運對手",
+      "US LTL / trucking rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KNX",
+      "卡車貨運／區域對手",
+      "Trucking / regional rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／卡車貨運鄰近對手",
+      "Intermodal / trucking adjacency rival"
     ]
   ],
   "COLB": [
