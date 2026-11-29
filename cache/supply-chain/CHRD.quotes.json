@@ -56,22 +56,22 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "PAA": {
-      "ticker": "PAA",
-      "price": 23.66,
-      "previousClose": 23.52,
-      "changePct": 0.595,
-      "mcap": 16749.8,
-      "currency": "USD",
-      "asOf": "2026-11-27",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "WMB": {
       "ticker": "WMB",
       "price": 67.13,
       "previousClose": 66.45,
       "changePct": 1.023,
       "mcap": 83925.9,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "HESM": {
+      "ticker": "HESM",
+      "price": 30.01,
+      "previousClose": 29.69,
+      "changePct": 1.078,
+      "mcap": 6201.4,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"

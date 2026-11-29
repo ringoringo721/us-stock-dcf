@@ -4712,8 +4712,8 @@
     ],
     "midstream": [
       "ENB",
-      "PAA",
-      "WMB"
+      "WMB",
+      "HESM"
     ],
     "offtake": [
       "VLO",
@@ -4747,7 +4747,7 @@
     "midstream": [
       "WES",
       "PAA",
-      "HESM"
+      "TRGP"
     ],
     "offtake": [
       "MPC",

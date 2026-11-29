@@ -66,12 +66,12 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "HESM": {
-      "ticker": "HESM",
-      "price": 30.01,
-      "previousClose": 29.69,
-      "changePct": 1.078,
-      "mcap": 6201.4,
+    "TRGP": {
+      "ticker": "TRGP",
+      "price": 280.55,
+      "previousClose": 285.53,
+      "changePct": -1.744,
+      "mcap": 60193.1,
       "currency": "USD",
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"

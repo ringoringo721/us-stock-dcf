@@ -78,19 +78,19 @@
           "exchange": "NYSE"
         },
         {
-          "ticker": "PAA",
-          "name_en": "Plains All American Pipeline, L.P.",
-          "name_zh": "PAA",
-          "role_zh": "PAA：中游集輸／管網代表性玩家",
-          "role_en": "Plains All American Pipeline, L.P.: representative player in Midstream gathering / pipelines",
-          "exchange": "NASDAQ"
-        },
-        {
           "ticker": "WMB",
           "name_en": "Williams",
           "name_zh": "威廉斯公司",
           "role_zh": "威廉斯公司：中游集輸／管網代表性玩家",
           "role_en": "Williams: representative player in Midstream gathering / pipelines",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "HESM",
+          "name_en": "Hess Midstream LP",
+          "name_zh": "Hess Midstream LP",
+          "role_zh": "Hess Midstream LP：中游集輸／管網代表性玩家",
+          "role_en": "Hess Midstream LP: representative player in Midstream gathering / pipelines",
           "exchange": "NYSE"
         }
       ]
