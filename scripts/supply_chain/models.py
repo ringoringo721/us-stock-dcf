@@ -4489,6 +4489,19 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
         ],
     },
+    "us-intermodal-v1": {
+        "label_zh": "美國聯運／卡車聯運價值鏈",
+        "label_en": "US intermodal / truck-rail value chain",
+        "description_zh": "鐵路聯運夥伴 → 卡車製造 → 燃油 → 零售貨主 → 零件／MRO。同業聯運／卡運對手只進對手弧（非 CAT／鋼材墊；非 UPS／FDX 快遞弧；鐵路是夥伴不是對手）。",
+        "description_en": "Rail intermodal partners → truck manufacturing → fuel → retail shippers → parts / MRO. Peer intermodal / trucking rivals stay rivals only — not a CAT/steel pad, not a UPS/FDX express arc, and Class I rails are partners not rivals.",
+        "stages": [
+            {"id": "rail-partners", "order": 1, "label_zh": "鐵路聯運夥伴", "label_en": "Rail intermodal partners", "summary_zh": "一級鐵路聯運運力夥伴（非對手）。", "summary_en": "Class I intermodal capacity partners — not rivals."},
+            {"id": "truck-oem", "order": 2, "label_zh": "卡車製造商", "label_en": "Truck manufacturers", "summary_zh": "重卡與商用車製造。", "summary_en": "Heavy-duty and commercial truck manufacturing."},
+            {"id": "fuel", "order": 3, "label_zh": "燃油", "label_en": "Fuel", "summary_zh": "柴油與車隊燃油鄰近。", "summary_en": "Diesel and fleet-fuel adjacency."},
+            {"id": "shippers", "order": 4, "label_zh": "零售／出貨貨主", "label_en": "Retail / shipper customers", "summary_zh": "大型零售出貨客戶。", "summary_en": "Large retail shippers."},
+            {"id": "parts-mro", "order": 5, "label_zh": "零件／維修耗材", "label_en": "Parts / MRO", "summary_zh": "工業零件與 MRO 通路。", "summary_en": "Industrial parts and MRO channels."},
+        ],
+    },
 }
 
 
@@ -5083,6 +5096,7 @@ TICKER_MODEL: dict[str, str] = {
     "EXPD": "us-freight-broker-v1",
     "CHRW": "us-freight-broker-v1",
     "GXO": "us-freight-broker-v1",
+    "JBHT": "us-intermodal-v1",
 }
 
 
