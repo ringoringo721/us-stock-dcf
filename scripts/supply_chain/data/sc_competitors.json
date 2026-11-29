@@ -7842,28 +7842,23 @@
   "WM": [
     [
       "RSG",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "WCN",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
+    ],
+    [
+      "GFL",
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "CLH",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CWST",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "SRCL",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ]
   ],
   "CTAS": [
@@ -7896,28 +7891,23 @@
   "RSG": [
     [
       "WM",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "WCN",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
+    ],
+    [
+      "GFL",
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "CLH",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CWST",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "SRCL",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ]
   ],
   "CVE": [
@@ -8335,28 +8325,23 @@
   "WCN": [
     [
       "WM",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "RSG",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
+    ],
+    [
+      "GFL",
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "CLH",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CWST",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "SRCL",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ]
   ],
   "EXC": [
@@ -16772,28 +16757,23 @@
   "GFL": [
     [
       "WM",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "RSG",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "WCN",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ],
     [
       "CLH",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CWST",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "廢棄物清運／處理對手",
+      "Waste collection / disposal rival"
     ]
   ],
   "JHX": [
@@ -17663,28 +17643,18 @@
   "CLH": [
     [
       "WM",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "危廢／工業廢棄物服務對手",
+      "Hazardous / industrial waste services rival"
     ],
     [
       "RSG",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "危廢／工業廢棄物服務對手",
+      "Hazardous / industrial waste services rival"
     ],
     [
       "WCN",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CWST",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "SRCL",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "危廢／工業廢棄物服務對手",
+      "Hazardous / industrial waste services rival"
     ]
   ],
   "WPC": [
@@ -29283,28 +29253,18 @@
   "CWST": [
     [
       "WM",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "區域廢棄物清運對手",
+      "Regional waste collection rival"
     ],
     [
       "RSG",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "區域廢棄物清運對手",
+      "Regional waste collection rival"
     ],
     [
       "WCN",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "CLH",
-      "廢棄物管理對手",
-      "Waste management rival"
-    ],
-    [
-      "SRCL",
-      "廢棄物管理對手",
-      "Waste management rival"
+      "區域廢棄物清運對手",
+      "Regional waste collection rival"
     ]
   ],
   "BETA": [

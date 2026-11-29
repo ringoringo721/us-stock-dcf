@@ -4215,5 +4215,32 @@
       "META",
       "BKNG"
     ]
+  },
+  "waste-management-v1": {
+    "truck-oem": [
+      "PCAR",
+      "OSK",
+      "F"
+    ],
+    "parts-mro": [
+      "GWW",
+      "FAST",
+      "CMI"
+    ],
+    "fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "treatment-tech": [
+      "VLTO",
+      "XYL",
+      "ECL"
+    ],
+    "fleet-finance": [
+      "BAC",
+      "JPM",
+      "USB"
+    ]
   }
 }

@@ -3,7 +3,7 @@
   "ticker": "CLH",
   "name_en": "Clean Harbors",
   "name_zh": "Clean Harbors",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-29",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,188 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "waste-management-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `waste-management-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "waste-management-v1",
+    "label_zh": "廢棄物管理價值鏈",
+    "label_en": "Waste management value chain",
+    "description_zh": "清運／特種卡車製造商 → MRO 零件／動力 → 燃油 → 處理／污染控制技術 → 車隊金融。同業清運／危廢對手只進對手弧（非 CAT／鋼材工業墊）。",
+    "description_en": "Collection / vocational truck makers → MRO parts / powertrain → fuel → treatment / pollution-control tech → fleet finance. Peer haulers stay rivals only — not a CAT/steel industrials pad."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "truck-oem",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "清運／特種卡車製造商",
+      "label_en": "Collection / vocational truck makers",
+      "summary_zh": "垃圾清運底盤與特種卡車製造商（非發動機專廠）。",
+      "summary_en": "Refuse chassis and vocational truck makers — not engine-only suppliers.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "PCAR",
+          "name_en": "PACCAR",
+          "name_zh": "Paccar",
+          "role_zh": "Paccar：清運／特種卡車製造商代表性玩家",
+          "role_en": "PACCAR: representative player in Collection / vocational truck makers",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "OSK",
+          "name_en": "Oshkosh",
+          "name_zh": "Oshkosh",
+          "role_zh": "Oshkosh：清運／特種卡車製造商代表性玩家",
+          "role_en": "Oshkosh: representative player in Collection / vocational truck makers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "F",
+          "name_en": "Ford",
+          "name_zh": "福特",
+          "role_zh": "福特：清運／特種卡車製造商代表性玩家",
+          "role_en": "Ford: representative player in Collection / vocational truck makers",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "parts-mro",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "MRO／零件／動力",
+      "label_en": "Parts / MRO / powertrain",
+      "summary_zh": "車隊保養零件、MRO 通路與動力總成鄰近。",
+      "summary_en": "Fleet-maintenance parts, MRO, and powertrain adjacency.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
+          "ticker": "GWW",
+          "name_en": "Grainger",
+          "name_zh": "固安捷",
+          "role_zh": "固安捷：MRO／零件／動力代表性玩家",
+          "role_en": "Grainger: representative player in Parts / MRO / powertrain",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
+          "ticker": "FAST",
+          "name_en": "Fastenal",
+          "name_zh": "Fastenal",
+          "role_zh": "Fastenal：MRO／零件／動力代表性玩家",
+          "role_en": "Fastenal: representative player in Parts / MRO / powertrain",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
+          "ticker": "CMI",
+          "name_en": "Cummins",
+          "name_zh": "康明斯",
+          "role_zh": "康明斯：MRO／零件／動力代表性玩家",
+          "role_en": "Cummins: representative player in Parts / MRO / powertrain",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "automation",
+      "id": "fuel",
       "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "燃油／能源",
+      "label_en": "Fuel / energy",
+      "summary_zh": "清運車隊燃油鄰近。",
+      "summary_en": "Collection-fleet fuel adjacency.",
       "players": [
         {
           "ticker": "XOM",
           "name_en": "Exxonmobil",
           "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "role_zh": "埃克森美孚：燃油／能源代表性玩家",
+          "role_en": "Exxonmobil: representative player in Fuel / energy",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "CVX",
+          "name_en": "Chevron",
+          "name_zh": "雪佛龍",
+          "role_zh": "雪佛龍：燃油／能源代表性玩家",
+          "role_en": "Chevron: representative player in Fuel / energy",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "SHEL",
+          "name_en": "Shell",
+          "name_zh": "殼牌",
+          "role_zh": "殼牌：燃油／能源代表性玩家",
+          "role_en": "Shell: representative player in Fuel / energy",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "treatment-tech",
+      "order": 4,
+      "label_zh": "處理／污染控制技術",
+      "label_en": "Treatment / pollution-control tech",
+      "summary_zh": "滲濾液／水與污染控制設備鄰近（非對手清運商）。",
+      "summary_en": "Leachate/water and pollution-control equipment — not rival haulers.",
+      "players": [
+        {
+          "ticker": "VLTO",
+          "name_en": "Veralto",
+          "name_zh": "Veralto",
+          "role_zh": "Veralto：處理／污染控制技術代表性玩家",
+          "role_en": "Veralto: representative player in Treatment / pollution-control tech",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "XYL",
+          "name_en": "Xylem",
+          "name_zh": "賽萊默 (Xylem)",
+          "role_zh": "賽萊默 (Xylem)：處理／污染控制技術代表性玩家",
+          "role_en": "Xylem: representative player in Treatment / pollution-control tech",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "ECL",
+          "name_en": "Ecolab",
+          "name_zh": "藝康集團",
+          "role_zh": "藝康集團：處理／污染控制技術代表性玩家",
+          "role_en": "Ecolab: representative player in Treatment / pollution-control tech",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "fleet-finance",
+      "order": 5,
+      "label_zh": "車隊／營運金融",
+      "label_en": "Fleet / working-capital finance",
+      "summary_zh": "車隊購置與營運資金融資鄰近。",
+      "summary_en": "Fleet acquisition and working-capital finance.",
+      "players": [
+        {
+          "ticker": "BAC",
+          "name_en": "Bank of America",
+          "name_zh": "美國銀行",
+          "role_zh": "美國銀行：車隊／營運金融代表性玩家",
+          "role_en": "Bank of America: representative player in Fleet / working-capital finance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "JPM",
+          "name_en": "JPMorgan Chase & Co.",
+          "name_zh": "摩根大通",
+          "role_zh": "摩根大通：車隊／營運金融代表性玩家",
+          "role_en": "JPMorgan Chase & Co.: representative player in Fleet / working-capital finance",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "USB",
+          "name_en": "U.S. Bancorp",
+          "name_zh": "美國合眾銀行",
+          "role_zh": "美國合眾銀行：車隊／營運金融代表性玩家",
+          "role_en": "U.S. Bancorp: representative player in Fleet / working-capital finance",
           "exchange": "NYSE"
         }
       ]
@@ -202,43 +202,26 @@
     {
       "ticker": "WM",
       "name_en": "Waste Management",
-      "name_zh": "廢品管理 (Waste Management)",
-      "basis_zh": "廢棄物管理對手",
-      "basis_en": "Waste management rival",
+      "name_zh": "Waste Management",
+      "basis_zh": "危廢／工業廢棄物服務對手",
+      "basis_en": "Hazardous / industrial waste services rival",
       "exchange": "NYSE"
     },
     {
       "ticker": "RSG",
       "name_en": "Republic Services",
       "name_zh": "Republic Services",
-      "basis_zh": "廢棄物管理對手",
-      "basis_en": "Waste management rival",
+      "basis_zh": "危廢／工業廢棄物服務對手",
+      "basis_en": "Hazardous / industrial waste services rival",
       "exchange": "NYSE"
     },
     {
       "ticker": "WCN",
       "name_en": "Waste Connections",
       "name_zh": "Waste Connections",
-      "basis_zh": "廢棄物管理對手",
-      "basis_en": "Waste management rival",
+      "basis_zh": "危廢／工業廢棄物服務對手",
+      "basis_en": "Hazardous / industrial waste services rival",
       "exchange": "NYSE"
-    },
-    {
-      "ticker": "CWST",
-      "name_en": "Casella",
-      "name_zh": "Casella",
-      "basis_zh": "廢棄物管理對手",
-      "basis_en": "Waste management rival",
-      "exchange": "NASDAQ"
-    },
-    {
-      "ticker": "SRCL",
-      "name_en": "Stericycle",
-      "name_zh": "Stericycle",
-      "basis_zh": "廢棄物管理對手",
-      "basis_en": "Waste management rival",
-      "exchange": "OTC",
-      "listedInApp": false
     }
   ]
 }
