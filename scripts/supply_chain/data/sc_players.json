@@ -4593,5 +4593,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-truck-oem-v1": {
+    "materials": [
+      "NUE",
+      "FCX",
+      "DOW"
+    ],
+    "powertrain-parts": [
+      "BWA",
+      "APTV",
+      "PH"
+    ],
+    "tires-chassis": [
+      "ALV",
+      "MGA",
+      "LEA"
+    ],
+    "fleet-customers": [
+      "UPS",
+      "FDX",
+      "UNP"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }
