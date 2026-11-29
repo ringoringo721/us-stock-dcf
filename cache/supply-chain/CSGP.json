@@ -30,10 +30,10 @@
     {
       "id": "proptech-saas",
       "order": 1,
-      "label_zh": "物業科技 SaaS",
-      "label_en": "Proptech SaaS",
-      "summary_zh": "經紀／物業軟體工具（非對手數據台）。",
-      "summary_en": "Brokerage/property software tools — not rival data platforms.",
+      "label_zh": "雲／機房基礎設施",
+      "label_en": "Cloud / data-center infra",
+      "summary_zh": "雲與資料中心基礎設施（CRE 數據平台運轉）。",
+      "summary_en": "Cloud and data-center infrastructure for the CRE data platform.",
       "players": [
         {
           "ticker": "MSFT",
@@ -64,10 +64,10 @@
     {
       "id": "capital-markets",
       "order": 2,
-      "label_zh": "資本市場／融資",
-      "label_en": "Capital markets / financing",
-      "summary_zh": "交易融資與投行／銀行。",
-      "summary_en": "Deal financing and investment/commercial banks.",
+      "label_zh": "金融數據／市場基礎設施",
+      "label_en": "Financial data / market infra",
+      "summary_zh": "金融數據與交易所基礎設施鄰近（非投行融資墊）。",
+      "summary_en": "Financial-data and exchange-infra adjacency — not investment-bank financing pads.",
       "players": [
         {
           "ticker": "SPGI",

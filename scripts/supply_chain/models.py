@@ -4897,6 +4897,37 @@ HUB_STAGE_SUMMARY_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External slot, HRM, and table systems (owned Exacta/United Tote stay off this stage).",
         },
     },
+    # Batch 18 — hub player overrides that reshape stage meaning (keep stage ids stable)
+    "FSV": {
+        "proptech-saas": {
+            "label_zh": "設施／清潔供應",
+            "label_en": "Facility / cleaning supplies",
+            "summary_zh": "物業清潔、制服與害蟲防治供應（非經紀 SaaS）。",
+            "summary_en": "Property cleaning, uniforms, and pest-control supply — not brokerage SaaS.",
+        },
+    },
+    "CSGP": {
+        "proptech-saas": {
+            "label_zh": "雲／機房基礎設施",
+            "label_en": "Cloud / data-center infra",
+            "summary_zh": "雲與資料中心基礎設施（CRE 數據平台運轉）。",
+            "summary_en": "Cloud and data-center infrastructure for the CRE data platform.",
+        },
+        "capital-markets": {
+            "label_zh": "金融數據／市場基礎設施",
+            "label_en": "Financial data / market infra",
+            "summary_zh": "金融數據與交易所基礎設施鄰近（非投行融資墊）。",
+            "summary_en": "Financial-data and exchange-infra adjacency — not investment-bank financing pads.",
+        },
+    },
+    "COMP": {
+        "capital-markets": {
+            "label_zh": "按揭／交易銀行",
+            "label_en": "Mortgage / transaction banks",
+            "summary_zh": "住宅按揭與交易結算銀行。",
+            "summary_en": "Residential mortgage and transaction banks.",
+        },
+    },
 }
 
 

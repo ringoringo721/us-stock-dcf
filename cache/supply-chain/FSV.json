@@ -30,10 +30,10 @@
     {
       "id": "proptech-saas",
       "order": 1,
-      "label_zh": "物業科技 SaaS",
-      "label_en": "Proptech SaaS",
-      "summary_zh": "經紀／物業軟體工具（非對手數據台）。",
-      "summary_en": "Brokerage/property software tools — not rival data platforms.",
+      "label_zh": "設施／清潔供應",
+      "label_en": "Facility / cleaning supplies",
+      "summary_zh": "物業清潔、制服與害蟲防治供應（非經紀 SaaS）。",
+      "summary_en": "Property cleaning, uniforms, and pest-control supply — not brokerage SaaS.",
       "players": [
         {
           "ticker": "ECL",

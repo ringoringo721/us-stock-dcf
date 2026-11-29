@@ -576,17 +576,23 @@ def build_seed(
             )
         summary_zh = stage_meta["summary_zh"]
         summary_en = stage_meta["summary_en"]
+        label_zh = stage_meta["label_zh"]
+        label_en = stage_meta["label_en"]
         hub_sum = (HUB_STAGE_SUMMARY_OVERRIDES.get(ticker) or {}).get(sid) or {}
         if hub_sum.get("summary_zh"):
             summary_zh = hub_sum["summary_zh"]
         if hub_sum.get("summary_en"):
             summary_en = hub_sum["summary_en"]
+        if hub_sum.get("label_zh"):
+            label_zh = hub_sum["label_zh"]
+        if hub_sum.get("label_en"):
+            label_en = hub_sum["label_en"]
         stages.append(
             {
                 "id": sid,
                 "order": stage_meta["order"],
-                "label_zh": traditionalize(stage_meta["label_zh"]),
-                "label_en": stage_meta["label_en"],
+                "label_zh": traditionalize(label_zh),
+                "label_en": label_en,
                 "summary_zh": traditionalize(summary_zh),
                 "summary_en": summary_en,
                 "players": players,

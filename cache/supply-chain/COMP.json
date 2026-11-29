@@ -64,10 +64,10 @@
     {
       "id": "capital-markets",
       "order": 2,
-      "label_zh": "資本市場／融資",
-      "label_en": "Capital markets / financing",
-      "summary_zh": "交易融資與投行／銀行。",
-      "summary_en": "Deal financing and investment/commercial banks.",
+      "label_zh": "按揭／交易銀行",
+      "label_en": "Mortgage / transaction banks",
+      "summary_zh": "住宅按揭與交易結算銀行。",
+      "summary_en": "Residential mortgage and transaction banks.",
       "players": [
         {
           "ticker": "BAC",
