@@ -13532,29 +13532,24 @@
   ],
   "EXPD": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "CHRW",
+      "美國貨代／貨運經紀對手",
+      "US freight forwarder / broker rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "GXO",
+      "合約物流／3PL 鄰近對手",
+      "Contract logistics / 3PL adjacency rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／綜合貨運鄰近對手",
+      "Intermodal / integrated freight adjacency rival"
     ],
     [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "卡車／貨運鄰近對手",
+      "Trucking / freight adjacency rival"
     ]
   ],
   "SYF": [
@@ -17920,29 +17915,24 @@
   ],
   "CHRW": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "EXPD",
+      "美國貨代／貨運經紀對手",
+      "US freight forwarder / broker rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "GXO",
+      "合約物流／3PL 鄰近對手",
+      "Contract logistics / 3PL adjacency rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／綜合貨運鄰近對手",
+      "Intermodal / integrated freight adjacency rival"
     ],
     [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "卡車／貨運鄰近對手",
+      "Trucking / freight adjacency rival"
     ]
   ],
   "CSL": [
@@ -28665,29 +28655,24 @@
   ],
   "GXO": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "EXPD",
+      "美國貨代／貨運經紀對手",
+      "US freight forwarder / broker rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "CHRW",
+      "美國貨代／貨運經紀對手",
+      "US freight forwarder / broker rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／綜合貨運鄰近對手",
+      "Intermodal / integrated freight adjacency rival"
     ],
     [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "卡車／貨運鄰近對手",
+      "Trucking / freight adjacency rival"
     ]
   ],
   "MSM": [

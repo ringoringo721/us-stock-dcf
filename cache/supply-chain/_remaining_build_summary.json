@@ -2,11 +2,13 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1035,
-  "written": 1,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "PAYX"
+    "EXPD",
+    "CHRW",
+    "GXO"
   ],
   "dryRun": false,
   "date": "2026-11-29",

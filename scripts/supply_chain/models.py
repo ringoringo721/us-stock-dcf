@@ -4476,6 +4476,19 @@ MODELS: dict[str, dict] = {
             {"id": "employment-data", "order": 5, "label_zh": "就業／徵信資料", "label_en": "Employment / credit data", "summary_zh": "就業驗證與徵信／信用評分資料鄰近（非銀行支付處理）。", "summary_en": "Employment verification and credit-bureau / scoring data — not bank payment processors."},
         ],
     },
+    "us-freight-broker-v1": {
+        "label_zh": "美國貨代／貨運經紀價值鏈",
+        "label_en": "US freight brokerage / forwarding value chain",
+        "description_zh": "航空幹線 → 鐵路聯運 → 零售貨主 → IT 導入 → 支付清算。同業貨代／經紀／3PL 對手只進對手弧（非 CAT／鋼材墊；非 UPS／FDX 快遞弧）。",
+        "description_en": "Air linehaul → rail intermodal → retail shippers → IT implementation → payment settlement. Peer forwarder / broker / 3PL rivals stay rivals only — not a CAT/steel pad and not a UPS/FDX express arc.",
+        "stages": [
+            {"id": "air-linehaul", "order": 1, "label_zh": "航空／幹線運力", "label_en": "Air / linehaul capacity", "summary_zh": "航空貨運運力鄰近。", "summary_en": "Air-cargo capacity adjacency."},
+            {"id": "rail-intermodal", "order": 2, "label_zh": "鐵路聯運", "label_en": "Rail intermodal", "summary_zh": "一級鐵路聯運鄰近（非對手）。", "summary_en": "Class I intermodal adjacency — not rivals."},
+            {"id": "shippers", "order": 3, "label_zh": "零售／出貨貨主", "label_en": "Retail / shipper customers", "summary_zh": "大型零售出貨客戶。", "summary_en": "Large retail shippers."},
+            {"id": "it-services", "order": 4, "label_zh": "IT 導入／整合", "label_en": "IT implementation / integration", "summary_zh": "運輸管理與系統整合服務。", "summary_en": "TMS and systems-integration services."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
+        ],
+    },
 }
 
 
@@ -5067,6 +5080,9 @@ TICKER_MODEL: dict[str, str] = {
     "XPO": "us-ltl-trucking-v1",
     "SAIA": "us-ltl-trucking-v1",
     "PAYX": "us-payroll-hcm-v1",
+    "EXPD": "us-freight-broker-v1",
+    "CHRW": "us-freight-broker-v1",
+    "GXO": "us-freight-broker-v1",
 }
 
 
