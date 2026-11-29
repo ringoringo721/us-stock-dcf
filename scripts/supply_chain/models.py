@@ -3698,6 +3698,20 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／訂房", "label_en": "Traffic / booking", "summary_zh": "搜尋、社群與 OTA 流量。", "summary_en": "Search, social, and OTA traffic."},
         ],
     },
+    # Travel+Leisure-class vacation ownership / timeshare (not hotel brand or F&B pad).
+    "vacation-ownership-v1": {
+        "label_zh": "度假所有權／分時度假價值鏈",
+        "label_en": "Vacation ownership / timeshare value chain",
+        "description_zh": "房務耗材 → 餐飲配送 → 消費分期金融 → 支付 → 流量。同業 VAC／HGV 只進對手弧（非酒店品牌／OTA 墊）。",
+        "description_en": "Property ops supplies → foodservice → consumer installment finance → payments → traffic. Peer timeshare clubs stay rivals only — not hotel-brand or OTA pads.",
+        "stages": [
+            {"id": "property-ops-supplies", "order": 1, "label_zh": "房務／清潔耗材", "label_en": "Property ops / cleaning supplies", "summary_zh": "俱樂部／度假屋清潔與個護耗材。", "summary_en": "Club and villa housekeeping supplies."},
+            {"id": "foodservice-dist", "order": 2, "label_zh": "餐飲配送", "label_en": "Foodservice distribution", "summary_zh": "度假村餐飲食材配送。", "summary_en": "Resort F&B foodservice distributors."},
+            {"id": "consumer-finance", "order": 3, "label_zh": "消費分期／應收金融", "label_en": "Consumer installment / receivables finance", "summary_zh": "度假所有權分期與消費信貸鄰近。", "summary_en": "Vacation-ownership installment and consumer-credit adjacency."},
+            {"id": "payments", "order": 4, "label_zh": "支付／金融", "label_en": "Payments / fintech", "summary_zh": "卡組織與旅遊收單。", "summary_en": "Card rails and travel acquiring."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／獲客", "label_en": "Traffic / acquisition", "summary_zh": "搜尋與社群獲客（非對手酒店／OTA 名單）。", "summary_en": "Search and social acquisition — not rival hotel/OTA pads."},
+        ],
+    },
 
 
     "svod-streaming-v1": {
@@ -4671,6 +4685,7 @@ TICKER_MODEL: dict[str, str] = {
     "CZR": "casino-resort-v1",
     "BYD": "casino-resort-v1",
     "MTN": "ski-resort-v1",  # ski resort — not casino peer pad
+    "TNL": "vacation-ownership-v1",  # timeshare / vacation ownership — not F&B CD pad
     # Batch 5 entertainment (DCF-189) — rival studios off production; WMG = label→DSP
     "NFLX": "svod-streaming-v1",
     "DIS": "studio-parks-v1",

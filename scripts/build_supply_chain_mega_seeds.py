@@ -603,6 +603,13 @@ def build_seed(
             continue
         seen_comp.add(ct)
         ce = resolve_entity(ct, entities, universe_by_ticker)
+        # Honor entity listedInApp: false (below screener floor but still NYSE/NASDAQ).
+        ent_listed = ce.get("listedInApp")
+        is_listed = (
+            False
+            if ent_listed is False
+            else listed_in_app(ct, universe_tickers, exchange=ce.get("exchange") or "")
+        )
         comps.append(
             {
                 "ticker": ct,
@@ -611,11 +618,7 @@ def build_seed(
                 "basis_zh": traditionalize(basis_zh),
                 "basis_en": basis_en,
                 "exchange": ce.get("exchange") or "",
-                **(
-                    {"listedInApp": False}
-                    if not listed_in_app(ct, universe_tickers, exchange=ce.get("exchange") or "")
-                    else {}
-                ),
+                **({"listedInApp": False} if not is_listed else {}),
             }
         )
         if len(comps) >= 6:

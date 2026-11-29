@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "ticker": "TNL",
+  "updatedAt": "2026-11-29",
+  "basis": "lastTradingDayCloseVsPriorClose",
+  "notes_en": "changePct from last two EOD closes in price_charts; mcap from US listings screener (USD millions). Missing tickers stay null. No live FMP per pageview.",
+  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
+  "quotes": {
+    "TNL": {
+      "ticker": "TNL",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": 5069.8,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
+    },
+    "PG": {
+      "ticker": "PG",
+      "price": 172.86,
+      "previousClose": 173.23,
+      "changePct": -0.214,
+      "mcap": 400652.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "CL": {
+      "ticker": "CL",
+      "price": 99.76,
+      "previousClose": 99.66,
+      "changePct": 0.1,
+      "mcap": 79301.3,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "ECL": {
+      "ticker": "ECL",
+      "price": 311.67,
+      "previousClose": 308.89,
+      "changePct": 0.9,
+      "mcap": 87413.4,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "SYY": {
+      "ticker": "SYY",
+      "price": 83.31,
+      "previousClose": 81.77,
+      "changePct": 1.883,
+      "mcap": 41011.1,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "USFD": {
+      "ticker": "USFD",
+      "price": 112.52,
+      "previousClose": 111.66,
+      "changePct": 0.77,
+      "mcap": 24157.1,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "PFGC": {
+      "ticker": "PFGC",
+      "price": 111.69,
+      "previousClose": 110.84,
+      "changePct": 0.767,
+      "mcap": 17623.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "COF": {
+      "ticker": "COF",
+      "price": 184.93,
+      "previousClose": 182.52,
+      "changePct": 1.32,
+      "mcap": 111241.5,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "ALLY": {
+      "ticker": "ALLY",
+      "price": 38.75,
+      "previousClose": 38.46,
+      "changePct": 0.754,
+      "mcap": 11625.7,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "BAC": {
+      "ticker": "BAC",
+      "price": 49.07,
+      "previousClose": 48.54,
+      "changePct": 1.092,
+      "mcap": 338593.3,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "V": {
+      "ticker": "V",
+      "price": 429.56,
+      "previousClose": 424.39,
+      "changePct": 1.218,
+      "mcap": 801473.1,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "MA": {
+      "ticker": "MA",
+      "price": 666.96,
+      "previousClose": 659.97,
+      "changePct": 1.059,
+      "mcap": 581039.6,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "AXP": {
+      "ticker": "AXP",
+      "price": 316.4,
+      "previousClose": 312.39,
+      "changePct": 1.284,
+      "mcap": 212162.7,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "GOOG": {
+      "ticker": "GOOG",
+      "price": 272.44,
+      "previousClose": 270.98,
+      "changePct": 0.539,
+      "mcap": 3347384.3,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "META": {
+      "ticker": "META",
+      "price": 628.96,
+      "previousClose": 609.89,
+      "changePct": 3.127,
+      "mcap": 1607773.5,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "PINS": {
+      "ticker": "PINS",
+      "price": 20.32,
+      "previousClose": 19.71,
+      "changePct": 3.095,
+      "mcap": 10170.7,
+      "currency": "USD",
+      "asOf": "2026-11-27",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "VAC": {
+      "ticker": "VAC",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
+    },
+    "HGV": {
+      "ticker": "HGV",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
+    }
+  }
+}

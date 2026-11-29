@@ -168,9 +168,9 @@
       "CSCO"
     ],
     "content": [
-      "ADBE",
-      "RBLX",
-      "TTWO"
+      "NFLX",
+      "SPOT",
+      "DIS"
     ],
     "ads": [
       "TTD",
@@ -1042,7 +1042,7 @@
     "agencies": [
       "OMC",
       "WPP",
-      "ACN"
+      "DIS"
     ],
     "measurement": [
       "GOOG",
@@ -1224,7 +1224,7 @@
     "parts": [
       "AZO",
       "ORLY",
-      "GPC"
+      "AAP"
     ],
     "logistics": [
       "UNP",
@@ -4025,6 +4025,33 @@
       "V",
       "MA",
       "PYPL"
+    ]
+  },
+  "vacation-ownership-v1": {
+    "property-ops-supplies": [
+      "PG",
+      "CL",
+      "ECL"
+    ],
+    "foodservice-dist": [
+      "SYY",
+      "USFD",
+      "PFGC"
+    ],
+    "consumer-finance": [
+      "COF",
+      "ALLY",
+      "BAC"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOG",
+      "META",
+      "PINS"
     ]
   }
 }
