@@ -5432,6 +5432,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-water-quality-analytics-v1": {
+        "label_zh": "水質／環境分析儀器",
+        "label_en": "Water quality / environmental analytics",
+        "description_zh": "水質與環境分析儀器 OEM：材料→半導體／互連→電控→工業／水暖渠道→公用事業／水處理客戶。",
+        "description_en": "Water-quality and environmental analytics OEMs: materials → semis/interconnect → controls → industrial/plumbing channel → utility / water-treatment customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "半導體／互連",
+                "label_en": "Semis / interconnect",
+                "summary_zh": "感測、互連與半導體元件。",
+                "summary_en": "Sensing, interconnect, and semis.",
+            },
+            {
+                "id": "controls",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "過程控制與自動化。",
+                "summary_en": "Process controls and automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "工業／水暖渠道",
+                "label_en": "Industrial / plumbing channel",
+                "summary_zh": "MRO 與水暖批發。",
+                "summary_en": "MRO and plumbing wholesale.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "公用／水處理客戶",
+                "label_en": "Utility / water-treatment customers",
+                "summary_zh": "水務公用與水處理化學。",
+                "summary_en": "Water utilities and treatment chemistry.",
+            },
+        ],
+    },
 }
 
 
@@ -6068,6 +6116,7 @@ TICKER_MODEL: dict[str, str] = {
     "NVT": "us-electrical-power-equip-v1",
     "OSK": "us-specialty-vehicles-v1",
     "GNRC": "us-electrical-power-equip-v1",
+    "VLTO": "us-water-quality-analytics-v1",
 }
 
 
