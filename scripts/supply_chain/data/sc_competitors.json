@@ -8990,28 +8990,23 @@
   "FER": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
+    ],
+    [
+      "ACM",
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ]
   ],
   "VST": [
@@ -21629,28 +21624,23 @@
   "TTEK": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ],
     [
-      "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "ACM",
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "EME",
+      "機電承攬鄰近對手",
+      "Mechanical / electrical contracting adjacency rival"
     ]
   ],
   "BIO": [
