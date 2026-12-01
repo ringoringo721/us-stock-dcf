@@ -5530,6 +5530,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-solar-pv-v1": {
+        "label_zh": "太陽能光電／支架",
+        "label_en": "Solar PV / trackers",
+        "description_zh": "太陽能模組與追日支架：材料→電氣元件→自動化→EPC 安裝通路→電力收購客戶。",
+        "description_en": "Solar modules and trackers: materials → electrical components → automation → EPC install channel → power offtake customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "材料／金屬",
+                "label_en": "Materials / metals",
+                "summary_zh": "化學品、銅鋁與結構材料。",
+                "summary_en": "Chemicals, copper/aluminum, and structural materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "電氣／BOS 元件",
+                "label_en": "Electrical / BOS components",
+                "summary_zh": "配電、量測與工業電氣元件。",
+                "summary_en": "Power distribution, instrumentation, and electrical components.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "自動化／控制",
+                "label_en": "Automation / controls",
+                "summary_zh": "工廠與現場控制。",
+                "summary_en": "Factory and field controls.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "EPC／安裝通路",
+                "label_en": "EPC / install channel",
+                "summary_zh": "電力基建與機電承攬安裝。",
+                "summary_en": "Power-infrastructure and mechanical/electrical install.",
+            },
+            {
+                "id": "offtake",
+                "order": 5,
+                "label_zh": "電力收購客戶",
+                "label_en": "Power offtake customers",
+                "summary_zh": "公用事業與獨立發電商。",
+                "summary_en": "Utilities and independent power producers.",
+            },
+        ],
+    },
 }
 
 
@@ -6150,10 +6198,6 @@ TICKER_MODEL: dict[str, str] = {
     "FLS": "us-industrial-pumps-motion-v1",
     
     "RKT": "us-mortgage-origination-v1",
-    "JCI": "industrials-v1",
-    "BE": "industrials-v1",
-    "AER": "industrials-v1",
-    "ARMK": "industrials-v1",
     "J": "us-power-infra-epc-v1",
     "MTZ": "us-power-infra-epc-v1",
     "ACM": "us-power-infra-epc-v1",
@@ -6174,6 +6218,12 @@ TICKER_MODEL: dict[str, str] = {
     "WTS": "us-water-pumps-v1",
     "AYI": "us-electrical-power-equip-v1",
     "FSS": "us-specialty-vehicles-v1",
+    "FSLR": "us-solar-pv-v1",
+    "NXT": "us-solar-pv-v1",
+    "JCI": "industrials-v1",
+    "BE": "industrials-v1",
+    "AER": "industrials-v1",
+    "ARMK": "industrials-v1",
 }
 
 
