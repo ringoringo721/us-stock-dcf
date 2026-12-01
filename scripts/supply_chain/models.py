@@ -4952,6 +4952,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-elevator-escalator-v1": {
+        "label_zh": "電梯／電扶梯設備",
+        "label_en": "Elevator / escalator equipment",
+        "description_zh": "電梯與電扶梯 OEM：鋼材／材料→半導體／互連→電控→安裝承攬渠道→商業地產客戶。",
+        "description_en": "Elevator and escalator OEMs: materials → semis/interconnect → controls → install contractors → commercial real-estate customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與銅材。",
+                "summary_en": "Structural steel and copper.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "半導體／互連",
+                "label_en": "Semis / interconnect",
+                "summary_zh": "驅動、感測與互連元件。",
+                "summary_en": "Drive, sensing, and interconnect.",
+            },
+            {
+                "id": "controls",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "樓宇與運動控制。",
+                "summary_en": "Building and motion controls.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "安裝承攬渠道",
+                "label_en": "Install / contracting channel",
+                "summary_zh": "機電安裝與工程承攬。",
+                "summary_en": "Mech-elec install and specialty contracting.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "商業地產客戶",
+                "label_en": "Commercial real-estate customers",
+                "summary_zh": "物流／零售／數據中心地產。",
+                "summary_en": "Logistics, retail, and data-center RE.",
+            },
+        ],
+    },
 }
 
 
@@ -5568,6 +5616,7 @@ TICKER_MODEL: dict[str, str] = {
     "HON": "us-aero-building-systems-v1",
     "AME": "us-precision-instruments-v1",
     "IR": "us-compressors-fluid-v1",
+    "OTIS": "us-elevator-escalator-v1",
 }
 
 

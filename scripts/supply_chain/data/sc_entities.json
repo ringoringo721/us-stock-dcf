@@ -8472,5 +8472,17 @@
     "name_en": "AAON",
     "name_zh": "AAON",
     "exchange": "NASDAQ"
+  },
+  "KNCRF": {
+    "name_en": "Kone",
+    "name_zh": "通力 (Kone)",
+    "exchange": "OTC",
+    "listedInApp": false
+  },
+  "SCHLY": {
+    "name_en": "Schindler",
+    "name_zh": "迅達 (Schindler)",
+    "exchange": "OTC",
+    "listedInApp": false
   }
 }
