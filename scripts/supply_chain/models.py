@@ -4753,7 +4753,7 @@ TICKER_MODEL: dict[str, str] = {
     "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "VRT": "industrials-v1",
+    "VRT": "datacenter-critical-power-v1",  # Vertiv DC critical power — not industrials pad
     "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
