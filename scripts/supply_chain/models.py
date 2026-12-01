@@ -6172,6 +6172,7 @@ TICKER_MODEL: dict[str, str] = {
     "GGG": "us-specialty-fluidics-v1",
     "PNR": "us-water-pumps-v1",
     "WTS": "us-water-pumps-v1",
+    "AYI": "us-electrical-power-equip-v1",
 }
 
 
