@@ -7360,7 +7360,8 @@
   "AL": {
     "name_en": "Air Lease",
     "name_zh": "Air Lease",
-    "exchange": "NYSE"
+    "exchange": "NYSE",
+    "listedInApp": false
   },
   "EQR": {
     "name_en": "Equity Residential",

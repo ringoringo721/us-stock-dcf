@@ -12766,9 +12766,14 @@
   ],
   "AER": [
     [
-      "AL",
-      "航空機隊租賃對手",
-      "Aircraft lessor rival"
+      "FTAI",
+      "航空機隊／航空資產租賃對手",
+      "Aviation asset lessor rival"
+    ],
+    [
+      "GATX",
+      "運輸設備租賃鄰近對手",
+      "Transport equipment lessor adjacency rival"
     ]
   ],
   "IHG": [
