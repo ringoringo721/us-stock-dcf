@@ -5096,6 +5096,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-electrical-power-equip-v1": {
+        "label_zh": "電氣／電力管理設備",
+        "label_en": "Electrical / power-management equipment",
+        "description_zh": "斷路器、UPS、配電與電力電子 OEM：材料→連接器／半導體／感測→電控→電氣／MRO 經銷→公用／數據中心客戶。",
+        "description_en": "Breakers, UPS, power distribution, and power-electronics OEMs: materials → interconnect/semis/sensors → controls → electrical/MRO channel → utility/datacenter customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "連接器／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、功率半導體與感測元件。",
+                "summary_en": "Interconnect, power semis, and sensing.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與自動化。",
+                "summary_en": "Industrial controls and automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "電氣／MRO 經銷",
+                "label_en": "Electrical / MRO distribution",
+                "summary_zh": "電氣與工業 MRO 經銷。",
+                "summary_en": "Electrical and industrial MRO distribution.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "公用／數據中心客戶",
+                "label_en": "Utility / datacenter customers",
+                "summary_zh": "電力公用與數據中心業主。",
+                "summary_en": "Power utilities and datacenter owners.",
+            },
+        ],
+    },
 }
 
 
@@ -5715,6 +5763,7 @@ TICKER_MODEL: dict[str, str] = {
     "OTIS": "us-elevator-escalator-v1",
     "EME": "us-mech-elec-contracting-v1",
     "XYL": "us-water-pumps-v1",
+    "HUBB": "us-electrical-power-equip-v1",
 }
 
 
