@@ -4890,5 +4890,32 @@
       "EQIX",
       "SPG"
     ]
+  },
+  "us-water-pumps-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "TXN",
+      "APH",
+      "ST"
+    ],
+    "controls": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "WSO"
+    ],
+    "customers": [
+      "AWK",
+      "WTRG",
+      "TTEK"
+    ]
   }
 }
