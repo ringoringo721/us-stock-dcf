@@ -3,7 +3,7 @@
   "ticker": "GGG",
   "name_en": "Graco",
   "name_zh": "固瑞克 (Graco)",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-01",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,52 +11,52 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-specialty-fluidics-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-specialty-fluidics-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-specialty-fluidics-v1",
+    "label_zh": "特種流體／精密流體處理",
+    "label_en": "Specialty fluidics / precision fluid handling",
+    "description_zh": "特種泵閥與精密流體 OEM：材料→半導體／互連→電控→工業／水暖渠道→製程化學客戶。",
+    "description_en": "Specialty pump/valve and precision fluid OEMs: materials → semis/interconnect → controls → industrial/plumbing channel → process-chemistry customers."
   },
   "stages": [
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "鋼材／材料",
+      "label_en": "Steel / materials",
+      "summary_zh": "結構鋼與工業材料。",
+      "summary_en": "Structural steel and industrial materials.",
       "players": [
         {
           "ticker": "NUE",
           "name_en": "Nucor",
           "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "role_zh": "紐柯：鋼材／材料代表性玩家",
+          "role_en": "Nucor: representative player in Steel / materials",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "STLD",
+          "name_en": "Steel Dynamics",
+          "name_zh": "Steel Dynamics",
+          "role_zh": "Steel Dynamics：鋼材／材料代表性玩家",
+          "role_en": "Steel Dynamics: representative player in Steel / materials",
+          "exchange": "NASDAQ"
         },
         {
           "ticker": "DOW",
           "name_en": "Dow",
           "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "role_zh": "陶氏化學：鋼材／材料代表性玩家",
+          "role_en": "Dow: representative player in Steel / materials",
           "exchange": "NYSE"
         }
       ]
@@ -64,101 +64,101 @@
     {
       "id": "components",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "半導體／互連",
+      "label_en": "Semis / interconnect",
+      "summary_zh": "驅動、感測與互連元件。",
+      "summary_en": "Drive, sensing, and interconnect.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
+          "ticker": "TXN",
+          "name_en": "Texas Instruments",
+          "name_zh": "德州儀器",
+          "role_zh": "德州儀器：半導體／互連代表性玩家",
+          "role_en": "Texas Instruments: representative player in Semis / interconnect",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "APH",
+          "name_en": "Amphenol",
+          "name_zh": "安費諾",
+          "role_zh": "安費諾：半導體／互連代表性玩家",
+          "role_en": "Amphenol: representative player in Semis / interconnect",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
+          "ticker": "ST",
+          "name_en": "Sensata Technologies Holding",
+          "name_zh": "ST",
+          "role_zh": "ST：半導體／互連代表性玩家",
+          "role_en": "Sensata Technologies Holding: representative player in Semis / interconnect",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "controls",
+      "order": 3,
+      "label_zh": "電控／自動化",
+      "label_en": "Controls / automation",
+      "summary_zh": "過程與運動控制。",
+      "summary_en": "Process and motion controls.",
+      "players": [
+        {
+          "ticker": "ROK",
+          "name_en": "Rockwell Automation",
+          "name_zh": "羅克韋爾",
+          "role_zh": "羅克韋爾：電控／自動化代表性玩家",
+          "role_en": "Rockwell Automation: representative player in Controls / automation",
           "exchange": "NYSE"
         },
         {
           "ticker": "EMR",
           "name_en": "Emerson",
           "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
+          "role_zh": "艾默生：電控／自動化代表性玩家",
+          "role_en": "Emerson: representative player in Controls / automation",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "FTV",
+          "name_en": "Fortive",
+          "name_zh": "Fortive",
+          "role_zh": "Fortive：電控／自動化代表性玩家",
+          "role_en": "Fortive: representative player in Controls / automation",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
+      "id": "channel",
       "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "工業／水暖渠道",
+      "label_en": "Industrial / plumbing channel",
+      "summary_zh": "MRO 與水暖批發。",
+      "summary_en": "MRO and plumbing wholesale.",
       "players": [
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "FAST",
+          "name_en": "Fastenal",
+          "name_zh": "Fastenal",
+          "role_zh": "Fastenal：工業／水暖渠道代表性玩家",
+          "role_en": "Fastenal: representative player in Industrial / plumbing channel",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "GWW",
+          "name_en": "Grainger",
+          "name_zh": "固安捷",
+          "role_zh": "固安捷：工業／水暖渠道代表性玩家",
+          "role_en": "Grainger: representative player in Industrial / plumbing channel",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "ticker": "WSO",
+          "name_en": "Watsco",
+          "name_zh": "Watsco",
+          "role_zh": "Watsco：工業／水暖渠道代表性玩家",
+          "role_en": "Watsco: representative player in Industrial / plumbing channel",
           "exchange": "NYSE"
         }
       ]
@@ -166,77 +166,69 @@
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "製程化學客戶",
+      "label_en": "Process-chemistry customers",
+      "summary_zh": "工業氣體與製程化學。",
+      "summary_en": "Industrial gases and process chemistry.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "ECL",
+          "name_en": "Ecolab",
+          "name_zh": "藝康集團",
+          "role_zh": "藝康集團：製程化學客戶代表性玩家",
+          "role_en": "Ecolab: representative player in Process-chemistry customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "APD",
+          "name_en": "Air Products",
+          "name_zh": "空氣化工",
+          "role_zh": "空氣化工：製程化學客戶代表性玩家",
+          "role_en": "Air Products: representative player in Process-chemistry customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
+          "ticker": "LIN",
+          "name_en": "Linde",
+          "name_zh": "林德集團",
+          "role_zh": "林德集團：製程化學客戶代表性玩家",
+          "role_en": "Linde: representative player in Process-chemistry customers",
+          "exchange": "NASDAQ"
         }
       ]
     }
   ],
   "competitors": [
     {
-      "ticker": "EMR",
-      "name_en": "Emerson",
-      "name_zh": "艾默生",
-      "basis_zh": "工業自動化／機械對手",
-      "basis_en": "Industrial automation / machinery rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "HON",
-      "name_en": "Honeywell",
-      "name_zh": "漢威聯合",
-      "basis_zh": "工業自動化／機械對手",
-      "basis_en": "Industrial automation / machinery rival",
+      "ticker": "NDSN",
+      "name_en": "Nordson",
+      "name_zh": "Nordson",
+      "basis_zh": "精密點膠對手",
+      "basis_en": "Precision dispensing rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "TT",
-      "name_en": "Trane Technologies",
-      "name_zh": "Trane Technologies",
-      "basis_zh": "工業自動化／機械對手",
-      "basis_en": "Industrial automation / machinery rival",
+      "ticker": "IEX",
+      "name_en": "IDEX",
+      "name_zh": "IDEX",
+      "basis_zh": "特種流體對手",
+      "basis_en": "Specialty fluidics rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "ITW",
-      "name_en": "Illinois Tool Works",
-      "name_zh": "伊利諾工具",
-      "basis_zh": "工業自動化／機械對手",
-      "basis_en": "Industrial automation / machinery rival",
+      "ticker": "PNR",
+      "name_en": "Pentair",
+      "name_zh": "Pentair",
+      "basis_zh": "水泵／水處理鄰近對手",
+      "basis_en": "Pumps / water-treatment adjacency rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "ETN",
-      "name_en": "Eaton",
-      "name_zh": "伊頓",
-      "basis_zh": "工業自動化／機械對手",
-      "basis_en": "Industrial automation / machinery rival",
+      "ticker": "FLS",
+      "name_en": "Flowserve",
+      "name_zh": "Flowserve",
+      "basis_zh": "工業泵對手",
+      "basis_en": "Industrial pumps rival",
       "exchange": "NYSE"
     }
   ]
