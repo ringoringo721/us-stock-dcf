@@ -5578,6 +5578,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-tools-accessories-v1": {
+        "label_zh": "專業／消費工具配件",
+        "label_en": "Professional / consumer tools & accessories",
+        "description_zh": "手工具與電動工具 OEM：鋼材／樹脂→電子／馬達部件→五金／MRO 通路→物流→裝備／車隊終端需求。",
+        "description_en": "Hand and power-tool OEMs: steel/resin → electronics/motors → retail/MRO channel → logistics → equipment/fleet end demand.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／樹脂",
+                "label_en": "Steel / resin",
+                "summary_zh": "工具鋼與工程塑料。",
+                "summary_en": "Tool steel and engineering resins.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "電子／馬達部件",
+                "label_en": "Electronics / motor components",
+                "summary_zh": "半導體、感測與車輛電子鄰近。",
+                "summary_en": "Semis, sensing, and vehicle-electronics adjacency.",
+            },
+            {
+                "id": "channel",
+                "order": 3,
+                "label_zh": "五金／MRO 通路",
+                "label_en": "Hardware / MRO channel",
+                "summary_zh": "家居五金與工業 MRO 經銷。",
+                "summary_en": "Home-center and industrial MRO distribution.",
+            },
+            {
+                "id": "logistics",
+                "order": 4,
+                "label_zh": "物流",
+                "label_en": "Logistics",
+                "summary_zh": "鐵路／零擔／快遞配送。",
+                "summary_en": "Rail, LTL, and parcel distribution.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "裝備／車隊客戶",
+                "label_en": "Equipment / fleet customers",
+                "summary_zh": "工程／農機／汽車服務終端需求。",
+                "summary_en": "Construction, ag, and auto-service end demand.",
+            },
+        ],
+    },
 }
 
 
@@ -6229,6 +6277,8 @@ TICKER_MODEL: dict[str, str] = {
     "AVY": "packaging-containers-v1",
     "CR": "us-motion-control-v1",
     "RRX": "us-motion-control-v1",
+    "SWK": "us-tools-accessories-v1",
+    "SNA": "us-tools-accessories-v1",
 }
 
 
