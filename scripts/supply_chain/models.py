@@ -5144,6 +5144,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-industrial-pumps-motion-v1": {
+        "label_zh": "工業泵／運動設備",
+        "label_en": "Industrial pumps / motion equipment",
+        "description_zh": "工業泵與運動設備 OEM：材料→互連／半導體→電控→MRO／租賃渠道→基建／動力設備客戶。",
+        "description_en": "Industrial pump and motion OEMs: materials → interconnect/semis → controls → MRO/rental channel → infrastructure / power-equipment customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "半導體／互連",
+                "label_en": "Semis / interconnect",
+                "summary_zh": "驅動、感測與互連元件。",
+                "summary_en": "Drive, sensing, and interconnect.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "過程與運動控制。",
+                "summary_en": "Process and motion controls.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "基建／動力設備客戶",
+                "label_en": "Infrastructure / power-equipment customers",
+                "summary_zh": "工程機械與動力設備終端。",
+                "summary_en": "Construction and power-equipment end markets.",
+            },
+        ],
+    },
 }
 
 
@@ -5764,6 +5812,7 @@ TICKER_MODEL: dict[str, str] = {
     "EME": "us-mech-elec-contracting-v1",
     "XYL": "us-water-pumps-v1",
     "HUBB": "us-electrical-power-equip-v1",
+    "ITT": "us-industrial-pumps-motion-v1",
 }
 
 
