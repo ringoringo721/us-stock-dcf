@@ -4856,6 +4856,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-precision-instruments-v1": {
+        "label_zh": "精密儀器／機電",
+        "label_en": "Precision instruments / electromechanical",
+        "description_zh": "精密儀器與機電 OEM：材料→互連／半導體／感測→測試／儀器→MRO 渠道→航太／能源客戶。",
+        "description_en": "Precision instruments and electromechanical OEMs: materials → interconnect/semis/sensors → test/instruments → MRO channel → aerospace/energy customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "互連／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、半導體與感測元件。",
+                "summary_en": "Interconnect, semis, and sensing.",
+            },
+            {
+                "id": "instruments",
+                "order": 3,
+                "label_zh": "測試／儀器軟體",
+                "label_en": "Test / instrument software",
+                "summary_zh": "工業儀器、測試與設計軟體。",
+                "summary_en": "Industrial instruments, test, and design software.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "航太／能源客戶",
+                "label_en": "Aerospace / energy customers",
+                "summary_zh": "航太 OEM 與上游能源。",
+                "summary_en": "Aerospace OEMs and upstream energy.",
+            },
+        ],
+    },
 }
 
 
@@ -5470,6 +5518,7 @@ TICKER_MODEL: dict[str, str] = {
     "EMR": "us-process-automation-v1",
     "ITW": "us-specialty-industrial-v1",
     "HON": "us-aero-building-systems-v1",
+    "AME": "us-precision-instruments-v1",
 }
 
 
