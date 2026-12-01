@@ -4647,5 +4647,32 @@
       "MLM",
       "FCX"
     ]
+  },
+  "us-power-gen-equip-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "PH",
+      "EMR",
+      "HUBB"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "FTV"
+    ],
+    "channel": [
+      "PWR",
+      "EME",
+      "FIX"
+    ],
+    "customers": [
+      "NEE",
+      "SO",
+      "DUK"
+    ]
   }
 }

@@ -3802,28 +3802,23 @@
   "GEV": [
     [
       "ETN",
-      "電力設備對手",
-      "Power equipment rival"
+      "電氣／電力設備 OEM 對手",
+      "Electrical / power equipment OEM rival"
     ],
     [
-      "EMR",
-      "自動化／電力對手",
-      "Automation/power rival"
+      "GNRC",
+      "發電設備鄰近對手",
+      "Power-generation equipment adjacency rival"
     ],
     [
-      "HON",
-      "工業能源競爭",
-      "Industrial energy competition"
+      "CW",
+      "動力／工業設備鄰近對手",
+      "Power / industrial equipment adjacency rival"
     ],
     [
-      "CEG",
-      "發電資產／服務競爭",
-      "Generation assets/services competition"
-    ],
-    [
-      "VST",
-      "發電競爭",
-      "Generation competition"
+      "NVT",
+      "電氣系統鄰近對手",
+      "Electrical systems adjacency rival"
     ]
   ],
   "PH": [
