@@ -5025,5 +5025,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-motion-control-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "CMI"
+    ]
   }
 }
