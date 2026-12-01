@@ -5192,6 +5192,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-mortgage-origination-v1": {
+        "label_zh": "美國房貸發起",
+        "label_en": "US mortgage origination",
+        "description_zh": "房貸發起與數位貸款：資金／倉庫額度→信用與利率數據→貸款科技→經紀／流量通路→住房需求。",
+        "description_en": "Mortgage origination / digital lending: warehouse funding → credit/rate data → loan tech → brokerage/traffic channel → housing demand.",
+        "stages": [
+            {
+                "id": "funding",
+                "order": 1,
+                "label_zh": "資金／倉庫額度",
+                "label_en": "Funding / warehouse lines",
+                "summary_zh": "銀行資金與資本市場額度。",
+                "summary_en": "Bank funding and capital-markets lines.",
+            },
+            {
+                "id": "data-risk",
+                "order": 2,
+                "label_zh": "信用／利率數據",
+                "label_en": "Credit / rate data",
+                "summary_zh": "信用評分與市場數據。",
+                "summary_en": "Credit scores and market data.",
+            },
+            {
+                "id": "tech",
+                "order": 3,
+                "label_zh": "貸款／服務科技",
+                "label_en": "Loan / servicing tech",
+                "summary_zh": "核心科技與處理平台。",
+                "summary_en": "Core tech and processing platforms.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "經紀／流量通路",
+                "label_en": "Brokerage / traffic channel",
+                "summary_zh": "房源流量與經紀網絡。",
+                "summary_en": "Listing traffic and brokerage networks.",
+            },
+            {
+                "id": "housing",
+                "order": 5,
+                "label_zh": "住房需求",
+                "label_en": "Housing demand",
+                "summary_zh": "建商與住房週期。",
+                "summary_en": "Homebuilders and housing cycle.",
+            },
+        ],
+    },
 }
 
 
@@ -5810,10 +5858,12 @@ TICKER_MODEL: dict[str, str] = {
     "HUBB": "us-electrical-power-equip-v1",
     "ITT": "us-industrial-pumps-motion-v1",
     "FLS": "us-industrial-pumps-motion-v1",
-    "JCI": "hvac-equip-v1",
-    "BE": "stationary-fuel-cell-v1",
-    "AER": "aircraft-leasing-v1",
-    "ARMK": "us-facility-services-v1",
+    
+    "RKT": "us-mortgage-origination-v1",
+    "JCI": "industrials-v1",
+    "BE": "industrials-v1",
+    "AER": "industrials-v1",
+    "ARMK": "industrials-v1",
 }
 
 
