@@ -5384,6 +5384,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-specialty-vehicles-v1": {
+        "label_zh": "特種車輛設備",
+        "label_en": "Specialty vehicles / equipment",
+        "description_zh": "高空作業、消防／市政與特種車輛 OEM：材料→動力／液壓→電控→租賃／MRO 渠道→基建承攬客戶。",
+        "description_en": "Access, fire/municipal, and specialty vehicle OEMs: materials → powertrain/hydraulics → controls → rental/MRO channel → infrastructure contractor customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "動力／液壓零件",
+                "label_en": "Powertrain / hydraulics",
+                "summary_zh": "引擎、電機與液壓元件。",
+                "summary_en": "Engines, electrical, and hydraulics.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "車載與工業控制。",
+                "summary_en": "On-vehicle and industrial controls.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "租賃／MRO 渠道",
+                "label_en": "Rental / MRO channel",
+                "summary_zh": "設備租賃與工業 MRO。",
+                "summary_en": "Equipment rental and industrial MRO.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "基建承攬客戶",
+                "label_en": "Infrastructure contractor customers",
+                "summary_zh": "工程與電力基建承攬。",
+                "summary_en": "Engineering and power-infrastructure contractors.",
+            },
+        ],
+    },
 }
 
 
@@ -6018,6 +6066,7 @@ TICKER_MODEL: dict[str, str] = {
     "FIX": "us-mech-elec-contracting-v1",
     "DOV": "us-diversified-industrial-equip-v1",
     "NVT": "us-electrical-power-equip-v1",
+    "OSK": "us-specialty-vehicles-v1",
 }
 
 
