@@ -15780,28 +15780,23 @@
   "J": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "ACM",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "EME",
+      "機電承攬鄰近對手",
+      "Mechanical / electrical contracting adjacency rival"
     ]
   ],
   "KSPI": [
@@ -18294,28 +18289,23 @@
   "MTZ": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ],
     [
       "ACM",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "FIX",
+      "特種機電承攬鄰近對手",
+      "Specialty mechanical contracting adjacency rival"
     ]
   ],
   "DOC": [
@@ -24242,29 +24232,24 @@
   ],
   "ACM": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "PWR",
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
+    ],
+    [
+      "EME",
+      "機電承攬鄰近對手",
+      "Mechanical / electrical contracting adjacency rival"
     ]
   ],
   "EAT": [

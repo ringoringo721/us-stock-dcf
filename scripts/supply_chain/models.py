@@ -5864,6 +5864,9 @@ TICKER_MODEL: dict[str, str] = {
     "BE": "industrials-v1",
     "AER": "industrials-v1",
     "ARMK": "industrials-v1",
+    "J": "us-power-infra-epc-v1",
+    "MTZ": "us-power-infra-epc-v1",
+    "ACM": "us-power-infra-epc-v1",
 }
 
 
