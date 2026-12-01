@@ -4712,6 +4712,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-process-automation-v1": {
+        "label_zh": "過程／工業自動化",
+        "label_en": "Process / industrial automation",
+        "description_zh": "過程控制與工業自動化 OEM：材料→互連／半導體／感測→測試／儀器→MRO 渠道→能源／公用客戶。",
+        "description_en": "Process-control and industrial-automation OEMs: materials → interconnect/semis/sensors → test/instruments → MRO channel → energy/utility customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "互連／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、半導體與感測元件。",
+                "summary_en": "Interconnect, semis, and sensing.",
+            },
+            {
+                "id": "instruments",
+                "order": 3,
+                "label_zh": "測試／儀器",
+                "label_en": "Test / instruments",
+                "summary_zh": "電子測試與工業儀器。",
+                "summary_en": "Electronic test and industrial instruments.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "能源／公用客戶",
+                "label_en": "Energy / utility customers",
+                "summary_zh": "上游能源與公用事業。",
+                "summary_en": "Upstream energy and utilities.",
+            },
+        ],
+    },
 }
 
 
@@ -5323,6 +5371,7 @@ TICKER_MODEL: dict[str, str] = {
     "GEV": "us-power-gen-equip-v1",
     "VRT": "industrials-v1",
     "PWR": "us-power-infra-epc-v1",
+    "EMR": "us-process-automation-v1",
 }
 
 
