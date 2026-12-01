@@ -12570,29 +12570,24 @@
   ],
   "EME": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
       "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "機電承攬對手",
+      "Mechanical / electrical contracting rival"
     ],
     [
-      "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "PWR",
+      "電力基建承攬對手",
+      "Power-infrastructure contracting rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "基建承攬對手",
+      "Infrastructure contracting rival"
     ],
     [
-      "ACM",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "DY",
+      "通訊／基建鄰近對手",
+      "Communications / infra adjacency rival"
     ]
   ],
   "VRSK": [

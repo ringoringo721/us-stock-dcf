@@ -5000,6 +5000,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-mech-elec-contracting-v1": {
+        "label_zh": "機電特種承攬",
+        "label_en": "Mechanical / electrical specialty contracting",
+        "description_zh": "暖通／機電特種承攬：施工裝備→材料→電控→物流→商業／數據中心客戶。",
+        "description_en": "HVAC / mechanical-electrical specialty contractors: construction equipment → materials → controls → logistics → commercial/datacenter customers.",
+        "stages": [
+            {
+                "id": "equipment",
+                "order": 1,
+                "label_zh": "施工／電力裝備",
+                "label_en": "Construction / electrical equipment",
+                "summary_zh": "重機、租賃與電力設備供應。",
+                "summary_en": "Heavy equipment, rental, and electrical gear.",
+            },
+            {
+                "id": "materials",
+                "order": 2,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與過程自動化。",
+                "summary_en": "Industrial controls and process automation.",
+            },
+            {
+                "id": "logistics",
+                "order": 4,
+                "label_zh": "物流",
+                "label_en": "Logistics",
+                "summary_zh": "公路貨運物流。",
+                "summary_en": "Truckload / logistics.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "商業／數據中心客戶",
+                "label_en": "Commercial / datacenter customers",
+                "summary_zh": "電信塔、數據中心與商場業主。",
+                "summary_en": "Towers, datacenters, and retail property owners.",
+            },
+        ],
+    },
 }
 
 
@@ -5617,6 +5665,7 @@ TICKER_MODEL: dict[str, str] = {
     "AME": "us-precision-instruments-v1",
     "IR": "us-compressors-fluid-v1",
     "OTIS": "us-elevator-escalator-v1",
+    "EME": "us-mech-elec-contracting-v1",
 }
 
 
