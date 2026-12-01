@@ -4755,5 +4755,32 @@
       "F",
       "TSLA"
     ]
+  },
+  "us-aero-building-systems-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "ATI"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "BA",
+      "LMT",
+      "DAL"
+    ]
   }
 }
