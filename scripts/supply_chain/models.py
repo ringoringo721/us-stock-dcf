@@ -6067,6 +6067,7 @@ TICKER_MODEL: dict[str, str] = {
     "DOV": "us-diversified-industrial-equip-v1",
     "NVT": "us-electrical-power-equip-v1",
     "OSK": "us-specialty-vehicles-v1",
+    "GNRC": "us-electrical-power-equip-v1",
 }
 
 
