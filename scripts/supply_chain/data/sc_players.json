@@ -4836,5 +4836,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-elevator-escalator-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "FCX"
+    ],
+    "components": [
+      "TXN",
+      "APH",
+      "ST"
+    ],
+    "controls": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FIX",
+      "PWR",
+      "ACM"
+    ],
+    "customers": [
+      "PLD",
+      "SPG",
+      "EQIX"
+    ]
   }
 }
