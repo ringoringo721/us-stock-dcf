@@ -5480,6 +5480,7 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    
     "us-specialty-fluidics-v1": {
         "label_zh": "特種流體／精密流體處理",
         "label_en": "Specialty fluidics / precision fluid handling",
@@ -6166,6 +6167,7 @@ TICKER_MODEL: dict[str, str] = {
     "GNRC": "us-electrical-power-equip-v1",
     "VLTO": "us-water-quality-analytics-v1",
     "IEX": "us-specialty-fluidics-v1",
+    "NDSN": "us-specialty-fluidics-v1",
 }
 
 
