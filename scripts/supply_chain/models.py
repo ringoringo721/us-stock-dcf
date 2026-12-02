@@ -6220,10 +6220,11 @@ TICKER_MODEL: dict[str, str] = {
     "FSS": "us-specialty-vehicles-v1",
     "FSLR": "us-solar-pv-v1",
     "NXT": "us-solar-pv-v1",
-    "JCI": "industrials-v1",
-    "BE": "industrials-v1",
-    "AER": "industrials-v1",
-    "ARMK": "industrials-v1",
+    
+    "JCI": "hvac-equip-v1",
+    "BE": "stationary-fuel-cell-v1",
+    "AER": "aircraft-leasing-v1",
+    "ARMK": "us-facility-services-v1",
 }
 
 
