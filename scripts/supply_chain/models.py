@@ -5966,6 +5966,7 @@ TICKER_MODEL: dict[str, str] = {
     "SYM": "us-factory-automation-v1",
     "ETN": "us-electrical-power-equip-v1",
     "PH": "us-motion-control-v1",
+    "ROK": "us-factory-automation-v1",
 }
 
 
