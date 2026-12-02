@@ -5052,5 +5052,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-diversified-industrial-equip-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "TXN",
+      "APH",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "CMI"
+    ]
   }
 }

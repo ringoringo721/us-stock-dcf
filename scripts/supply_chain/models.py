@@ -5336,6 +5336,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-diversified-industrial-equip-v1": {
+        "label_zh": "多元工業設備",
+        "label_en": "Diversified industrial equipment",
+        "description_zh": "多元工業設備 OEM：材料→半導體／互連→電控→MRO 渠道→裝備 OEM 客戶。",
+        "description_en": "Diversified industrial equipment OEMs: materials → semis/interconnect → controls → MRO channel → equipment OEM customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "半導體／互連",
+                "label_en": "Semis / interconnect",
+                "summary_zh": "驅動、感測與互連元件。",
+                "summary_en": "Drive, sensing, and interconnect.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與過程自動化。",
+                "summary_en": "Industrial controls and process automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "裝備 OEM 客戶",
+                "label_en": "Equipment OEM customers",
+                "summary_zh": "工程／農機／動力裝備 OEM。",
+                "summary_en": "Construction, ag, and powertrain OEMs.",
+            },
+        ],
+    },
 }
 
 
@@ -5968,6 +6016,7 @@ TICKER_MODEL: dict[str, str] = {
     "PH": "us-motion-control-v1",
     "ROK": "us-factory-automation-v1",
     "FIX": "us-mech-elec-contracting-v1",
+    "DOV": "us-diversified-industrial-equip-v1",
 }
 
 
