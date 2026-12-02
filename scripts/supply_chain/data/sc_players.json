@@ -5079,5 +5079,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-specialty-vehicles-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "CMI",
+      "ETN",
+      "PH"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "URI",
+      "FAST",
+      "GWW"
+    ],
+    "customers": [
+      "ACM",
+      "PWR",
+      "J"
+    ]
   }
 }
