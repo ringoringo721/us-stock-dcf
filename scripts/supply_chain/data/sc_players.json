@@ -4971,5 +4971,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-mortgage-origination-v1": {
+    "funding": [
+      "JPM",
+      "BAC",
+      "WFC"
+    ],
+    "data-risk": [
+      "FICO",
+      "SPGI",
+      "MCO"
+    ],
+    "tech": [
+      "MSFT",
+      "ORCL",
+      "FISV"
+    ],
+    "channel": [
+      "ZG",
+      "COMP",
+      "CBRE"
+    ],
+    "housing": [
+      "DHI",
+      "LEN",
+      "PHM"
+    ]
   }
 }

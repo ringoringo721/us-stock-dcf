@@ -3,7 +3,7 @@
   "ticker": "RKT",
   "name_en": "Rocket Companies",
   "name_zh": "Rocket",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-01",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,188 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-mortgage-origination-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-mortgage-origination-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-mortgage-origination-v1",
+    "label_zh": "美國房貸發起",
+    "label_en": "US mortgage origination",
+    "description_zh": "房貸發起與數位貸款：資金／倉庫額度→信用與利率數據→貸款科技→經紀／流量通路→住房需求。",
+    "description_en": "Mortgage origination / digital lending: warehouse funding → credit/rate data → loan tech → brokerage/traffic channel → housing demand."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "funding",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "資金／倉庫額度",
+      "label_en": "Funding / warehouse lines",
+      "summary_zh": "銀行資金與資本市場額度。",
+      "summary_en": "Bank funding and capital-markets lines.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "JPM",
+          "name_en": "JPMorgan Chase & Co.",
+          "name_zh": "摩根大通",
+          "role_zh": "摩根大通：資金／倉庫額度代表性玩家",
+          "role_en": "JPMorgan Chase & Co.: representative player in Funding / warehouse lines",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "ticker": "BAC",
+          "name_en": "Bank of America",
+          "name_zh": "美國銀行",
+          "role_zh": "美國銀行：資金／倉庫額度代表性玩家",
+          "role_en": "Bank of America: representative player in Funding / warehouse lines",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "WFC",
+          "name_en": "Wells Fargo",
+          "name_zh": "富國銀行",
+          "role_zh": "富國銀行：資金／倉庫額度代表性玩家",
+          "role_en": "Wells Fargo: representative player in Funding / warehouse lines",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "data-risk",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "信用／利率數據",
+      "label_en": "Credit / rate data",
+      "summary_zh": "信用評分與市場數據。",
+      "summary_en": "Credit scores and market data.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
+          "ticker": "FICO",
+          "name_en": "Fair Isaac",
+          "name_zh": "費埃哲 (FICO)",
+          "role_zh": "費埃哲 (FICO)：信用／利率數據代表性玩家",
+          "role_en": "Fair Isaac: representative player in Credit / rate data",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
+          "ticker": "SPGI",
+          "name_en": "S&P Global",
+          "name_zh": "標普全球",
+          "role_zh": "標普全球：信用／利率數據代表性玩家",
+          "role_en": "S&P Global: representative player in Credit / rate data",
           "exchange": "NYSE"
         },
         {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
+          "ticker": "MCO",
+          "name_en": "Moody's",
+          "name_zh": "穆迪評級",
+          "role_zh": "穆迪評級：信用／利率數據代表性玩家",
+          "role_en": "Moody's: representative player in Credit / rate data",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "automation",
+      "id": "tech",
       "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
+      "label_zh": "貸款／服務科技",
+      "label_en": "Loan / servicing tech",
+      "summary_zh": "核心科技與處理平台。",
+      "summary_en": "Core tech and processing platforms.",
       "players": [
         {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
+          "ticker": "MSFT",
+          "name_en": "Microsoft",
+          "name_zh": "微軟",
+          "role_zh": "微軟：貸款／服務科技代表性玩家",
+          "role_en": "Microsoft: representative player in Loan / servicing tech",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
+          "ticker": "ORCL",
+          "name_en": "Oracle",
+          "name_zh": "甲骨文",
+          "role_zh": "甲骨文：貸款／服務科技代表性玩家",
+          "role_en": "Oracle: representative player in Loan / servicing tech",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "FISV",
+          "name_en": "Fiserv",
+          "name_zh": "Fiserv",
+          "role_zh": "Fiserv：貸款／服務科技代表性玩家",
+          "role_en": "Fiserv: representative player in Loan / servicing tech",
           "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "dealers",
+      "id": "channel",
       "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "經紀／流量通路",
+      "label_en": "Brokerage / traffic channel",
+      "summary_zh": "房源流量與經紀網絡。",
+      "summary_en": "Listing traffic and brokerage networks.",
       "players": [
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "ZG",
+          "name_en": "Zillow",
+          "name_zh": "Zillow",
+          "role_zh": "Zillow：經紀／流量通路代表性玩家",
+          "role_en": "Zillow: representative player in Brokerage / traffic channel",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "COMP",
+          "name_en": "Compass",
+          "name_zh": "Compass",
+          "role_zh": "Compass：經紀／流量通路代表性玩家",
+          "role_en": "Compass: representative player in Brokerage / traffic channel",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "ticker": "CBRE",
+          "name_en": "CBRE Group Inc.",
+          "name_zh": "CBRE",
+          "role_zh": "CBRE：經紀／流量通路代表性玩家",
+          "role_en": "CBRE Group Inc.: representative player in Brokerage / traffic channel",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "customers",
+      "id": "housing",
       "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "住房需求",
+      "label_en": "Housing demand",
+      "summary_zh": "建商與住房週期。",
+      "summary_en": "Homebuilders and housing cycle.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "DHI",
+          "name_en": "D.R. Horton",
+          "name_zh": "D.R. Horton",
+          "role_zh": "D.R. Horton：住房需求代表性玩家",
+          "role_en": "D.R. Horton: representative player in Housing demand",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "LEN",
+          "name_en": "Lennar",
+          "name_zh": "Lennar",
+          "role_zh": "Lennar：住房需求代表性玩家",
+          "role_en": "Lennar: representative player in Housing demand",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "PHM",
+          "name_en": "PulteGroup",
+          "name_zh": "PulteGroup",
+          "role_zh": "PulteGroup：住房需求代表性玩家",
+          "role_en": "PulteGroup: representative player in Housing demand",
           "exchange": "NYSE"
         }
       ]
@@ -200,43 +200,27 @@
   ],
   "competitors": [
     {
-      "ticker": "BRK-A",
-      "name_en": "Berkshire Hathaway",
-      "name_zh": "波克夏海瑟威 (A)",
-      "basis_zh": "Financial - Mortgages產品／市場對手",
-      "basis_en": "Financial - Mortgages product/market rival",
+      "ticker": "SOFI",
+      "name_en": "SoFi Technologies",
+      "name_zh": "SoFi Technologies",
+      "basis_zh": "數位消費貸款鄰近對手",
+      "basis_en": "Digital consumer-lending adjacency rival",
+      "exchange": "NASDAQ"
+    },
+    {
+      "ticker": "ALLY",
+      "name_en": "Ally Financial",
+      "name_zh": "Ally",
+      "basis_zh": "消費金融鄰近對手",
+      "basis_en": "Consumer-finance adjacency rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "BRK-B",
-      "name_en": "Berkshire Hathaway",
-      "name_zh": "波克夏海瑟威 (B)",
-      "basis_zh": "Financial - Mortgages產品／市場對手",
-      "basis_en": "Financial - Mortgages product/market rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "JPM",
-      "name_en": "JPMorgan Chase & Co.",
-      "name_zh": "摩根大通",
-      "basis_zh": "Financial - Mortgages產品／市場對手",
-      "basis_en": "Financial - Mortgages product/market rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "V",
-      "name_en": "Visa",
-      "name_zh": "威士卡",
-      "basis_zh": "Financial - Mortgages產品／市場對手",
-      "basis_en": "Financial - Mortgages product/market rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "MA",
-      "name_en": "Mastercard",
-      "name_zh": "萬事達卡",
-      "basis_zh": "Financial - Mortgages產品／市場對手",
-      "basis_en": "Financial - Mortgages product/market rival",
+      "ticker": "COF",
+      "name_en": "Capital One",
+      "name_zh": "Capital One",
+      "basis_zh": "消費信貸鄰近對手",
+      "basis_en": "Consumer-credit adjacency rival",
       "exchange": "NYSE"
     }
   ]
