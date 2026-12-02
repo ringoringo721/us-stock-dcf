@@ -3823,29 +3823,24 @@
   ],
   "PH": [
     [
-      "EMR",
-      "運動控制／自動化對手",
-      "Motion/automation rival"
+      "IR",
+      "壓縮機／流體動力對手",
+      "Compressors / fluid-power rival"
     ],
     [
-      "ITW",
-      "工業部件對手",
-      "Industrial components rival"
+      "ITT",
+      "運動／流體部件對手",
+      "Motion / fluid components rival"
     ],
     [
-      "HON",
-      "工業技術對手",
-      "Industrial tech rival"
+      "DOV",
+      "工業設備鄰近對手",
+      "Industrial equipment adjacency rival"
     ],
     [
-      "ROK",
-      "自動化對手",
-      "Automation rival"
-    ],
-    [
-      "ETN",
-      "電力／工業對手",
-      "Power/industrial rival"
+      "IEX",
+      "流體處理鄰近對手",
+      "Fluid handling adjacency rival"
     ]
   ],
   "ETN": [
