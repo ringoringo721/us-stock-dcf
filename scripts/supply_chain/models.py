@@ -5240,6 +5240,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-factory-automation-v1": {
+        "label_zh": "工廠／離散自動化",
+        "label_en": "Factory / discrete automation",
+        "description_zh": "PLC／工廠自動化 OEM：材料→互連／半導體／感測→設計／測試軟體→MRO 渠道→裝備 OEM 客戶。",
+        "description_en": "PLC / factory-automation OEMs: materials → interconnect/semis/sensors → design/test software → MRO channel → equipment OEM customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "互連／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、半導體與感測元件。",
+                "summary_en": "Interconnect, semis, and sensing.",
+            },
+            {
+                "id": "software",
+                "order": 3,
+                "label_zh": "設計／測試軟體",
+                "label_en": "Design / test software",
+                "summary_zh": "工業設計、EDA 與測試工具。",
+                "summary_en": "Industrial design, EDA, and test tools.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "裝備 OEM 客戶",
+                "label_en": "Equipment OEM customers",
+                "summary_zh": "工程／農機／動力裝備 OEM。",
+                "summary_en": "Construction, ag, and powertrain OEMs.",
+            },
+        ],
+    },
 }
 
 
@@ -5867,6 +5915,7 @@ TICKER_MODEL: dict[str, str] = {
     "J": "us-power-infra-epc-v1",
     "MTZ": "us-power-infra-epc-v1",
     "ACM": "us-power-infra-epc-v1",
+    "SYM": "us-factory-automation-v1",
 }
 
 
