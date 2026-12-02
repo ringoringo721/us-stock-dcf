@@ -656,7 +656,7 @@ EXTRA_PEER_GROUPS: list[tuple[str, list[str], str, str]] = [
     ),
     (
         "ppe-safety",
-        ["MSA", "FSS"],  # industrial PPE / safety equipment — not door hardware or monitored security
+        ["MSA"],  # industrial PPE / safety — FSS is specialty vehicles (fire/municipal), not PPE
         "工業防護／PPE 對手",
         "Industrial PPE / safety equipment rival",
     ),
@@ -1059,7 +1059,6 @@ TICKER_GROUP_FORCE: dict[str, str] = {
     "APPF": "saas-prop-mgmt",
     "PCOR": "construction-software",
     "MSA": "ppe-safety",
-    "FSS": "ppe-safety",
     "ACIW": "payments-soft",
     "VALE": "materials-mining",
     "TECK": "materials-mining",
