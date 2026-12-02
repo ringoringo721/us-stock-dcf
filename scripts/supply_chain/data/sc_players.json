@@ -4944,5 +4944,32 @@
       "SO",
       "EQIX"
     ]
+  },
+  "us-industrial-pumps-motion-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "CMI"
+    ]
   }
 }
