@@ -5377,10 +5377,8 @@ TICKER_MODEL: dict[str, str] = {
     "TEL": "hardware-value-chain-v1",
     "ASX": "semiconductor-osat-v1",
     "WDC": "semiconductor-memory-v1",
-    "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
     "SRE": "utilities-v1",
@@ -5495,7 +5493,6 @@ TICKER_MODEL: dict[str, str] = {
     "MTD": "life-sci-tools-v1",
     "INGR": "nutrition-ingredients-v1",
     "IFF": "nutrition-ingredients-v1",
-    "AER": "industrials-v1",
     "R": "commercial-fleet-leasing-v1",
     "UHAL": "moving-self-storage-v1",
     "GATX": "railcar-leasing-v1",
@@ -5581,7 +5578,6 @@ TICKER_MODEL: dict[str, str] = {
     "ALB": "specialty-chem-v1",
     "BCPC": "nutrition-ingredients-v1",
     "AA": "basic-materials-v1",
-    "ARMK": "industrials-v1",
     "ACT": "mi-specialty-v1",
     "ACGL": "insurance-v1",
     "AIG": "insurance-v1",
@@ -5814,6 +5810,10 @@ TICKER_MODEL: dict[str, str] = {
     "HUBB": "us-electrical-power-equip-v1",
     "ITT": "us-industrial-pumps-motion-v1",
     "FLS": "us-industrial-pumps-motion-v1",
+    "JCI": "hvac-equip-v1",
+    "BE": "stationary-fuel-cell-v1",
+    "AER": "aircraft-leasing-v1",
+    "ARMK": "us-facility-services-v1",
 }
 
 
