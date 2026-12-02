@@ -5813,6 +5813,7 @@ TICKER_MODEL: dict[str, str] = {
     "XYL": "us-water-pumps-v1",
     "HUBB": "us-electrical-power-equip-v1",
     "ITT": "us-industrial-pumps-motion-v1",
+    "FLS": "us-industrial-pumps-motion-v1",
 }
 
 
