@@ -20507,29 +20507,24 @@
   ],
   "CR": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "PH",
+      "運動控制／流體動力對手",
+      "Motion / fluid-power rival"
     ],
     [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "RRX",
+      "傳動／馬達對手",
+      "Power-transmission / motors rival"
     ],
     [
-      "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "IR",
+      "壓縮機／流體動力對手",
+      "Compressors / fluid-power rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "IEX",
+      "流體處理鄰近對手",
+      "Fluid handling adjacency rival"
     ]
   ],
   "DTM": [
@@ -20791,29 +20786,24 @@
   ],
   "RRX": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "PH",
+      "運動控制／流體動力對手",
+      "Motion / fluid-power rival"
     ],
     [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CR",
+      "傳動／流體動力對手",
+      "Power-transmission / fluid-power rival"
     ],
     [
-      "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "IR",
+      "壓縮機／流體動力對手",
+      "Compressors / fluid-power rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "ITT",
+      "運動／流體部件對手",
+      "Motion / fluid components rival"
     ]
   ],
   "KYMR": [
