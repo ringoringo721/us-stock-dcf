@@ -43,7 +43,7 @@
         "weightedAverageShsOutDil": 1125000000
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -84,7 +84,7 @@
         "weightedAverageShsOutDil": 1142000000
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -125,7 +125,7 @@
         "weightedAverageShsOutDil": 1159000000
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -166,7 +166,7 @@
         "weightedAverageShsOutDil": 1178000000
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -272,7 +272,7 @@
         "netDebt": 7259000000
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -335,7 +335,7 @@
         "netDebt": 7443000000
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -398,7 +398,7 @@
         "netDebt": 6942000000
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -461,7 +461,7 @@
         "netDebt": 7267000000
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -575,7 +575,7 @@
         "interestPaid": 0
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -624,7 +624,7 @@
         "interestPaid": 74000000
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -673,7 +673,7 @@
         "interestPaid": 80000000
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -722,7 +722,7 @@
         "interestPaid": 86000000
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -779,8 +779,8 @@
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
-        "filingDate": "2026-11-18",
-        "acceptedDate": "2026-11-18 09:19:28",
+        "filingDate": "2026-12-01",
+        "acceptedDate": "2026-12-01 11:37:09",
         "fiscalYear": "2027",
         "period": "Q3",
         "revenue": 15952000000,
@@ -1062,7 +1062,7 @@
         "weightedAverageShsOutDil": 1132000000
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -1226,7 +1226,7 @@
         "weightedAverageShsOutDil": 1146000000
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -1390,7 +1390,7 @@
         "weightedAverageShsOutDil": 1165000000
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -1554,7 +1554,7 @@
         "weightedAverageShsOutDil": 1189263000
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -1601,8 +1601,8 @@
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
-        "filingDate": "2026-11-18",
-        "acceptedDate": "2026-11-18 09:19:28",
+        "filingDate": "2026-12-01",
+        "acceptedDate": "2026-12-01 11:37:09",
         "fiscalYear": "2027",
         "period": "Q3",
         "cashAndCashEquivalents": 4610000000,
@@ -1646,11 +1646,11 @@
         "totalLiabilities": 27326000000,
         "treasuryStock": 0,
         "preferredStock": 0,
-        "commonStock": 0,
-        "retainedEarnings": 0,
+        "commonStock": 1095000000,
+        "retainedEarnings": 10076000000,
         "additionalPaidInCapital": 0,
-        "accumulatedOtherComprehensiveIncomeLoss": 0,
-        "otherTotalStockholdersEquity": 10733000000,
+        "accumulatedOtherComprehensiveIncomeLoss": -438000000,
+        "otherTotalStockholdersEquity": 0,
         "totalStockholdersEquity": 10733000000,
         "totalEquity": 10733000000,
         "minorityInterest": 0,
@@ -2038,7 +2038,7 @@
         "netDebt": 8807000000
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -2290,7 +2290,7 @@
         "netDebt": 7583000000
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -2542,7 +2542,7 @@
         "netDebt": 7811000000
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -2794,7 +2794,7 @@
         "netDebt": 8413489000
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -2863,8 +2863,8 @@
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
-        "filingDate": "2026-11-18",
-        "acceptedDate": "2026-11-18 09:19:28",
+        "filingDate": "2026-12-01",
+        "acceptedDate": "2026-12-01 11:37:09",
         "fiscalYear": "2027",
         "period": "Q3",
         "netIncome": 1543000000,
@@ -3202,7 +3202,7 @@
         "interestPaid": 0
       },
       {
-        "date": "2025-01-31",
+        "date": "2025-02-01",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -3398,7 +3398,7 @@
         "interestPaid": 0
       },
       {
-        "date": "2024-01-31",
+        "date": "2024-02-03",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -3594,7 +3594,7 @@
         "interestPaid": 0
       },
       {
-        "date": "2023-01-31",
+        "date": "2023-01-28",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
@@ -3790,7 +3790,7 @@
         "interestPaid": 0
       },
       {
-        "date": "2022-01-31",
+        "date": "2022-01-29",
         "symbol": "TJX",
         "reportedCurrency": "USD",
         "cik": "0000109198",
