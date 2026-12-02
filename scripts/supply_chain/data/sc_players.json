@@ -4701,5 +4701,32 @@
       "SO",
       "DUK"
     ]
+  },
+  "us-process-automation-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "instruments": [
+      "KEYS",
+      "FTV",
+      "TER"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "XOM",
+      "CVX",
+      "NEE"
+    ]
   }
 }
