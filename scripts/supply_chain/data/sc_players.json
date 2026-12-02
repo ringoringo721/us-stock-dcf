@@ -4782,5 +4782,32 @@
       "LMT",
       "DAL"
     ]
+  },
+  "us-precision-instruments-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "instruments": [
+      "FTV",
+      "TER",
+      "SNPS"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "BA",
+      "LMT",
+      "XOM"
+    ]
   }
 }
