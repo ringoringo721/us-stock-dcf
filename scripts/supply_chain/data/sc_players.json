@@ -4674,5 +4674,32 @@
       "SO",
       "DUK"
     ]
+  },
+  "us-power-infra-epc-v1": {
+    "equipment": [
+      "CAT",
+      "URI",
+      "ETN"
+    ],
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "EMR"
+    ],
+    "logistics": [
+      "ODFL",
+      "XPO",
+      "JBHT"
+    ],
+    "customers": [
+      "NEE",
+      "SO",
+      "DUK"
+    ]
   }
 }

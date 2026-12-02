@@ -4664,6 +4664,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-power-infra-epc-v1": {
+        "label_zh": "電力基建 EPC／特種承攬",
+        "label_en": "Power-infrastructure EPC / specialty contracting",
+        "description_zh": "輸配電與電力基建承攬：施工裝備→材料→電控→物流→公用事業客戶。",
+        "description_en": "T&D and power-infrastructure contractors: construction equipment → materials → controls → logistics → utility customers.",
+        "stages": [
+            {
+                "id": "equipment",
+                "order": 1,
+                "label_zh": "施工／電力裝備",
+                "label_en": "Construction / electrical equipment",
+                "summary_zh": "重機、租賃與電力設備供應。",
+                "summary_en": "Heavy equipment, rental, and electrical gear.",
+            },
+            {
+                "id": "materials",
+                "order": 2,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與過程自動化。",
+                "summary_en": "Industrial controls and process automation.",
+            },
+            {
+                "id": "logistics",
+                "order": 4,
+                "label_zh": "物流",
+                "label_en": "Logistics",
+                "summary_zh": "公路貨運物流。",
+                "summary_en": "Truckload / logistics.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "公用事業客戶",
+                "label_en": "Utility customers",
+                "summary_zh": "發電與輸配電公用事業。",
+                "summary_en": "Generation and T&D utilities.",
+            },
+        ],
+    },
 }
 
 
@@ -5274,6 +5322,7 @@ TICKER_MODEL: dict[str, str] = {
     "CNH": "ag-machinery-v1",
     "GEV": "us-power-gen-equip-v1",
     "VRT": "industrials-v1",
+    "PWR": "us-power-infra-epc-v1",
 }
 
 
