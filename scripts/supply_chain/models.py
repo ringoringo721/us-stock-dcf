@@ -4760,6 +4760,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-specialty-industrial-v1": {
+        "label_zh": "特種工業部件／設備",
+        "label_en": "Specialty industrial components / equipment",
+        "description_zh": "緊固件、特種設備與工業耗材 OEM：材料→互連／半導體／感測→電控→MRO 渠道→汽車／裝備客戶。",
+        "description_en": "Fasteners, specialty equipment, and industrial consumables OEMs: materials → interconnect/semis/sensors → controls → MRO channel → auto/equipment customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "互連／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、半導體與感測元件。",
+                "summary_en": "Interconnect, semis, and sensing.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與過程自動化。",
+                "summary_en": "Industrial controls and process automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "汽車／裝備客戶",
+                "label_en": "Auto / equipment customers",
+                "summary_zh": "汽車 OEM 終端客戶。",
+                "summary_en": "Automotive OEM end customers.",
+            },
+        ],
+    },
 }
 
 
@@ -5372,6 +5420,7 @@ TICKER_MODEL: dict[str, str] = {
     "VRT": "industrials-v1",
     "PWR": "us-power-infra-epc-v1",
     "EMR": "us-process-automation-v1",
+    "ITW": "us-specialty-industrial-v1",
 }
 
 

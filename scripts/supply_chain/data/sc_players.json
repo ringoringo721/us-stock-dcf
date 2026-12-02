@@ -4728,5 +4728,32 @@
       "CVX",
       "NEE"
     ]
+  },
+  "us-specialty-industrial-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "GM",
+      "F",
+      "TSLA"
+    ]
   }
 }
