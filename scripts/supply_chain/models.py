@@ -4616,6 +4616,54 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "設備融資結算與卡清算鄰近。", "summary_en": "Equipment settlement and card-rail adjacency."},
         ],
     },
+    "us-power-gen-equip-v1": {
+        "label_zh": "公用發電／電網設備",
+        "label_en": "Utility power-gen / grid equipment",
+        "description_zh": "燃氣／風力等公用級發電與電網設備 OEM：材料→電氣／動力部件→電控→EPC／渠道→公用事業客戶。",
+        "description_en": "Utility-scale generation and grid equipment OEMs: materials → electrical/power components → controls → EPC/channel → utility customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "電氣／動力部件",
+                "label_en": "Electrical / power components",
+                "summary_zh": "液壓、自動化感測與電氣元件。",
+                "summary_en": "Hydraulics, sensing, and electrical components.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與自動化。",
+                "summary_en": "Industrial controls and automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "EPC／工程渠道",
+                "label_en": "EPC / engineering channel",
+                "summary_zh": "電力工程與施工渠道。",
+                "summary_en": "Power engineering and construction channel.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "公用事業客戶",
+                "label_en": "Utility customers",
+                "summary_zh": "發電與輸配電公用事業。",
+                "summary_en": "Generation and T&D utilities.",
+            },
+        ],
+    },
 }
 
 
@@ -4804,7 +4852,6 @@ TICKER_MODEL: dict[str, str] = {
     "JCI": "industrials-v1",
     "RELX": "professional-info-v1",
     "MSTR": "saas-cloud-v1",
-    "VRT": "datacenter-critical-power-v1",  # Vertiv DC critical power — not industrials pad
     "BE": "industrials-v1",
     "SLB": "oilfield-services-v1",
     "CEG": "utilities-v1",
@@ -5225,6 +5272,8 @@ TICKER_MODEL: dict[str, str] = {
     "CMI": "us-truck-oem-v1",
     "DE": "ag-machinery-v1",
     "CNH": "ag-machinery-v1",
+    "GEV": "us-power-gen-equip-v1",
+    "VRT": "industrials-v1",
 }
 
 
