@@ -2,11 +2,13 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1030,
-  "written": 1,
+  "written": 3,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "RKT"
+    "J",
+    "MTZ",
+    "ACM"
   ],
   "dryRun": false,
   "date": "2026-12-01",
