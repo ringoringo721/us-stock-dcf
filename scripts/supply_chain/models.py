@@ -6225,6 +6225,8 @@ TICKER_MODEL: dict[str, str] = {
     "BE": "stationary-fuel-cell-v1",
     "AER": "aircraft-leasing-v1",
     "ARMK": "us-facility-services-v1",
+    "SW": "packaging-containers-v1",
+    "AVY": "packaging-containers-v1",
 }
 
 
