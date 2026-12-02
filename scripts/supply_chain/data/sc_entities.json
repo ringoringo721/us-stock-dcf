@@ -6669,7 +6669,7 @@
   },
   "TEX": {
     "name_en": "Terex",
-    "name_zh": "特雷克斯",
+    "name_zh": "Terex",
     "exchange": "NYSE"
   },
   "HESM": {
@@ -8484,5 +8484,10 @@
     "name_zh": "迅達 (Schindler)",
     "exchange": "OTC",
     "listedInApp": false
+  },
+  "FELE": {
+    "name_en": "Franklin Electric",
+    "name_zh": "Franklin Electric",
+    "exchange": "NASDAQ"
   }
 }

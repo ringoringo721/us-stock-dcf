@@ -5048,6 +5048,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-water-pumps-v1": {
+        "label_zh": "水泵／水處理設備",
+        "label_en": "Water pumps / treatment equipment",
+        "description_zh": "水泵與水處理設備 OEM：材料→半導體／互連→電控→工業／水暖渠道→公用事業客戶。",
+        "description_en": "Water-pump and treatment equipment OEMs: materials → semis/interconnect → controls → industrial/plumbing channel → utility customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "半導體／互連",
+                "label_en": "Semis / interconnect",
+                "summary_zh": "驅動、感測與互連元件。",
+                "summary_en": "Drive, sensing, and interconnect.",
+            },
+            {
+                "id": "controls",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "過程與運動控制。",
+                "summary_en": "Process and motion controls.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "工業／水暖渠道",
+                "label_en": "Industrial / plumbing channel",
+                "summary_zh": "MRO 與水暖批發。",
+                "summary_en": "MRO and plumbing wholesale.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "公用事業客戶",
+                "label_en": "Utility customers",
+                "summary_zh": "水務公用事業。",
+                "summary_en": "Water utilities.",
+            },
+        ],
+    },
 }
 
 
@@ -5666,6 +5714,7 @@ TICKER_MODEL: dict[str, str] = {
     "IR": "us-compressors-fluid-v1",
     "OTIS": "us-elevator-escalator-v1",
     "EME": "us-mech-elec-contracting-v1",
+    "XYL": "us-water-pumps-v1",
 }
 
 
