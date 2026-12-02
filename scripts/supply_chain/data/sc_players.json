@@ -5187,5 +5187,32 @@
       "AES",
       "CEG"
     ]
+  },
+  "us-tools-accessories-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "TXN",
+      "ST",
+      "APTV"
+    ],
+    "channel": [
+      "HD",
+      "LOW",
+      "FAST"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "UPS"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "GM"
+    ]
   }
 }
