@@ -4917,5 +4917,32 @@
       "WTRG",
       "TTEK"
     ]
+  },
+  "us-electrical-power-equip-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "FTV"
+    ],
+    "channel": [
+      "WCC",
+      "FAST",
+      "GWW"
+    ],
+    "customers": [
+      "NEE",
+      "SO",
+      "EQIX"
+    ]
   }
 }
