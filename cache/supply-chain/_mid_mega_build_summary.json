@@ -1,13 +1,12 @@
 {
-  "midTotal": 152,
-  "written": 2,
+  "midTotal": 151,
+  "written": 1,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "CMI",
-    "PCAR"
+    "VRT"
   ],
   "dryRun": false,
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "chartsDir": "/agent/repos/us-stock-dcf/cache/price_charts"
 }
