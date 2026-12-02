@@ -1,11 +1,9 @@
 {
   "megaTotal": 164,
   "excludedAAPL": true,
-  "written": 1,
+  "written": 0,
   "failures": [],
-  "tickers": [
-    "CAT"
-  ],
+  "tickers": [],
   "dryRun": false,
   "date": "2026-12-01"
 }

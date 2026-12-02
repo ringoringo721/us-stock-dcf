@@ -4904,6 +4904,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-compressors-fluid-v1": {
+        "label_zh": "壓縮機／工業氣液設備",
+        "label_en": "Compressors / industrial air & fluid equipment",
+        "description_zh": "空氣壓縮機與工業氣液設備 OEM：材料→互連／半導體／感測→電控→MRO 渠道→裝備 OEM 客戶。",
+        "description_en": "Air-compressor and industrial air/fluid equipment OEMs: materials → interconnect/semis/sensors → controls → MRO channel → equipment OEM customers.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "鋼材／材料",
+                "label_en": "Steel / materials",
+                "summary_zh": "結構鋼與工業材料。",
+                "summary_en": "Structural steel and industrial materials.",
+            },
+            {
+                "id": "components",
+                "order": 2,
+                "label_zh": "互連／半導體／感測",
+                "label_en": "Interconnect / semis / sensors",
+                "summary_zh": "互連、半導體與感測元件。",
+                "summary_en": "Interconnect, semis, and sensing.",
+            },
+            {
+                "id": "automation",
+                "order": 3,
+                "label_zh": "電控／自動化",
+                "label_en": "Controls / automation",
+                "summary_zh": "工業控制與過程自動化。",
+                "summary_en": "Industrial controls and process automation.",
+            },
+            {
+                "id": "channel",
+                "order": 4,
+                "label_zh": "MRO／租賃渠道",
+                "label_en": "MRO / rental channel",
+                "summary_zh": "工業 MRO 與設備租賃。",
+                "summary_en": "Industrial MRO and equipment rental.",
+            },
+            {
+                "id": "customers",
+                "order": 5,
+                "label_zh": "裝備 OEM 客戶",
+                "label_en": "Equipment OEM customers",
+                "summary_zh": "工程／農機／動力裝備 OEM。",
+                "summary_en": "Construction, ag, and powertrain OEMs.",
+            },
+        ],
+    },
 }
 
 
@@ -5519,6 +5567,7 @@ TICKER_MODEL: dict[str, str] = {
     "ITW": "us-specialty-industrial-v1",
     "HON": "us-aero-building-systems-v1",
     "AME": "us-precision-instruments-v1",
+    "IR": "us-compressors-fluid-v1",
 }
 
 
