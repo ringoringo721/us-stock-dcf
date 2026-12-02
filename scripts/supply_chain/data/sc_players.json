@@ -4863,5 +4863,32 @@
       "SPG",
       "EQIX"
     ]
+  },
+  "us-mech-elec-contracting-v1": {
+    "equipment": [
+      "CAT",
+      "URI",
+      "ETN"
+    ],
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "EMR"
+    ],
+    "logistics": [
+      "ODFL",
+      "XPO",
+      "JBHT"
+    ],
+    "customers": [
+      "AMT",
+      "EQIX",
+      "SPG"
+    ]
   }
 }
