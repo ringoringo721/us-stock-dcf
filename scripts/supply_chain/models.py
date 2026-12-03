@@ -6369,6 +6369,7 @@ TICKER_MODEL: dict[str, str] = {
     "SNA": "us-tools-accessories-v1",
     "DCI": "us-industrial-filtration-v1",  # Donaldson filtration — not industrials pad
     "INIO": "us-distributed-gas-power-v1",  # INNIO Jenbacher gas engines — not industrials pad
+    "FPS": "us-electrical-power-equip-v1",  # Forgent Power Solutions — not industrials pad
 }
 
 
