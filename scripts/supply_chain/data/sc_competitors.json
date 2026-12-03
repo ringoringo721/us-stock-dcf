@@ -15151,29 +15151,24 @@
   ],
   "FDXF": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "ODFL",
+      "零擔卡車對手",
+      "LTL trucking rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "SAIA",
+      "零擔卡車對手",
+      "LTL trucking rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "XPO",
+      "零擔／卡運對手",
+      "LTL / trucking rival"
     ],
     [
       "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "聯運／卡運鄰近對手",
+      "Intermodal / trucking adjacency rival"
     ]
   ],
   "FTAI": [

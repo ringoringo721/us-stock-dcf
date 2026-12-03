@@ -5804,6 +5804,7 @@ TICKER_MODEL: dict[str, str] = {
     "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
     "INSW": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
     "FRO": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
+    "FDXF": "us-ltl-trucking-v1",  # FedEx Freight / LTL — not industrials parcel pad
     "FER": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "TTEK": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "CAT": "us-construction-equip-v1",  # construction/mining OEM — not industrials pad
