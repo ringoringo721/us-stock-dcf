@@ -20580,29 +20580,24 @@
   ],
   "MAIR": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
       "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "暖通設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CARR",
+      "暖通設備對手",
+      "HVAC equipment rival"
     ],
     [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "JCI",
+      "暖通／樓宇系統對手",
+      "HVAC / building-systems rival"
+    ],
+    [
+      "LII",
+      "暖通設備對手",
+      "HVAC equipment rival"
     ]
   ],
   "MLI": [
@@ -31755,29 +31750,24 @@
   ],
   "MOD": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
       "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "熱管理／暖通鄰近對手",
+      "Thermal / HVAC adjacency rival"
     ],
     [
-      "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "CARR",
+      "熱管理／暖通鄰近對手",
+      "Thermal / HVAC adjacency rival"
     ],
     [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "IR",
+      "工業熱／流體鄰近對手",
+      "Industrial thermal / fluid adjacency rival"
+    ],
+    [
+      "AAON",
+      "熱管理／暖通鄰近對手",
+      "Thermal / HVAC adjacency rival"
     ]
   ],
   "KLAR": [

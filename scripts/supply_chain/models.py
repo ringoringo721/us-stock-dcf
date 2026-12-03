@@ -5665,6 +5665,19 @@ MODELS: dict[str, dict] = {
             {"id": "traffic", "order": 5, "label_zh": "流量／廣告", "label_en": "Traffic / ads", "summary_zh": "數位流量獲客鄰近。", "summary_en": "Digital traffic acquisition adjacency."},
         ],
     },
+    "us-thermal-management-v1": {
+        "label_zh": "熱管理／熱交換器價值鏈",
+        "label_en": "Thermal management / heat-exchanger value chain",
+        "description_zh": "材料 → 電子部件 → 控制 → 通路 → 建築／汽車終端。同業熱管理／暖通對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Materials → electronics → controls → channel → building/auto end markets. Peer thermal / HVAC rivals stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "材料", "label_en": "Materials", "summary_zh": "鋼材與基礎樹脂。", "summary_en": "Steel and base resins."},
+            {"id": "components", "order": 2, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "controls", "order": 3, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "工業控制鄰近。", "summary_en": "Industrial controls adjacency."},
+            {"id": "channel", "order": 4, "label_zh": "通路", "label_en": "Channel", "summary_zh": "暖通經銷與 MRO。", "summary_en": "HVAC distribution and MRO."},
+            {"id": "customers", "order": 5, "label_zh": "建築／汽車客戶", "label_en": "Building / auto customers", "summary_zh": "住宅與汽車熱管理需求。", "summary_en": "Residential and auto thermal demand."},
+        ],
+    },
 
 
 }
@@ -5816,6 +5829,8 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
     "GPC": "us-auto-parts-distribution-v1",  # NAPA aftermarket distribution — not industrials pad
+    "MOD": "us-thermal-management-v1",  # Modine thermal — not HVAC stage peer-as-hub
+    "MAIR": "hvac-equip-v1",  # Madison Air / HVAC — not industrials pad
     "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
     "INSW": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
     "FRO": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
