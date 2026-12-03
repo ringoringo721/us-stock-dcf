@@ -5678,6 +5678,19 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "建築／汽車客戶", "label_en": "Building / auto customers", "summary_zh": "住宅與汽車熱管理需求。", "summary_en": "Residential and auto thermal demand."},
         ],
     },
+    "us-industrial-filtration-v1": {
+        "label_zh": "工業過濾價值鏈",
+        "label_en": "Industrial filtration value chain",
+        "description_zh": "材料 → 部件 → 控制 → MRO 通路 → 裝備 OEM 客戶。同業過濾／流體對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Materials → components → controls → MRO channel → equipment OEM customers. Peer filtration / fluid rivals stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "材料", "label_en": "Materials", "summary_zh": "鋼材與基礎樹脂。", "summary_en": "Steel and base resins."},
+            {"id": "components", "order": 2, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "controls", "order": 3, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "工業控制鄰近。", "summary_en": "Industrial controls adjacency."},
+            {"id": "channel", "order": 4, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO 經銷。", "summary_en": "Industrial MRO distribution."},
+            {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／動力 OEM。", "summary_en": "Construction, ag, and powertrain OEMs."},
+        ],
+    },
 
 
 }
@@ -6308,7 +6321,6 @@ TICKER_MODEL: dict[str, str] = {
     "HUBB": "us-electrical-power-equip-v1",
     "ITT": "us-industrial-pumps-motion-v1",
     "FLS": "us-industrial-pumps-motion-v1",
-    
     "RKT": "us-mortgage-origination-v1",
     "J": "us-power-infra-epc-v1",
     "MTZ": "us-power-infra-epc-v1",
@@ -6332,7 +6344,6 @@ TICKER_MODEL: dict[str, str] = {
     "FSS": "us-specialty-vehicles-v1",
     "FSLR": "us-solar-pv-v1",
     "NXT": "us-solar-pv-v1",
-    
     "JCI": "hvac-equip-v1",
     "BE": "stationary-fuel-cell-v1",
     "AER": "aircraft-leasing-v1",
@@ -6343,6 +6354,7 @@ TICKER_MODEL: dict[str, str] = {
     "RRX": "us-motion-control-v1",
     "SWK": "us-tools-accessories-v1",
     "SNA": "us-tools-accessories-v1",
+    "DCI": "us-industrial-filtration-v1",  # Donaldson filtration — not industrials pad
 }
 
 
