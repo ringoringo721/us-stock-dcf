@@ -5704,6 +5704,19 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "電力／資料中心客戶", "label_en": "Power / data-center customers", "summary_zh": "公用電力與資料中心用電需求。", "summary_en": "Utility and data-center power demand."},
         ],
     },
+    "us-food-equipment-v1": {
+        "label_zh": "食品加工／餐廚設備價值鏈",
+        "label_en": "Food processing / foodservice equipment value chain",
+        "description_zh": "材料 → 部件 → 自動化 → 通路 → 食品／餐飲客戶。同業食品設備對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Materials → components → automation → channel → food / foodservice customers. Peer food-equipment rivals stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "材料", "label_en": "Materials", "summary_zh": "鋼材與基礎樹脂。", "summary_en": "Steel and base resins."},
+            {"id": "components", "order": 2, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "automation", "order": 3, "label_zh": "自動化／控制", "label_en": "Automation / controls", "summary_zh": "工業自動化鄰近。", "summary_en": "Industrial automation adjacency."},
+            {"id": "channel", "order": 4, "label_zh": "通路", "label_en": "Channel", "summary_zh": "工業 MRO／租賃通路。", "summary_en": "Industrial MRO / rental channel."},
+            {"id": "customers", "order": 5, "label_zh": "食品／餐飲客戶", "label_en": "Food / foodservice customers", "summary_zh": "食品加工與餐飲終端需求。", "summary_en": "Food processing and restaurant end demand."},
+        ],
+    },
 
 
 }
@@ -6371,6 +6384,8 @@ TICKER_MODEL: dict[str, str] = {
     "INIO": "us-distributed-gas-power-v1",  # INNIO Jenbacher gas engines — not industrials pad
     "FPS": "us-electrical-power-equip-v1",  # Forgent Power Solutions — not industrials pad
     "GTES": "us-motion-control-v1",  # Gates belts/hoses/fluid power — not industrials pad
+    "MIDD": "us-food-equipment-v1",  # Middleby foodservice equipment — not industrials pad
+    "JBTM": "us-food-equipment-v1",  # JBT Marel food processing — not industrials pad
 }
 
 
