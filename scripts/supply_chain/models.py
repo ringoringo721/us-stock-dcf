@@ -5717,6 +5717,19 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "食品／餐飲客戶", "label_en": "Food / foodservice customers", "summary_zh": "食品加工與餐飲終端需求。", "summary_en": "Food processing and restaurant end demand."},
         ],
     },
+    "us-welding-cutting-v1": {
+        "label_zh": "焊接／切割設備價值鏈",
+        "label_en": "Welding / cutting equipment value chain",
+        "description_zh": "鋼材 → 工業氣體 → 部件 → MRO 通路 → 裝備 OEM 客戶。同業焊接／工具對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Steel → industrial gases → components → MRO channel → equipment OEM customers. Peer welding / tools rivals stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼材", "label_en": "Steel", "summary_zh": "結構鋼與板材。", "summary_en": "Structural steel and plate."},
+            {"id": "gases", "order": 2, "label_zh": "工業氣體", "label_en": "Industrial gases", "summary_zh": "焊接氣體供應鄰近。", "summary_en": "Welding-gas supply adjacency."},
+            {"id": "components", "order": 3, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "channel", "order": 4, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO 經銷。", "summary_en": "Industrial MRO distribution."},
+            {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／汽車 OEM。", "summary_en": "Construction, ag, and auto OEMs."},
+        ],
+    },
 
 
 }
@@ -6386,6 +6399,8 @@ TICKER_MODEL: dict[str, str] = {
     "GTES": "us-motion-control-v1",  # Gates belts/hoses/fluid power — not industrials pad
     "MIDD": "us-food-equipment-v1",  # Middleby foodservice equipment — not industrials pad
     "JBTM": "us-food-equipment-v1",  # JBT Marel food processing — not industrials pad
+    "NPO": "us-specialty-industrial-v1",  # EnPro seals/engineered materials — not industrials pad
+    "ESAB": "us-welding-cutting-v1",  # ESAB welding/cutting — not industrials pad
 }
 
 

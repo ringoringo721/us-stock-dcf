@@ -30640,29 +30640,19 @@
   ],
   "NPO": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
       "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "特種工業／密封鄰近對手",
+      "Specialty industrial / sealing adjacency rival"
     ],
     [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "ESAB",
+      "焊接／金屬加工鄰近對手",
+      "Welding / metal-fabrication adjacency rival"
+    ],
+    [
+      "DCI",
+      "工業過濾／密封鄰近對手",
+      "Industrial filtration / sealing adjacency rival"
     ]
   ],
   "PTCT": [
@@ -31641,29 +31631,19 @@
   ],
   "ESAB": [
     [
-      "EMR",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "HON",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
-      "TT",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
-    ],
-    [
       "ITW",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "焊接設備對手",
+      "Welding-equipment rival"
     ],
     [
-      "ETN",
-      "工業自動化／機械對手",
-      "Industrial automation / machinery rival"
+      "SNA",
+      "專業工具鄰近對手",
+      "Professional-tools adjacency rival"
+    ],
+    [
+      "NPO",
+      "特種工業／密封鄰近對手",
+      "Specialty industrial / sealing adjacency rival"
     ]
   ],
   "IFS": [

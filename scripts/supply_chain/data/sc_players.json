@@ -5403,5 +5403,31 @@
       "HRL",
       "MCD"
     ]
+  },
+  "us-welding-cutting-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "RS"
+    ],
+    "gases": [
+      "LIN",
+      "APD"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "GM"
+    ]
   }
 }
