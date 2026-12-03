@@ -5214,5 +5214,32 @@
       "DE",
       "GM"
     ]
+  },
+  "us-industrial-conglomerate-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "specialty-inputs": [
+      "LIN",
+      "APD",
+      "ECL"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "HD"
+    ],
+    "customers": [
+      "CAT",
+      "BA",
+      "GM"
+    ]
   }
 }

@@ -1,12 +1,12 @@
 {
-  "midTotal": 151,
+  "midTotal": 153,
   "written": 1,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "BE"
+    "MMM"
   ],
   "dryRun": false,
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "chartsDir": "/agent/repos/us-stock-dcf/cache/price_charts"
 }
