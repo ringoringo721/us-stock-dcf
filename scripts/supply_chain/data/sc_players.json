@@ -5349,5 +5349,32 @@
       "DE",
       "CMI"
     ]
+  },
+  "us-distributed-gas-power-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "controls": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "NEE",
+      "SO",
+      "EQIX"
+    ]
   }
 }
