@@ -5831,6 +5831,7 @@ TICKER_MODEL: dict[str, str] = {
     "GPC": "us-auto-parts-distribution-v1",  # NAPA aftermarket distribution — not industrials pad
     "MOD": "us-thermal-management-v1",  # Modine thermal — not HVAC stage peer-as-hub
     "MAIR": "hvac-equip-v1",  # Madison Air / HVAC — not industrials pad
+    "ZWS": "us-water-pumps-v1",  # Zurn Elkay water solutions — not industrials pad
     "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
     "INSW": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
     "FRO": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
