@@ -5626,6 +5626,20 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "us-industrial-conglomerate-v1": {
+        "label_zh": "多元工業綜合企業",
+        "label_en": "Diversified industrial conglomerate",
+        "description_zh": "材料／特用化學 → 電子部件 → MRO／零售通路 → 工業／航太／汽車終端需求。對手僅進對手弧。",
+        "description_en": "Materials/specialty chem → electronics components → MRO/retail channel → industrial/aero/auto end demand. Peers stay rivals only.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼材／樹脂", "label_en": "Steel / resin", "summary_zh": "結構鋼與基礎樹脂。", "summary_en": "Structural steel and base resins."},
+            {"id": "specialty-inputs", "order": 2, "label_zh": "特用化學／氣體", "label_en": "Specialty chem / gases", "summary_zh": "特用化學與工業氣體鄰近。", "summary_en": "Specialty chemicals and industrial gases."},
+            {"id": "components", "order": 3, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect components."},
+            {"id": "channel", "order": 4, "label_zh": "MRO／零售通路", "label_en": "MRO / retail channel", "summary_zh": "工業 MRO 與家居零售通路。", "summary_en": "Industrial MRO and home-center retail."},
+            {"id": "customers", "order": 5, "label_zh": "工業／航太／汽車客戶", "label_en": "Industrial / aero / auto customers", "summary_zh": "裝備 OEM、航太與汽車終端需求。", "summary_en": "Equipment OEM, aerospace, and auto end demand."},
+        ],
+    },
+
 }
 
 
@@ -5774,6 +5788,7 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
     "FER": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "TTEK": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "CAT": "us-construction-equip-v1",  # construction/mining OEM — not industrials pad
