@@ -5268,5 +5268,32 @@
       "MA",
       "AXP"
     ]
+  },
+  "us-auto-parts-distribution-v1": {
+    "parts-suppliers": [
+      "BWA",
+      "ALV",
+      "MGA"
+    ],
+    "chemicals-consumables": [
+      "PSX",
+      "CLX",
+      "PG"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "UPS"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "AXP"
+    ],
+    "traffic": [
+      "GOOGL",
+      "META",
+      "APP"
+    ]
   }
 }

@@ -5652,6 +5652,20 @@ MODELS: dict[str, dict] = {
             {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
         ],
     },
+    "us-auto-parts-distribution-v1": {
+        "label_zh": "汽車售後零件經銷價值鏈",
+        "label_en": "Auto aftermarket parts distribution value chain",
+        "description_zh": "零件供應 → 化學耗材 → 物流 → 支付 → 流量獲客。同業售後零售對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Parts supply → chemicals/consumables → logistics → payments → traffic acquisition. Peer aftermarket retailers stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "parts-suppliers", "order": 1, "label_zh": "零件供應商", "label_en": "Parts suppliers", "summary_zh": "汽車零件與安全部件供應。", "summary_en": "Auto parts and safety-component supply."},
+            {"id": "chemicals-consumables", "order": 2, "label_zh": "化學／耗材", "label_en": "Chemicals / consumables", "summary_zh": "油品與消費化學耗材鄰近。", "summary_en": "Fuels and consumer chemical consumables."},
+            {"id": "logistics", "order": 3, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路／卡運／快遞幹線。", "summary_en": "Rail, trucking, and parcel linehaul."},
+            {"id": "payments", "order": 4, "label_zh": "支付清算", "label_en": "Payments", "summary_zh": "卡清算鄰近。", "summary_en": "Card-rail adjacency."},
+            {"id": "traffic", "order": 5, "label_zh": "流量／廣告", "label_en": "Traffic / ads", "summary_zh": "數位流量獲客鄰近。", "summary_en": "Digital traffic acquisition adjacency."},
+        ],
+    },
+
 
 }
 
@@ -5801,6 +5815,7 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "GPC": "us-auto-parts-distribution-v1",  # NAPA aftermarket distribution — not industrials pad
     "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
     "INSW": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
     "FRO": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
