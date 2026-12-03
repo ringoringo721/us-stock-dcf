@@ -5376,5 +5376,32 @@
       "SO",
       "EQIX"
     ]
+  },
+  "us-food-equipment-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "TSN",
+      "HRL",
+      "MCD"
+    ]
   }
 }
