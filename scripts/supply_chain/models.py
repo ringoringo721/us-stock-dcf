@@ -6401,6 +6401,7 @@ TICKER_MODEL: dict[str, str] = {
     "JBTM": "us-food-equipment-v1",  # JBT Marel food processing — not industrials pad
     "NPO": "us-specialty-industrial-v1",  # EnPro seals/engineered materials — not industrials pad
     "ESAB": "us-welding-cutting-v1",  # ESAB welding/cutting — not industrials pad
+    "BBUC": "us-industrial-conglomerate-v1",  # Brookfield Business ops holding — not industrials pad
 }
 
 
