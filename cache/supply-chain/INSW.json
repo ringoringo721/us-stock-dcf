@@ -3,7 +3,7 @@
   "ticker": "INSW",
   "name_en": "International Seaways",
   "name_zh": "INSW",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-03",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,188 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-crude-product-tanker-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-crude-product-tanker-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-crude-product-tanker-v1",
+    "label_zh": "原油／成品油輪價值鏈",
+    "label_en": "Crude / product tanker value chain",
+    "description_zh": "造船 → 船用燃油 → 中游碼頭 → 煉廠承銷 → 支付清算。同業油輪／海運對手只進對手弧（非 UPS／FDX 快遞弧；非 CAT／鋼材墊）。",
+    "description_en": "Shipbuilding → bunker fuel → midstream terminals → refiner offtake → payment settlement. Peer tanker / marine rivals stay rivals only — not a UPS/FDX express arc and not a CAT/steel pad."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "shipbuilding",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "造船／艦艇",
+      "label_en": "Shipbuilding",
+      "summary_zh": "商船／艦艇建造鄰近。",
+      "summary_en": "Commercial and naval shipbuilding adjacency.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "HII",
+          "name_en": "Huntington Ingalls Industries",
+          "name_zh": "亨廷頓英格爾斯",
+          "role_zh": "亨廷頓英格爾斯：造船／艦艇代表性玩家",
+          "role_en": "Huntington Ingalls Industries: representative player in Shipbuilding",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "ticker": "GD",
+          "name_en": "General Dynamics",
+          "name_zh": "通用動力",
+          "role_zh": "通用動力：造船／艦艇代表性玩家",
+          "role_en": "General Dynamics: representative player in Shipbuilding",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "TXT",
+          "name_en": "Textron",
+          "name_zh": "德事隆",
+          "role_zh": "德事隆：造船／艦艇代表性玩家",
+          "role_en": "Textron: representative player in Shipbuilding",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "bunker-fuel",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
-      "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "船用燃油",
+      "label_en": "Bunker fuel",
+      "summary_zh": "船用燃料供應鄰近。",
+      "summary_en": "Marine bunker fuel adjacency.",
       "players": [
         {
           "ticker": "XOM",
           "name_en": "Exxonmobil",
           "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "role_zh": "埃克森美孚：船用燃油代表性玩家",
+          "role_en": "Exxonmobil: representative player in Bunker fuel",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "CVX",
+          "name_en": "Chevron",
+          "name_zh": "雪佛龍",
+          "role_zh": "雪佛龍：船用燃油代表性玩家",
+          "role_en": "Chevron: representative player in Bunker fuel",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "SHEL",
+          "name_en": "Shell",
+          "name_zh": "殼牌",
+          "role_zh": "殼牌：船用燃油代表性玩家",
+          "role_en": "Shell: representative player in Bunker fuel",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "terminals",
+      "order": 3,
+      "label_zh": "中游碼頭／管線",
+      "label_en": "Midstream terminals / pipelines",
+      "summary_zh": "碼頭與管線物流鄰近。",
+      "summary_en": "Terminal and pipeline logistics adjacency.",
+      "players": [
+        {
+          "ticker": "EPD",
+          "name_en": "Enterprise Products Partners L.P.",
+          "name_zh": "企業產品合夥",
+          "role_zh": "企業產品合夥：中游碼頭／管線代表性玩家",
+          "role_en": "Enterprise Products Partners L.P.: representative player in Midstream terminals / pipelines",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MPLX",
+          "name_en": "MPLX Lp",
+          "name_zh": "MPLX Lp",
+          "role_zh": "MPLX Lp：中游碼頭／管線代表性玩家",
+          "role_en": "MPLX Lp: representative player in Midstream terminals / pipelines",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PAA",
+          "name_en": "Plains All American Pipeline, L.P.",
+          "name_zh": "PAA",
+          "role_zh": "PAA：中游碼頭／管線代表性玩家",
+          "role_en": "Plains All American Pipeline, L.P.: representative player in Midstream terminals / pipelines",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "refiners",
+      "order": 4,
+      "label_zh": "煉廠承銷",
+      "label_en": "Refiner offtake",
+      "summary_zh": "獨立煉廠原油／成品油承銷。",
+      "summary_en": "Independent refiners as crude/product offtakers.",
+      "players": [
+        {
+          "ticker": "VLO",
+          "name_en": "Valero",
+          "name_zh": "瓦萊羅能源",
+          "role_zh": "瓦萊羅能源：煉廠承銷代表性玩家",
+          "role_en": "Valero: representative player in Refiner offtake",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MPC",
+          "name_en": "Marathon Petroleum",
+          "name_zh": "馬拉松原油",
+          "role_zh": "馬拉松原油：煉廠承銷代表性玩家",
+          "role_en": "Marathon Petroleum: representative player in Refiner offtake",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "PSX",
+          "name_en": "Phillips 66",
+          "name_zh": "菲利普斯66",
+          "role_zh": "菲利普斯66：煉廠承銷代表性玩家",
+          "role_en": "Phillips 66: representative player in Refiner offtake",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "settlement",
+      "order": 5,
+      "label_zh": "支付／清算",
+      "label_en": "Payments / settlement",
+      "summary_zh": "運費結算與卡清算鄰近。",
+      "summary_en": "Freight settlement and card-rail adjacency.",
+      "players": [
+        {
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付／清算代表性玩家",
+          "role_en": "Visa: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付／清算代表性玩家",
+          "role_en": "Mastercard: representative player in Payments / settlement",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付／清算代表性玩家",
+          "role_en": "American Express: representative player in Payments / settlement",
           "exchange": "NYSE"
         }
       ]
@@ -200,44 +200,28 @@
   ],
   "competitors": [
     {
-      "ticker": "UPS",
-      "name_en": "United Parcel Service",
-      "name_zh": "優比速",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
+      "ticker": "FRO",
+      "name_en": "Frontline",
+      "name_zh": "Frontline",
+      "basis_zh": "原油／成品油輪對手",
+      "basis_en": "Crude / product tanker rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "FDX",
-      "name_en": "FedEx",
-      "name_zh": "聯邦快遞",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
+      "ticker": "MATX",
+      "name_en": "Matson",
+      "name_zh": "Matson",
+      "basis_zh": "海運鄰近對手",
+      "basis_en": "Marine adjacency rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "AMZN",
-      "name_en": "Amazon.com",
-      "name_zh": "亞馬遜",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
-      "exchange": "NASDAQ"
-    },
-    {
-      "ticker": "JBHT",
-      "name_en": "J.B. Hunt Transport Services",
-      "name_zh": "J.B. Hunt",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
-      "exchange": "NASDAQ"
-    },
-    {
-      "ticker": "ODFL",
-      "name_en": "Old Dominion Freight Line",
-      "name_zh": "Old Dominion",
-      "basis_zh": "快遞／物流對手",
-      "basis_en": "Parcel / logistics rival",
-      "exchange": "NASDAQ"
+      "ticker": "KEX",
+      "name_en": "Kirby",
+      "name_zh": "Kirby",
+      "basis_zh": "內河／沿岸海運鄰近對手",
+      "basis_en": "Inland / coastal marine adjacency rival",
+      "exchange": "NYSE"
     }
   ]
 }

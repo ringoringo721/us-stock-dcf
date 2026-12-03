@@ -5241,5 +5241,32 @@
       "BA",
       "GM"
     ]
+  },
+  "us-crude-product-tanker-v1": {
+    "shipbuilding": [
+      "HII",
+      "GD",
+      "TXT"
+    ],
+    "bunker-fuel": [
+      "XOM",
+      "CVX",
+      "SHEL"
+    ],
+    "terminals": [
+      "EPD",
+      "MPLX",
+      "PAA"
+    ],
+    "refiners": [
+      "VLO",
+      "MPC",
+      "PSX"
+    ],
+    "settlement": [
+      "V",
+      "MA",
+      "AXP"
+    ]
   }
 }
