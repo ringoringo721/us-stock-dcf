@@ -5691,6 +5691,19 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／動力 OEM。", "summary_en": "Construction, ag, and powertrain OEMs."},
         ],
     },
+    "us-distributed-gas-power-v1": {
+        "label_zh": "分散式燃氣發電價值鏈",
+        "label_en": "Distributed gas power value chain",
+        "description_zh": "材料 → 部件 → 控制 → 通路 → 電力／資料中心客戶。同業分散式電源／燃氣引擎對手只進對手弧（非 CAT／鋼材工業墊）。",
+        "description_en": "Materials → components → controls → channel → power / data-center customers. Peer distributed-power / gas-engine rivals stay rivals only — not a CAT/steel industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "材料", "label_en": "Materials", "summary_zh": "鋼材與基礎樹脂。", "summary_en": "Steel and base resins."},
+            {"id": "components", "order": 2, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "controls", "order": 3, "label_zh": "控制／自動化", "label_en": "Controls / automation", "summary_zh": "工業控制鄰近。", "summary_en": "Industrial controls adjacency."},
+            {"id": "channel", "order": 4, "label_zh": "通路", "label_en": "Channel", "summary_zh": "工業 MRO／租賃通路。", "summary_en": "Industrial MRO / rental channel."},
+            {"id": "customers", "order": 5, "label_zh": "電力／資料中心客戶", "label_en": "Power / data-center customers", "summary_zh": "公用電力與資料中心用電需求。", "summary_en": "Utility and data-center power demand."},
+        ],
+    },
 
 
 }
@@ -6355,6 +6368,7 @@ TICKER_MODEL: dict[str, str] = {
     "SWK": "us-tools-accessories-v1",
     "SNA": "us-tools-accessories-v1",
     "DCI": "us-industrial-filtration-v1",  # Donaldson filtration — not industrials pad
+    "INIO": "us-distributed-gas-power-v1",  # INNIO Jenbacher gas engines — not industrials pad
 }
 
 
