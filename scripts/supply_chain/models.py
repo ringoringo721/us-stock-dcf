@@ -5774,6 +5774,8 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "FER": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
+    "TTEK": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "CAT": "us-construction-equip-v1",  # construction/mining OEM — not industrials pad
     "TEX": "us-construction-equip-v1",  # Terex construction equipment
     "GRAB": "mobility-core-v1",
