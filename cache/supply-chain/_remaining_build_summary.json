@@ -2,7 +2,7 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1031,
-  "written": 2,
+  "written": 1,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
@@ -19,7 +19,8 @@
     "JBTM",
     "MIDD",
     "NPO",
-    "ESAB"
+    "ESAB",
+    "BBUC"
   ],
   "dryRun": false,
   "date": "2026-12-03",
