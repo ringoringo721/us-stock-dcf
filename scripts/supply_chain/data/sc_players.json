@@ -2062,7 +2062,7 @@
       "TXN"
     ],
     "manufacturing": [
-      "MOD",
+      "AAON",
       "SPXC",
       "IR"
     ],
@@ -5294,6 +5294,33 @@
       "GOOGL",
       "META",
       "APP"
+    ]
+  },
+  "us-thermal-management-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "controls": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "WSO",
+      "FAST",
+      "GWW"
+    ],
+    "customers": [
+      "DHI",
+      "LEN",
+      "GM"
     ]
   }
 }

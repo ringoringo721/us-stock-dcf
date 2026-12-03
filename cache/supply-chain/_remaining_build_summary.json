@@ -2,11 +2,15 @@
   "bandMin": 0.0,
   "bandMax": 50000000000.0,
   "bandTotal": 1031,
-  "written": 1,
+  "written": 4,
   "skippedExisting": [],
   "failures": [],
   "tickers": [
-    "GPC"
+    "GPC",
+    "CARR",
+    "MAIR",
+    "LII",
+    "MOD"
   ],
   "dryRun": false,
   "date": "2026-12-03",

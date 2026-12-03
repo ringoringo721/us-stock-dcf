@@ -3,7 +3,7 @@
   "ticker": "JCI",
   "name_en": "Johnson Controls",
   "name_zh": "江森自控",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mid-mega caps ($50B–$100B). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -104,12 +104,12 @@
       "summary_en": "AC and heat-pump assembly — not rival pads.",
       "players": [
         {
-          "ticker": "MOD",
-          "name_en": "Modine Manufacturing",
-          "name_zh": "Modine",
-          "role_zh": "Modine：HVAC 製造代表性玩家",
-          "role_en": "Modine Manufacturing: representative player in HVAC manufacturing",
-          "exchange": "NYSE"
+          "ticker": "AAON",
+          "name_en": "AAON",
+          "name_zh": "AAON",
+          "role_zh": "AAON：HVAC 製造代表性玩家",
+          "role_en": "AAON: representative player in HVAC manufacturing",
+          "exchange": "NASDAQ"
         },
         {
           "ticker": "SPXC",
