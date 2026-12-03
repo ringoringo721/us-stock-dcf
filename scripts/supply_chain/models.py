@@ -5639,6 +5639,19 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "工業／航太／汽車客戶", "label_en": "Industrial / aero / auto customers", "summary_zh": "裝備 OEM、航太與汽車終端需求。", "summary_en": "Equipment OEM, aerospace, and auto end demand."},
         ],
     },
+    "us-crude-product-tanker-v1": {
+        "label_zh": "原油／成品油輪價值鏈",
+        "label_en": "Crude / product tanker value chain",
+        "description_zh": "造船 → 船用燃油 → 中游碼頭 → 煉廠承銷 → 支付清算。同業油輪／海運對手只進對手弧（非 UPS／FDX 快遞弧；非 CAT／鋼材墊）。",
+        "description_en": "Shipbuilding → bunker fuel → midstream terminals → refiner offtake → payment settlement. Peer tanker / marine rivals stay rivals only — not a UPS/FDX express arc and not a CAT/steel pad.",
+        "stages": [
+            {"id": "shipbuilding", "order": 1, "label_zh": "造船／艦艇", "label_en": "Shipbuilding", "summary_zh": "商船／艦艇建造鄰近。", "summary_en": "Commercial and naval shipbuilding adjacency."},
+            {"id": "bunker-fuel", "order": 2, "label_zh": "船用燃油", "label_en": "Bunker fuel", "summary_zh": "船用燃料供應鄰近。", "summary_en": "Marine bunker fuel adjacency."},
+            {"id": "terminals", "order": 3, "label_zh": "中游碼頭／管線", "label_en": "Midstream terminals / pipelines", "summary_zh": "碼頭與管線物流鄰近。", "summary_en": "Terminal and pipeline logistics adjacency."},
+            {"id": "refiners", "order": 4, "label_zh": "煉廠承銷", "label_en": "Refiner offtake", "summary_zh": "獨立煉廠原油／成品油承銷。", "summary_en": "Independent refiners as crude/product offtakers."},
+            {"id": "settlement", "order": 5, "label_zh": "支付／清算", "label_en": "Payments / settlement", "summary_zh": "運費結算與卡清算鄰近。", "summary_en": "Freight settlement and card-rail adjacency."},
+        ],
+    },
 
 }
 
@@ -5789,6 +5802,8 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
     "MMM": "us-industrial-conglomerate-v1",  # diversified industrial materials — not industrials pad
+    "INSW": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
+    "FRO": "us-crude-product-tanker-v1",  # crude/product tanker — not parcel pad
     "FER": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "TTEK": "us-power-infra-epc-v1",  # engineering / EPC — not industrials pad
     "CAT": "us-construction-equip-v1",  # construction/mining OEM — not industrials pad

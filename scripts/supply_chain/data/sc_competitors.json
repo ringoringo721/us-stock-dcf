@@ -21885,29 +21885,19 @@
   ],
   "FRO": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "INSW",
+      "原油／成品油輪對手",
+      "Crude / product tanker rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "MATX",
+      "海運鄰近對手",
+      "Marine adjacency rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KEX",
+      "內河／沿岸海運鄰近對手",
+      "Inland / coastal marine adjacency rival"
     ]
   ],
   "UHS": [
@@ -32356,29 +32346,19 @@
   ],
   "INSW": [
     [
-      "UPS",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "FRO",
+      "原油／成品油輪對手",
+      "Crude / product tanker rival"
     ],
     [
-      "FDX",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "MATX",
+      "海運鄰近對手",
+      "Marine adjacency rival"
     ],
     [
-      "AMZN",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "JBHT",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
-    ],
-    [
-      "ODFL",
-      "快遞／物流對手",
-      "Parcel / logistics rival"
+      "KEX",
+      "內河／沿岸海運鄰近對手",
+      "Inland / coastal marine adjacency rival"
     ]
   ],
   "BC": [
