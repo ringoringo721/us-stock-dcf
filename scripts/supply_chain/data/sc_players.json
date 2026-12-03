@@ -5322,5 +5322,32 @@
       "LEN",
       "GM"
     ]
+  },
+  "us-industrial-filtration-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "controls": [
+      "ROK",
+      "EMR",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "CMI"
+    ]
   }
 }
