@@ -76,14 +76,14 @@
       "asOf": "2026-12-02",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "AAON": {
-      "ticker": "AAON",
-      "price": 75.9,
-      "previousClose": 75.73,
-      "changePct": 0.224,
-      "mcap": 6710.0,
+    "DOV": {
+      "ticker": "DOV",
+      "price": 212.57,
+      "previousClose": 211.39,
+      "changePct": 0.558,
+      "mcap": 28200.4,
       "currency": "USD",
-      "asOf": "2026-11-27",
+      "asOf": "2026-12-02",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "SPXC": {
@@ -194,6 +194,16 @@
       "mcap": 11888.8,
       "currency": "USD",
       "asOf": "2026-12-02",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "AAON": {
+      "ticker": "AAON",
+      "price": 75.9,
+      "previousClose": 75.73,
+      "changePct": 0.224,
+      "mcap": 6710.0,
+      "currency": "USD",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }
