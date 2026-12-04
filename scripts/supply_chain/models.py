@@ -6460,6 +6460,8 @@ TICKER_MODEL: dict[str, str] = {
     "TKR": "us-industrial-bearings-v1",  # Timken bearings / power transmission
     "LECO": "us-welding-cutting-v1",  # Lincoln Electric welding — not tools pad
     "TTC": "us-outdoor-power-equip-v1",  # Toro turf / outdoor power — not bearings pad
+    "MGA": "auto-tier1-v1",  # Magna full-system Tier-1 — not industrials pad
+    "BWA": "auto-driveline-v1",  # BorgWarner powertrain / e-propulsion — not industrials pad
 }
 
 
