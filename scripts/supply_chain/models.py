@@ -6497,6 +6497,12 @@ TICKER_MODEL: dict[str, str] = {
     "ULS": "us-testing-certification-v1",  # UL Solutions testing/cert — not industrials pad
     "RTO": "us-facility-services-v1",  # Rentokil pest/hygiene — not industrials pad
     "MSA": "us-industrial-ppe-v1",  # MSA Safety PPE — not industrials pad
+    "BIPI": "utilities-v1",  # Brookfield infra preferred — not industrials pad
+    "SIRI": "broadcast-sports-v1",  # SiriusXM audio broadcast — not industrials pad
+    "NXST": "broadcast-sports-v1",  # Nexstar TV broadcast — not industrials pad
+    "MSGK": "motorsports-media-v1",  # MSG sports/entertainment — not industrials pad
+    "BF-B": "consumer-staples-v1",  # Brown-Forman spirits — not industrials pad
+    "FRHC": "capital-markets-v1",  # Freedom Holding brokerage — not industrials pad
 }
 
 

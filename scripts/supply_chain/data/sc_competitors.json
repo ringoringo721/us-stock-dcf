@@ -17978,18 +17978,13 @@
     ],
     [
       "STZ",
-      "烈酒對手",
-      "Spirits rival"
-    ],
-    [
-      "BUD",
-      "烈酒對手",
-      "Spirits rival"
+      "酒類對手",
+      "Alcoholic-beverage rival"
     ],
     [
       "TAP",
-      "烈酒對手",
-      "Spirits rival"
+      "酒類鄰近對手",
+      "Alcoholic-beverage adjacency rival"
     ]
   ],
   "AVY": [
@@ -19670,29 +19665,19 @@
   ],
   "BIPI": [
     [
-      "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "BIP",
+      "基礎設施控股對手",
+      "Infrastructure holdco rival"
     ],
     [
-      "ARMK",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "AEP",
+      "公用事業鄰近對手",
+      "Utility adjacency rival"
     ],
     [
-      "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "SO",
+      "公用事業鄰近對手",
+      "Utility adjacency rival"
     ]
   ],
   "ONON": [
@@ -32477,56 +32462,36 @@
   ],
   "FRHC": [
     [
-      "BRK-A",
-      "Financial - Conglomerates產品／市場對手",
-      "Financial - Conglomerates product/market rival"
+      "SCHW",
+      "經紀／資本市場對手",
+      "Brokerage / capital-markets rival"
     ],
     [
-      "BRK-B",
-      "Financial - Conglomerates產品／市場對手",
-      "Financial - Conglomerates product/market rival"
+      "IBKR",
+      "經紀對手",
+      "Brokerage rival"
     ],
     [
-      "JPM",
-      "Financial - Conglomerates產品／市場對手",
-      "Financial - Conglomerates product/market rival"
-    ],
-    [
-      "V",
-      "Financial - Conglomerates產品／市場對手",
-      "Financial - Conglomerates product/market rival"
-    ],
-    [
-      "MA",
-      "Financial - Conglomerates產品／市場對手",
-      "Financial - Conglomerates product/market rival"
+      "HOOD",
+      "零售經紀對手",
+      "Retail-brokerage rival"
     ]
   ],
   "SIRI": [
     [
       "NXST",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "廣播媒體對手",
+      "Broadcast-media rival"
     ],
     [
-      "GOOG",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "FOXA",
+      "廣播／體育媒體對手",
+      "Broadcast / sports-media rival"
     ],
     [
-      "META",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
-    ],
-    [
-      "NFLX",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
-    ],
-    [
-      "DIS",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "CMCSA",
+      "媒體分銷鄰近對手",
+      "Media-distribution adjacency rival"
     ]
   ],
   "EDU": [
@@ -32543,29 +32508,19 @@
   ],
   "MSGK": [
     [
-      "AAPL",
-      "Media & Entertainment產品／市場對手",
-      "Media & Entertainment product/market rival"
+      "LYV",
+      "現場娛樂對手",
+      "Live-entertainment rival"
     ],
     [
-      "NVDA",
-      "Media & Entertainment產品／市場對手",
-      "Media & Entertainment product/market rival"
+      "FOXA",
+      "體育媒體對手",
+      "Sports-media rival"
     ],
     [
-      "MSFT",
-      "Media & Entertainment產品／市場對手",
-      "Media & Entertainment product/market rival"
-    ],
-    [
-      "TSM",
-      "Media & Entertainment產品／市場對手",
-      "Media & Entertainment product/market rival"
-    ],
-    [
-      "AVGO",
-      "Media & Entertainment產品／市場對手",
-      "Media & Entertainment product/market rival"
+      "DIS",
+      "娛樂鄰近對手",
+      "Entertainment adjacency rival"
     ]
   ],
   "TAL": [
@@ -32637,28 +32592,18 @@
   "NXST": [
     [
       "SIRI",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "音訊廣播對手",
+      "Audio-broadcast rival"
     ],
     [
-      "GOOG",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "FOXA",
+      "廣播媒體對手",
+      "Broadcast-media rival"
     ],
     [
-      "META",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
-    ],
-    [
-      "NFLX",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
-    ],
-    [
-      "DIS",
-      "Broadcasting產品／市場對手",
-      "Broadcasting product/market rival"
+      "CMCSA",
+      "媒體分銷鄰近對手",
+      "Media-distribution adjacency rival"
     ]
   ],
   "NXE": [

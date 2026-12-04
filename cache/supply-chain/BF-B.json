@@ -3,7 +3,7 @@
   "ticker": "BF-B",
   "name_en": "Brown-Forman",
   "name_zh": "Brown-Forman",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,188 +11,180 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "consumer-staples-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `consumer-staples-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "consumer-staples-v1",
+    "label_zh": "消費必需品價值鏈",
+    "label_en": "Consumer staples value chain",
+    "description_zh": "農產／原料 → 包裝 → 製造 → 零售通路 → 行銷媒體。",
+    "description_en": "Agri/inputs → packaging → manufacturing → retail → marketing media."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "inputs",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "農產／原料",
+      "label_en": "Agriculture / inputs",
+      "summary_zh": "農商品與基礎原料。",
+      "summary_en": "Ag commodities and base inputs.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "components",
-      "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
-      "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "CTVA",
+          "name_en": "Corteva",
+          "name_zh": "科迪華農業",
+          "role_zh": "科迪華農業：農產／原料代表性玩家",
+          "role_en": "Corteva: representative player in Agriculture / inputs",
           "exchange": "NYSE"
         },
         {
           "ticker": "DE",
           "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "name_zh": "約翰迪爾",
+          "role_zh": "約翰迪爾：農產／原料代表性玩家",
+          "role_en": "Deere: representative player in Agriculture / inputs",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "id": "packaging",
+      "order": 2,
+      "label_zh": "包裝材料",
+      "label_en": "Packaging materials",
+      "summary_zh": "紙、塑、鋁包裝。",
+      "summary_en": "Paper, plastic, aluminum pack.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "PKG",
+          "name_en": "Packaging Corp of America",
+          "name_zh": "美國包裝公司",
+          "role_zh": "美國包裝公司：包裝材料代表性玩家",
+          "role_en": "Packaging Corp of America: representative player in Packaging materials",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "AMCR",
+          "name_en": "Amcor",
+          "name_zh": "Amcor",
+          "role_zh": "Amcor：包裝材料代表性玩家",
+          "role_en": "Amcor: representative player in Packaging materials",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "BALL",
+          "name_en": "Ball",
+          "name_zh": "Ball",
+          "role_zh": "Ball：包裝材料代表性玩家",
+          "role_en": "Ball: representative player in Packaging materials",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "order": 3,
+      "label_zh": "製造／代工",
+      "label_en": "Manufacturing / co-pack",
+      "summary_zh": "工廠與共同包裝。",
+      "summary_en": "Plants and co-packers.",
+      "players": [
+        {
+          "ticker": "HON",
+          "name_en": "Honeywell",
+          "name_zh": "漢威聯合",
+          "role_zh": "漢威聯合：製造／代工代表性玩家",
+          "role_en": "Honeywell: representative player in Manufacturing / co-pack",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "EMR",
+          "name_en": "Emerson",
+          "name_zh": "艾默生",
+          "role_zh": "艾默生：製造／代工代表性玩家",
+          "role_en": "Emerson: representative player in Manufacturing / co-pack",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "ROK",
+          "name_en": "Rockwell Automation",
+          "name_zh": "羅克韋爾",
+          "role_zh": "羅克韋爾：製造／代工代表性玩家",
+          "role_en": "Rockwell Automation: representative player in Manufacturing / co-pack",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "order": 4,
+      "label_zh": "零售／倉店通路",
+      "label_en": "Retail / club channel",
+      "summary_zh": "商超、倉儲會員店與便利。",
+      "summary_en": "Grocery, clubs, convenience.",
+      "players": [
+        {
+          "ticker": "WMT",
+          "name_en": "Walmart",
+          "name_zh": "沃爾瑪",
+          "role_zh": "沃爾瑪：零售／倉店通路代表性玩家",
+          "role_en": "Walmart: representative player in Retail / club channel",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "COST",
+          "name_en": "Costco Wholesale",
+          "name_zh": "好市多",
+          "role_zh": "好市多：零售／倉店通路代表性玩家",
+          "role_en": "Costco Wholesale: representative player in Retail / club channel",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "TGT",
+          "name_en": "Target",
+          "name_zh": "目標百貨 (Target)",
+          "role_zh": "目標百貨 (Target)：零售／倉店通路代表性玩家",
+          "role_en": "Target: representative player in Retail / club channel",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "order": 5,
+      "label_zh": "行銷／媒體",
+      "label_en": "Marketing / media",
+      "summary_zh": "品牌廣告與零售媒體。",
+      "summary_en": "Brand ads and retail media.",
+      "players": [
+        {
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：行銷／媒體代表性玩家",
+          "role_en": "Alphabet: representative player in Marketing / media",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：行銷／媒體代表性玩家",
+          "role_en": "Meta Platforms: representative player in Marketing / media",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "DIS",
+          "name_en": "Walt Disney",
+          "name_zh": "迪士尼",
+          "role_zh": "迪士尼：行銷／媒體代表性玩家",
+          "role_en": "Walt Disney: representative player in Marketing / media",
           "exchange": "NYSE"
         }
       ]
@@ -211,24 +203,16 @@
       "ticker": "STZ",
       "name_en": "Constellation Brands",
       "name_zh": "Constellation Brands",
-      "basis_zh": "烈酒對手",
-      "basis_en": "Spirits rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "BUD",
-      "name_en": "Anheuser-Busch InBev SA/NV",
-      "name_zh": "百威英博",
-      "basis_zh": "烈酒對手",
-      "basis_en": "Spirits rival",
+      "basis_zh": "酒類對手",
+      "basis_en": "Alcoholic-beverage rival",
       "exchange": "NYSE"
     },
     {
       "ticker": "TAP",
       "name_en": "Molson Coors",
       "name_zh": "Molson Coors",
-      "basis_zh": "烈酒對手",
-      "basis_en": "Spirits rival",
+      "basis_zh": "酒類鄰近對手",
+      "basis_en": "Alcoholic-beverage adjacency rival",
       "exchange": "NYSE"
     }
   ]
