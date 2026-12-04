@@ -25354,19 +25354,19 @@
   ],
   "VMI": [
     [
-      "MMM",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "TTC",
+      "灌溉／戶外設備對手",
+      "Irrigation / outdoor-equipment rival"
     ],
     [
-      "BBUC",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "HUBB",
+      "公用結構／電氣設備對手",
+      "Utility-structures / electrical-equipment rival"
     ],
     [
-      "GHC",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "WTS",
+      "水務基礎設施產品對手",
+      "Water-infrastructure products rival"
     ]
   ],
   "COMP": [
@@ -31984,19 +31984,19 @@
   ],
   "GHC": [
     [
-      "MMM",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "NXST",
+      "廣播媒體對手",
+      "Broadcast-media rival"
     ],
     [
-      "VMI",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "SIRI",
+      "媒體／訂閱鄰近對手",
+      "Media / subscription adjacency rival"
     ],
     [
-      "BBUC",
-      "Conglomerates產品／市場對手",
-      "Conglomerates product/market rival"
+      "EDU",
+      "教育服務鄰近對手",
+      "Education-services adjacency rival"
     ]
   ],
   "SEZL": [

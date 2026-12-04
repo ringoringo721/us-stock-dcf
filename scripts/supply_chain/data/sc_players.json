@@ -5590,5 +5590,59 @@
       "DE",
       "BA"
     ]
+  },
+  "us-infra-structures-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "AA"
+    ],
+    "components": [
+      "PH",
+      "EMR",
+      "APH"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "JBHT"
+    ],
+    "customers": [
+      "NEE",
+      "MTZ",
+      "PWR"
+    ]
+  },
+  "us-education-media-holdco-v1": {
+    "digital-ads": [
+      "META",
+      "GOOG",
+      "TTD"
+    ],
+    "curriculum": [
+      "PSO",
+      "NYT",
+      "RELX"
+    ],
+    "facilities": [
+      "PLD",
+      "AMT",
+      "SBAC"
+    ],
+    "payments": [
+      "V",
+      "MA",
+      "PYPL"
+    ],
+    "distribution": [
+      "CMCSA",
+      "CHTR",
+      "FOXA"
+    ]
   }
 }

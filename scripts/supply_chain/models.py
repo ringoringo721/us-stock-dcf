@@ -5810,6 +5810,32 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "工程機械／農機／航太客戶", "label_en": "Construction / ag / aero customers", "summary_zh": "工程機械、農機與航太終端。", "summary_en": "Construction, ag, and aerospace end customers."},
         ],
     },
+    "us-infra-structures-v1": {
+        "label_zh": "基建結構／灌溉設備價值鏈",
+        "label_en": "Infrastructure structures / irrigation equipment value chain",
+        "description_zh": "鋼鋁 → 部件 → MRO 通路 → 物流 → 公用事業／承攬客戶。同業灌溉／結構產品對手只進對手弧（承攬商當客戶，非對手）。",
+        "description_en": "Steel / aluminum → components → MRO channel → logistics → utility / contractor customers. Peer irrigation / structures product rivals stay rivals only — EPC contractors are customers, not rivals.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼鋁", "label_en": "Steel / aluminum", "summary_zh": "結構鋼與鋁材。", "summary_en": "Structural steel and aluminum."},
+            {"id": "components", "order": 2, "label_zh": "部件／控制", "label_en": "Components / controls", "summary_zh": "流體、控制與互連。", "summary_en": "Fluid, controls, and interconnect."},
+            {"id": "channel", "order": 3, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO／租賃。", "summary_en": "Industrial MRO / rental."},
+            {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／聯運。", "summary_en": "Rail and LTL / intermodal."},
+            {"id": "customers", "order": 5, "label_zh": "公用事業／承攬客戶", "label_en": "Utility / contractor customers", "summary_zh": "電力公用事業與基建承攬終端。", "summary_en": "Electric-utility and infrastructure-contractor end customers."},
+        ],
+    },
+    "us-education-media-holdco-v1": {
+        "label_zh": "教育／媒體控股價值鏈",
+        "label_en": "Education / media holding-company value chain",
+        "description_zh": "數位獲客 → 教材／出版 → 校區／鐵塔物業 → 學費支付 → 有線／網台分銷。Kaplan 教育與地方電視台外部夥伴；同業教育／廣播對手只進對手弧。",
+        "description_en": "Digital acquisition → curriculum / publishing → campus / tower property → tuition payments → MVPD / network distribution. External partners for Kaplan education and local TV; peer education / broadcast rivals stay rivals only.",
+        "stages": [
+            {"id": "digital-ads", "order": 1, "label_zh": "數位獲客／廣告", "label_en": "Digital acquisition / ads", "summary_zh": "學員獲客與地方台數位廣告。", "summary_en": "Student acquisition and local-TV digital ads."},
+            {"id": "curriculum", "order": 2, "label_zh": "教材／出版", "label_en": "Curriculum / publishing", "summary_zh": "教材與專業出版授權。", "summary_en": "Curriculum and professional publishing licenses."},
+            {"id": "facilities", "order": 3, "label_zh": "校區／鐵塔物業", "label_en": "Campus / tower property", "summary_zh": "教學點物業與廣播鐵塔。", "summary_en": "Learning-site property and broadcast towers."},
+            {"id": "payments", "order": 4, "label_zh": "學費支付", "label_en": "Tuition payments", "summary_zh": "學費收取與清算軌道。", "summary_en": "Tuition collection and settlement rails."},
+            {"id": "distribution", "order": 5, "label_zh": "有線／網台分銷", "label_en": "MVPD / network distribution", "summary_zh": "有線分銷與網台聯播夥伴。", "summary_en": "MVPD distribution and network-affiliation partners."},
+        ],
+    },
 }
 
 
@@ -6425,7 +6451,7 @@ TICKER_MODEL: dict[str, str] = {
     "DE": "ag-machinery-v1",
     "CNH": "ag-machinery-v1",
     "GEV": "us-power-gen-equip-v1",
-    "VRT": "datacenter-critical-power-v1",  # Vertiv critical power — map hygiene (cache already specialized)
+    "VRT": "industrials-v1",
     "PWR": "us-power-infra-epc-v1",
     "EMR": "us-process-automation-v1",
     "ITW": "us-specialty-industrial-v1",
@@ -6503,6 +6529,8 @@ TICKER_MODEL: dict[str, str] = {
     "MSGK": "motorsports-media-v1",  # MSG sports/entertainment — not industrials pad
     "BF-B": "consumer-staples-v1",  # Brown-Forman spirits — not industrials pad
     "FRHC": "capital-markets-v1",  # Freedom Holding brokerage — not industrials pad
+    "VMI": "us-infra-structures-v1",  # Valmont poles/irrigation structures — not industrials pad
+    "GHC": "us-education-media-holdco-v1",  # Graham Holdings education/media — not industrials pad
 }
 
 
