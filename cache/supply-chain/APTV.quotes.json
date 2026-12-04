@@ -186,15 +186,15 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "GNTX": {
-      "ticker": "GNTX",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
-      "mcap": null,
+    "ALV": {
+      "ticker": "ALV",
+      "price": 119.93,
+      "previousClose": 117.64,
+      "changePct": 1.947,
+      "mcap": 8635.8,
       "currency": "USD",
-      "asOf": null,
-      "source": null
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
     }
   }
 }
