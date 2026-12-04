@@ -16663,29 +16663,19 @@
   ],
   "ULS": [
     [
-      "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "VRSK",
+      "風險數據／評級鄰近對手",
+      "Risk-data / ratings adjacency rival"
     ],
     [
-      "ARMK",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "TRI",
+      "專業資訊鄰近對手",
+      "Professional-info adjacency rival"
     ],
     [
-      "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "RELX",
+      "資訊／分析鄰近對手",
+      "Information / analytics adjacency rival"
     ]
   ],
   "MAS": [
@@ -20083,28 +20073,18 @@
   "RTO": [
     [
       "CTAS",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "設施／制服服務對手",
+      "Facility / uniform-services rival"
     ],
     [
       "ARMK",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "設施服務對手",
+      "Facility-services rival"
     ],
     [
       "ROL",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "ABM",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
-    ],
-    [
-      "UNF",
-      "制服／餐飲設施服務對手",
-      "Uniform / foodservice / facility-services rival"
+      "害蟲／設施服務對手",
+      "Pest / facility-services rival"
     ]
   ],
   "AKAM": [

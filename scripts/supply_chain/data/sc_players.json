@@ -5430,6 +5430,7 @@
       "GM"
     ]
   },
+<<<<<<< HEAD
   "us-specialty-metals-v1": {
     "feedstock": [
       "FCX",
@@ -5535,6 +5536,33 @@
       "DHI",
       "LEN",
       "PHM"
+=======
+  "us-testing-certification-v1": {
+    "instruments": [
+      "KEYS",
+      "A",
+      "FTV"
+    ],
+    "chemicals": [
+      "ECL",
+      "APD",
+      "LIN"
+    ],
+    "software": [
+      "MSFT",
+      "ORCL",
+      "CRM"
+    ],
+    "logistics": [
+      "UPS",
+      "FDX",
+      "ODFL"
+    ],
+    "customers": [
+      "AAPL",
+      "CAT",
+      "BA"
+>>>>>>> 1dcad107f (Map ULS/RTO off industrials-v1 onto testing-cert and facility-services models)
     ]
   }
 }
