@@ -3,7 +3,7 @@
   "ticker": "APTV",
   "name_en": "Aptiv",
   "name_zh": "Aptiv",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -208,14 +208,6 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "LEA",
-      "name_en": "Lear",
-      "name_zh": "Lear",
-      "basis_zh": "汽車 Tier-1 零組件對手",
-      "basis_en": "Auto Tier-1 components rival",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "MGA",
       "name_en": "Magna International",
       "name_zh": "Magna",
@@ -224,12 +216,12 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "GNTX",
-      "name_en": "Gentex",
-      "name_zh": "鏡泰",
-      "basis_zh": "汽車 Tier-1 零組件對手",
-      "basis_en": "Auto Tier-1 components rival",
-      "exchange": "NASDAQ"
+      "ticker": "ALV",
+      "name_en": "Autoliv",
+      "name_zh": "Autoliv",
+      "basis_zh": "汽車被動安全鄰近對手",
+      "basis_en": "Auto passive-safety adjacency rival",
+      "exchange": "NYSE"
     }
   ]
 }

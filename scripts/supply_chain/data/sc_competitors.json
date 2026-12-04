@@ -16613,18 +16613,13 @@
     ],
     [
       "BWA",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "動力總成／電驅動對手",
+      "Powertrain / e-propulsion rival"
     ],
     [
-      "LEA",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
-    ],
-    [
-      "GNTX",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "ALV",
+      "汽車被動安全鄰近對手",
+      "Auto passive-safety adjacency rival"
     ]
   ],
   "CDE": [
@@ -22186,23 +22181,18 @@
   "BWA": [
     [
       "APTV",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
-    ],
-    [
-      "LEA",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "汽車 Tier-1 電子對手",
+      "Auto Tier-1 electronics rival"
     ],
     [
       "MGA",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "汽車 Tier-1 系統對手",
+      "Auto Tier-1 systems rival"
     ],
     [
-      "GNTX",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "ALSN",
+      "動力傳動對手",
+      "Driveline / transmission rival"
     ]
   ],
   "FRT": [
@@ -24429,19 +24419,14 @@
       "Auto Tier-1 components rival"
     ],
     [
-      "LEA",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
-    ],
-    [
       "MGA",
       "汽車 Tier-1 零組件對手",
       "Auto Tier-1 components rival"
     ],
     [
-      "GNTX",
-      "汽車 Tier-1 零組件對手",
-      "Auto Tier-1 components rival"
+      "ALV",
+      "汽車被動安全鄰近對手",
+      "Auto passive-safety adjacency rival"
     ]
   ],
   "MGM": [
