@@ -24265,29 +24265,24 @@
   ],
   "STN": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ],
     [
-      "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "ACM",
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "FLR",
+      "EPC 對手",
+      "EPC rival"
+    ],
+    [
+      "PWR",
+      "電力基建 EPC 對手",
+      "Power-infra EPC rival"
     ]
   ],
   "THG": [
@@ -25451,28 +25446,23 @@
   "STRL": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建 EPC 對手",
+      "Power-infra EPC rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "基建承攬對手",
+      "Infrastructure contracting rival"
+    ],
+    [
+      "DY",
+      "特種基礎設施承攬對手",
+      "Specialty infrastructure contracting rival"
+    ],
+    [
+      "FIX",
+      "機電承攬鄰近對手",
+      "Mech-elec contracting adjacency rival"
     ]
   ],
   "ALKS": [
@@ -28146,29 +28136,24 @@
   ],
   "IESC": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "EME",
+      "機電承攬對手",
+      "Mech-elec contracting rival"
     ],
     [
       "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "機電承攬對手",
+      "Mech-elec contracting rival"
     ],
     [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "DY",
+      "電信／公用基礎設施對手",
+      "Telecom / utility infrastructure rival"
     ],
     [
-      "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "PWR",
+      "電力基建承攬鄰近對手",
+      "Power-infra contracting adjacency rival"
     ]
   ],
   "GATX": [
@@ -28528,29 +28513,24 @@
   ],
   "DY": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "EME",
+      "機電承攬對手",
+      "Mech-elec contracting rival"
     ],
     [
       "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "機電承攬對手",
+      "Mech-elec contracting rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "基建承攬對手",
+      "Infrastructure contracting rival"
+    ],
+    [
+      "IESC",
+      "機電／電氣承攬對手",
+      "Electrical contracting rival"
     ]
   ],
   "NAVN": [
@@ -28664,28 +28644,23 @@
   "FLR": [
     [
       "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "電力基建 EPC 對手",
+      "Power-infra EPC rival"
     ],
     [
       "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
     ],
     [
-      "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "ACM",
+      "工程／EPC 對手",
+      "Engineering / EPC rival"
+    ],
+    [
+      "STN",
+      "工程設計鄰近對手",
+      "Engineering-design adjacency rival"
     ]
   ],
   "BLTE": [
@@ -31057,29 +31032,24 @@
   ],
   "GVA": [
     [
-      "PWR",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "STRL",
+      "基建承攬對手",
+      "Infrastructure contracting rival"
     ],
     [
-      "FIX",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "EME",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
-    ],
-    [
-      "J",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "FLR",
+      "EPC／土木鄰近對手",
+      "EPC / civil adjacency rival"
     ],
     [
       "MTZ",
-      "工程承攬／EPC 對手",
-      "Engineering & construction / EPC rival"
+      "基建承攬對手",
+      "Infrastructure contracting rival"
+    ],
+    [
+      "PWR",
+      "電力基建 EPC 鄰近對手",
+      "Power-infra EPC adjacency rival"
     ]
   ],
   "LEA": [

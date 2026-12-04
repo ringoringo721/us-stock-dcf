@@ -6462,6 +6462,12 @@ TICKER_MODEL: dict[str, str] = {
     "TTC": "us-outdoor-power-equip-v1",  # Toro turf / outdoor power — not bearings pad
     "MGA": "auto-tier1-v1",  # Magna full-system Tier-1 — not industrials pad
     "BWA": "auto-driveline-v1",  # BorgWarner powertrain / e-propulsion — not industrials pad
+    "FLR": "us-power-infra-epc-v1",  # Fluor EPC — not industrials pad
+    "STN": "us-power-infra-epc-v1",  # Stantec engineering — not industrials pad
+    "STRL": "us-power-infra-epc-v1",  # Sterling e-infra / civil — not industrials pad
+    "GVA": "us-power-infra-epc-v1",  # Granite heavy civil — not industrials pad
+    "IESC": "us-mech-elec-contracting-v1",  # IES electrical contracting
+    "DY": "us-mech-elec-contracting-v1",  # Dycom telecom/utility infrastructure
 }
 
 
