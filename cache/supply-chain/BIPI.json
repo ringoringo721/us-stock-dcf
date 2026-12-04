@@ -52,12 +52,12 @@
           "exchange": "NYSE"
         },
         {
-          "ticker": "CEG",
-          "name_en": "Constellation",
-          "name_zh": "星座能源",
-          "role_zh": "星座能源：燃料／再生能源設備代表性玩家",
-          "role_en": "Constellation: representative player in Fuel / renewables equipment",
-          "exchange": "NASDAQ"
+          "ticker": "BE",
+          "name_en": "Bloom Energy",
+          "name_zh": "Bloom Energy",
+          "role_zh": "Bloom Energy：燃料／再生能源設備代表性玩家",
+          "role_en": "Bloom Energy: representative player in Fuel / renewables equipment",
+          "exchange": "NYSE"
         }
       ]
     },
@@ -70,12 +70,12 @@
       "summary_en": "Power plants and IPPs.",
       "players": [
         {
-          "ticker": "GEV",
-          "name_en": "GE Vernova",
-          "name_zh": "GE Vernova",
-          "role_zh": "GE Vernova：發電資產代表性玩家",
-          "role_en": "GE Vernova: representative player in Generation assets",
-          "exchange": "NYSE"
+          "ticker": "CEG",
+          "name_en": "Constellation",
+          "name_zh": "星座能源",
+          "role_zh": "星座能源：發電資產代表性玩家",
+          "role_en": "Constellation: representative player in Generation assets",
+          "exchange": "NASDAQ"
         },
         {
           "ticker": "NEE",
@@ -200,27 +200,27 @@
   ],
   "competitors": [
     {
-      "ticker": "BIP",
-      "name_en": "Brookfield Infrastructure",
-      "name_zh": "Brookfield Infrastructure",
-      "basis_zh": "基礎設施控股對手",
-      "basis_en": "Infrastructure holdco rival",
-      "exchange": "NYSE"
-    },
-    {
       "ticker": "AEP",
       "name_en": "American Electric Power",
       "name_zh": "美國電力",
-      "basis_zh": "公用事業鄰近對手",
-      "basis_en": "Utility adjacency rival",
+      "basis_zh": "公用事業／基礎設施對手",
+      "basis_en": "Utility / infrastructure rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "SO",
-      "name_en": "Southern",
-      "name_zh": "南方電力",
-      "basis_zh": "公用事業鄰近對手",
-      "basis_en": "Utility adjacency rival",
+      "ticker": "SRE",
+      "name_en": "Sempra",
+      "name_zh": "桑普拉能源",
+      "basis_zh": "多元公用事業／基礎設施對手",
+      "basis_en": "Diversified-utility / infrastructure rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "AES",
+      "name_en": "The AES Corporation",
+      "name_zh": "AES",
+      "basis_zh": "多元公用事業／基礎設施對手",
+      "basis_en": "Diversified-utility / infrastructure rival",
       "exchange": "NYSE"
     }
   ]

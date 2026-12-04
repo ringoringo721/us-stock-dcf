@@ -36,22 +36,22 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
+    "BE": {
+      "ticker": "BE",
+      "price": 227.18,
+      "previousClose": 225.79,
+      "changePct": 0.616,
+      "mcap": 67167.3,
+      "currency": "USD",
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
     "CEG": {
       "ticker": "CEG",
       "price": 263.5,
       "previousClose": 261.14,
       "changePct": 0.904,
       "mcap": 92648.8,
-      "currency": "USD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "GEV": {
-      "ticker": "GEV",
-      "price": 841.39,
-      "previousClose": 819.28,
-      "changePct": 2.699,
-      "mcap": 222696.6,
       "currency": "USD",
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
@@ -166,16 +166,6 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "BIP": {
-      "ticker": "BIP",
-      "price": 46.06,
-      "previousClose": 45.97,
-      "changePct": 0.196,
-      "mcap": 21086.5,
-      "currency": "USD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "AEP": {
       "ticker": "AEP",
       "price": 130.3,
@@ -186,12 +176,22 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "SO": {
-      "ticker": "SO",
-      "price": 96.15,
-      "previousClose": 95.89,
-      "changePct": 0.271,
-      "mcap": 111943.6,
+    "SRE": {
+      "ticker": "SRE",
+      "price": 81.81,
+      "previousClose": 80.56,
+      "changePct": 1.552,
+      "mcap": 53495.6,
+      "currency": "USD",
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "AES": {
+      "ticker": "AES",
+      "price": 15.04,
+      "previousClose": 15.04,
+      "changePct": 0.0,
+      "mcap": 10732.0,
       "currency": "USD",
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
