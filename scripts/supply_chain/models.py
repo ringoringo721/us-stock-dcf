@@ -5800,14 +5800,14 @@ MODELS: dict[str, dict] = {
     "us-industrial-ppe-v1": {
         "label_zh": "工業防護／PPE 價值鏈",
         "label_en": "Industrial PPE / safety equipment value chain",
-        "description_zh": "鋼材／樹脂 → 電子／感測部件 → MRO 通路 → 物流 → 工業／航太客戶。同業防護／安全對手只進對手弧（非 CAT／自動化工業墊）。",
-        "description_en": "Steel / resin → electronics / sensing → MRO channel → logistics → industrial / aero customers. Peer PPE / safety rivals stay rivals only — not a CAT/automation industrials pad.",
+        "description_zh": "鋼材／樹脂 → 電子／感測部件 → MRO 通路 → 物流 → 工程機械／農機／航太客戶。同業防護／安全對手只進對手弧（非 CAT／自動化工業墊）。",
+        "description_en": "Steel / resin → electronics / sensing → MRO channel → logistics → construction / ag / aero customers. Peer PPE / safety rivals stay rivals only — not a CAT/automation industrials pad.",
         "stages": [
             {"id": "materials", "order": 1, "label_zh": "鋼材／樹脂", "label_en": "Steel / resin", "summary_zh": "結構鋼與工程塑料。", "summary_en": "Structural steel and engineering resins."},
             {"id": "components", "order": 2, "label_zh": "電子／感測部件", "label_en": "Electronics / sensing", "summary_zh": "半導體與互連感測。", "summary_en": "Semis and sensing interconnect."},
             {"id": "channel", "order": 3, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO 與家裝通路。", "summary_en": "Industrial MRO and home-improvement channel."},
             {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／包裹。", "summary_en": "Rail and LTL / parcel."},
-            {"id": "customers", "order": 5, "label_zh": "工業／航太客戶", "label_en": "Industrial / aero customers", "summary_zh": "工程機械與航太終端。", "summary_en": "Construction and aerospace end customers."},
+            {"id": "customers", "order": 5, "label_zh": "工程機械／農機／航太客戶", "label_en": "Construction / ag / aero customers", "summary_zh": "工程機械、農機與航太終端。", "summary_en": "Construction, ag, and aerospace end customers."},
         ],
     },
 }

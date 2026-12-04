@@ -23,8 +23,8 @@
     "id": "us-industrial-ppe-v1",
     "label_zh": "工業防護／PPE 價值鏈",
     "label_en": "Industrial PPE / safety equipment value chain",
-    "description_zh": "鋼材／樹脂 → 電子／感測部件 → MRO 通路 → 物流 → 工業／航太客戶。同業防護／安全對手只進對手弧（非 CAT／自動化工業墊）。",
-    "description_en": "Steel / resin → electronics / sensing → MRO channel → logistics → industrial / aero customers. Peer PPE / safety rivals stay rivals only — not a CAT/automation industrials pad."
+    "description_zh": "鋼材／樹脂 → 電子／感測部件 → MRO 通路 → 物流 → 工程機械／農機／航太客戶。同業防護／安全對手只進對手弧（非 CAT／自動化工業墊）。",
+    "description_en": "Steel / resin → electronics / sensing → MRO channel → logistics → construction / ag / aero customers. Peer PPE / safety rivals stay rivals only — not a CAT/automation industrials pad."
   },
   "stages": [
     {
@@ -166,33 +166,33 @@
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "工業／航太客戶",
-      "label_en": "Industrial / aero customers",
-      "summary_zh": "工程機械與航太終端。",
-      "summary_en": "Construction and aerospace end customers.",
+      "label_zh": "工程機械／農機／航太客戶",
+      "label_en": "Construction / ag / aero customers",
+      "summary_zh": "工程機械、農機與航太終端。",
+      "summary_en": "Construction, ag, and aerospace end customers.",
       "players": [
         {
           "ticker": "CAT",
           "name_en": "Caterpillar",
           "name_zh": "開拓重工",
-          "role_zh": "開拓重工：工業／航太客戶代表性玩家",
-          "role_en": "Caterpillar: representative player in Industrial / aero customers",
+          "role_zh": "開拓重工：工程機械／農機／航太客戶代表性玩家",
+          "role_en": "Caterpillar: representative player in Construction / ag / aero customers",
           "exchange": "NYSE"
         },
         {
           "ticker": "DE",
           "name_en": "Deere",
           "name_zh": "約翰迪爾",
-          "role_zh": "約翰迪爾：工業／航太客戶代表性玩家",
-          "role_en": "Deere: representative player in Industrial / aero customers",
+          "role_zh": "約翰迪爾：工程機械／農機／航太客戶代表性玩家",
+          "role_en": "Deere: representative player in Construction / ag / aero customers",
           "exchange": "NYSE"
         },
         {
           "ticker": "BA",
           "name_en": "Boeing",
           "name_zh": "波音公司",
-          "role_zh": "波音公司：工業／航太客戶代表性玩家",
-          "role_en": "Boeing: representative player in Industrial / aero customers",
+          "role_zh": "波音公司：工程機械／農機／航太客戶代表性玩家",
+          "role_en": "Boeing: representative player in Construction / ag / aero customers",
           "exchange": "NYSE"
         }
       ]
