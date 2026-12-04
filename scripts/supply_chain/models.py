@@ -5756,6 +5756,32 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "住宅建商客戶", "label_en": "Homebuilder customers", "summary_zh": "美國住宅建商終端需求。", "summary_en": "US homebuilder end demand."},
         ],
     },
+    "us-industrial-bearings-v1": {
+        "label_zh": "工業／航太軸承價值鏈",
+        "label_en": "Industrial / aerospace bearings value chain",
+        "description_zh": "鋼材／樹脂 → 電子／互連 → 自動化 → MRO 通路 → 裝備 OEM。同業軸承／傳動對手只進對手弧（非手工具／草坪墊）。",
+        "description_en": "Steel / resin → electronics / interconnect → automation → MRO channel → equipment OEMs. Peer bearings / power-transmission rivals stay rivals only — not a hand-tools or lawn pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼材／樹脂", "label_en": "Steel / resin", "summary_zh": "軸承鋼與工程塑料。", "summary_en": "Bearing steel and engineering resins."},
+            {"id": "components", "order": 2, "label_zh": "電子／互連部件", "label_en": "Electronics / interconnect", "summary_zh": "半導體與互連元件。", "summary_en": "Semis and interconnect."},
+            {"id": "automation", "order": 3, "label_zh": "自動化／控制", "label_en": "Automation / controls", "summary_zh": "工廠自動化鄰近。", "summary_en": "Factory automation adjacency."},
+            {"id": "channel", "order": 4, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO／租賃通路。", "summary_en": "Industrial MRO / rental channel."},
+            {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／動力系統 OEM。", "summary_en": "Construction, ag, and powertrain OEMs."},
+        ],
+    },
+    "us-outdoor-power-equip-v1": {
+        "label_zh": "戶外動力／園林設備價值鏈",
+        "label_en": "Outdoor power / turf equipment value chain",
+        "description_zh": "鋼材／樹脂 → 動力總成 → 零售通路 → 物流 → 住宅建商客戶。同業草坪／工具對手只進對手弧（非軸承／焊接墊）。",
+        "description_en": "Steel / resin → powertrain → retail channel → logistics → homebuilder customers. Peer turf / outdoor-tools rivals stay rivals only — not a bearings or welding pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼材／樹脂", "label_en": "Steel / resin", "summary_zh": "結構鋼與工程塑料。", "summary_en": "Structural steel and engineering resins."},
+            {"id": "powertrain", "order": 2, "label_zh": "動力總成／液壓", "label_en": "Powertrain / hydraulics", "summary_zh": "引擎、液壓與車用電子鄰近。", "summary_en": "Engines, hydraulics, and auto-electronics adjacency."},
+            {"id": "channel", "order": 3, "label_zh": "零售通路", "label_en": "Retail channel", "summary_zh": "家裝與鄉村生活通路。", "summary_en": "Home-improvement and farm/ranch retail."},
+            {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／包裹。", "summary_en": "Rail and LTL / parcel."},
+            {"id": "customers", "order": 5, "label_zh": "住宅建商客戶", "label_en": "Homebuilder customers", "summary_zh": "新建住宅戶外／景觀需求。", "summary_en": "New-home outdoor / landscaping demand."},
+        ],
+    },
 
 
 }
@@ -6430,6 +6456,10 @@ TICKER_MODEL: dict[str, str] = {
     "BBUC": "us-industrial-conglomerate-v1",  # Brookfield Business ops holding — not industrials pad
     "ATI": "us-specialty-metals-v1",  # ATI aero specialty alloys — not industrials pad
     "MLI": "us-copper-plumbing-products-v1",  # Mueller copper tube / fittings — not industrials pad
+    "RBC": "us-industrial-bearings-v1",  # RBC Bearings — not tools/industrials pad
+    "TKR": "us-industrial-bearings-v1",  # Timken bearings / power transmission
+    "LECO": "us-welding-cutting-v1",  # Lincoln Electric welding — not tools pad
+    "TTC": "us-outdoor-power-equip-v1",  # Toro turf / outdoor power — not bearings pad
 }
 
 

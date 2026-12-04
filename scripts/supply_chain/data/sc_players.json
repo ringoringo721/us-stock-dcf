@@ -5482,5 +5482,59 @@
       "LEN",
       "PHM"
     ]
+  },
+  "us-industrial-bearings-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "components": [
+      "APH",
+      "TXN",
+      "ST"
+    ],
+    "automation": [
+      "ROK",
+      "HON",
+      "FTV"
+    ],
+    "channel": [
+      "FAST",
+      "GWW",
+      "URI"
+    ],
+    "customers": [
+      "CAT",
+      "DE",
+      "CMI"
+    ]
+  },
+  "us-outdoor-power-equip-v1": {
+    "materials": [
+      "NUE",
+      "STLD",
+      "DOW"
+    ],
+    "powertrain": [
+      "CMI",
+      "PH",
+      "APTV"
+    ],
+    "channel": [
+      "HD",
+      "LOW",
+      "TSCO"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "UPS"
+    ],
+    "customers": [
+      "DHI",
+      "LEN",
+      "PHM"
+    ]
   }
 }
