@@ -5670,5 +5670,32 @@
       "0700.HK",
       "3690.HK"
     ]
+  },
+  "BIPI": {
+    "fuel-capex": [
+      "FSLR",
+      "GNRC",
+      "CEG"
+    ],
+    "generation": [
+      "GEV",
+      "NEE",
+      "DUK"
+    ],
+    "td": [
+      "PWR",
+      "EMR",
+      "HON"
+    ],
+    "grid-tech": [
+      "ETN",
+      "ROK",
+      "HUBB"
+    ],
+    "retail": [
+      "AMZN",
+      "WMT",
+      "TSLA"
+    ]
   }
 }

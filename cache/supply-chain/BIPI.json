@@ -3,7 +3,7 @@
   "ticker": "BIPI",
   "name_en": "BIP Bermuda I",
   "name_zh": "BIP Bermuda I",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,232 +11,216 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "utilities-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `utilities-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "utilities-v1",
+    "label_zh": "電力公用事業價值鏈",
+    "label_en": "Electric utility value chain",
+    "description_zh": "燃料／再生能源設備 → 發電 → 輸配電 → 電網科技 → 零售用戶。",
+    "description_en": "Fuel/renewables gear → generation → T&D → grid tech → retail customers."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "fuel-capex",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "燃料／再生能源設備",
+      "label_en": "Fuel / renewables equipment",
+      "summary_zh": "天然氣、太陽能／風電設備。",
+      "summary_en": "Gas, solar, wind equipment.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
+          "ticker": "FSLR",
+          "name_en": "First Solar",
+          "name_zh": "First Solar",
+          "role_zh": "First Solar：燃料／再生能源設備代表性玩家",
+          "role_en": "First Solar: representative player in Fuel / renewables equipment",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "GNRC",
+          "name_en": "Generac",
+          "name_zh": "Generac",
+          "role_zh": "Generac：燃料／再生能源設備代表性玩家",
+          "role_en": "Generac: representative player in Fuel / renewables equipment",
           "exchange": "NYSE"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "CEG",
+          "name_en": "Constellation",
+          "name_zh": "星座能源",
+          "role_zh": "星座能源：燃料／再生能源設備代表性玩家",
+          "role_en": "Constellation: representative player in Fuel / renewables equipment",
+          "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "generation",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "發電資產",
+      "label_en": "Generation assets",
+      "summary_zh": "電廠與獨立發電。",
+      "summary_en": "Power plants and IPPs.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "automation",
-      "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
-      "players": [
-        {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        },
-        {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "dealers",
-      "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
-      "players": [
-        {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
-      "players": [
-        {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "GEV",
+          "name_en": "GE Vernova",
+          "name_zh": "GE Vernova",
+          "role_zh": "GE Vernova：發電資產代表性玩家",
+          "role_en": "GE Vernova: representative player in Generation assets",
           "exchange": "NYSE"
         },
         {
           "ticker": "NEE",
           "name_en": "NextEra Energy",
           "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "role_zh": "新紀元能源：發電資產代表性玩家",
+          "role_en": "NextEra Energy: representative player in Generation assets",
           "exchange": "NYSE"
+        },
+        {
+          "ticker": "DUK",
+          "name_en": "Duke Energy",
+          "name_zh": "杜克能源",
+          "role_zh": "杜克能源：發電資產代表性玩家",
+          "role_en": "Duke Energy: representative player in Generation assets",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "td",
+      "order": 3,
+      "label_zh": "輸配電",
+      "label_en": "Transmission & distribution",
+      "summary_zh": "電網與配電資產。",
+      "summary_en": "Grid and distribution assets.",
+      "players": [
+        {
+          "ticker": "PWR",
+          "name_en": "Quanta Services",
+          "name_zh": "Quanta Services",
+          "role_zh": "Quanta Services：輸配電代表性玩家",
+          "role_en": "Quanta Services: representative player in Transmission & distribution",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "EMR",
+          "name_en": "Emerson",
+          "name_zh": "艾默生",
+          "role_zh": "艾默生：輸配電代表性玩家",
+          "role_en": "Emerson: representative player in Transmission & distribution",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "HON",
+          "name_en": "Honeywell",
+          "name_zh": "漢威聯合",
+          "role_zh": "漢威聯合：輸配電代表性玩家",
+          "role_en": "Honeywell: representative player in Transmission & distribution",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "grid-tech",
+      "order": 4,
+      "label_zh": "電網科技／自動化",
+      "label_en": "Grid tech / automation",
+      "summary_zh": "智慧電表與電力電子。",
+      "summary_en": "Smart meters and power electronics.",
+      "players": [
+        {
+          "ticker": "ETN",
+          "name_en": "Eaton",
+          "name_zh": "伊頓",
+          "role_zh": "伊頓：電網科技／自動化代表性玩家",
+          "role_en": "Eaton: representative player in Grid tech / automation",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "ROK",
+          "name_en": "Rockwell Automation",
+          "name_zh": "羅克韋爾",
+          "role_zh": "羅克韋爾：電網科技／自動化代表性玩家",
+          "role_en": "Rockwell Automation: representative player in Grid tech / automation",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "HUBB",
+          "name_en": "Hubbell",
+          "name_zh": "Hubbell",
+          "role_zh": "Hubbell：電網科技／自動化代表性玩家",
+          "role_en": "Hubbell: representative player in Grid tech / automation",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "order": 5,
+      "label_zh": "零售／工業用戶",
+      "label_en": "Retail / industrial customers",
+      "summary_zh": "住宅與工商用電客戶。",
+      "summary_en": "Residential and C&I load.",
+      "players": [
+        {
+          "ticker": "AMZN",
+          "name_en": "Amazon.com",
+          "name_zh": "亞馬遜",
+          "role_zh": "亞馬遜：零售／工業用戶代表性玩家",
+          "role_en": "Amazon.com: representative player in Retail / industrial customers",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "WMT",
+          "name_en": "Walmart",
+          "name_zh": "沃爾瑪",
+          "role_zh": "沃爾瑪：零售／工業用戶代表性玩家",
+          "role_en": "Walmart: representative player in Retail / industrial customers",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "TSLA",
+          "name_en": "Tesla",
+          "name_zh": "特斯拉",
+          "role_zh": "特斯拉：零售／工業用戶代表性玩家",
+          "role_en": "Tesla: representative player in Retail / industrial customers",
+          "exchange": "NASDAQ"
         }
       ]
     }
   ],
   "competitors": [
     {
-      "ticker": "CTAS",
-      "name_en": "Cintas",
-      "name_zh": "Cintas",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
+      "ticker": "BIP",
+      "name_en": "Brookfield Infrastructure",
+      "name_zh": "Brookfield Infrastructure",
+      "basis_zh": "基礎設施控股對手",
+      "basis_en": "Infrastructure holdco rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "AEP",
+      "name_en": "American Electric Power",
+      "name_zh": "美國電力",
+      "basis_zh": "公用事業鄰近對手",
+      "basis_en": "Utility adjacency rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "ARMK",
-      "name_en": "Aramark",
-      "name_zh": "Aramark",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "ROL",
-      "name_en": "Rollins",
-      "name_zh": "羅林斯 (Rollins)",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "ABM",
-      "name_en": "ABM Industries",
-      "name_zh": "ABM Industries",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "UNF",
-      "name_en": "UniFirst",
-      "name_zh": "UniFirst",
-      "basis_zh": "制服／餐飲設施服務對手",
-      "basis_en": "Uniform / foodservice / facility-services rival",
+      "ticker": "SO",
+      "name_en": "Southern",
+      "name_zh": "南方電力",
+      "basis_zh": "公用事業鄰近對手",
+      "basis_en": "Utility adjacency rival",
       "exchange": "NYSE"
     }
   ]
