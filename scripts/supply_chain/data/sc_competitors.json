@@ -32671,8 +32671,18 @@
   "MSA": [
     [
       "FSS",
-      "工業防護／PPE 對手",
-      "Industrial PPE / safety equipment rival"
+      "工業防護／警示設備對手",
+      "Industrial PPE / signaling equipment rival"
+    ],
+    [
+      "ALLE",
+      "門禁／安防硬體鄰近對手",
+      "Door / security-hardware adjacency rival"
+    ],
+    [
+      "ADT",
+      "安防服務鄰近對手",
+      "Security-services adjacency rival"
     ]
   ],
   "ATR": [
