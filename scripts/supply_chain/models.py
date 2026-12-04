@@ -5730,7 +5730,6 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／汽車 OEM。", "summary_en": "Construction, ag, and auto OEMs."},
         ],
     },
-<<<<<<< HEAD
     "us-specialty-metals-v1": {
         "label_zh": "航太特鋼／合金價值鏈",
         "label_en": "Aerospace specialty metals / alloys value chain",
@@ -5781,7 +5780,10 @@ MODELS: dict[str, dict] = {
             {"id": "channel", "order": 3, "label_zh": "零售通路", "label_en": "Retail channel", "summary_zh": "家裝與鄉村生活通路。", "summary_en": "Home-improvement and farm/ranch retail."},
             {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／包裹。", "summary_en": "Rail and LTL / parcel."},
             {"id": "customers", "order": 5, "label_zh": "住宅建商客戶", "label_en": "Homebuilder customers", "summary_zh": "新建住宅戶外／景觀需求。", "summary_en": "New-home outdoor / landscaping demand."},
-=======
+        ],
+    },
+
+
     "us-testing-certification-v1": {
         "label_zh": "產品檢測／認證價值鏈",
         "label_en": "Product testing / certification value chain",
@@ -5793,11 +5795,8 @@ MODELS: dict[str, dict] = {
             {"id": "software", "order": 3, "label_zh": "軟體／雲", "label_en": "Software / cloud", "summary_zh": "企業軟體與雲平台。", "summary_en": "Enterprise software and cloud platforms."},
             {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "樣品與設備物流。", "summary_en": "Sample and equipment logistics."},
             {"id": "customers", "order": 5, "label_zh": "電子／工業 OEM", "label_en": "Electronics / industrial OEMs", "summary_zh": "消費電子與工業裝備客戶。", "summary_en": "Consumer-electronics and industrial OEM customers."},
->>>>>>> 1dcad107f (Map ULS/RTO off industrials-v1 onto testing-cert and facility-services models)
         ],
     },
-
-
 }
 
 
@@ -6468,7 +6467,6 @@ TICKER_MODEL: dict[str, str] = {
     "NPO": "us-specialty-industrial-v1",  # EnPro seals/engineered materials — not industrials pad
     "ESAB": "us-welding-cutting-v1",  # ESAB welding/cutting — not industrials pad
     "BBUC": "us-industrial-conglomerate-v1",  # Brookfield Business ops holding — not industrials pad
-<<<<<<< HEAD
     "ATI": "us-specialty-metals-v1",  # ATI aero specialty alloys — not industrials pad
     "MLI": "us-copper-plumbing-products-v1",  # Mueller copper tube / fittings — not industrials pad
     "RBC": "us-industrial-bearings-v1",  # RBC Bearings — not tools/industrials pad
@@ -6482,11 +6480,11 @@ TICKER_MODEL: dict[str, str] = {
     "STRL": "us-power-infra-epc-v1",  # Sterling e-infra / civil — not industrials pad
     "GVA": "us-power-infra-epc-v1",  # Granite heavy civil — not industrials pad
     "IESC": "us-mech-elec-contracting-v1",  # IES electrical contracting
-    "DY": "us-mech-elec-contracting-v1",  # Dycom telecom/utility infrastructure
-=======
+    "DY": "us-mech-elec-contracting-v1",  # Dycom telecom/utility infrastructure,
+
     "ULS": "us-testing-certification-v1",  # UL Solutions testing/cert — not industrials pad
     "RTO": "us-facility-services-v1",  # Rentokil pest/hygiene — not industrials pad
->>>>>>> 1dcad107f (Map ULS/RTO off industrials-v1 onto testing-cert and facility-services models)
+
 }
 
 
