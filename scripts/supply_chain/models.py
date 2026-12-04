@@ -6451,7 +6451,7 @@ TICKER_MODEL: dict[str, str] = {
     "DE": "ag-machinery-v1",
     "CNH": "ag-machinery-v1",
     "GEV": "us-power-gen-equip-v1",
-    "VRT": "industrials-v1",
+    "VRT": "datacenter-critical-power-v1",  # Vertiv critical power — map hygiene (cache already specialized)
     "PWR": "us-power-infra-epc-v1",
     "EMR": "us-process-automation-v1",
     "ITW": "us-specialty-industrial-v1",
