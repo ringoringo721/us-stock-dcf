@@ -6480,7 +6480,7 @@ TICKER_MODEL: dict[str, str] = {
     "STRL": "us-power-infra-epc-v1",  # Sterling e-infra / civil — not industrials pad
     "GVA": "us-power-infra-epc-v1",  # Granite heavy civil — not industrials pad
     "IESC": "us-mech-elec-contracting-v1",  # IES electrical contracting
-    "DY": "us-mech-elec-contracting-v1",  # Dycom telecom/utility infrastructure,
+    "DY": "us-mech-elec-contracting-v1",  # Dycom telecom/utility infrastructure
 
     "ULS": "us-testing-certification-v1",  # UL Solutions testing/cert — not industrials pad
     "RTO": "us-facility-services-v1",  # Rentokil pest/hygiene — not industrials pad
