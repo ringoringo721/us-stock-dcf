@@ -8,7 +8,7 @@
       "historical-price-eod/full"
     ]
   },
-  "capturedAt": "2026-12-03T22:10:26.839Z",
+  "capturedAt": "2026-12-04T11:29:39.488Z",
   "indexes": [
     {
       "id": "GSPC",
@@ -16,8 +16,8 @@
       "kind": "major",
       "labelZh": "標普500",
       "labelEn": "S&P 500",
-      "price": 7406.41,
-      "changePct": 0.06958275,
+      "price": 7405.98,
+      "changePct": 0.06377293,
       "sparkline": [
         7765.36,
         7811.54,
@@ -58,7 +58,7 @@
         7344.73,
         7404.2,
         7401.26,
-        7406.41
+        7405.98
       ]
     },
     {
@@ -67,7 +67,7 @@
       "kind": "major",
       "labelZh": "納斯達克綜合",
       "labelEn": "NASDAQ Composite",
-      "price": 24773.0194,
+      "price": 24773.02,
       "changePct": 0.34026,
       "sparkline": [
         27193.34,
@@ -109,7 +109,7 @@
         24479.21,
         24800.05,
         24689.01,
-        24773.0194
+        24773.02
       ]
     },
     {
@@ -169,8 +169,8 @@
       "kind": "major",
       "labelZh": "羅素2000",
       "labelEn": "Russell 2000",
-      "price": 2778.69663,
-      "changePct": -0.09141138,
+      "price": 2778.6965,
+      "changePct": -0.09141609,
       "sparkline": [
         2794.13,
         2806.98,
@@ -211,7 +211,7 @@
         2751.26,
         2766.06,
         2781.24,
-        2778.69663
+        2778.7
       ]
     },
     {
@@ -220,8 +220,8 @@
       "kind": "major",
       "labelZh": "VIX 波動率",
       "labelEn": "VIX",
-      "price": 18.46,
-      "changePct": 0.43526,
+      "price": 20.22,
+      "changePct": 9.53413,
       "sparkline": [
         15.41,
         14.84,
