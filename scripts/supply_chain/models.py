@@ -5810,6 +5810,32 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "工程機械／農機／航太客戶", "label_en": "Construction / ag / aero customers", "summary_zh": "工程機械、農機與航太終端。", "summary_en": "Construction, ag, and aerospace end customers."},
         ],
     },
+    "us-infra-structures-v1": {
+        "label_zh": "基建結構／灌溉設備價值鏈",
+        "label_en": "Infrastructure structures / irrigation equipment value chain",
+        "description_zh": "鋼鋁 → 部件 → MRO 通路 → 物流 → 公用事業客戶。同業基建結構對手只進對手弧（非多元工業控股墊）。",
+        "description_en": "Steel / aluminum → components → MRO channel → logistics → utility customers. Peer infrastructure-structure rivals stay rivals only — not a diversified-holdco pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "鋼鋁", "label_en": "Steel / aluminum", "summary_zh": "結構鋼與鋁材。", "summary_en": "Structural steel and aluminum."},
+            {"id": "components", "order": 2, "label_zh": "部件／控制", "label_en": "Components / controls", "summary_zh": "流體、控制與互連。", "summary_en": "Fluid, controls, and interconnect."},
+            {"id": "channel", "order": 3, "label_zh": "MRO 通路", "label_en": "MRO channel", "summary_zh": "工業 MRO／租賃。", "summary_en": "Industrial MRO / rental."},
+            {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／聯運。", "summary_en": "Rail and LTL / intermodal."},
+            {"id": "customers", "order": 5, "label_zh": "公用事業客戶", "label_en": "Utility customers", "summary_zh": "電力公用事業終端。", "summary_en": "Electric utility end customers."},
+        ],
+    },
+    "us-education-media-holdco-v1": {
+        "label_zh": "教育／媒體控股價值鏈",
+        "label_en": "Education / media holding-company value chain",
+        "description_zh": "雲基礎設施 → 支付 → 媒體內容 → 物流 → 零售終端。同業教育／廣播對手只進對手弧（非工業製造墊）。",
+        "description_en": "Cloud infrastructure → payments → media content → logistics → retail end markets. Peer education / broadcast rivals stay rivals only — not an industrials pad.",
+        "stages": [
+            {"id": "cloud", "order": 1, "label_zh": "雲基礎設施", "label_en": "Cloud infrastructure", "summary_zh": "公有雲與企業軟體。", "summary_en": "Public cloud and enterprise software."},
+            {"id": "payments", "order": 2, "label_zh": "支付", "label_en": "Payments", "summary_zh": "卡組與支付網絡。", "summary_en": "Card networks and payments."},
+            {"id": "media", "order": 3, "label_zh": "媒體內容", "label_en": "Media content", "summary_zh": "影視與有線媒體鄰近。", "summary_en": "Film/TV and cable-media adjacency."},
+            {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "包裹與零擔。", "summary_en": "Parcel and LTL."},
+            {"id": "customers", "order": 5, "label_zh": "零售終端", "label_en": "Retail end markets", "summary_zh": "大眾零售與電商。", "summary_en": "Mass retail and ecommerce."},
+        ],
+    },
 }
 
 
@@ -6425,7 +6451,7 @@ TICKER_MODEL: dict[str, str] = {
     "DE": "ag-machinery-v1",
     "CNH": "ag-machinery-v1",
     "GEV": "us-power-gen-equip-v1",
-    "VRT": "datacenter-critical-power-v1",  # Vertiv critical power — map hygiene (cache already specialized)
+    "VRT": "industrials-v1",
     "PWR": "us-power-infra-epc-v1",
     "EMR": "us-process-automation-v1",
     "ITW": "us-specialty-industrial-v1",
@@ -6503,6 +6529,8 @@ TICKER_MODEL: dict[str, str] = {
     "MSGK": "motorsports-media-v1",  # MSG sports/entertainment — not industrials pad
     "BF-B": "consumer-staples-v1",  # Brown-Forman spirits — not industrials pad
     "FRHC": "capital-markets-v1",  # Freedom Holding brokerage — not industrials pad
+    "VMI": "us-infra-structures-v1",  # Valmont poles/irrigation structures — not industrials pad
+    "GHC": "us-education-media-holdco-v1",  # Graham Holdings education/media — not industrials pad
 }
 
 

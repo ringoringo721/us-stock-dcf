@@ -3,7 +3,7 @@
   "ticker": "GHC",
   "name_en": "Graham",
   "name_zh": "Graham",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,216 +11,216 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-education-media-holdco-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-education-media-holdco-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-education-media-holdco-v1",
+    "label_zh": "教育／媒體控股價值鏈",
+    "label_en": "Education / media holding-company value chain",
+    "description_zh": "雲基礎設施 → 支付 → 媒體內容 → 物流 → 零售終端。同業教育／廣播對手只進對手弧（非工業製造墊）。",
+    "description_en": "Cloud infrastructure → payments → media content → logistics → retail end markets. Peer education / broadcast rivals stay rivals only — not an industrials pad."
   },
   "stages": [
     {
-      "id": "materials",
+      "id": "cloud",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "雲基礎設施",
+      "label_en": "Cloud infrastructure",
+      "summary_zh": "公有雲與企業軟體。",
+      "summary_en": "Public cloud and enterprise software.",
       "players": [
         {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "MSFT",
+          "name_en": "Microsoft",
+          "name_zh": "微軟",
+          "role_zh": "微軟：雲基礎設施代表性玩家",
+          "role_en": "Microsoft: representative player in Cloud infrastructure",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "FCX",
-          "name_en": "Freeport-McMoRan",
-          "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
-          "exchange": "NYSE"
+          "ticker": "GOOG",
+          "name_en": "Alphabet",
+          "name_zh": "Alphabet（Google）",
+          "role_zh": "Alphabet（Google）：雲基礎設施代表性玩家",
+          "role_en": "Alphabet: representative player in Cloud infrastructure",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "DOW",
-          "name_en": "Dow",
-          "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "ticker": "CRM",
+          "name_en": "Salesforce",
+          "name_zh": "賽富時",
+          "role_zh": "賽富時：雲基礎設施代表性玩家",
+          "role_en": "Salesforce: representative player in Cloud infrastructure",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "components",
+      "id": "payments",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "支付",
+      "label_en": "Payments",
+      "summary_zh": "卡組與支付網絡。",
+      "summary_en": "Card networks and payments.",
       "players": [
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
+          "ticker": "V",
+          "name_en": "Visa",
+          "name_zh": "威士卡",
+          "role_zh": "威士卡：支付代表性玩家",
+          "role_en": "Visa: representative player in Payments",
           "exchange": "NYSE"
         },
         {
-          "ticker": "PH",
-          "name_en": "Parker-Hannifin",
-          "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
+          "ticker": "MA",
+          "name_en": "Mastercard",
+          "name_zh": "萬事達卡",
+          "role_zh": "萬事達卡：支付代表性玩家",
+          "role_en": "Mastercard: representative player in Payments",
           "exchange": "NYSE"
         },
         {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
+          "ticker": "AXP",
+          "name_en": "American Express",
+          "name_zh": "美國運通",
+          "role_zh": "美國運通：支付代表性玩家",
+          "role_en": "American Express: representative player in Payments",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "automation",
+      "id": "media",
       "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
+      "label_zh": "媒體內容",
+      "label_en": "Media content",
+      "summary_zh": "影視與有線媒體鄰近。",
+      "summary_en": "Film/TV and cable-media adjacency.",
       "players": [
         {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
+          "ticker": "DIS",
+          "name_en": "Walt Disney",
+          "name_zh": "迪士尼",
+          "role_zh": "迪士尼：媒體內容代表性玩家",
+          "role_en": "Walt Disney: representative player in Media content",
           "exchange": "NYSE"
         },
         {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
+          "ticker": "CMCSA",
+          "name_en": "Comcast",
+          "name_zh": "康卡斯特",
+          "role_zh": "康卡斯特：媒體內容代表性玩家",
+          "role_en": "Comcast: representative player in Media content",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
+          "ticker": "WBD",
+          "name_en": "Warner Bros. Discovery",
+          "name_zh": "華納兄弟探索",
+          "role_zh": "華納兄弟探索：媒體內容代表性玩家",
+          "role_en": "Warner Bros. Discovery: representative player in Media content",
           "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "dealers",
+      "id": "logistics",
       "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "物流",
+      "label_en": "Logistics",
+      "summary_zh": "包裹與零擔。",
+      "summary_en": "Parcel and LTL.",
       "players": [
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "UPS",
+          "name_en": "United Parcel Service",
+          "name_zh": "優比速",
+          "role_zh": "優比速：物流代表性玩家",
+          "role_en": "United Parcel Service: representative player in Logistics",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
+          "ticker": "FDX",
+          "name_en": "FedEx",
+          "name_zh": "聯邦快遞",
+          "role_zh": "聯邦快遞：物流代表性玩家",
+          "role_en": "FedEx: representative player in Logistics",
           "exchange": "NYSE"
         },
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
+          "ticker": "ODFL",
+          "name_en": "Old Dominion Freight Line",
+          "name_zh": "Old Dominion",
+          "role_zh": "Old Dominion：物流代表性玩家",
+          "role_en": "Old Dominion Freight Line: representative player in Logistics",
+          "exchange": "NASDAQ"
         }
       ]
     },
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "零售終端",
+      "label_en": "Retail end markets",
+      "summary_zh": "大眾零售與電商。",
+      "summary_en": "Mass retail and ecommerce.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "WMT",
+          "name_en": "Walmart",
+          "name_zh": "沃爾瑪",
+          "role_zh": "沃爾瑪：零售終端代表性玩家",
+          "role_en": "Walmart: representative player in Retail end markets",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
+          "ticker": "COST",
+          "name_en": "Costco Wholesale",
+          "name_zh": "好市多",
+          "role_zh": "好市多：零售終端代表性玩家",
+          "role_en": "Costco Wholesale: representative player in Retail end markets",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
-          "exchange": "NYSE"
+          "ticker": "AMZN",
+          "name_en": "Amazon.com",
+          "name_zh": "亞馬遜",
+          "role_zh": "亞馬遜：零售終端代表性玩家",
+          "role_en": "Amazon.com: representative player in Retail end markets",
+          "exchange": "NASDAQ"
         }
       ]
     }
   ],
   "competitors": [
     {
-      "ticker": "MMM",
-      "name_en": "3M",
-      "name_zh": "3M",
-      "basis_zh": "Conglomerates產品／市場對手",
-      "basis_en": "Conglomerates product/market rival",
-      "exchange": "NYSE"
+      "ticker": "NXST",
+      "name_en": "Nexstar Media",
+      "name_zh": "Nexstar Media",
+      "basis_zh": "廣播媒體對手",
+      "basis_en": "Broadcast-media rival",
+      "exchange": "NASDAQ"
     },
     {
-      "ticker": "VMI",
-      "name_en": "Valmont Industries",
-      "name_zh": "Valmont Industries",
-      "basis_zh": "Conglomerates產品／市場對手",
-      "basis_en": "Conglomerates product/market rival",
-      "exchange": "NYSE"
+      "ticker": "SIRI",
+      "name_en": "Sirius XM",
+      "name_zh": "Sirius XM",
+      "basis_zh": "媒體／訂閱鄰近對手",
+      "basis_en": "Media / subscription adjacency rival",
+      "exchange": "NASDAQ"
     },
     {
-      "ticker": "BBUC",
-      "name_en": "Brookfield Business",
-      "name_zh": "Brookfield Business",
-      "basis_zh": "Conglomerates產品／市場對手",
-      "basis_en": "Conglomerates product/market rival",
+      "ticker": "EDU",
+      "name_en": "New Oriental",
+      "name_zh": "新東方",
+      "basis_zh": "教育服務鄰近對手",
+      "basis_en": "Education-services adjacency rival",
       "exchange": "NYSE"
     }
   ]
