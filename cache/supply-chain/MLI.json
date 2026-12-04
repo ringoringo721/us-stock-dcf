@@ -3,7 +3,7 @@
   "ticker": "MLI",
   "name_en": "Mueller Industries",
   "name_zh": "Mueller Industries",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -11,52 +11,52 @@
     "notes_en": "Industry value-chain template plus curated rivals for remaining US listings under $50B mcap (after mega ≥$100B and mid-mega $50–100B). No live supplier API. FMP peers are not used as the value chain. Roles/ranks follow a public industry structure — not a full BOM or spend share. Competitors follow true product/market rivalry (AAPL lesson). Gemini drafts unavailable due to billing; curated templates + review gates used instead.",
     "competitorRationale_zh": "競爭弧只列與該公司主力產品／市場重疊的對手；供應鏈階段玩家與競爭對手分開。",
     "competitorRationale_en": "Rival arc lists product/market overlaps only; stage players are separate from rivals.",
-    "modelId": "industrials-v1",
+    "modelId": "us-copper-plumbing-products-v1",
     "references": [
-      "Industry model `industrials-v1`",
+      "Industry model `us-copper-plumbing-products-v1`",
       "AAPL curated seed shape on main (schema reference)",
       "cache/us_universe.json screen: remaining US listings without supply-chain seed",
       "Mega/mid-mega batch patterns (entity gates, short_brand_en, industry models)"
     ]
   },
   "model": {
-    "id": "industrials-v1",
-    "label_zh": "工業製造價值鏈",
-    "label_en": "Industrial manufacturing value chain",
-    "description_zh": "原材料 → 關鍵部件 → 製造自動化 → 經銷／租賃 → 終端基建客戶。",
-    "description_en": "Raw materials → critical parts → automation → dealers/rental → end infrastructure."
+    "id": "us-copper-plumbing-products-v1",
+    "label_zh": "銅管／管件建材價值鏈",
+    "label_en": "Copper tube / plumbing products value chain",
+    "description_zh": "銅鋁／樹脂 → 管件部件 → 暖通水管通路 → 物流 → 住宅建商客戶。同業建材／金屬加工對手只進對手弧（非 CAT／自動化工業墊）。",
+    "description_en": "Copper / aluminum / resins → fittings components → HVAC-plumbing channel → logistics → homebuilder customers. Peer building-products / metals rivals stay rivals only — not a CAT/automation industrials pad."
   },
   "stages": [
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "原材料／鋼鐵鋁",
-      "label_en": "Raw materials / metals",
-      "summary_zh": "鋼、鋁與基礎材料。",
-      "summary_en": "Steel, aluminum, base materials.",
+      "label_zh": "銅鋁／樹脂",
+      "label_en": "Copper / aluminum / resins",
+      "summary_zh": "銅、鋁與基礎樹脂。",
+      "summary_en": "Copper, aluminum, and base resins.",
       "players": [
-        {
-          "ticker": "NUE",
-          "name_en": "Nucor",
-          "name_zh": "紐柯",
-          "role_zh": "紐柯：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Nucor: representative player in Raw materials / metals",
-          "exchange": "NYSE"
-        },
         {
           "ticker": "FCX",
           "name_en": "Freeport-McMoRan",
           "name_zh": "自由港麥克莫蘭",
-          "role_zh": "自由港麥克莫蘭：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Freeport-McMoRan: representative player in Raw materials / metals",
+          "role_zh": "自由港麥克莫蘭：銅鋁／樹脂代表性玩家",
+          "role_en": "Freeport-McMoRan: representative player in Copper / aluminum / resins",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AA",
+          "name_en": "Alcoa",
+          "name_zh": "美國鋁業",
+          "role_zh": "美國鋁業：銅鋁／樹脂代表性玩家",
+          "role_en": "Alcoa: representative player in Copper / aluminum / resins",
           "exchange": "NYSE"
         },
         {
           "ticker": "DOW",
           "name_en": "Dow",
           "name_zh": "陶氏化學",
-          "role_zh": "陶氏化學：原材料／鋼鐵鋁代表性玩家",
-          "role_en": "Dow: representative player in Raw materials / metals",
+          "role_zh": "陶氏化學：銅鋁／樹脂代表性玩家",
+          "role_en": "Dow: representative player in Copper / aluminum / resins",
           "exchange": "NYSE"
         }
       ]
@@ -64,101 +64,101 @@
     {
       "id": "components",
       "order": 2,
-      "label_zh": "關鍵部件／動力系統",
-      "label_en": "Critical components / powertrain",
-      "summary_zh": "引擎、液壓、電力電子。",
-      "summary_en": "Engines, hydraulics, power electronics.",
+      "label_zh": "管件／互連部件",
+      "label_en": "Fittings / interconnect",
+      "summary_zh": "流體部件與互連鄰近。",
+      "summary_en": "Fluid components and interconnect adjacency.",
       "players": [
-        {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：關鍵部件／動力系統代表性玩家",
-          "role_en": "Eaton: representative player in Critical components / powertrain",
-          "exchange": "NYSE"
-        },
         {
           "ticker": "PH",
           "name_en": "Parker-Hannifin",
           "name_zh": "派克漢尼汾",
-          "role_zh": "派克漢尼汾：關鍵部件／動力系統代表性玩家",
-          "role_en": "Parker-Hannifin: representative player in Critical components / powertrain",
+          "role_zh": "派克漢尼汾：管件／互連部件代表性玩家",
+          "role_en": "Parker-Hannifin: representative player in Fittings / interconnect",
           "exchange": "NYSE"
         },
         {
-          "ticker": "EMR",
-          "name_en": "Emerson",
-          "name_zh": "艾默生",
-          "role_zh": "艾默生：關鍵部件／動力系統代表性玩家",
-          "role_en": "Emerson: representative player in Critical components / powertrain",
+          "ticker": "ITW",
+          "name_en": "Illinois Tool Works",
+          "name_zh": "伊利諾工具",
+          "role_zh": "伊利諾工具：管件／互連部件代表性玩家",
+          "role_en": "Illinois Tool Works: representative player in Fittings / interconnect",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "APH",
+          "name_en": "Amphenol",
+          "name_zh": "安費諾",
+          "role_zh": "安費諾：管件／互連部件代表性玩家",
+          "role_en": "Amphenol: representative player in Fittings / interconnect",
           "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "automation",
+      "id": "channel",
       "order": 3,
-      "label_zh": "自動化／軟體",
-      "label_en": "Automation / software",
-      "summary_zh": "工控、感測與數位雙生。",
-      "summary_en": "Controls, sensors, digital twins.",
+      "label_zh": "暖通水管通路",
+      "label_en": "HVAC-plumbing channel",
+      "summary_zh": "機械水管批發與家裝通路。",
+      "summary_en": "Mech-plumbing wholesale and home-improvement channel.",
       "players": [
         {
-          "ticker": "ROK",
-          "name_en": "Rockwell Automation",
-          "name_zh": "羅克韋爾",
-          "role_zh": "羅克韋爾：自動化／軟體代表性玩家",
-          "role_en": "Rockwell Automation: representative player in Automation / software",
+          "ticker": "FERG",
+          "name_en": "Ferguson Enterprises",
+          "name_zh": "Ferguson",
+          "role_zh": "Ferguson：暖通水管通路代表性玩家",
+          "role_en": "Ferguson Enterprises: representative player in HVAC-plumbing channel",
           "exchange": "NYSE"
         },
         {
-          "ticker": "HON",
-          "name_en": "Honeywell",
-          "name_zh": "漢威聯合",
-          "role_zh": "漢威聯合：自動化／軟體代表性玩家",
-          "role_en": "Honeywell: representative player in Automation / software",
-          "exchange": "NASDAQ"
+          "ticker": "WSO",
+          "name_en": "Watsco",
+          "name_zh": "Watsco",
+          "role_zh": "Watsco：暖通水管通路代表性玩家",
+          "role_en": "Watsco: representative player in HVAC-plumbing channel",
+          "exchange": "NYSE"
         },
         {
-          "ticker": "SNPS",
-          "name_en": "Synopsys",
-          "name_zh": "新思科技",
-          "role_zh": "新思科技：自動化／軟體代表性玩家",
-          "role_en": "Synopsys: representative player in Automation / software",
-          "exchange": "NASDAQ"
+          "ticker": "HD",
+          "name_en": "The Home Depot",
+          "name_zh": "家得寶",
+          "role_zh": "家得寶：暖通水管通路代表性玩家",
+          "role_en": "The Home Depot: representative player in HVAC-plumbing channel",
+          "exchange": "NYSE"
         }
       ]
     },
     {
-      "id": "dealers",
+      "id": "logistics",
       "order": 4,
-      "label_zh": "經銷／租賃通路",
-      "label_en": "Dealer / rental channel",
-      "summary_zh": "設備經銷與租賃。",
-      "summary_en": "Equipment dealers and rental.",
+      "label_zh": "物流",
+      "label_en": "Logistics",
+      "summary_zh": "鐵路與零擔／包裹。",
+      "summary_en": "Rail and LTL / parcel.",
       "players": [
         {
-          "ticker": "CAT",
-          "name_en": "Caterpillar",
-          "name_zh": "開拓重工",
-          "role_zh": "開拓重工：經銷／租賃通路代表性玩家",
-          "role_en": "Caterpillar: representative player in Dealer / rental channel",
+          "ticker": "UNP",
+          "name_en": "Union Pacific",
+          "name_zh": "聯合太平洋鐵路",
+          "role_zh": "聯合太平洋鐵路：物流代表性玩家",
+          "role_en": "Union Pacific: representative player in Logistics",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DE",
-          "name_en": "Deere",
-          "name_zh": "強鹿公司 (Deere)",
-          "role_zh": "強鹿公司 (Deere)：經銷／租賃通路代表性玩家",
-          "role_en": "Deere: representative player in Dealer / rental channel",
-          "exchange": "NYSE"
+          "ticker": "ODFL",
+          "name_en": "Old Dominion Freight Line",
+          "name_zh": "Old Dominion",
+          "role_zh": "Old Dominion：物流代表性玩家",
+          "role_en": "Old Dominion Freight Line: representative player in Logistics",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "ETN",
-          "name_en": "Eaton",
-          "name_zh": "伊頓",
-          "role_zh": "伊頓：經銷／租賃通路代表性玩家",
-          "role_en": "Eaton: representative player in Dealer / rental channel",
+          "ticker": "UPS",
+          "name_en": "United Parcel Service",
+          "name_zh": "優比速",
+          "role_zh": "優比速：物流代表性玩家",
+          "role_en": "United Parcel Service: representative player in Logistics",
           "exchange": "NYSE"
         }
       ]
@@ -166,33 +166,33 @@
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "基建／能源／礦業客戶",
-      "label_en": "Infra / energy / mining customers",
-      "summary_zh": "工程、能源與礦業終端。",
-      "summary_en": "Construction, energy, mining.",
+      "label_zh": "住宅建商客戶",
+      "label_en": "Homebuilder customers",
+      "summary_zh": "美國住宅建商終端需求。",
+      "summary_en": "US homebuilder end demand.",
       "players": [
         {
-          "ticker": "XOM",
-          "name_en": "Exxonmobil",
-          "name_zh": "埃克森美孚",
-          "role_zh": "埃克森美孚：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Exxonmobil: representative player in Infra / energy / mining customers",
+          "ticker": "DHI",
+          "name_en": "D.R. Horton",
+          "name_zh": "D.R. Horton",
+          "role_zh": "D.R. Horton：住宅建商客戶代表性玩家",
+          "role_en": "D.R. Horton: representative player in Homebuilder customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "UNP",
-          "name_en": "Union Pacific",
-          "name_zh": "聯合太平洋鐵路",
-          "role_zh": "聯合太平洋鐵路：基建／能源／礦業客戶代表性玩家",
-          "role_en": "Union Pacific: representative player in Infra / energy / mining customers",
+          "ticker": "LEN",
+          "name_en": "Lennar",
+          "name_zh": "Lennar",
+          "role_zh": "Lennar：住宅建商客戶代表性玩家",
+          "role_en": "Lennar: representative player in Homebuilder customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "NEE",
-          "name_en": "NextEra Energy",
-          "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：基建／能源／礦業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Infra / energy / mining customers",
+          "ticker": "PHM",
+          "name_en": "PulteGroup",
+          "name_zh": "PulteGroup",
+          "role_zh": "PulteGroup：住宅建商客戶代表性玩家",
+          "role_en": "PulteGroup: representative player in Homebuilder customers",
           "exchange": "NYSE"
         }
       ]
@@ -200,35 +200,27 @@
   ],
   "competitors": [
     {
-      "ticker": "ATI",
-      "name_en": "ATI",
-      "name_zh": "ATI",
-      "basis_zh": "金屬加工／特鋼對手",
-      "basis_en": "Metal fabrication / specialty metals rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "CRS",
-      "name_en": "Carpenter Technology",
-      "name_zh": "Carpenter Technology",
-      "basis_zh": "金屬加工／特鋼對手",
-      "basis_en": "Metal fabrication / specialty metals rival",
-      "exchange": "NYSE"
-    },
-    {
-      "ticker": "RS",
-      "name_en": "Reliance Steel & Aluminum Co.",
-      "name_zh": "RS",
-      "basis_zh": "金屬加工／特鋼對手",
-      "basis_en": "Metal fabrication / specialty metals rival",
+      "ticker": "SSD",
+      "name_en": "Simpson Manufacturing Co.",
+      "name_zh": "SSD",
+      "basis_zh": "建材／結構連接對手",
+      "basis_en": "Building-products / connectors rival",
       "exchange": "NYSE"
     },
     {
       "ticker": "CMC",
       "name_en": "Commercial Metals",
       "name_zh": "Commercial Metals",
-      "basis_zh": "金屬加工／特鋼對手",
-      "basis_en": "Metal fabrication / specialty metals rival",
+      "basis_zh": "金屬加工鄰近對手",
+      "basis_en": "Metal-fabrication adjacency rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "CRS",
+      "name_en": "Carpenter Technology",
+      "name_zh": "Carpenter Technology",
+      "basis_zh": "特鋼／合金鄰近對手",
+      "basis_en": "Specialty-metals adjacency rival",
       "exchange": "NYSE"
     }
   ]

@@ -5429,5 +5429,58 @@
       "DE",
       "GM"
     ]
+  },
+  "us-specialty-metals-v1": {
+    "feedstock": [
+      "FCX",
+      "AA",
+      "NUE"
+    ],
+    "gases": [
+      "LIN",
+      "APD"
+    ],
+    "equipment": [
+      "PH",
+      "EMR",
+      "ROK"
+    ],
+    "channel": [
+      "RS",
+      "FAST",
+      "GWW"
+    ],
+    "customers": [
+      "BA",
+      "GE",
+      "RTX"
+    ]
+  },
+  "us-copper-plumbing-products-v1": {
+    "materials": [
+      "FCX",
+      "AA",
+      "DOW"
+    ],
+    "components": [
+      "PH",
+      "ITW",
+      "APH"
+    ],
+    "channel": [
+      "FERG",
+      "WSO",
+      "HD"
+    ],
+    "logistics": [
+      "UNP",
+      "ODFL",
+      "UPS"
+    ],
+    "customers": [
+      "DHI",
+      "LEN",
+      "PHM"
+    ]
   }
 }
