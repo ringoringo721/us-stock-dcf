@@ -3,7 +3,7 @@
   "ticker": "ESAB",
   "name_en": "ESAB",
   "name_zh": "ESAB",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for US mcap band $0–$50B (remaining after ≥$50B batches). Not a live supplier API dump. Gemini drafts were unavailable (billing); content is template-curated with automated schema/繁中 gates. Preview-before-merge.",
@@ -191,6 +191,14 @@
     }
   ],
   "competitors": [
+    {
+      "ticker": "LECO",
+      "name_en": "Lincoln Electric",
+      "name_zh": "Lincoln Electric",
+      "basis_zh": "焊接設備對手",
+      "basis_en": "Welding-equipment rival",
+      "exchange": "NASDAQ"
+    },
     {
       "ticker": "ITW",
       "name_en": "Illinois Tool Works",

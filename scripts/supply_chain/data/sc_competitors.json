@@ -17341,29 +17341,19 @@
   ],
   "RBC": [
     [
-      "SNA",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "SWK",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "LECO",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "TTC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
       "TKR",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "工業／航太軸承對手",
+      "Industrial / aerospace bearings rival"
+    ],
+    [
+      "RRX",
+      "動力傳動／運動控制鄰近對手",
+      "Power-transmission / motion adjacency rival"
+    ],
+    [
+      "CR",
+      "流體／傳動鄰近對手",
+      "Fluid / power-transmission adjacency rival"
     ]
   ],
   "CRBG": [
@@ -17493,29 +17483,19 @@
   ],
   "LECO": [
     [
+      "ESAB",
+      "焊接設備對手",
+      "Welding-equipment rival"
+    ],
+    [
+      "ITW",
+      "焊接／特種工業鄰近對手",
+      "Welding / specialty-industrial adjacency rival"
+    ],
+    [
       "SNA",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "SWK",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "RBC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "TTC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "TKR",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "專業工具鄰近對手",
+      "Professional-tools adjacency rival"
     ]
   ],
   "FIS": [
@@ -22078,29 +22058,19 @@
   ],
   "TTC": [
     [
-      "SNA",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "DE",
+      "園林／戶外動力設備對手",
+      "Turf / outdoor-power equipment rival"
     ],
     [
       "SWK",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "戶外工具鄰近對手",
+      "Outdoor-tools adjacency rival"
     ],
     [
-      "RBC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "LECO",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "TKR",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "SSD",
+      "建材／結構連接鄰近對手",
+      "Building-products adjacency rival"
     ]
   ],
   "RML": [
@@ -26681,29 +26651,19 @@
   ],
   "TKR": [
     [
-      "SNA",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
-      "SWK",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
-    ],
-    [
       "RBC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "工業／航太軸承對手",
+      "Industrial / aerospace bearings rival"
     ],
     [
-      "LECO",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "RRX",
+      "動力傳動／運動控制鄰近對手",
+      "Power-transmission / motion adjacency rival"
     ],
     [
-      "TTC",
-      "Manufacturing - Tools & Accessories產品／市場對手",
-      "Manufacturing - Tools & Accessories product/market rival"
+      "CR",
+      "流體／傳動鄰近對手",
+      "Fluid / power-transmission adjacency rival"
     ]
   ],
   "STAG": [
@@ -31615,6 +31575,11 @@
     ]
   ],
   "ESAB": [
+    [
+      "LECO",
+      "焊接設備對手",
+      "Welding-equipment rival"
+    ],
     [
       "ITW",
       "焊接設備對手",
