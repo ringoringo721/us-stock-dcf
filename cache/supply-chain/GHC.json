@@ -23,176 +23,176 @@
     "id": "us-education-media-holdco-v1",
     "label_zh": "教育／媒體控股價值鏈",
     "label_en": "Education / media holding-company value chain",
-    "description_zh": "雲基礎設施 → 支付 → 媒體內容 → 物流 → 零售終端。同業教育／廣播對手只進對手弧（非工業製造墊）。",
-    "description_en": "Cloud infrastructure → payments → media content → logistics → retail end markets. Peer education / broadcast rivals stay rivals only — not an industrials pad."
+    "description_zh": "數位獲客 → 教材／出版 → 校區／鐵塔物業 → 學費支付 → 有線／網台分銷。Kaplan 教育與地方電視台外部夥伴；同業教育／廣播對手只進對手弧。",
+    "description_en": "Digital acquisition → curriculum / publishing → campus / tower property → tuition payments → MVPD / network distribution. External partners for Kaplan education and local TV; peer education / broadcast rivals stay rivals only."
   },
   "stages": [
     {
-      "id": "cloud",
+      "id": "digital-ads",
       "order": 1,
-      "label_zh": "雲基礎設施",
-      "label_en": "Cloud infrastructure",
-      "summary_zh": "公有雲與企業軟體。",
-      "summary_en": "Public cloud and enterprise software.",
+      "label_zh": "數位獲客／廣告",
+      "label_en": "Digital acquisition / ads",
+      "summary_zh": "學員獲客與地方台數位廣告。",
+      "summary_en": "Student acquisition and local-TV digital ads.",
       "players": [
         {
-          "ticker": "MSFT",
-          "name_en": "Microsoft",
-          "name_zh": "微軟",
-          "role_zh": "微軟：雲基礎設施代表性玩家",
-          "role_en": "Microsoft: representative player in Cloud infrastructure",
+          "ticker": "META",
+          "name_en": "Meta Platforms",
+          "name_zh": "Meta (臉書)",
+          "role_zh": "Meta (臉書)：數位獲客／廣告代表性玩家",
+          "role_en": "Meta Platforms: representative player in Digital acquisition / ads",
           "exchange": "NASDAQ"
         },
         {
           "ticker": "GOOG",
           "name_en": "Alphabet",
           "name_zh": "Alphabet（Google）",
-          "role_zh": "Alphabet（Google）：雲基礎設施代表性玩家",
-          "role_en": "Alphabet: representative player in Cloud infrastructure",
+          "role_zh": "Alphabet（Google）：數位獲客／廣告代表性玩家",
+          "role_en": "Alphabet: representative player in Digital acquisition / ads",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "CRM",
-          "name_en": "Salesforce",
-          "name_zh": "賽富時",
-          "role_zh": "賽富時：雲基礎設施代表性玩家",
-          "role_en": "Salesforce: representative player in Cloud infrastructure",
+          "ticker": "TTD",
+          "name_en": "Trade Desk",
+          "name_zh": "Trade Desk",
+          "role_zh": "Trade Desk：數位獲客／廣告代表性玩家",
+          "role_en": "Trade Desk: representative player in Digital acquisition / ads",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "curriculum",
+      "order": 2,
+      "label_zh": "教材／出版",
+      "label_en": "Curriculum / publishing",
+      "summary_zh": "教材與專業出版授權。",
+      "summary_en": "Curriculum and professional publishing licenses.",
+      "players": [
+        {
+          "ticker": "PSO",
+          "name_en": "Pearson",
+          "name_zh": "Pearson",
+          "role_zh": "Pearson：教材／出版代表性玩家",
+          "role_en": "Pearson: representative player in Curriculum / publishing",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "NYT",
+          "name_en": "The New York Times",
+          "name_zh": "New York Times",
+          "role_zh": "New York Times：教材／出版代表性玩家",
+          "role_en": "The New York Times: representative player in Curriculum / publishing",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "RELX",
+          "name_en": "RELX Plc",
+          "name_zh": "RELX",
+          "role_zh": "RELX：教材／出版代表性玩家",
+          "role_en": "RELX Plc: representative player in Curriculum / publishing",
           "exchange": "NYSE"
         }
       ]
     },
     {
+      "id": "facilities",
+      "order": 3,
+      "label_zh": "校區／鐵塔物業",
+      "label_en": "Campus / tower property",
+      "summary_zh": "教學點物業與廣播鐵塔。",
+      "summary_en": "Learning-site property and broadcast towers.",
+      "players": [
+        {
+          "ticker": "PLD",
+          "name_en": "Prologis",
+          "name_zh": "普洛斯 (Prologis)",
+          "role_zh": "普洛斯 (Prologis)：校區／鐵塔物業代表性玩家",
+          "role_en": "Prologis: representative player in Campus / tower property",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "AMT",
+          "name_en": "American Tower",
+          "name_zh": "美國電塔",
+          "role_zh": "美國電塔：校區／鐵塔物業代表性玩家",
+          "role_en": "American Tower: representative player in Campus / tower property",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "SBAC",
+          "name_en": "SBA Communications",
+          "name_zh": "SBA Communications",
+          "role_zh": "SBA Communications：校區／鐵塔物業代表性玩家",
+          "role_en": "SBA Communications: representative player in Campus / tower property",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
       "id": "payments",
-      "order": 2,
-      "label_zh": "支付",
-      "label_en": "Payments",
-      "summary_zh": "卡組與支付網絡。",
-      "summary_en": "Card networks and payments.",
+      "order": 4,
+      "label_zh": "學費支付",
+      "label_en": "Tuition payments",
+      "summary_zh": "學費收取與清算軌道。",
+      "summary_en": "Tuition collection and settlement rails.",
       "players": [
         {
           "ticker": "V",
           "name_en": "Visa",
           "name_zh": "威士卡",
-          "role_zh": "威士卡：支付代表性玩家",
-          "role_en": "Visa: representative player in Payments",
+          "role_zh": "威士卡：學費支付代表性玩家",
+          "role_en": "Visa: representative player in Tuition payments",
           "exchange": "NYSE"
         },
         {
           "ticker": "MA",
           "name_en": "Mastercard",
           "name_zh": "萬事達卡",
-          "role_zh": "萬事達卡：支付代表性玩家",
-          "role_en": "Mastercard: representative player in Payments",
+          "role_zh": "萬事達卡：學費支付代表性玩家",
+          "role_en": "Mastercard: representative player in Tuition payments",
           "exchange": "NYSE"
         },
         {
-          "ticker": "AXP",
-          "name_en": "American Express",
-          "name_zh": "美國運通",
-          "role_zh": "美國運通：支付代表性玩家",
-          "role_en": "American Express: representative player in Payments",
-          "exchange": "NYSE"
+          "ticker": "PYPL",
+          "name_en": "PayPal",
+          "name_zh": "PayPal",
+          "role_zh": "PayPal：學費支付代表性玩家",
+          "role_en": "PayPal: representative player in Tuition payments",
+          "exchange": "NASDAQ"
         }
       ]
     },
     {
-      "id": "media",
-      "order": 3,
-      "label_zh": "媒體內容",
-      "label_en": "Media content",
-      "summary_zh": "影視與有線媒體鄰近。",
-      "summary_en": "Film/TV and cable-media adjacency.",
+      "id": "distribution",
+      "order": 5,
+      "label_zh": "有線／網台分銷",
+      "label_en": "MVPD / network distribution",
+      "summary_zh": "有線分銷與網台聯播夥伴。",
+      "summary_en": "MVPD distribution and network-affiliation partners.",
       "players": [
-        {
-          "ticker": "DIS",
-          "name_en": "Walt Disney",
-          "name_zh": "迪士尼",
-          "role_zh": "迪士尼：媒體內容代表性玩家",
-          "role_en": "Walt Disney: representative player in Media content",
-          "exchange": "NYSE"
-        },
         {
           "ticker": "CMCSA",
           "name_en": "Comcast",
           "name_zh": "康卡斯特",
-          "role_zh": "康卡斯特：媒體內容代表性玩家",
-          "role_en": "Comcast: representative player in Media content",
+          "role_zh": "康卡斯特：有線／網台分銷代表性玩家",
+          "role_en": "Comcast: representative player in MVPD / network distribution",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "WBD",
-          "name_en": "Warner Bros. Discovery",
-          "name_zh": "華納兄弟探索",
-          "role_zh": "華納兄弟探索：媒體內容代表性玩家",
-          "role_en": "Warner Bros. Discovery: representative player in Media content",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "logistics",
-      "order": 4,
-      "label_zh": "物流",
-      "label_en": "Logistics",
-      "summary_zh": "包裹與零擔。",
-      "summary_en": "Parcel and LTL.",
-      "players": [
-        {
-          "ticker": "UPS",
-          "name_en": "United Parcel Service",
-          "name_zh": "優比速",
-          "role_zh": "優比速：物流代表性玩家",
-          "role_en": "United Parcel Service: representative player in Logistics",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "FDX",
-          "name_en": "FedEx",
-          "name_zh": "聯邦快遞",
-          "role_zh": "聯邦快遞：物流代表性玩家",
-          "role_en": "FedEx: representative player in Logistics",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "ODFL",
-          "name_en": "Old Dominion Freight Line",
-          "name_zh": "Old Dominion",
-          "role_zh": "Old Dominion：物流代表性玩家",
-          "role_en": "Old Dominion Freight Line: representative player in Logistics",
-          "exchange": "NASDAQ"
-        }
-      ]
-    },
-    {
-      "id": "customers",
-      "order": 5,
-      "label_zh": "零售終端",
-      "label_en": "Retail end markets",
-      "summary_zh": "大眾零售與電商。",
-      "summary_en": "Mass retail and ecommerce.",
-      "players": [
-        {
-          "ticker": "WMT",
-          "name_en": "Walmart",
-          "name_zh": "沃爾瑪",
-          "role_zh": "沃爾瑪：零售終端代表性玩家",
-          "role_en": "Walmart: representative player in Retail end markets",
-          "exchange": "NYSE"
-        },
-        {
-          "ticker": "COST",
-          "name_en": "Costco Wholesale",
-          "name_zh": "好市多",
-          "role_zh": "好市多：零售終端代表性玩家",
-          "role_en": "Costco Wholesale: representative player in Retail end markets",
+          "ticker": "CHTR",
+          "name_en": "Charter",
+          "name_zh": "Charter",
+          "role_zh": "Charter：有線／網台分銷代表性玩家",
+          "role_en": "Charter: representative player in MVPD / network distribution",
           "exchange": "NASDAQ"
         },
         {
-          "ticker": "AMZN",
-          "name_en": "Amazon.com",
-          "name_zh": "亞馬遜",
-          "role_zh": "亞馬遜：零售終端代表性玩家",
-          "role_en": "Amazon.com: representative player in Retail end markets",
+          "ticker": "FOXA",
+          "name_en": "Fox",
+          "name_zh": "Fox",
+          "role_zh": "Fox：有線／網台分銷代表性玩家",
+          "role_en": "Fox: representative player in MVPD / network distribution",
           "exchange": "NASDAQ"
         }
       ]

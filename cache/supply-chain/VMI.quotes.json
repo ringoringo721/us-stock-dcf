@@ -146,26 +146,6 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "SO": {
-      "ticker": "SO",
-      "price": 96.15,
-      "previousClose": 95.89,
-      "changePct": 0.271,
-      "mcap": 111943.6,
-      "currency": "USD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "DUK": {
-      "ticker": "DUK",
-      "price": 131.35,
-      "previousClose": 131.31,
-      "changePct": 0.03,
-      "mcap": 102414.6,
-      "currency": "USD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "MTZ": {
       "ticker": "MTZ",
       "price": 192.57,
@@ -186,12 +166,32 @@
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "GVA": {
-      "ticker": "GVA",
-      "price": 130.47,
-      "previousClose": 131.8,
-      "changePct": -1.009,
-      "mcap": 5757.7,
+    "TTC": {
+      "ticker": "TTC",
+      "price": 106.61,
+      "previousClose": 106.24,
+      "changePct": 0.348,
+      "mcap": 10092.1,
+      "currency": "USD",
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "HUBB": {
+      "ticker": "HUBB",
+      "price": 454.92,
+      "previousClose": 448.74,
+      "changePct": 1.377,
+      "mcap": 24035.7,
+      "currency": "USD",
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "WTS": {
+      "ticker": "WTS",
+      "price": 372.68,
+      "previousClose": 366.18,
+      "changePct": 1.775,
+      "mcap": 12438.3,
       "currency": "USD",
       "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"

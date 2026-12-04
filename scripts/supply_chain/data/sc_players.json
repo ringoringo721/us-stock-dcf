@@ -5614,35 +5614,35 @@
     ],
     "customers": [
       "NEE",
-      "SO",
-      "DUK"
+      "MTZ",
+      "PWR"
     ]
   },
   "us-education-media-holdco-v1": {
-    "cloud": [
-      "MSFT",
+    "digital-ads": [
+      "META",
       "GOOG",
-      "CRM"
+      "TTD"
+    ],
+    "curriculum": [
+      "PSO",
+      "NYT",
+      "RELX"
+    ],
+    "facilities": [
+      "PLD",
+      "AMT",
+      "SBAC"
     ],
     "payments": [
       "V",
       "MA",
-      "AXP"
+      "PYPL"
     ],
-    "media": [
-      "DIS",
+    "distribution": [
       "CMCSA",
-      "WBD"
-    ],
-    "logistics": [
-      "UPS",
-      "FDX",
-      "ODFL"
-    ],
-    "customers": [
-      "WMT",
-      "COST",
-      "AMZN"
+      "CHTR",
+      "FOXA"
     ]
   }
 }

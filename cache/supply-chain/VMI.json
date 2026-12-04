@@ -23,8 +23,8 @@
     "id": "us-infra-structures-v1",
     "label_zh": "基建結構／灌溉設備價值鏈",
     "label_en": "Infrastructure structures / irrigation equipment value chain",
-    "description_zh": "鋼鋁 → 部件 → MRO 通路 → 物流 → 公用事業客戶。同業基建結構對手只進對手弧（非多元工業控股墊）。",
-    "description_en": "Steel / aluminum → components → MRO channel → logistics → utility customers. Peer infrastructure-structure rivals stay rivals only — not a diversified-holdco pad."
+    "description_zh": "鋼鋁 → 部件 → MRO 通路 → 物流 → 公用事業／承攬客戶。同業灌溉／結構產品對手只進對手弧（承攬商當客戶，非對手）。",
+    "description_en": "Steel / aluminum → components → MRO channel → logistics → utility / contractor customers. Peer irrigation / structures product rivals stay rivals only — EPC contractors are customers, not rivals."
   },
   "stages": [
     {
@@ -166,33 +166,33 @@
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "公用事業客戶",
-      "label_en": "Utility customers",
-      "summary_zh": "電力公用事業終端。",
-      "summary_en": "Electric utility end customers.",
+      "label_zh": "公用事業／承攬客戶",
+      "label_en": "Utility / contractor customers",
+      "summary_zh": "電力公用事業與基建承攬終端。",
+      "summary_en": "Electric-utility and infrastructure-contractor end customers.",
       "players": [
         {
           "ticker": "NEE",
           "name_en": "NextEra Energy",
           "name_zh": "新紀元能源",
-          "role_zh": "新紀元能源：公用事業客戶代表性玩家",
-          "role_en": "NextEra Energy: representative player in Utility customers",
+          "role_zh": "新紀元能源：公用事業／承攬客戶代表性玩家",
+          "role_en": "NextEra Energy: representative player in Utility / contractor customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "SO",
-          "name_en": "Southern",
-          "name_zh": "南方電力",
-          "role_zh": "南方電力：公用事業客戶代表性玩家",
-          "role_en": "Southern: representative player in Utility customers",
+          "ticker": "MTZ",
+          "name_en": "MasTec",
+          "name_zh": "MasTec",
+          "role_zh": "MasTec：公用事業／承攬客戶代表性玩家",
+          "role_en": "MasTec: representative player in Utility / contractor customers",
           "exchange": "NYSE"
         },
         {
-          "ticker": "DUK",
-          "name_en": "Duke Energy",
-          "name_zh": "杜克能源",
-          "role_zh": "杜克能源：公用事業客戶代表性玩家",
-          "role_en": "Duke Energy: representative player in Utility customers",
+          "ticker": "PWR",
+          "name_en": "Quanta Services",
+          "name_zh": "Quanta Services",
+          "role_zh": "Quanta Services：公用事業／承攬客戶代表性玩家",
+          "role_en": "Quanta Services: representative player in Utility / contractor customers",
           "exchange": "NYSE"
         }
       ]
@@ -200,27 +200,27 @@
   ],
   "competitors": [
     {
-      "ticker": "MTZ",
-      "name_en": "MasTec",
-      "name_zh": "MasTec",
-      "basis_zh": "基建承攬鄰近對手",
-      "basis_en": "Infrastructure contracting adjacency rival",
+      "ticker": "TTC",
+      "name_en": "Toro",
+      "name_zh": "Toro",
+      "basis_zh": "灌溉／戶外設備對手",
+      "basis_en": "Irrigation / outdoor-equipment rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "PWR",
-      "name_en": "Quanta Services",
-      "name_zh": "Quanta Services",
-      "basis_zh": "電力基建鄰近對手",
-      "basis_en": "Power-infra adjacency rival",
+      "ticker": "HUBB",
+      "name_en": "Hubbell",
+      "name_zh": "Hubbell",
+      "basis_zh": "公用結構／電氣設備對手",
+      "basis_en": "Utility-structures / electrical-equipment rival",
       "exchange": "NYSE"
     },
     {
-      "ticker": "GVA",
-      "name_en": "Granite Construction",
-      "name_zh": "Granite Construction",
-      "basis_zh": "重土木鄰近對手",
-      "basis_en": "Heavy-civil adjacency rival",
+      "ticker": "WTS",
+      "name_en": "Watts Water",
+      "name_zh": "Watts Water",
+      "basis_zh": "水務基礎設施產品對手",
+      "basis_en": "Water-infrastructure products rival",
       "exchange": "NYSE"
     }
   ]
