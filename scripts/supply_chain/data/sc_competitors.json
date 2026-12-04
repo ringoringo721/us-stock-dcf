@@ -13504,23 +13504,18 @@
   "ATI": [
     [
       "CRS",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
+      "航太特鋼／合金對手",
+      "Aerospace specialty-metals / alloys rival"
     ],
     [
-      "MLI",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
-    ],
-    [
-      "RS",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
+      "HWM",
+      "航太金屬／結構鄰近對手",
+      "Aerospace metals / structures adjacency rival"
     ],
     [
       "CMC",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
+      "金屬加工鄰近對手",
+      "Metal-fabrication adjacency rival"
     ]
   ],
   "MKL": [
@@ -20602,24 +20597,19 @@
   ],
   "MLI": [
     [
-      "ATI",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
-    ],
-    [
-      "CRS",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
-    ],
-    [
-      "RS",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
+      "SSD",
+      "建材／結構連接對手",
+      "Building-products / connectors rival"
     ],
     [
       "CMC",
-      "金屬加工／特鋼對手",
-      "Metal fabrication / specialty metals rival"
+      "金屬加工鄰近對手",
+      "Metal-fabrication adjacency rival"
+    ],
+    [
+      "CRS",
+      "特鋼／合金鄰近對手",
+      "Specialty-metals adjacency rival"
     ]
   ],
   "ALLY": [

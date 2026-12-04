@@ -5730,6 +5730,32 @@ MODELS: dict[str, dict] = {
             {"id": "customers", "order": 5, "label_zh": "裝備 OEM 客戶", "label_en": "Equipment OEM customers", "summary_zh": "工程機械／農機／汽車 OEM。", "summary_en": "Construction, ag, and auto OEMs."},
         ],
     },
+    "us-specialty-metals-v1": {
+        "label_zh": "航太特鋼／合金價值鏈",
+        "label_en": "Aerospace specialty metals / alloys value chain",
+        "description_zh": "原料／合金 → 工業氣體 → 熔煉加工裝備 → 金屬服務通路 → 航太／國防 OEM。同業特鋼對手只進對手弧（非 CAT／自動化工業墊）。",
+        "description_en": "Feedstock / alloys → industrial gases → melt / processing equipment → metal-service channel → aero / defense OEMs. Peer specialty-metals rivals stay rivals only — not a CAT/automation industrials pad.",
+        "stages": [
+            {"id": "feedstock", "order": 1, "label_zh": "原料／合金", "label_en": "Feedstock / alloys", "summary_zh": "銅、鋁與廢鋼／合金原料鄰近。", "summary_en": "Copper, aluminum, and scrap / alloy feedstock adjacency."},
+            {"id": "gases", "order": 2, "label_zh": "工業氣體", "label_en": "Industrial gases", "summary_zh": "熔煉與熱處理氣體。", "summary_en": "Melt and heat-treat gases."},
+            {"id": "equipment", "order": 3, "label_zh": "熔煉加工裝備", "label_en": "Melt / processing equipment", "summary_zh": "流體、控制與自動化裝備。", "summary_en": "Fluid, controls, and automation equipment."},
+            {"id": "channel", "order": 4, "label_zh": "金屬服務通路", "label_en": "Metal-service channel", "summary_zh": "金屬服務中心與工業 MRO。", "summary_en": "Metal service centers and industrial MRO."},
+            {"id": "customers", "order": 5, "label_zh": "航太／國防 OEM", "label_en": "Aero / defense OEMs", "summary_zh": "航太結構與發動機 OEM。", "summary_en": "Aerospace structure and engine OEMs."},
+        ],
+    },
+    "us-copper-plumbing-products-v1": {
+        "label_zh": "銅管／管件建材價值鏈",
+        "label_en": "Copper tube / plumbing products value chain",
+        "description_zh": "銅鋁／樹脂 → 管件部件 → 暖通水管通路 → 物流 → 住宅建商客戶。同業建材／金屬加工對手只進對手弧（非 CAT／自動化工業墊）。",
+        "description_en": "Copper / aluminum / resins → fittings components → HVAC-plumbing channel → logistics → homebuilder customers. Peer building-products / metals rivals stay rivals only — not a CAT/automation industrials pad.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "銅鋁／樹脂", "label_en": "Copper / aluminum / resins", "summary_zh": "銅、鋁與基礎樹脂。", "summary_en": "Copper, aluminum, and base resins."},
+            {"id": "components", "order": 2, "label_zh": "管件／互連部件", "label_en": "Fittings / interconnect", "summary_zh": "流體部件與互連鄰近。", "summary_en": "Fluid components and interconnect adjacency."},
+            {"id": "channel", "order": 3, "label_zh": "暖通水管通路", "label_en": "HVAC-plumbing channel", "summary_zh": "機械水管批發與家裝通路。", "summary_en": "Mech-plumbing wholesale and home-improvement channel."},
+            {"id": "logistics", "order": 4, "label_zh": "物流", "label_en": "Logistics", "summary_zh": "鐵路與零擔／包裹。", "summary_en": "Rail and LTL / parcel."},
+            {"id": "customers", "order": 5, "label_zh": "住宅建商客戶", "label_en": "Homebuilder customers", "summary_zh": "美國住宅建商終端需求。", "summary_en": "US homebuilder end demand."},
+        ],
+    },
 
 
 }
@@ -6402,6 +6428,8 @@ TICKER_MODEL: dict[str, str] = {
     "NPO": "us-specialty-industrial-v1",  # EnPro seals/engineered materials — not industrials pad
     "ESAB": "us-welding-cutting-v1",  # ESAB welding/cutting — not industrials pad
     "BBUC": "us-industrial-conglomerate-v1",  # Brookfield Business ops holding — not industrials pad
+    "ATI": "us-specialty-metals-v1",  # ATI aero specialty alloys — not industrials pad
+    "MLI": "us-copper-plumbing-products-v1",  # Mueller copper tube / fittings — not industrials pad
 }
 
 
