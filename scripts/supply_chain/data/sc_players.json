@@ -2134,8 +2134,8 @@
   "china-platform-builder-v1": {
     "infra": [
       "9698.HK",
-      "3896.HK",
-      "0728.HK"
+      "3888.HK",
+      "0788.HK"
     ],
     "distribution": [
       "0941.HK",
@@ -5643,6 +5643,33 @@
       "CMCSA",
       "CHTR",
       "FOXA"
+    ]
+  },
+  "china-property-mgmt-v1": {
+    "energy": [
+      "2688.HK",
+      "1193.HK",
+      "0384.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "1810.HK"
+    ],
+    "insurance": [
+      "2318.HK",
+      "1299.HK",
+      "1339.HK"
+    ],
+    "vas": [
+      "3690.HK",
+      "9988.HK",
+      "9618.HK"
+    ],
+    "owners": [
+      "0016.HK",
+      "1113.HK",
+      "1972.HK"
     ]
   }
 }

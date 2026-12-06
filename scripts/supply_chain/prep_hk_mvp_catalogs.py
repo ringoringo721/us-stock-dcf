@@ -150,6 +150,17 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    # Batch 5b — property management (物管)
+    "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
+    "6098.HK": {"name_en": "Country Garden Services", "name_zh": "碧桂園服務", "exchange": "HKEX"},
+    "2869.HK": {"name_en": "Greentown Service", "name_zh": "綠城服務", "exchange": "HKEX"},
+    "2669.HK": {"name_en": "China Overseas Property", "name_zh": "中海物業", "exchange": "HKEX"},
+    "3316.HK": {"name_en": "Binjiang Service", "name_zh": "濱江服務", "exchange": "HKEX"},
+    "0002.HK": {"name_en": "CLP", "name_zh": "中電控股", "exchange": "HKEX"},
+    "0003.HK": {"name_en": "HKCG", "name_zh": "香港中華煤氣", "exchange": "HKEX"},
+    "0016.HK": {"name_en": "SHKP", "name_zh": "新鴻基地產", "exchange": "HKEX"},
+    "1113.HK": {"name_en": "CK Asset", "name_zh": "長實集團", "exchange": "HKEX"},
+    "1972.HK": {"name_en": "Swire Properties", "name_zh": "太古地產", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -240,6 +251,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    # Batch 5b — property management peers (not parent developers)
+    "1209.HK": [
+        ["6098.HK", "中國物業管理對手", "China property management rival"],
+        ["2869.HK", "中國物業管理對手", "China property management rival"],
+        ["2669.HK", "中國物業管理對手", "China property management rival"],
+        ["3316.HK", "中國物業管理對手", "China property management rival"],
+    ],
+    "6098.HK": [
+        ["1209.HK", "中國物業管理對手", "China property management rival"],
+        ["2869.HK", "中國物業管理對手", "China property management rival"],
+        ["2669.HK", "中國物業管理對手", "China property management rival"],
+        ["3316.HK", "中國物業管理對手", "China property management rival"],
+    ],
+    "2869.HK": [
+        ["1209.HK", "中國物業管理對手", "China property management rival"],
+        ["6098.HK", "中國物業管理對手", "China property management rival"],
+        ["2669.HK", "中國物業管理對手", "China property management rival"],
+        ["3316.HK", "中國物業管理對手", "China property management rival"],
+    ],
+    "2669.HK": [
+        ["1209.HK", "中國物業管理對手", "China property management rival"],
+        ["6098.HK", "中國物業管理對手", "China property management rival"],
+        ["2869.HK", "中國物業管理對手", "China property management rival"],
+        ["3316.HK", "中國物業管理對手", "China property management rival"],
+    ],
+    "3316.HK": [
+        ["1209.HK", "中國物業管理對手", "China property management rival"],
+        ["6098.HK", "中國物業管理對手", "China property management rival"],
+        ["2869.HK", "中國物業管理對手", "China property management rival"],
+        ["2669.HK", "中國物業管理對手", "China property management rival"],
     ],
 }
 
@@ -359,6 +401,55 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5b — property management (no group developer affiliates on stages)
+    "1209.HK": {
+        "energy": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "1810.HK"],
+        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "vas": ["3690.HK", "9988.HK", "9618.HK"],
+        # External owners only — not 1109 CR Land (group affiliate).
+        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    },
+    "6098.HK": {
+        "energy": ["2688.HK", "1193.HK", "0384.HK"],
+        "tech": ["0700.HK", "3888.HK", "1810.HK"],
+        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "vas": ["3690.HK", "9988.HK", "9618.HK"],
+        # Not 2007 Country Garden Holdings (group affiliate).
+        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    },
+    "2869.HK": {
+        "energy": ["2688.HK", "1193.HK", "0384.HK"],
+        "tech": ["0700.HK", "3888.HK", "1810.HK"],
+        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "vas": ["3690.HK", "9988.HK", "9618.HK"],
+        # Not 3900 Greentown China (group affiliate).
+        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    },
+    "2669.HK": {
+        "energy": ["2688.HK", "1193.HK", "0384.HK"],
+        "tech": ["0700.HK", "3888.HK", "1810.HK"],
+        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "vas": ["3690.HK", "9988.HK", "9618.HK"],
+        # Not 0688 COLI (group affiliate).
+        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    },
+    "3316.HK": {
+        "energy": ["2688.HK", "1193.HK", "0384.HK"],
+        "tech": ["0700.HK", "3888.HK", "1810.HK"],
+        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "vas": ["3690.HK", "9988.HK", "9618.HK"],
+        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    },
+}
+
+# Default players for china-property-mgmt-v1.
+CHINA_PROPERTY_MGMT_PLAYERS: dict[str, list[str]] = {
+    "energy": ["2688.HK", "1193.HK", "0384.HK"],
+    "tech": ["0700.HK", "3888.HK", "1810.HK"],
+    "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+    "vas": ["3690.HK", "9988.HK", "9618.HK"],
+    "owners": ["0016.HK", "1113.HK", "1972.HK"],
 }
 
 
@@ -392,6 +483,9 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
+    players["china-property-mgmt-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_PROPERTY_MGMT_PLAYERS.items()
+    }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -399,7 +493,8 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life + "
+        f"china-property-mgmt players"
     )
     return 0
 
