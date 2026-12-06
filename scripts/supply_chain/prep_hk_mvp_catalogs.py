@@ -56,6 +56,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0763.HK": {"name_en": "ZTE", "name_zh": "中興通訊", "exchange": "HKEX"},
     "2342.HK": {"name_en": "Comba", "name_zh": "京信通信", "exchange": "HKEX"},
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
+    "3296.HK": {"name_en": "Huaqin", "name_zh": "華勤技術", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "ＴＣＬ電子", "exchange": "HKEX"},
+    "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
     "2038.HK": {"name_en": "FIH Mobile", "name_zh": "富智康", "exchange": "HKEX"},
     "2382.HK": {"name_en": "Sunny Optical", "name_zh": "舜宇光學", "exchange": "HKEX"},
@@ -241,6 +244,36 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
+    "0992.HK": [
+        ["1810.HK", "中國 PC／裝置 OEM 對手", "China PC / device OEM rival"],
+        ["1070.HK", "中國消費電子 OEM 對手", "China CE OEM rival"],
+        ["005930.KS", "全球／中國 PC／裝置對手", "Global / China PC / device rival"],
+        ["AAPL", "全球裝置生態對手", "Global device ecosystem rival"],
+    ],
+    "0285.HK": [
+        ["2038.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["3296.HK", "中國 ODM／EMS 對手", "China ODM / EMS rival"],
+        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "3296.HK": [
+        ["0285.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["2038.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "2038.HK": [
+        ["0285.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["3296.HK", "中國 ODM／EMS 對手", "China ODM / EMS rival"],
+        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "1070.HK": [
+        ["0992.HK", "中國消費電子／裝置 OEM 對手", "China CE / device OEM rival"],
+        ["1810.HK", "中國裝置 OEM 對手", "China device OEM rival"],
+        ["005930.KS", "全球消費電子對手", "Global CE rival"],
+        ["AAPL", "全球裝置／消費電子對手", "Global device / CE rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -359,7 +392,45 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5i — OEM
+    "0992.HK": {
+        "materials": ["0981.HK", "1347.HK", "2899.HK"],
+        "components": ["TSM", "2382.HK", "2018.HK"],
+        "assembly": ["0285.HK", "2038.HK", "2317.TW"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "0728.HK"],
+    },
+    "1070.HK": {
+        "materials": ["0981.HK", "1347.HK", "2899.HK"],
+        "components": ["TSM", "2382.HK", "2018.HK"],
+        "assembly": ["0285.HK", "2038.HK", "2317.TW"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "0728.HK"],
+    },
+    # Batch 5i — EMS / ODM (assembly stage = brand OEM customers)
+    "0285.HK": {
+        "materials": ["0981.HK", "1347.HK", "2899.HK"],
+        "components": ["TSM", "2382.HK", "2018.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
+    },
+    "3296.HK": {
+        "materials": ["0981.HK", "1347.HK", "2899.HK"],
+        "components": ["TSM", "2382.HK", "2018.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
+    },
+    "2038.HK": {
+        "materials": ["0981.HK", "1347.HK", "2899.HK"],
+        "components": ["TSM", "2382.HK", "2018.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
+    },
 }
+
 
 
 def _trad_comp_rows(rows: list[list[str]]) -> list[list[str]]:

@@ -6385,6 +6385,12 @@ TICKER_MODEL: dict[str, str] = {
     "0883.HK": "energy-integrated-v1",
     "1299.HK": "insurance-v1",
     "0386.HK": "energy-integrated-v1",
+    # HK SC Batch 5i — PC / CE OEM / EMS
+    "0992.HK": "hardware-value-chain-v1",
+    "0285.HK": "hardware-value-chain-v1",
+    "3296.HK": "hardware-value-chain-v1",
+    "2038.HK": "hardware-value-chain-v1",
+    "1070.HK": "hardware-value-chain-v1",
     "ATAT": "china-hotel-v1",
     "BROS": "restaurant-chain-v1",
     "CAVA": "restaurant-chain-v1",

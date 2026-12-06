@@ -5697,5 +5697,140 @@
       "WMT",
       "TSLA"
     ]
+  },
+  "0992.HK": {
+    "materials": [
+      "0981.HK",
+      "1347.HK",
+      "2899.HK"
+    ],
+    "components": [
+      "TSM",
+      "2382.HK",
+      "2018.HK"
+    ],
+    "assembly": [
+      "0285.HK",
+      "2038.HK",
+      "2317.TW"
+    ],
+    "distribution": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "retail": [
+      "0941.HK",
+      "0762.HK",
+      "0728.HK"
+    ]
+  },
+  "1070.HK": {
+    "materials": [
+      "0981.HK",
+      "1347.HK",
+      "2899.HK"
+    ],
+    "components": [
+      "TSM",
+      "2382.HK",
+      "2018.HK"
+    ],
+    "assembly": [
+      "0285.HK",
+      "2038.HK",
+      "2317.TW"
+    ],
+    "distribution": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "retail": [
+      "0941.HK",
+      "0762.HK",
+      "0728.HK"
+    ]
+  },
+  "0285.HK": {
+    "materials": [
+      "0981.HK",
+      "1347.HK",
+      "2899.HK"
+    ],
+    "components": [
+      "TSM",
+      "2382.HK",
+      "2018.HK"
+    ],
+    "assembly": [
+      "1810.HK",
+      "0992.HK",
+      "1070.HK"
+    ],
+    "distribution": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "retail": [
+      "0941.HK",
+      "0762.HK",
+      "9988.HK"
+    ]
+  },
+  "3296.HK": {
+    "materials": [
+      "0981.HK",
+      "1347.HK",
+      "2899.HK"
+    ],
+    "components": [
+      "TSM",
+      "2382.HK",
+      "2018.HK"
+    ],
+    "assembly": [
+      "1810.HK",
+      "0992.HK",
+      "1070.HK"
+    ],
+    "distribution": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "retail": [
+      "0941.HK",
+      "0762.HK",
+      "9988.HK"
+    ]
+  },
+  "2038.HK": {
+    "materials": [
+      "0981.HK",
+      "1347.HK",
+      "2899.HK"
+    ],
+    "components": [
+      "TSM",
+      "2382.HK",
+      "2018.HK"
+    ],
+    "assembly": [
+      "1810.HK",
+      "0992.HK",
+      "1070.HK"
+    ],
+    "distribution": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ],
+    "retail": [
+      "0941.HK",
+      "0762.HK",
+      "9988.HK"
+    ]
   }
 }

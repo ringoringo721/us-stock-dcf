@@ -54,6 +54,17 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5i — PC / CE OEM + EMS / ODM.
+BATCH5I_OEM_EMS_HUBS: list[str] = [
+    "0992.HK",
+    "0285.HK",
+    "3296.HK",
+    "2038.HK",
+    "1070.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5I_OEM_EMS_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -115,6 +126,30 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
         },
     },
+    "0285.HK": {
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "3296.HK": {
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "2038.HK": {
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
 }
 
 
@@ -134,6 +169,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "0992.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
+        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
+    },
+    "1070.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
+        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
+    },
+    "0285.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc.",
+    },
+    "3296.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 ODM／EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer ODM/EMS on rival arc.",
+    },
+    "2038.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc.",
     },
 }
 
@@ -226,13 +281,41 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5i."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -323,7 +406,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +442,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5i-oem-ems",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],
