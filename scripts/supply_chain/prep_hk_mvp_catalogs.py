@@ -455,8 +455,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
-    "0941.HK": {
-        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+    "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         # Handset / CE OEM brands — AAC acoustics is a component, not a device OEM.
@@ -645,8 +644,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "claims": ["1093.HK", "1177.HK"],
     },
     # Batch 4 — telecom (align 0941 Batch0 devices scrub)
-    "0728.HK": {
-        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+    "0728.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         # Keep devices pinned to HK OEMs — do not fall through to telecom-v1 AAPL/Samsung/SONY.
@@ -654,22 +652,19 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
-    "0762.HK": {
-        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+    "0762.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
-    "6823.HK": {
-        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+    "6823.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
-    "0008.HK": {
-        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+    "0008.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],

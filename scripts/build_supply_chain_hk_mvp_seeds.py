@@ -122,8 +122,15 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Bank/clearing/internet-insurance rails — exchanges are not e-commerce pay.",
         },
     },
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪車隊／換電電池／充電網",
+            "label_en": "Two-wheel fleet / swap batteries / charging network",
+            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
+        },
+    },
     "0883.HK": {
-        # Marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": {
             "label_zh": "原油海運／外輸物流",
             "label_en": "Crude marine / export logistics",
@@ -157,14 +164,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "Key materials / metals & glass",
             "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
-        },
-    },
-    "3690.HK": {
-        "fleet": {
-            "label_zh": "兩輪車隊／換電電池／充電網",
-            "label_en": "Two-wheel fleet / swap batteries / charging network",
-            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
-            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
         },
     },
 }
