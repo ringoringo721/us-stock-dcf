@@ -155,16 +155,16 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
     },
     "6809.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → EMS／通路；同業設計只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → EMS/channel; peer fabless on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業介面設計只列對手。",
+        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; memory-interface peers on rival arc.",
     },
     "3986.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → EMS／通路；同業設計只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → EMS/channel; peer fabless on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業NOR／MCU只列對手。",
+        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; NOR/MCU peers on rival arc.",
     },
     "0501.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → EMS／通路；同業設計只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → EMS/channel; peer fabless on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; CIS peers on rival arc.",
     },
 }
 
@@ -285,11 +285,13 @@ def load_hub_rows() -> dict[str, dict]:
                 raise SystemExit(
                     f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
                 )
+            # Never copy English expansion `name` into name_zh — prefer sc_entities 繁中
+            # (e.g. 6809→瀾起科技, 3986→兆易創新) when expansion lacks a Chinese label.
             s = {
                 "sector": exp.get("sector") or "",
                 "industry": exp.get("industry") or "",
                 "company_name": exp.get("name_en") or exp.get("name") or t,
-                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or "",
                 "mcap": exp.get("mcap"),
             }
         rows[t] = {
@@ -297,7 +299,9 @@ def load_hub_rows() -> dict[str, dict]:
             "sector": s.get("sector") or "",
             "industry": s.get("industry") or "",
             "name": s.get("company_name") or s.get("name_en") or s.get("name") or t,
-            "name_zh": s.get("name_zh") or s.get("name") or t,
+            # Prefer sc_entities 繁中 via build_seed/resolve_entity — do not fall back to
+            # English expansion names or the bare ticker (that overwrote 瀾起科技／兆易創新).
+            "name_zh": (s.get("name_zh") or "").strip(),
             "exchange": "HKEX",
             "marketCap": float(s["mcap"]) * 1e6 if s.get("mcap") is not None else 0.0,
         }

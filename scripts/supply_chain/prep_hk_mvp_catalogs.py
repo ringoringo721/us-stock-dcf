@@ -69,6 +69,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0501.HK": {"name_en": "OmniVision", "name_zh": "韋爾股份", "exchange": "HKEX"},
     "1385.HK": {"name_en": "Fudan Micro", "name_zh": "復旦微電", "exchange": "HKEX"},
     "3223.HK": {"name_en": "Ingenic", "name_zh": "君正", "exchange": "HKEX"},
+    "2344.TW": {"name_en": "Winbond", "name_zh": "華邦電子", "exchange": "TWSE"},
+    "2337.TW": {"name_en": "Macronix", "name_zh": "旺宏電子", "exchange": "TWSE"},
     "600584.SS": {"name_en": "JCET", "name_zh": "長電科技", "exchange": "SSE"},
     "002156.SZ": {"name_en": "TFME", "name_zh": "通富微電", "exchange": "SZSE"},
     "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
@@ -250,7 +252,7 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
-    # Batch 5g — foundry / fabless rivals (stage ∩ rival = ∅)
+    # Batch 5g — foundry / fabless rivals (stage ∩ rival = ∅; product-true arcs)
     "0981.HK": [
         ["1347.HK", "中國晶圓代工對手", "China foundry rival"],
         ["TSM", "先進製程代工對手", "Advanced foundry rival"],
@@ -263,30 +265,34 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["GFS", "全球晶圓代工對手", "Global foundry rival"],
         ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
     ],
+    # Montage — DDR/CXL memory-interface IP & chips (not generic China fabless)
     "6809.HK": [
-        ["3986.HK", "中國半導體設計對手", "China fabless rival"],
-        ["0501.HK", "中國半導體設計對手", "China fabless rival"],
-        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
-        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+        ["RMBS", "記憶體介面／IP對手", "Memory-interface / IP rival"],
+        ["SNPS", "DDR／介面IP對手", "DDR / interface IP rival"],
+        ["2454.TW", "SoC／記憶體控制對手", "SoC / memory-controller rival"],
+        ["ADI", "高速介面／訊號鏈對手", "High-speed interface rival"],
     ],
+    # Gigadevice — NOR flash + MCU (not CIS / memory-interface peers)
     "3986.HK": [
-        ["6809.HK", "中國半導體設計對手", "China fabless rival"],
-        ["0501.HK", "中國半導體設計對手", "China fabless rival"],
-        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
-        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+        ["2344.TW", "NOR／記憶體對手", "NOR flash / memory rival"],
+        ["2337.TW", "NOR Flash對手", "NOR flash rival"],
+        ["1385.HK", "中國MCU對手", "China MCU rival"],
+        ["3223.HK", "中國MCU對手", "China MCU rival"],
     ],
+    # OmniVision — CMOS image sensors
     "0501.HK": [
-        ["6809.HK", "中國半導體設計對手", "China fabless rival"],
-        ["3986.HK", "中國半導體設計對手", "China fabless rival"],
-        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
-        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+        ["6758.T", "CIS影像感測對手", "CIS image-sensor rival"],
+        ["005930.KS", "CIS影像感測對手", "CIS image-sensor rival"],
+        ["ON", "影像感測／模擬對手", "Image-sensor / analog rival"],
+        ["STM", "影像感測／MCU對手", "Image-sensor / sensing rival"],
     ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
 # External inputs/partners only — no game/IP (Tencent self-creates games).
+# Keep Kingsoft Cloud + China Telecom (3896/0728) — do NOT swap to 3888/0788.
 CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
-    "infra": ["9698.HK", "3888.HK", "0788.HK"],
+    "infra": ["9698.HK", "3896.HK", "0728.HK"],
     "distribution": ["0941.HK", "0762.HK", "1810.HK"],
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
     "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -296,7 +302,7 @@ CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
 OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0700.HK": {
         # china-platform-builder-v1 — external partners only; games/WeChat self-built ≠ SC stages.
-        "infra": ["9698.HK", "3888.HK", "0788.HK"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -399,42 +405,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
-    # Batch 5g — foundry hubs
+    # Batch 5g — foundry hubs (wafers / process chem / specialty gas — not mining)
     "0981.HK": {
         "equipment": ["0522.HK", "ASML", "AMAT"],
-        "materials": ["4063.T", "2899.HK", "ENTG"],
+        "materials": ["4063.T", "ENTG", "4091.T"],
         "osat": ["600584.SS", "002156.SZ", "AMKR"],
         "fabless": ["6809.HK", "3986.HK", "0501.HK"],
         "platforms": ["1810.HK", "0992.HK", "1211.HK"],
     },
     "1347.HK": {
         "equipment": ["0522.HK", "ASML", "AMAT"],
-        "materials": ["4063.T", "2899.HK", "ENTG"],
+        "materials": ["4063.T", "ENTG", "4091.T"],
         "osat": ["600584.SS", "002156.SZ", "AMKR"],
         "fabless": ["6809.HK", "3986.HK", "0501.HK"],
         "platforms": ["1810.HK", "0992.HK", "1211.HK"],
     },
-    # Batch 5g — fabless hubs
+    # Batch 5g — fabless hubs (channel = electronics distributors, not EMS)
     "6809.HK": {
         "equipment": ["0522.HK", "ASML", "AMAT"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
         "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
-        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
     },
     "3986.HK": {
         "equipment": ["0522.HK", "ASML", "AMAT"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
         "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
-        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
     },
     "0501.HK": {
         "equipment": ["0522.HK", "ASML", "AMAT"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
         "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
-        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
     },
 }
 

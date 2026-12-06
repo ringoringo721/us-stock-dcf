@@ -56,16 +56,6 @@
       "asOf": null,
       "source": null
     },
-    "2899.HK": {
-      "ticker": "2899.HK",
-      "price": 27.56,
-      "previousClose": 27.98,
-      "changePct": -1.501,
-      "mcap": 731778.7,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "ENTG": {
       "ticker": "ENTG",
       "price": 159.35,
@@ -75,6 +65,16 @@
       "currency": "USD",
       "asOf": "2026-12-04",
       "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "4091.T": {
+      "ticker": "4091.T",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
     },
     "600584.SS": {
       "ticker": "600584.SS",

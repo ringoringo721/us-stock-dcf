@@ -79,20 +79,21 @@
           "listedInApp": false
         },
         {
-          "ticker": "2899.HK",
-          "name_en": "Zijin Mining",
-          "name_zh": "紫金礦業",
-          "role_zh": "紫金礦業：晶圓／化學材料代表性玩家",
-          "role_en": "Zijin Mining: representative player in Wafers / process chemicals",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "ENTG",
           "name_en": "Entegris",
           "name_zh": "Entegris",
           "role_zh": "Entegris：晶圓／化學材料代表性玩家",
           "role_en": "Entegris: representative player in Wafers / process chemicals",
           "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "4091.T",
+          "name_en": "Nippon Sanso Holdings",
+          "name_zh": "日本酸素控股",
+          "role_zh": "日本酸素控股：晶圓／化學材料代表性玩家",
+          "role_en": "Nippon Sanso Holdings: representative player in Wafers / process chemicals",
+          "exchange": "TSE",
+          "listedInApp": false
         }
       ]
     },

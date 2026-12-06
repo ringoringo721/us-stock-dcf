@@ -23,8 +23,8 @@
     "id": "semiconductor-fabless-v1",
     "label_zh": "半導體設計／無晶圓廠價值鏈",
     "label_en": "Semiconductor fabless value chain",
-    "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → EMS／通路；同業設計只列對手。",
-    "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → EMS/channel; peer fabless on rival arc."
+    "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+    "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; CIS peers on rival arc."
   },
   "stages": [
     {
@@ -174,64 +174,66 @@
       "summary_en": "Electronics distribution.",
       "players": [
         {
-          "ticker": "0285.HK",
-          "name_en": "BYD Electronic",
-          "name_zh": "比亞迪電子",
-          "role_zh": "比亞迪電子：通路／經銷代表性玩家",
-          "role_en": "BYD Electronic: representative player in Distribution channel",
-          "exchange": "HKEX"
+          "ticker": "AVT",
+          "name_en": "Avnet",
+          "name_zh": "安富利",
+          "role_zh": "安富利：通路／經銷代表性玩家",
+          "role_en": "Avnet: representative player in Distribution channel",
+          "exchange": "NASDAQ"
         },
         {
-          "ticker": "2038.HK",
-          "name_en": "FIH Mobile",
-          "name_zh": "富智康",
-          "role_zh": "富智康：通路／經銷代表性玩家",
-          "role_en": "FIH Mobile: representative player in Distribution channel",
-          "exchange": "HKEX"
+          "ticker": "ARW",
+          "name_en": "Arrow Electronics",
+          "name_zh": "艾睿電子",
+          "role_zh": "艾睿電子：通路／經銷代表性玩家",
+          "role_en": "Arrow Electronics: representative player in Distribution channel",
+          "exchange": "NYSE"
         },
         {
-          "ticker": "2018.HK",
-          "name_en": "AAC Technologies",
-          "name_zh": "瑞聲科技",
-          "role_zh": "瑞聲科技：通路／經銷代表性玩家",
-          "role_en": "AAC Technologies: representative player in Distribution channel",
-          "exchange": "HKEX"
+          "ticker": "SNX",
+          "name_en": "TD Synnex",
+          "name_zh": "SYNNEX",
+          "role_zh": "SYNNEX：通路／經銷代表性玩家",
+          "role_en": "TD Synnex: representative player in Distribution channel",
+          "exchange": "NYSE"
         }
       ]
     }
   ],
   "competitors": [
     {
-      "ticker": "6809.HK",
-      "name_en": "Montage",
-      "name_zh": "瀾起科技",
-      "basis_zh": "中國半導體設計對手",
-      "basis_en": "China fabless rival",
-      "exchange": "HKEX"
+      "ticker": "6758.T",
+      "name_en": "Sony Group",
+      "name_zh": "索尼集團",
+      "basis_zh": "CIS影像感測對手",
+      "basis_en": "CIS image-sensor rival",
+      "exchange": "TSE",
+      "listedInApp": false
     },
     {
-      "ticker": "3986.HK",
-      "name_en": "Gigadevice",
-      "name_zh": "兆易創新",
-      "basis_zh": "中國半導體設計對手",
-      "basis_en": "China fabless rival",
-      "exchange": "HKEX"
+      "ticker": "005930.KS",
+      "name_en": "Samsung Electronics",
+      "name_zh": "三星電子",
+      "basis_zh": "CIS影像感測對手",
+      "basis_en": "CIS image-sensor rival",
+      "exchange": "KRX",
+      "listedInApp": false
     },
     {
-      "ticker": "1385.HK",
-      "name_en": "Fudan Micro",
-      "name_zh": "復旦微電",
-      "basis_zh": "中國半導體設計對手",
-      "basis_en": "China fabless rival",
-      "exchange": "HKEX"
+      "ticker": "ON",
+      "name_en": "onsemi",
+      "name_zh": "安森美",
+      "basis_zh": "影像感測／模擬對手",
+      "basis_en": "Image-sensor / analog rival",
+      "exchange": "NASDAQ"
     },
     {
-      "ticker": "3223.HK",
-      "name_en": "Ingenic",
-      "name_zh": "君正",
-      "basis_zh": "中國半導體設計對手",
-      "basis_en": "China fabless rival",
-      "exchange": "HKEX"
+      "ticker": "STM",
+      "name_en": "STMicroelectronics",
+      "name_zh": "意法半導體",
+      "basis_zh": "影像感測／MCU對手",
+      "basis_en": "Image-sensor / sensing rival",
+      "exchange": "NYSE"
     }
   ]
 }
