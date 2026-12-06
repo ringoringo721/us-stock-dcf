@@ -36,14 +36,14 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0788.HK": {
-      "ticker": "0788.HK",
-      "price": 8.605,
-      "previousClose": 8.72,
-      "changePct": -1.319,
-      "mcap": null,
+    "0728.HK": {
+      "ticker": "0728.HK",
+      "price": 4.43,
+      "previousClose": 4.39,
+      "changePct": 0.911,
+      "mcap": 507693.7,
       "currency": "HKD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0941.HK": {

@@ -388,8 +388,10 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1698.HK", "音樂／影音娛樂對手", "Music / A/V entertainment rival"],
     ],
     "0772.HK": [
-        ["1698.HK", "內容／娛樂平台對手", "Content / entertainment platform rival"],
+        # Independent content peers only — not 1698 TME (Tencent sister, same rule as
+        # dropping JD Health / JD Logistics affiliates from rival arcs).
         ["9899.HK", "音樂／內容平台對手", "Music / content platform rival"],
+        ["9626.HK", "影音／UGC 內容對手", "Video / UGC content rival"],
         ["9999.HK", "網文／遊戲內容對手", "Literature / games content rival"],
     ],
     "1698.HK": [
@@ -625,21 +627,22 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
     },
     "9999.HK": {
-        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        # Cloud/IDC/CDN — China Telecom, not China Tower (tower ≠ game infra).
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         # External UA / co-publish — not self-built studios; rivals stay off stages.
         "ua-publish": ["1024.HK", "9626.HK", "9888.HK"],
     },
     "1024.HK": {
-        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
         "game-publish": ["1119.HK", "0777.HK", "0799.HK"],
     },
     "9626.HK": {
-        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
