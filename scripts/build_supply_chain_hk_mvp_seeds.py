@@ -100,6 +100,12 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_zh": "海上原油外輸與集裝箱／油輪船東（非把自身 E&P 再畫成上游階段）。",
             "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
         },
+        "refining": {
+            "label_zh": "煉化／能源下游客戶",
+            "label_en": "Refining / energy offtakers",
+            "summary_zh": "獨立能源／化工 offtaker（非中石化系附屬煉廠）。",
+            "summary_en": "Independent energy/chem offtakers — not Sinopec-group affiliate plants.",
+        },
     },
     "0386.HK": {
         "upstream": {
@@ -109,10 +115,26 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
         },
         "refining": {
-            "label_zh": "化工／燃氣下游客戶",
-            "label_en": "Chem / gas downstream customers",
-            "summary_zh": "外部燃氣／化工銷售客戶（非上海石化／冠德等集團附屬煉廠）。",
-            "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
+            "label_zh": "化工／油氣下游客戶",
+            "label_en": "Chem / energy downstream customers",
+            "summary_zh": "外部化工／油氣銷售客戶（與燃氣零售段分開；非集團附屬煉廠）。",
+            "summary_en": "External chem/energy offtakers — distinct from retail gas; not group refineries.",
+        },
+    },
+    "1810.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+    },
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪／運力設備／充電",
+            "label_en": "Two-wheel / fleet gear / charging",
+            "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
+            "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
         },
     },
 }
