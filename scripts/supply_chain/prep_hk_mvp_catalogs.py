@@ -424,7 +424,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["0005.HK", "2388.HK", "1398.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "1109.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
@@ -432,42 +432,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "financing": ["1398.HK", "0939.HK", "0005.HK"],
         # External sales reach — not 1209 Mixc (CR group affiliate).
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "1113.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["0005.HK", "2388.HK", "1398.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "1972.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["0005.HK", "2388.HK", "1398.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "0688.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["1398.HK", "0939.HK", "0005.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "0012.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["0005.HK", "2388.HK", "1398.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
     "0083.HK": {
         "materials": ["0914.HK", "1378.HK", "2009.HK"],
         "contractors": ["1800.HK", "3311.HK", "0390.HK"],
         "financing": ["0005.HK", "2388.HK", "1398.HK"],
         "sales": ["2423.HK", "0700.HK", "1024.HK"],
-        "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
     },
 }
 
@@ -477,7 +477,8 @@ CHINA_PROPERTY_DEV_PLAYERS: dict[str, list[str]] = {
     "contractors": ["1800.HK", "3311.HK", "0390.HK"],
     "financing": ["0005.HK", "2388.HK", "1398.HK"],
     "sales": ["2423.HK", "0700.HK", "1024.HK"],
-    "tenants": ["2020.HK", "9987.HK", "3690.HK"],
+    # Brand / F&B mall tenants only — not 3690 Meituan (local-services platform).
+    "tenants": ["2020.HK", "9987.HK", "6862.HK"],
 }
 
 
