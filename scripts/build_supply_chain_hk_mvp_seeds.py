@@ -63,7 +63,16 @@ BATCH5B_PROP_MGMT_HUBS: list[str] = [
     "3316.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5B_PROP_MGMT_HUBS]))
+# Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
+BATCH2_ENERGY_HUBS: list[str] = [
+    "0857.HK",
+    "1088.HK",
+    "1171.HK",
+    "1898.HK",
+    "2883.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -112,7 +121,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         },
     },
     "0883.HK": {
-        # Marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": {
             "label_zh": "原油海運／外輸物流",
             "label_en": "Crude marine / export logistics",
@@ -148,7 +156,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
         },
     },
-
 }
 
 
@@ -160,14 +167,6 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0388.HK": {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
-    },
-    "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
-    },
-    "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
     "1209.HK": {
         "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團置地附屬不上階段。",
@@ -188,6 +187,14 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "3316.HK": {
         "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主。",
         "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners.",
+    },
+    "0883.HK": {
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+    },
+    "0386.HK": {
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
 }
 
