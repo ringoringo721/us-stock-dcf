@@ -127,11 +127,35 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         },
     },
     "2883.HK": {
+        "equipment": {
+            "label_zh": "動力／重機裝備",
+            "label_en": "Power / heavy equipment",
+            "summary_zh": "動力電氣與重機裝備供應（非鑽完井井口油服裝備名單）。",
+            "summary_en": "Power-electrical and heavy-machinery OEMs — not drill/wellhead OFS gear pads.",
+        },
         "services": {
             "label_zh": "專項工程／承包",
             "label_en": "Project EPC / contractors",
             "summary_zh": "鐵建／交建／建築等專項工程承包（油服同業留在對手弧）。",
             "summary_en": "Rail/CCC/construction EPC — OFS peers stay on the rival arc.",
+        },
+        "upstream": {
+            "label_zh": "上游油氣客戶",
+            "label_en": "Upstream E&P customers",
+            "summary_zh": "綜合油氣／E&P 客戶需求方（非油服同業）。",
+            "summary_en": "Integrated oil / E&P demand customers — not OFS peers.",
+        },
+        "midstream": {
+            "label_zh": "港口／海運夥伴",
+            "label_en": "Port / marine shipping partners",
+            "summary_zh": "油運、集運與港口物流夥伴（非管線／LNG 營運商墊）。",
+            "summary_en": "Tanker, container, and port logistics partners — not pipeline/LNG operator pads.",
+        },
+        "customers": {
+            "label_zh": "電／核電／航煤客戶",
+            "label_en": "Power / nuclear / jet-fuel customers",
+            "summary_zh": "電力、核電與航空燃料／能源下游客戶（非綜油煉廠客戶墊）。",
+            "summary_en": "Utility, nuclear, and airline fuel/energy offtakers — not IOC/refiner customer pads.",
         },
     },
 }
@@ -171,8 +195,8 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Mine/rail equipment → rail/port logistics → power offtake → coal-chem customers; peer miners on rival arc.",
     },
     "2883.HK": {
-        "description_zh": "油田／動力裝備 → 專項工程承包 → 上游油氣客戶 → 中游港口船運 → 電／航煤客戶；油服同業只列對手。",
-        "description_en": "OFS/power equipment → project EPC → upstream oil customers → midstream ports → power/jet customers; OFS peers on rival arc.",
+        "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
+        "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc.",
     },
 }
 

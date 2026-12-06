@@ -23,40 +23,40 @@
     "id": "oilfield-services-v1",
     "label_zh": "油服價值鏈",
     "label_en": "Oilfield services value chain",
-    "description_zh": "油田／動力裝備 → 專項工程承包 → 上游油氣客戶 → 中游港口船運 → 電／航煤客戶；油服同業只列對手。",
-    "description_en": "OFS/power equipment → project EPC → upstream oil customers → midstream ports → power/jet customers; OFS peers on rival arc."
+    "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
+    "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc."
   },
   "stages": [
     {
       "id": "equipment",
       "order": 1,
-      "label_zh": "油田裝備",
-      "label_en": "Oilfield equipment",
-      "summary_zh": "鑽完井裝備與井口設備。",
-      "summary_en": "Drilling, completion, and wellhead equipment.",
+      "label_zh": "動力／重機裝備",
+      "label_en": "Power / heavy equipment",
+      "summary_zh": "動力電氣與重機裝備供應（非鑽完井井口油服裝備名單）。",
+      "summary_en": "Power-electrical and heavy-machinery OEMs — not drill/wellhead OFS gear pads.",
       "players": [
         {
           "ticker": "1072.HK",
           "name_en": "Dongfang Electric",
           "name_zh": "東方電氣",
-          "role_zh": "東方電氣：油田裝備代表性玩家",
-          "role_en": "Dongfang Electric: representative player in Oilfield equipment",
+          "role_zh": "東方電氣：動力／重機裝備代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Power / heavy equipment",
           "exchange": "HKEX"
         },
         {
           "ticker": "2727.HK",
           "name_en": "Shanghai Electric",
           "name_zh": "上海電氣",
-          "role_zh": "上海電氣：油田裝備代表性玩家",
-          "role_en": "Shanghai Electric: representative player in Oilfield equipment",
+          "role_zh": "上海電氣：動力／重機裝備代表性玩家",
+          "role_en": "Shanghai Electric: representative player in Power / heavy equipment",
           "exchange": "HKEX"
         },
         {
           "ticker": "1157.HK",
           "name_en": "Zoomlion",
           "name_zh": "中聯重科",
-          "role_zh": "中聯重科：油田裝備代表性玩家",
-          "role_en": "Zoomlion: representative player in Oilfield equipment",
+          "role_zh": "中聯重科：動力／重機裝備代表性玩家",
+          "role_en": "Zoomlion: representative player in Power / heavy equipment",
           "exchange": "HKEX"
         }
       ]
@@ -98,16 +98,16 @@
     {
       "id": "upstream",
       "order": 3,
-      "label_zh": "上游勘探客戶",
+      "label_zh": "上游油氣客戶",
       "label_en": "Upstream E&P customers",
-      "summary_zh": "油服的勘探開發客戶（非同業）。",
-      "summary_en": "E&P customers of OFS — not services peers.",
+      "summary_zh": "綜合油氣／E&P 客戶需求方（非油服同業）。",
+      "summary_en": "Integrated oil / E&P demand customers — not OFS peers.",
       "players": [
         {
           "ticker": "0883.HK",
           "name_en": "CNOOC",
           "name_zh": "中海油",
-          "role_zh": "中海油：上游勘探客戶代表性玩家",
+          "role_zh": "中海油：上游油氣客戶代表性玩家",
           "role_en": "CNOOC: representative player in Upstream E&P customers",
           "exchange": "HKEX"
         },
@@ -115,7 +115,7 @@
           "ticker": "0857.HK",
           "name_en": "PetroChina",
           "name_zh": "中國石油",
-          "role_zh": "中國石油：上游勘探客戶代表性玩家",
+          "role_zh": "中國石油：上游油氣客戶代表性玩家",
           "role_en": "PetroChina: representative player in Upstream E&P customers",
           "exchange": "HKEX"
         },
@@ -123,7 +123,7 @@
           "ticker": "0386.HK",
           "name_en": "Sinopec",
           "name_zh": "中石化",
-          "role_zh": "中石化：上游勘探客戶代表性玩家",
+          "role_zh": "中石化：上游油氣客戶代表性玩家",
           "role_en": "Sinopec: representative player in Upstream E&P customers",
           "exchange": "HKEX"
         }
@@ -132,33 +132,33 @@
     {
       "id": "midstream",
       "order": 4,
-      "label_zh": "中游管輸／液化",
-      "label_en": "Midstream / LNG",
-      "summary_zh": "管線、儲運與 LNG。",
-      "summary_en": "Pipelines, storage, LNG.",
+      "label_zh": "港口／海運夥伴",
+      "label_en": "Port / marine shipping partners",
+      "summary_zh": "油運、集運與港口物流夥伴（非管線／LNG 營運商墊）。",
+      "summary_en": "Tanker, container, and port logistics partners — not pipeline/LNG operator pads.",
       "players": [
         {
           "ticker": "1138.HK",
           "name_en": "COSCO Shipping Energy",
           "name_zh": "中遠海能",
-          "role_zh": "中遠海能：中游管輸／液化代表性玩家",
-          "role_en": "COSCO Shipping Energy: representative player in Midstream / LNG",
+          "role_zh": "中遠海能：港口／海運夥伴代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in Port / marine shipping partners",
           "exchange": "HKEX"
         },
         {
           "ticker": "1919.HK",
           "name_en": "COSCO Shipping Holdings",
           "name_zh": "中遠海控",
-          "role_zh": "中遠海控：中游管輸／液化代表性玩家",
-          "role_en": "COSCO Shipping Holdings: representative player in Midstream / LNG",
+          "role_zh": "中遠海控：港口／海運夥伴代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Port / marine shipping partners",
           "exchange": "HKEX"
         },
         {
           "ticker": "0144.HK",
           "name_en": "CMPort",
           "name_zh": "招商港口",
-          "role_zh": "招商港口：中游管輸／液化代表性玩家",
-          "role_en": "CMPort: representative player in Midstream / LNG",
+          "role_zh": "招商港口：港口／海運夥伴代表性玩家",
+          "role_en": "CMPort: representative player in Port / marine shipping partners",
           "exchange": "HKEX"
         }
       ]
@@ -166,33 +166,33 @@
     {
       "id": "customers",
       "order": 5,
-      "label_zh": "綜油／煉廠客戶",
-      "label_en": "IOC / refining customers",
-      "summary_zh": "綜合油氣與煉廠需求方。",
-      "summary_en": "Integrated oil and refining demand.",
+      "label_zh": "電／核電／航煤客戶",
+      "label_en": "Power / nuclear / jet-fuel customers",
+      "summary_zh": "電力、核電與航空燃料／能源下游客戶（非綜油煉廠客戶墊）。",
+      "summary_en": "Utility, nuclear, and airline fuel/energy offtakers — not IOC/refiner customer pads.",
       "players": [
         {
           "ticker": "0002.HK",
           "name_en": "CLP Holdings",
           "name_zh": "中電控股",
-          "role_zh": "中電控股：綜油／煉廠客戶代表性玩家",
-          "role_en": "CLP Holdings: representative player in IOC / refining customers",
+          "role_zh": "中電控股：電／核電／航煤客戶代表性玩家",
+          "role_en": "CLP Holdings: representative player in Power / nuclear / jet-fuel customers",
           "exchange": "HKEX"
         },
         {
           "ticker": "1816.HK",
           "name_en": "CGN Power",
           "name_zh": "中廣核電力",
-          "role_zh": "中廣核電力：綜油／煉廠客戶代表性玩家",
-          "role_en": "CGN Power: representative player in IOC / refining customers",
+          "role_zh": "中廣核電力：電／核電／航煤客戶代表性玩家",
+          "role_en": "CGN Power: representative player in Power / nuclear / jet-fuel customers",
           "exchange": "HKEX"
         },
         {
           "ticker": "0293.HK",
           "name_en": "Cathay Pacific",
           "name_zh": "國泰航空",
-          "role_zh": "國泰航空：綜油／煉廠客戶代表性玩家",
-          "role_en": "Cathay Pacific: representative player in IOC / refining customers",
+          "role_zh": "國泰航空：電／核電／航煤客戶代表性玩家",
+          "role_en": "Cathay Pacific: representative player in Power / nuclear / jet-fuel customers",
           "exchange": "HKEX"
         }
       ]
