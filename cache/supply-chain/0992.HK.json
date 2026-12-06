@@ -2,7 +2,7 @@
   "version": 1,
   "ticker": "0992.HK",
   "name_en": "Lenovo",
-  "name_zh": "聯想集團",
+  "name_zh": "聯想",
   "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
@@ -30,33 +30,33 @@
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "關鍵材料／製程設備",
-      "label_en": "Key materials / process equipment",
-      "summary_zh": "上游材料與製程設備。",
-      "summary_en": "Upstream materials and process tools.",
+      "label_zh": "關鍵材料／金屬玻璃",
+      "label_en": "Key materials / metals & glass",
+      "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+      "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
       "players": [
         {
           "ticker": "2899.HK",
           "name_en": "Zijin Mining",
           "name_zh": "紫金礦業",
-          "role_zh": "紫金礦業：關鍵材料／製程設備代表性玩家",
-          "role_en": "Zijin Mining: representative player in Key materials / process equipment",
+          "role_zh": "紫金礦業：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "Zijin Mining: representative player in Key materials / metals & glass",
           "exchange": "HKEX"
         },
         {
           "ticker": "0868.HK",
           "name_en": "Xinyi Glass",
           "name_zh": "信義玻璃",
-          "role_zh": "信義玻璃：關鍵材料／製程設備代表性玩家",
-          "role_en": "Xinyi Glass: representative player in Key materials / process equipment",
+          "role_zh": "信義玻璃：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "Xinyi Glass: representative player in Key materials / metals & glass",
           "exchange": "HKEX"
         },
         {
           "ticker": "1378.HK",
           "name_en": "China Hongqiao",
           "name_zh": "中國宏橋",
-          "role_zh": "中國宏橋：關鍵材料／製程設備代表性玩家",
-          "role_en": "China Hongqiao: representative player in Key materials / process equipment",
+          "role_zh": "中國宏橋：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "China Hongqiao: representative player in Key materials / metals & glass",
           "exchange": "HKEX"
         }
       ]
