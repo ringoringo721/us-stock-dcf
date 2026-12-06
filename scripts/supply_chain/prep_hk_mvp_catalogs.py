@@ -57,7 +57,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2342.HK": {"name_en": "Comba", "name_zh": "京信通信", "exchange": "HKEX"},
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
     "3296.HK": {"name_en": "Huaqin", "name_zh": "華勤技術", "exchange": "HKEX"},
-    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "ＴＣＬ電子", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
     "2038.HK": {"name_en": "FIH Mobile", "name_zh": "富智康", "exchange": "HKEX"},
