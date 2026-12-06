@@ -46,15 +46,15 @@
       "asOf": "2026-12-04",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "300450.SZ": {
-      "ticker": "300450.SZ",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
-      "mcap": null,
-      "currency": "USD",
-      "asOf": null,
-      "source": null
+    "0470.HK": {
+      "ticker": "0470.HK",
+      "price": 19.33,
+      "previousClose": 19.15,
+      "changePct": 0.94,
+      "mcap": 43471.1,
+      "currency": "HKD",
+      "asOf": "2026-12-03",
+      "source": "FMP historical-price-eod via cache/price_charts"
     },
     "688006.SS": {
       "ticker": "688006.SS",

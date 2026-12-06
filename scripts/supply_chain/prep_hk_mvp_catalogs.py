@@ -81,7 +81,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     # Battery SC — Li/Ni/Co materials, cell equipment, separator/electrolyte/anode
     "1772.HK": {"name_en": "Ganfeng Lithium", "name_zh": "贛鋒鋰業", "exchange": "HKEX"},
     "3993.HK": {"name_en": "CMOC", "name_zh": "洛陽鉬業", "exchange": "HKEX"},
-    "300450.SZ": {"name_en": "Wuxi Lead", "name_zh": "先導智能", "exchange": "SZSE"},
+    "0470.HK": {"name_en": "Wuxi Lead", "name_zh": "先導智能", "exchange": "HKEX"},
     "688006.SS": {"name_en": "Hangke Technology", "name_zh": "杭可科技", "exchange": "SSE"},
     "300124.SZ": {"name_en": "Inovance", "name_zh": "匯川技術", "exchange": "SZSE"},
     "002812.SZ": {"name_en": "Enjie", "name_zh": "恩捷股份", "exchange": "SZSE"},
@@ -410,7 +410,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # Batch 5j — CATL battery (true Li/Ni/Co → cell equipment → separator/electrolyte/anode)
     "3750.HK": {
         "materials": ["1772.HK", "3993.HK", "ALB"],
-        "equipment": ["300450.SZ", "688006.SS", "300124.SZ"],
+        "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
         "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
         "logistics": ["2618.HK", "1919.HK", "0316.HK"],
@@ -448,7 +448,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 
 CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
         "materials": ["1772.HK", "3993.HK", "ALB"],
-        "equipment": ["300450.SZ", "688006.SS", "300124.SZ"],
+        "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
         "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
         "logistics": ["2618.HK", "1919.HK", "0316.HK"],
