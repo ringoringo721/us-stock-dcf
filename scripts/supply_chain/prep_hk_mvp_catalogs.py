@@ -163,6 +163,16 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
+    "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
+    "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
+    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
+    "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
+    "1866.HK": {"name_en": "China XLX Fertiliser", "name_zh": "中國心連心化肥", "exchange": "HKEX"},
+    "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -170,8 +180,8 @@ CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
     "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
     # Bank / clearing / internet-insurance rails — not HKEX.
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
-    # Two-wheel / fleet equipment / charging — not passenger-car OEMs as fake fleet.
-    "fleet": ["1211.HK", "3800.HK", "2688.HK"],
+    # Two-wheel fleet OEM / e-bike traction batteries / charging gear — not car OEMs or city-gas.
+    "fleet": ["1585.HK", "0819.HK", "2188.HK"],
     "merchants": ["2319.HK", "2020.HK", "1044.HK"],
     "ads": ["2020.HK", "2331.HK", "1044.HK"],
 }
@@ -324,13 +334,13 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # china-local-life-v1 — CPG on merchants/ads; platform peers stay on rival arc.
         "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
-        "fleet": ["1211.HK", "3800.HK", "2688.HK"],
+        "fleet": ["1585.HK", "0819.HK", "2188.HK"],
         "merchants": ["2319.HK", "2020.HK", "1044.HK"],
         "ads": ["2020.HK", "2331.HK", "1044.HK"],
     },
     "1810.HK": {
-        "materials": ["0981.HK", "1347.HK", "2899.HK"],
-        "components": ["TSM", "2382.HK", "2018.HK"],
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "2382.HK"],
         "assembly": ["2317.TW", "002475.SZ", "2038.HK"],  # FIH = ODM supplier, not rival
         "distribution": ["1308.HK", "0316.HK", "0144.HK"],
         "retail": ["0762.HK", "0728.HK", "0941.HK"],
@@ -344,10 +354,10 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
-    "0941.HK": {
-        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+    "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "2018.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
@@ -386,7 +396,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
         # Sinopec-group plants are external offtakers for CNOOC crude.
-        "refining": ["0338.HK", "0934.HK", "2688.HK"],
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
     "1299.HK": {
@@ -404,7 +414,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
         # External gas / chem offtakers — drop 0338 / 0934 group affiliates.
-        "refining": ["2688.HK", "1193.HK", "0384.HK"],
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
     # Batch 5g — foundry hubs (wafers / process chem / specialty gas — not mining)
