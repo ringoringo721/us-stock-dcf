@@ -355,7 +355,8 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["9988.HK", "中國電商對手", "China e-commerce rival"],
         ["PDD", "下沉市場電商對手", "Value e-commerce rival"],
         ["3690.HK", "即時零售／本地生活對手", "Instant retail / local services rival"],
-        ["6618.HK", "醫藥電商／健康零售對手", "Health e-commerce rival"],
+        # Not 6618 JD Health — JD group affiliate, same rule as dropping 2618 from stages.
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
     ],
     "9888.HK": [
         ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
@@ -604,11 +605,13 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # Batch 3 — internet / ecommerce / games
     "9618.HK": {
         "supply": ["2020.HK", "2331.HK", "2319.HK"],
-        # External warehouse/logistics — not 2618 JD Logistics (group affiliate).
-        "fulfillment": ["6936.HK", "0598.HK", "0152.HK"],
+        # External warehouse/port/liner — 1308 SITC belongs here (not last-mile);
+        # not 2618 JD Logistics (group affiliate).
+        "fulfillment": ["0598.HK", "0152.HK", "1308.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "traffic": ["9888.HK", "1024.HK", "9626.HK"],
-        "lastmile": ["2057.HK", "1519.HK", "1308.HK"],
+        # Express/parcel only — no ocean liners; not 2618 JD Logistics affiliate.
+        "lastmile": ["2057.HK", "1519.HK", "6936.HK"],
     },
     "9888.HK": {
         "infra": ["9698.HK", "3896.HK", "0788.HK"],

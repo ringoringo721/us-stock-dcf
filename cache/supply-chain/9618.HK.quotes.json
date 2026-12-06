@@ -46,16 +46,6 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "6936.HK": {
-      "ticker": "6936.HK",
-      "price": 29.2,
-      "previousClose": 29.06,
-      "changePct": 0.482,
-      "mcap": 149070.3,
-      "currency": "HKD",
-      "asOf": "2026-11-27",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "0598.HK": {
       "ticker": "0598.HK",
       "price": 4.855,
@@ -74,6 +64,16 @@
       "mcap": 10257.7,
       "currency": "HKD",
       "asOf": "2026-12-01",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "1308.HK": {
+      "ticker": "1308.HK",
+      "price": 41.04,
+      "previousClose": 41.62,
+      "changePct": -1.394,
+      "mcap": 110423.4,
+      "currency": "HKD",
+      "asOf": "2026-11-20",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0005.HK": {
@@ -156,14 +156,14 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "1308.HK": {
-      "ticker": "1308.HK",
-      "price": 41.04,
-      "previousClose": 41.62,
-      "changePct": -1.394,
-      "mcap": 110423.4,
+    "6936.HK": {
+      "ticker": "6936.HK",
+      "price": 29.2,
+      "previousClose": 29.06,
+      "changePct": 0.482,
+      "mcap": 149070.3,
       "currency": "HKD",
-      "asOf": "2026-11-20",
+      "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "9988.HK": {
@@ -196,12 +196,12 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "6618.HK": {
-      "ticker": "6618.HK",
-      "price": 37.26,
-      "previousClose": 35.98,
-      "changePct": 3.558,
-      "mcap": 119004.9,
+    "0700.HK": {
+      "ticker": "0700.HK",
+      "price": 383.0,
+      "previousClose": 377.6,
+      "changePct": 1.43,
+      "mcap": 3450206.4,
       "currency": "HKD",
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
