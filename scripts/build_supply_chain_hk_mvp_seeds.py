@@ -54,6 +54,16 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5k — China container shipping liners.
+BATCH5K_SHIPPING_HUBS: list[str] = [
+    "1919.HK",
+    "0316.HK",
+    "1308.HK",
+    "2510.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5K_SHIPPING_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -226,19 +236,48 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5k."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
             "industry": s.get("industry") or "",
             "name": s.get("company_name") or s.get("name_en") or s.get("name") or t,
-            "name_zh": s.get("name_zh") or s.get("name") or t,
+            # Prefer curated entity name_zh later in build_seed; leave empty if English dump.
+            "name_zh": s.get("name_zh") or "",
             "exchange": "HKEX",
             "marketCap": float(s["mcap"]) * 1e6 if s.get("mcap") is not None else 0.0,
         }
@@ -323,7 +362,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +398,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5k-shipping",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],

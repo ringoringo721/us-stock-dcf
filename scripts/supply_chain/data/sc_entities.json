@@ -8490,5 +8490,40 @@
     "name_en": "Franklin Electric",
     "name_zh": "Franklin Electric",
     "exchange": "NASDAQ"
+  },
+  "2510.HK": {
+    "name_en": "T.S. Lines",
+    "name_zh": "德翔海運",
+    "exchange": "HKEX"
+  },
+  "6198.HK": {
+    "name_en": "Qingdao Port",
+    "name_zh": "青島港",
+    "exchange": "HKEX"
+  },
+  "2880.HK": {
+    "name_en": "Liaoning Port",
+    "name_zh": "遼寧港口",
+    "exchange": "HKEX"
+  },
+  "600150.SS": {
+    "name_en": "CSSC",
+    "name_zh": "中國船舶",
+    "exchange": "SSE"
+  },
+  "601989.SS": {
+    "name_en": "CSIC",
+    "name_zh": "中國重工",
+    "exchange": "SSE"
+  },
+  "600685.SS": {
+    "name_en": "CSSC Defense",
+    "name_zh": "中船防務",
+    "exchange": "SSE"
+  },
+  "2603.TW": {
+    "name_en": "Evergreen Marine",
+    "name_zh": "長榮海運",
+    "exchange": "TWSE"
   }
 }

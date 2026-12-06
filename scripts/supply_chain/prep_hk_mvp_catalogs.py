@@ -85,6 +85,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0144.HK": {"name_en": "CMPort", "name_zh": "招商港口", "exchange": "HKEX"},
     "1919.HK": {"name_en": "COSCO Shipping Holdings", "name_zh": "中遠海控", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO Shipping Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
+    "2510.HK": {"name_en": "T.S. Lines", "name_zh": "德翔海運", "exchange": "HKEX"},
+    "6198.HK": {"name_en": "Qingdao Port", "name_zh": "青島港", "exchange": "HKEX"},
+    "2880.HK": {"name_en": "Liaoning Port", "name_zh": "遼寧港口", "exchange": "HKEX"},
+    "6936.HK": {"name_en": "SF Holdings", "name_zh": "順豐控股", "exchange": "HKEX"},
+    "0598.HK": {"name_en": "Sinotrans", "name_zh": "中國外運", "exchange": "HKEX"},
+    "600150.SS": {"name_en": "CSSC", "name_zh": "中國船舶", "exchange": "SSE"},
+    "601989.SS": {"name_en": "CSIC", "name_zh": "中國重工", "exchange": "SSE"},
+    "600685.SS": {"name_en": "CSSC Defense", "name_zh": "中船防務", "exchange": "SSE"},
+    "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
     "2020.HK": {"name_en": "ANTA", "name_zh": "安踏", "exchange": "HKEX"},
     "2331.HK": {"name_en": "Li Ning", "name_zh": "李寧", "exchange": "HKEX"},
     "2319.HK": {"name_en": "Mengniu", "name_zh": "蒙牛", "exchange": "HKEX"},
@@ -241,6 +250,27 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
+    # Batch 5k — container liners (1919↔0316 parent/sub: do not mutual-rival).
+    "1919.HK": [
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2603.TW", "亞太集裝箱航運對手", "Asia-Pacific container liner rival"],
+    ],
+    "0316.HK": [
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2603.TW", "亞太集裝箱航運對手", "Asia-Pacific container liner rival"],
+    ],
+    "1308.HK": [
+        ["1919.HK", "集裝箱航運對手", "Container liner rival"],
+        ["0316.HK", "集裝箱航運對手", "Container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+    ],
+    "2510.HK": [
+        ["1919.HK", "集裝箱航運對手", "Container liner rival"],
+        ["0316.HK", "集裝箱航運對手", "Container liner rival"],
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -359,6 +389,44 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5k — container liners (shared SC; 1199 COSCO Ports affiliate off 1919 stages).
+    "1919.HK": {
+        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "0316.HK": {
+        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "1308.HK": {
+        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "2510.HK": {
+        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+}
+
+# Default players for china-container-shipping-v1.
+CHINA_CONTAINER_SHIPPING_PLAYERS: dict[str, list[str]] = {
+    "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+    "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+    "ports": ["0144.HK", "6198.HK", "2880.HK"],
+    "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+    "shippers": ["9988.HK", "9618.HK", "1810.HK"],
 }
 
 
@@ -392,6 +460,9 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
+    players["china-container-shipping-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_CONTAINER_SHIPPING_PLAYERS.items()
+    }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -399,7 +470,8 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life "
+        f"+ container-shipping players"
     )
     return 0
 

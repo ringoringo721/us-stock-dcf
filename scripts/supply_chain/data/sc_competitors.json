@@ -33013,5 +33013,73 @@
       "消費端車輛／搬家租賃鄰近對手",
       "Consumer vehicle / moving rental adjacent rival"
     ]
+  ],
+  "1919.HK": [
+    [
+      "1308.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ],
+    [
+      "2510.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ],
+    [
+      "2603.TW",
+      "亞太集裝箱航運對手",
+      "Asia-Pacific container liner rival"
+    ]
+  ],
+  "0316.HK": [
+    [
+      "1308.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ],
+    [
+      "2510.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ],
+    [
+      "2603.TW",
+      "亞太集裝箱航運對手",
+      "Asia-Pacific container liner rival"
+    ]
+  ],
+  "1308.HK": [
+    [
+      "1919.HK",
+      "集裝箱航運對手",
+      "Container liner rival"
+    ],
+    [
+      "0316.HK",
+      "集裝箱航運對手",
+      "Container liner rival"
+    ],
+    [
+      "2510.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ]
+  ],
+  "2510.HK": [
+    [
+      "1919.HK",
+      "集裝箱航運對手",
+      "Container liner rival"
+    ],
+    [
+      "0316.HK",
+      "集裝箱航運對手",
+      "Container liner rival"
+    ],
+    [
+      "1308.HK",
+      "亞洲集裝箱航運對手",
+      "Asia container liner rival"
+    ]
   ]
 }
