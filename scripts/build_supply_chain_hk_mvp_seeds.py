@@ -70,7 +70,19 @@ BATCH1_BANK_HUBS: list[str] = [
     "1988.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS]))
+BATCH4_INS_TELECOM_HUBS: list[str] = [
+    "2628.HK",
+    "2601.HK",
+    "1339.HK",
+    "2378.HK",
+    "0966.HK",
+    "0728.HK",
+    "0762.HK",
+    "6823.HK",
+    "0008.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH4_INS_TELECOM_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {

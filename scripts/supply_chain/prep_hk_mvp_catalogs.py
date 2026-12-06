@@ -163,6 +163,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    # Batch 4 — insurance / telecom hubs + device peer
+    "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
+    "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL 電子", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -338,6 +342,57 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    # Batch 4 — insurance / telecom
+    "2628.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "2601.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["1339.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "1339.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+    ],
+    "2378.HK": [
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "0966.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+    ],
+    "0728.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["6823.HK", "香港電信對手", "Hong Kong telecom rival"],
+    ],
+    "0762.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0008.HK", "香港電信對手", "Hong Kong telecom rival"],
+    ],
+    "6823.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
+    ],
+    "0008.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
     ],
 }
 
@@ -547,6 +602,71 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # retail gas marketing; not Kunlun (PetroChina) or Ganfeng lithium.
         "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
+    },
+    # Batch 4 — insurance (align 2318/1299 scrub)
+    "2628.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "2601.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "1339.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "2378.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["0005.HK", "1398.HK", "0388.HK"],
+        "distribution": ["0005.HK", "2388.HK", "2888.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "0966.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    # Batch 4 — telecom (align 0941 Batch0 devices scrub)
+    "0728.HK": {
+        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "0762.HK": {
+        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "6823.HK": {
+        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "0008.HK": {
+        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
 }
 

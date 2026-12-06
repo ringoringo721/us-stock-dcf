@@ -8493,7 +8493,7 @@
   },
   "1070.HK": {
     "name_en": "TCL Electronics",
-    "name_zh": "ＴＣＬ電子",
+    "name_zh": "TCL 電子",
     "exchange": "HKEX"
   },
   "1378.HK": {
@@ -8554,6 +8554,16 @@
   "1988.HK": {
     "name_en": "China Minsheng Bank",
     "name_zh": "民生銀行",
+    "exchange": "HKEX"
+  },
+  "6823.HK": {
+    "name_en": "HKT",
+    "name_zh": "香港電訊",
+    "exchange": "HKEX"
+  },
+  "0008.HK": {
+    "name_en": "PCCW",
+    "name_zh": "電訊盈科",
     "exchange": "HKEX"
   }
 }
