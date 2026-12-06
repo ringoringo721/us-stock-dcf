@@ -46,35 +46,35 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0522.HK": {
-      "ticker": "0522.HK",
-      "price": 96.1,
-      "previousClose": 94.0,
-      "changePct": 2.234,
-      "mcap": 40680.7,
-      "currency": "HKD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "ASML": {
-      "ticker": "ASML",
-      "price": 1323.35,
-      "previousClose": 1368.22,
-      "changePct": -3.279,
-      "mcap": 510042.9,
+    "5803.T": {
+      "ticker": "5803.T",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
       "currency": "USD",
-      "asOf": "2026-12-04",
-      "source": "FMP historical-price-eod via cache/price_charts"
+      "asOf": null,
+      "source": null
     },
-    "AMAT": {
-      "ticker": "AMAT",
-      "price": 321.6,
-      "previousClose": 344.08,
-      "changePct": -6.533,
-      "mcap": 255220.9,
+    "5801.T": {
+      "ticker": "5801.T",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
       "currency": "USD",
-      "asOf": "2026-12-04",
-      "source": "FMP historical-price-eod via cache/price_charts"
+      "asOf": null,
+      "source": null
+    },
+    "002008.SZ": {
+      "ticker": "002008.SZ",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "USD",
+      "asOf": null,
+      "source": null
     },
     "0285.HK": {
       "ticker": "0285.HK",

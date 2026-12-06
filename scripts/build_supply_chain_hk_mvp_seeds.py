@@ -135,10 +135,10 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Energy, chem feedstock, and utilities for fiber drawing — not labeled as fiber makers.",
         },
         "chips": {
-            "label_zh": "製程／設備",
-            "label_en": "Process / equipment",
-            "summary_zh": "光纖／光纜製程與半導體級製程設備供應。",
-            "summary_en": "Fiber/cable process tools and semiconductor-grade process equipment.",
+            "label_zh": "拉絲／成纜／塗覆設備",
+            "label_en": "Drawing / cabling / coating equipment",
+            "summary_zh": "光纖拉絲塔、成纜與塗覆產線設備（非晶圓廠微影／沉積工具）。",
+            "summary_en": "Fiber drawing towers, cabling and coating-line equipment — not wafer-fab lithography/deposition tools.",
         },
     },
 }
@@ -170,8 +170,8 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Materials/fiber → chips → EMS/systems → carrier customers → logistics; peer telecom gear on rival arc.",
     },
     "6869.HK": {
-        "description_zh": "能源／化工材料 → 製程／設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
-        "description_en": "Energy/chem materials → process/tools → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc.",
+        "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
+        "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc.",
     },
     "2382.HK": {
         "description_zh": "材料／光纖 → 晶片 → EMS 組裝 → 消費電子 OEM → 物流；同業鏡頭模組只列對手。",

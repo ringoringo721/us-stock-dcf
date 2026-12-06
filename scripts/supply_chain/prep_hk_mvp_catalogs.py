@@ -62,6 +62,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6166.HK": {"name_en": "CIG", "name_zh": "劍橋科技", "exchange": "HKEX"},
     # 1879.HK = Shanghai Xizhi (曦智科技 / Lightelligence) — not 光庫科技/Ligent
     "1879.HK": {"name_en": "Lightelligence", "name_zh": "曦智科技", "exchange": "HKEX"},
+    # Optical-fiber drawing / cabling / coating line equipment (not wafer-fab tools)
+    "5803.T": {"name_en": "Fujikura", "name_zh": "藤倉", "exchange": "TSE"},
+    "5801.T": {"name_en": "Furukawa Electric", "name_zh": "古河電工", "exchange": "TSE"},
+    "002008.SZ": {"name_en": "Han's Laser", "name_zh": "大族激光", "exchange": "SZSE"},
     "2342.HK": {"name_en": "Comba", "name_zh": "京信通信", "exchange": "HKEX"},
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
@@ -417,10 +421,10 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "customers": ["0941.HK", "0762.HK", "0728.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
-    # YOFC: energy/chem materials + process equipment (labels patched in seed builder)
+    # YOFC: energy/chem materials + fiber drawing/cabling/coating line equipment
     "6869.HK": {
         "materials": ["2688.HK", "0386.HK", "0002.HK"],
-        "chips": ["0522.HK", "ASML", "AMAT"],
+        "chips": ["5803.T", "5801.T", "002008.SZ"],
         "modules": ["0285.HK", "2038.HK", "3308.HK"],
         "customers": ["0941.HK", "0762.HK", "0763.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],

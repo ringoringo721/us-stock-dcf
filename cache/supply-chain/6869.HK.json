@@ -23,8 +23,8 @@
     "id": "china-optical-comms-v1",
     "label_zh": "中國光通訊／光學／通訊設備價值鏈",
     "label_en": "China optical / communications equipment value chain",
-    "description_zh": "能源／化工材料 → 製程／設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
-    "description_en": "Energy/chem materials → process/tools → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc."
+    "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
+    "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc."
   },
   "stages": [
     {
@@ -64,34 +64,37 @@
     {
       "id": "chips",
       "order": 2,
-      "label_zh": "製程／設備",
-      "label_en": "Process / equipment",
-      "summary_zh": "光纖／光纜製程與半導體級製程設備供應。",
-      "summary_en": "Fiber/cable process tools and semiconductor-grade process equipment.",
+      "label_zh": "拉絲／成纜／塗覆設備",
+      "label_en": "Drawing / cabling / coating equipment",
+      "summary_zh": "光纖拉絲塔、成纜與塗覆產線設備（非晶圓廠微影／沉積工具）。",
+      "summary_en": "Fiber drawing towers, cabling and coating-line equipment — not wafer-fab lithography/deposition tools.",
       "players": [
         {
-          "ticker": "0522.HK",
-          "name_en": "ASMPT",
-          "name_zh": "ASMPT",
-          "role_zh": "ASMPT：製程／設備代表性玩家",
-          "role_en": "ASMPT: representative player in Process / equipment",
-          "exchange": "HKEX"
+          "ticker": "5803.T",
+          "name_en": "Fujikura",
+          "name_zh": "藤倉",
+          "role_zh": "藤倉：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Fujikura: representative player in Drawing / cabling / coating equipment",
+          "exchange": "TSE",
+          "listedInApp": false
         },
         {
-          "ticker": "ASML",
-          "name_en": "ASML",
-          "name_zh": "ASML",
-          "role_zh": "ASML：製程／設備代表性玩家",
-          "role_en": "ASML: representative player in Process / equipment",
-          "exchange": "NASDAQ"
+          "ticker": "5801.T",
+          "name_en": "Furukawa Electric",
+          "name_zh": "古河電工",
+          "role_zh": "古河電工：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Furukawa Electric: representative player in Drawing / cabling / coating equipment",
+          "exchange": "TSE",
+          "listedInApp": false
         },
         {
-          "ticker": "AMAT",
-          "name_en": "Applied Materials",
-          "name_zh": "應用材料",
-          "role_zh": "應用材料：製程／設備代表性玩家",
-          "role_en": "Applied Materials: representative player in Process / equipment",
-          "exchange": "NASDAQ"
+          "ticker": "002008.SZ",
+          "name_en": "Han's Laser",
+          "name_zh": "大族激光",
+          "role_zh": "大族激光：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Han's Laser: representative player in Drawing / cabling / coating equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
         }
       ]
     },
