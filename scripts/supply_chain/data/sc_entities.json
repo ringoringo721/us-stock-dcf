@@ -8220,7 +8220,7 @@
   },
   "2423.HK": {
     "name_en": "KE Holdings",
-    "name_zh": "貝殼找房",
+    "name_zh": "貝殼",
     "exchange": "HKEX"
   },
   "1109.HK": {
@@ -8229,7 +8229,7 @@
     "exchange": "HKEX"
   },
   "0688.HK": {
-    "name_en": "China Overseas",
+    "name_en": "COLI",
     "name_zh": "中國海外發展",
     "exchange": "HKEX"
   },
@@ -8490,5 +8490,60 @@
     "name_en": "Franklin Electric",
     "name_zh": "Franklin Electric",
     "exchange": "NASDAQ"
+  },
+  "0016.HK": {
+    "name_en": "SHKP",
+    "name_zh": "新鴻基地產",
+    "exchange": "HKEX"
+  },
+  "1113.HK": {
+    "name_en": "CK Asset",
+    "name_zh": "長實集團",
+    "exchange": "HKEX"
+  },
+  "1972.HK": {
+    "name_en": "Swire Properties",
+    "name_zh": "太古地產",
+    "exchange": "HKEX"
+  },
+  "0012.HK": {
+    "name_en": "Henderson Land",
+    "name_zh": "恒基地產",
+    "exchange": "HKEX"
+  },
+  "0083.HK": {
+    "name_en": "Sino Land",
+    "name_zh": "信和置業",
+    "exchange": "HKEX"
+  },
+  "0914.HK": {
+    "name_en": "Conch Cement",
+    "name_zh": "海螺水泥",
+    "exchange": "HKEX"
+  },
+  "1378.HK": {
+    "name_en": "China Hongqiao",
+    "name_zh": "中國宏橋",
+    "exchange": "HKEX"
+  },
+  "2009.HK": {
+    "name_en": "BBMG",
+    "name_zh": "金隅集團",
+    "exchange": "HKEX"
+  },
+  "1800.HK": {
+    "name_en": "CCCC",
+    "name_zh": "中國交建",
+    "exchange": "HKEX"
+  },
+  "3311.HK": {
+    "name_en": "CSCI",
+    "name_zh": "中國建築國際",
+    "exchange": "HKEX"
+  },
+  "0390.HK": {
+    "name_en": "China Railway Group",
+    "name_zh": "中國中鐵",
+    "exchange": "HKEX"
   }
 }
