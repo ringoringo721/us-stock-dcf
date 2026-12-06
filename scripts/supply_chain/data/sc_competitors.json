@@ -33061,23 +33061,23 @@
   "6809.HK": [
     [
       "RMBS",
-      "記憶體介面／IP對手",
-      "Memory-interface / IP rival"
+      "記憶體介面晶片對手",
+      "Memory-interface chip rival"
     ],
     [
-      "SNPS",
-      "DDR／介面IP對手",
-      "DDR / interface IP rival"
+      "6723.T",
+      "DDR RCD／介面晶片對手",
+      "DDR RCD / memory-interface rival"
     ],
     [
-      "2454.TW",
-      "SoC／記憶體控制對手",
-      "SoC / memory-controller rival"
+      "ALAB",
+      "CXL／高速互連對手",
+      "CXL / high-speed interconnect rival"
     ],
     [
-      "ADI",
-      "高速介面／訊號鏈對手",
-      "High-speed interface rival"
+      "MRVL",
+      "CXL／記憶體互連對手",
+      "CXL / memory-interconnect rival"
     ]
   ],
   "3986.HK": [

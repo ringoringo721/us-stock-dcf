@@ -205,33 +205,33 @@
       "ticker": "RMBS",
       "name_en": "Rambus",
       "name_zh": "Rambus",
-      "basis_zh": "記憶體介面／IP對手",
-      "basis_en": "Memory-interface / IP rival",
+      "basis_zh": "記憶體介面晶片對手",
+      "basis_en": "Memory-interface chip rival",
       "exchange": "NASDAQ"
     },
     {
-      "ticker": "SNPS",
-      "name_en": "Synopsys",
-      "name_zh": "新思科技",
-      "basis_zh": "DDR／介面IP對手",
-      "basis_en": "DDR / interface IP rival",
-      "exchange": "NASDAQ"
-    },
-    {
-      "ticker": "2454.TW",
-      "name_en": "MediaTek",
-      "name_zh": "聯發科",
-      "basis_zh": "SoC／記憶體控制對手",
-      "basis_en": "SoC / memory-controller rival",
-      "exchange": "TWSE",
+      "ticker": "6723.T",
+      "name_en": "Renesas",
+      "name_zh": "瑞薩電子",
+      "basis_zh": "DDR RCD／介面晶片對手",
+      "basis_en": "DDR RCD / memory-interface rival",
+      "exchange": "TSE",
       "listedInApp": false
     },
     {
-      "ticker": "ADI",
-      "name_en": "Analog Devices",
-      "name_zh": "亞德諾",
-      "basis_zh": "高速介面／訊號鏈對手",
-      "basis_en": "High-speed interface rival",
+      "ticker": "ALAB",
+      "name_en": "Astera Labs",
+      "name_zh": "Astera Labs",
+      "basis_zh": "CXL／高速互連對手",
+      "basis_en": "CXL / high-speed interconnect rival",
+      "exchange": "NASDAQ"
+    },
+    {
+      "ticker": "MRVL",
+      "name_en": "Marvell Technology",
+      "name_zh": "邁威爾科技",
+      "basis_zh": "CXL／記憶體互連對手",
+      "basis_en": "CXL / memory-interconnect rival",
       "exchange": "NASDAQ"
     }
   ]

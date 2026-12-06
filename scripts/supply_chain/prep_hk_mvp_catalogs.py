@@ -71,6 +71,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "3223.HK": {"name_en": "Ingenic", "name_zh": "君正", "exchange": "HKEX"},
     "2344.TW": {"name_en": "Winbond", "name_zh": "華邦電子", "exchange": "TWSE"},
     "2337.TW": {"name_en": "Macronix", "name_zh": "旺宏電子", "exchange": "TWSE"},
+    # Montage memory-interface peers (Renesas inherits IDT RCD/DB franchise)
+    "6723.T": {"name_en": "Renesas", "name_zh": "瑞薩電子", "exchange": "TSE"},
     "600584.SS": {"name_en": "JCET", "name_zh": "長電科技", "exchange": "SSE"},
     "002156.SZ": {"name_en": "TFME", "name_zh": "通富微電", "exchange": "SZSE"},
     "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
@@ -265,12 +267,12 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["GFS", "全球晶圓代工對手", "Global foundry rival"],
         ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
     ],
-    # Montage — DDR/CXL memory-interface IP & chips (not generic China fabless)
+    # Montage — DDR RCD/DB + CXL memory-interface chips (merchant peers only)
     "6809.HK": [
-        ["RMBS", "記憶體介面／IP對手", "Memory-interface / IP rival"],
-        ["SNPS", "DDR／介面IP對手", "DDR / interface IP rival"],
-        ["2454.TW", "SoC／記憶體控制對手", "SoC / memory-controller rival"],
-        ["ADI", "高速介面／訊號鏈對手", "High-speed interface rival"],
+        ["RMBS", "記憶體介面晶片對手", "Memory-interface chip rival"],
+        ["6723.T", "DDR RCD／介面晶片對手", "DDR RCD / memory-interface rival"],
+        ["ALAB", "CXL／高速互連對手", "CXL / high-speed interconnect rival"],
+        ["MRVL", "CXL／記憶體互連對手", "CXL / memory-interconnect rival"],
     ],
     # Gigadevice — NOR flash + MCU (not CIS / memory-interface peers)
     "3986.HK": [

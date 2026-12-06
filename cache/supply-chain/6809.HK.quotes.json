@@ -176,18 +176,8 @@
       "asOf": "2026-12-04",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "SNPS": {
-      "ticker": "SNPS",
-      "price": 406.45,
-      "previousClose": 425.95,
-      "changePct": -4.578,
-      "mcap": 77890.7,
-      "currency": "USD",
-      "asOf": "2026-12-04",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "2454.TW": {
-      "ticker": "2454.TW",
+    "6723.T": {
+      "ticker": "6723.T",
       "price": null,
       "previousClose": null,
       "changePct": null,
@@ -196,12 +186,22 @@
       "asOf": null,
       "source": null
     },
-    "ADI": {
-      "ticker": "ADI",
-      "price": 350.09,
-      "previousClose": 365.89,
-      "changePct": -4.318,
-      "mcap": 168980.2,
+    "ALAB": {
+      "ticker": "ALAB",
+      "price": 201.43,
+      "previousClose": 217.5,
+      "changePct": -7.389,
+      "mcap": 35206.4,
+      "currency": "USD",
+      "asOf": "2026-12-04",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "MRVL": {
+      "ticker": "MRVL",
+      "price": 151.91,
+      "previousClose": 161.45,
+      "changePct": -5.909,
+      "mcap": 133037.7,
       "currency": "USD",
       "asOf": "2026-12-04",
       "source": "FMP historical-price-eod via cache/price_charts"
