@@ -160,8 +160,24 @@ TRAILING_LEGAL_SUFFIX_RE = re.compile(
     r"\b(Corporation|Enterprises|Financial|International)\s*$",
     re.I,
 )
+
+# HKEX board/counter suffixes on Chinese short names (fullwidth): －ＳＷ / －Ｗ / －Ｒ / －ＳＳ …
+_HKEX_BOARD_SUFFIX_RE = re.compile(r"[－\-—][Ａ-ＺA-Za-z]{1,4}$")
+
+
+def strip_hkex_board_suffix(name_zh: str) -> str:
+    """Strip HKEX board markers from name_zh (e.g. 騰訊音樂－ＳＷ → 騰訊音樂)."""
+    raw = (name_zh or "").strip()
+    if not raw:
+        return raw
+    return _HKEX_BOARD_SUFFIX_RE.sub("", raw).strip()
+
+
 # Known wrong / legal-dump name_zh corrections (ticker → curated 繁中 or brand).
 NAME_ZH_FIXES = {
+    "1339.HK": "中國人保",  # short brand — not 中國人民保險集團
+    "9626.HK": "嗶哩嗶哩",  # never universe 嗶哩嗶哩－Ｗ
+    "1698.HK": "騰訊音樂",  # never universe 騰訊音樂－ＳＷ
     "IBM": "IBM",  # Latin brand; never “International Business Machines”
     "TDG": "環球透博",  # TransDigm — not Trimble 天寶集團
     "EQIX": "Equinix",  # Latin brand — never IQVIA 艾昆緯 / Cadence-ish 易華電腦
@@ -364,6 +380,7 @@ def resolve_entity(ticker: str, entities: dict, universe_by_ticker: dict | None 
     name_zh = curated_zh or uni_zh or ""
 
     # Explicit curated fixes win (wrong CJK collisions, legal dumps, etc.).
+    name_zh = strip_hkex_board_suffix(name_zh)
     if ticker in NAME_ZH_FIXES:
         name_zh = NAME_ZH_FIXES[ticker]
     elif not name_zh:
@@ -498,13 +515,18 @@ def build_seed(
         else:
             ent["name_en"] = cand
     if row.get("name_zh"):
-        zh = traditionalize(row["name_zh"])
-        # Never let universe English legal overwrite a Latin brand or 繁中 label.
-        if not looks_like_english_legal_name(zh):
+        zh = strip_hkex_board_suffix(traditionalize(row["name_zh"]))
+        curated_zh = strip_hkex_board_suffix(traditionalize((curated.get("name_zh") or "").strip()))
+        # Prefer curated short brand; never keep HKEX －ＳＷ／－Ｗ／－Ｒ board tails.
+        if curated_zh:
+            ent["name_zh"] = curated_zh
+        elif not looks_like_english_legal_name(zh):
             ent["name_zh"] = zh
     # Do NOT promote English legal row["name"] into name_zh when name_zh == ticker (Latin brand).
     if ticker in NAME_ZH_FIXES:
         ent["name_zh"] = NAME_ZH_FIXES[ticker]
+    else:
+        ent["name_zh"] = strip_hkex_board_suffix(ent.get("name_zh") or "")
     if looks_like_english_legal_name(ent.get("name_zh") or "") or looks_like_incomplete_en_label(ent.get("name_zh") or ""):
         ent["name_zh"] = NAME_ZH_FIXES.get(ticker) or ticker
     if row.get("exchange") and not ent.get("exchange"):
@@ -741,19 +763,24 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
                     mcap = (peer.get("quotes") or {}).get(t, {}).get("mcap")
                 except Exception:
                     mcap = None
+        listing_currency = (
+            "HKD" if str(t).endswith(".HK")
+            else "CNY" if str(t).endswith((".SS", ".SZ"))
+            else "SGD" if str(t).endswith(".SI")
+            else "TWD" if str(t).endswith(".TW")
+            else "JPY" if str(t).endswith(".T")
+            else "USD"
+        )
+        # Screener mcap is USD millions — do not attach under listing FX labels.
+        if listing_currency != "USD":
+            mcap = None
         quotes[t] = {
             "ticker": t,
             "price": price,
             "previousClose": prev,
             "changePct": chg,
             "mcap": mcap,
-            "currency": (
-                "HKD" if str(t).endswith(".HK")
-                else "CNY" if str(t).endswith((".SS", ".SZ"))
-                else "SGD" if str(t).endswith(".SI")
-                else "TWD" if str(t).endswith(".TW")
-                else "USD"
-            ),
+            "currency": listing_currency,
             "asOf": as_of,
             "source": (
                 "FMP historical-price-eod via cache/price_charts"
