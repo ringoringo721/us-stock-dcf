@@ -3,7 +3,7 @@
   "ticker": "1810.HK",
   "name_en": "Xiaomi",
   "name_zh": "小米集團",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -36,27 +36,27 @@
       "summary_en": "Upstream materials and process tools.",
       "players": [
         {
-          "ticker": "0981.HK",
-          "name_en": "SMIC",
-          "name_zh": "中芯國際",
-          "role_zh": "中芯國際：關鍵材料／製程設備代表性玩家",
-          "role_en": "SMIC: representative player in Key materials / process equipment",
-          "exchange": "HKEX"
-        },
-        {
-          "ticker": "1347.HK",
-          "name_en": "Hua Hong",
-          "name_zh": "華虹半導體",
-          "role_zh": "華虹半導體：關鍵材料／製程設備代表性玩家",
-          "role_en": "Hua Hong: representative player in Key materials / process equipment",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "2899.HK",
           "name_en": "Zijin Mining",
           "name_zh": "紫金礦業",
           "role_zh": "紫金礦業：關鍵材料／製程設備代表性玩家",
           "role_en": "Zijin Mining: representative player in Key materials / process equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0868.HK",
+          "name_en": "Xinyi Glass",
+          "name_zh": "信義玻璃",
+          "role_zh": "信義玻璃：關鍵材料／製程設備代表性玩家",
+          "role_en": "Xinyi Glass: representative player in Key materials / process equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1378.HK",
+          "name_en": "China Hongqiao",
+          "name_zh": "中國宏橋",
+          "role_zh": "中國宏橋：關鍵材料／製程設備代表性玩家",
+          "role_en": "China Hongqiao: representative player in Key materials / process equipment",
           "exchange": "HKEX"
         }
       ]
@@ -78,19 +78,19 @@
           "exchange": "NYSE"
         },
         {
+          "ticker": "0981.HK",
+          "name_en": "SMIC",
+          "name_zh": "中芯國際",
+          "role_zh": "中芯國際：關鍵零組件／半導體代表性玩家",
+          "role_en": "SMIC: representative player in Key components / semiconductors",
+          "exchange": "HKEX"
+        },
+        {
           "ticker": "2382.HK",
           "name_en": "Sunny Optical",
           "name_zh": "舜宇光學",
           "role_zh": "舜宇光學：關鍵零組件／半導體代表性玩家",
           "role_en": "Sunny Optical: representative player in Key components / semiconductors",
-          "exchange": "HKEX"
-        },
-        {
-          "ticker": "2018.HK",
-          "name_en": "AAC Technologies",
-          "name_zh": "瑞聲科技",
-          "role_zh": "瑞聲科技：關鍵零組件／半導體代表性玩家",
-          "role_en": "AAC Technologies: representative player in Key components / semiconductors",
           "exchange": "HKEX"
         }
       ]
