@@ -176,6 +176,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "SONY": {"name_en": "Sony", "name_zh": "索尼", "exchange": "NYSE"},
     "WMG": {"name_en": "Warner Music", "name_zh": "華納音樂", "exchange": "NASDAQ"},
     "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -452,8 +455,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
-    "0941.HK": {
-        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+    "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         # Handset / CE OEM brands — AAC acoustics is a component, not a device OEM.
