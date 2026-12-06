@@ -167,6 +167,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
     "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
     "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL 電子", "exchange": "HKEX"},
+    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
