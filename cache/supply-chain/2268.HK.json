@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "2268.HK",
+  "name_en": "WuXi XDC",
+  "name_zh": "藥明合聯",
+  "updatedAt": "2026-12-06",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK MVP hub curated seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-cxo-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK MVP)",
+      "HKEX listings + hk_market_dcf.json hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md MVP hubs"
+    ]
+  },
+  "model": {
+    "id": "china-cxo-v1",
+    "label_zh": "中國 CXO／生命科學服務價值鏈",
+    "label_en": "China CXO / life-science services value chain",
+    "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+    "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages."
+  },
+  "stages": [
+    {
+      "id": "utilities",
+      "order": 1,
+      "label_zh": "樓宇能源／燃氣",
+      "label_en": "Building energy / gas",
+      "summary_zh": "園區電力與燃氣公用供應。",
+      "summary_en": "Campus power and gas utility supply.",
+      "players": [
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：樓宇能源／燃氣代表性玩家",
+          "role_en": "CLP: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0003.HK",
+          "name_en": "HKCG",
+          "name_zh": "香港中華煤氣",
+          "role_zh": "香港中華煤氣：樓宇能源／燃氣代表性玩家",
+          "role_en": "HKCG: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：樓宇能源／燃氣代表性玩家",
+          "role_en": "ENN Energy: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "order": 2,
+      "label_zh": "數位／雲科技",
+      "label_en": "Digital / cloud tech",
+      "summary_zh": "實驗室數位化與雲基礎設施夥伴。",
+      "summary_en": "Lab digitalization and cloud infrastructure partners.",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：數位／雲科技代表性玩家",
+          "role_en": "Tencent: representative player in Digital / cloud tech",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3888.HK",
+          "name_en": "Kingsoft",
+          "name_zh": "金山軟件",
+          "role_zh": "金山軟件：數位／雲科技代表性玩家",
+          "role_en": "Kingsoft: representative player in Digital / cloud tech",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9698.HK",
+          "name_en": "GDS",
+          "name_zh": "萬國數據",
+          "role_zh": "萬國數據：數位／雲科技代表性玩家",
+          "role_en": "GDS: representative player in Digital / cloud tech",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 3,
+      "label_zh": "創新生技客戶",
+      "label_en": "Innovative biotech customers",
+      "summary_zh": "外部創新藥／生物製劑委託方。",
+      "summary_en": "External innovative drug / biologics sponsors.",
+      "players": [
+        {
+          "ticker": "6160.HK",
+          "name_en": "BeOne Medicines",
+          "name_zh": "百濟神州",
+          "role_zh": "百濟神州：創新生技客戶代表性玩家",
+          "role_en": "BeOne Medicines: representative player in Innovative biotech customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1801.HK",
+          "name_en": "Innovent",
+          "name_zh": "信達生物",
+          "role_zh": "信達生物：創新生技客戶代表性玩家",
+          "role_en": "Innovent: representative player in Innovative biotech customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9926.HK",
+          "name_en": "Akeso",
+          "name_zh": "康方生物",
+          "role_zh": "康方生物：創新生技客戶代表性玩家",
+          "role_en": "Akeso: representative player in Innovative biotech customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 4,
+      "label_zh": "冷鏈／快遞物流",
+      "label_en": "Cold-chain / express logistics",
+      "summary_zh": "樣品與產品冷鏈／快遞夥伴。",
+      "summary_en": "Sample and product cold-chain / express partners.",
+      "players": [
+        {
+          "ticker": "2057.HK",
+          "name_en": "ZTO Express",
+          "name_zh": "中通快遞",
+          "role_zh": "中通快遞：冷鏈／快遞物流代表性玩家",
+          "role_en": "ZTO Express: representative player in Cold-chain / express logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1519.HK",
+          "name_en": "J&T Express",
+          "name_zh": "極兔速遞",
+          "role_zh": "極兔速遞：冷鏈／快遞物流代表性玩家",
+          "role_en": "J&T Express: representative player in Cold-chain / express logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6936.HK",
+          "name_en": "SF Holding",
+          "name_zh": "順豐控股",
+          "role_zh": "順豐控股：冷鏈／快遞物流代表性玩家",
+          "role_en": "SF Holding: representative player in Cold-chain / express logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "order": 5,
+      "label_zh": "銀行融資",
+      "label_en": "Bank funding",
+      "summary_zh": "營運與擴產相關銀行融資軌道。",
+      "summary_en": "Working-capital and expansion bank funding rails.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：銀行融資代表性玩家",
+          "role_en": "HSBC: representative player in Bank funding",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行融資代表性玩家",
+          "role_en": "ICBC: representative player in Bank funding",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0939.HK",
+          "name_en": "CCB",
+          "name_zh": "建設銀行",
+          "role_zh": "建設銀行：銀行融資代表性玩家",
+          "role_en": "CCB: representative player in Bank funding",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "3759.HK",
+      "name_en": "Pharmaron",
+      "name_zh": "康龍化成",
+      "basis_zh": "中國 CXO 對手",
+      "basis_en": "China CXO rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1548.HK",
+      "name_en": "Genscript",
+      "name_zh": "金斯瑞",
+      "basis_zh": "中國生命科學服務對手",
+      "basis_en": "China life-science services rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "6821.HK",
+      "name_en": "Asymchem",
+      "name_zh": "凱萊英",
+      "basis_zh": "中國 CDMO 對手",
+      "basis_en": "China CDMO rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3347.HK",
+      "name_en": "Tigermed",
+      "name_zh": "泰格醫藥",
+      "basis_zh": "中國臨床 CRO 對手",
+      "basis_en": "China clinical CRO rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

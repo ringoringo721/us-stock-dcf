@@ -8344,7 +8344,7 @@
     "exchange": "HKEX"
   },
   "6936.HK": {
-    "name_en": "SF Holdings",
+    "name_en": "SF Holding",
     "name_zh": "順豐控股",
     "exchange": "HKEX"
   },
@@ -8490,5 +8490,65 @@
     "name_en": "Franklin Electric",
     "name_zh": "Franklin Electric",
     "exchange": "NASDAQ"
+  },
+  "2359.HK": {
+    "name_en": "WuXi AppTec",
+    "name_zh": "藥明康德",
+    "exchange": "HKEX"
+  },
+  "2269.HK": {
+    "name_en": "WuXi Biologics",
+    "name_zh": "藥明生物",
+    "exchange": "HKEX"
+  },
+  "3759.HK": {
+    "name_en": "Pharmaron",
+    "name_zh": "康龍化成",
+    "exchange": "HKEX"
+  },
+  "2268.HK": {
+    "name_en": "WuXi XDC",
+    "name_zh": "藥明合聯",
+    "exchange": "HKEX"
+  },
+  "1548.HK": {
+    "name_en": "Genscript",
+    "name_zh": "金斯瑞",
+    "exchange": "HKEX"
+  },
+  "6821.HK": {
+    "name_en": "Asymchem",
+    "name_zh": "凱萊英",
+    "exchange": "HKEX"
+  },
+  "6160.HK": {
+    "name_en": "BeOne Medicines",
+    "name_zh": "百濟神州",
+    "exchange": "HKEX"
+  },
+  "1801.HK": {
+    "name_en": "Innovent",
+    "name_zh": "信達生物",
+    "exchange": "HKEX"
+  },
+  "9926.HK": {
+    "name_en": "Akeso",
+    "name_zh": "康方生物",
+    "exchange": "HKEX"
+  },
+  "0002.HK": {
+    "name_en": "CLP",
+    "name_zh": "中電控股",
+    "exchange": "HKEX"
+  },
+  "0003.HK": {
+    "name_en": "HKCG",
+    "name_zh": "香港中華煤氣",
+    "exchange": "HKEX"
+  },
+  "3347.HK": {
+    "name_en": "Tigermed",
+    "name_zh": "泰格醫藥",
+    "exchange": "HKEX"
   }
 }
