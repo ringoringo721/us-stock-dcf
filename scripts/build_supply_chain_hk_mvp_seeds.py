@@ -111,29 +111,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Bank/clearing/internet-insurance rails — exchanges are not e-commerce pay.",
         },
     },
-    "0883.HK": {
-        # Marine logistics stand-in — not affiliate OFS as fake E&P.
-        "upstream": {
-            "label_zh": "原油海運／外輸物流",
-            "label_en": "Crude marine / export logistics",
-            "summary_zh": "海上原油外輸與集裝箱／油輪船東（非把自身 E&P 再畫成上游階段）。",
-            "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
-        },
-    },
-    "0386.HK": {
-        "upstream": {
-            "label_zh": "原油海運／外輸物流",
-            "label_en": "Crude marine / export logistics",
-            "summary_zh": "外部原油海運／貿易物流（上游偏弱的一體化敘事；非集團油服假扮 E&P）。",
-            "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
-        },
-        "refining": {
-            "label_zh": "化工／燃氣下游客戶",
-            "label_en": "Chem / gas downstream customers",
-            "summary_zh": "外部燃氣／化工銷售客戶（非上海石化／冠德等集團附屬煉廠）。",
-            "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
-        },
-    },
     "2015.HK": {
         "assembly": {
             "label_zh": "車身／底盤 Tier-1",
@@ -166,6 +143,42 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
         },
     },
+    "0883.HK": {
+        "upstream": {
+            "label_zh": "原油海運／外輸物流",
+            "label_en": "Crude marine / export logistics",
+            "summary_zh": "海上原油外輸與集裝箱／油輪船東（非把自身 E&P 再畫成上游階段）。",
+            "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
+        },
+        "refining": {
+            "label_zh": "煉化／化工下游客戶",
+            "label_en": "Refining / chem offtakers",
+            "summary_zh": "獨立特化／化肥 offtaker（非中石油系燃氣、非中石化系附屬煉廠）。",
+            "summary_en": "Independent specialty-chem/fertiliser offtakers — not PetroChina gas or Sinopec-group plants.",
+        },
+    },
+    "0386.HK": {
+        "upstream": {
+            "label_zh": "原油海運／外輸物流",
+            "label_en": "Crude marine / export logistics",
+            "summary_zh": "外部原油海運／貿易物流（上游偏弱的一體化敘事；非集團油服假扮 E&P）。",
+            "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
+        },
+        "refining": {
+            "label_zh": "化工下游客戶",
+            "label_en": "Chem downstream customers",
+            "summary_zh": "外部特化／化肥銷售客戶（與燃氣零售段分開；非集團附屬煉廠／中石油系燃氣）。",
+            "summary_en": "External specialty-chem/fertiliser offtakers — distinct from retail gas; not group plants or PetroChina gas.",
+        },
+    },
+    "1810.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+    },
 }
 
 
@@ -177,14 +190,6 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0388.HK": {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
-    },
-    "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／燃氣客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/gas customers → retail energy.",
-    },
-    "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
     },
     "3750.HK": {
         "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流；同業電池只列對手。",
@@ -205,6 +210,14 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0175.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "0883.HK": {
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+    },
+    "0386.HK": {
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
 }
 
@@ -462,7 +475,7 @@ def main() -> int:
 
     summary = {
         "batch": "hk-mvp+batch5j-auto-battery",
-        "hubs": ALL_HK_SC_HUBS,
+        "hubs": targets,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],
