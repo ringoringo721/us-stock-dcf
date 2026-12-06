@@ -3,7 +3,7 @@
   "ticker": "0883.HK",
   "name_en": "CNOOC",
   "name_zh": "中國海洋石油",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -138,27 +138,27 @@
       "summary_en": "Refineries and downstream chem.",
       "players": [
         {
-          "ticker": "0338.HK",
-          "name_en": "Shanghai Petrochemical",
-          "name_zh": "上海石化",
-          "role_zh": "上海石化：煉製／化工代表性玩家",
-          "role_en": "Shanghai Petrochemical: representative player in Refining / chemicals",
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：煉製／化工代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Refining / chemicals",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0934.HK",
-          "name_en": "Sinopec Kantons",
-          "name_zh": "中石化冠德",
-          "role_zh": "中石化冠德：煉製／化工代表性玩家",
-          "role_en": "Sinopec Kantons: representative player in Refining / chemicals",
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：煉製／化工代表性玩家",
+          "role_en": "Dongyue Group: representative player in Refining / chemicals",
           "exchange": "HKEX"
         },
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：煉製／化工代表性玩家",
-          "role_en": "ENN Energy: representative player in Refining / chemicals",
+          "ticker": "1866.HK",
+          "name_en": "China XLX Fertiliser",
+          "name_zh": "中國心連心化肥",
+          "role_zh": "中國心連心化肥：煉製／化工代表性玩家",
+          "role_en": "China XLX Fertiliser: representative player in Refining / chemicals",
           "exchange": "HKEX"
         }
       ]

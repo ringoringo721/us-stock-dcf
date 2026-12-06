@@ -68,6 +68,14 @@ ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5D_BIOTECH_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪車隊／換電電池／充電網",
+            "label_en": "Two-wheel fleet / swap batteries / charging network",
+            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
+        },
+    },
     "1211.HK": {
         "assembly": {
             "label_zh": "車身／底盤 Tier-1",
@@ -389,7 +397,10 @@ def main() -> int:
 
     targets = list(ALL_HK_SC_HUBS)
     if only:
-        targets = [t for t in targets if t in only]
+        targets = [t for t in ALL_HK_SC_HUBS if t in only]
+        missing = sorted(only - set(targets))
+        if missing:
+            raise SystemExit(f"--only tickers not in ALL_HK_SC_HUBS: {missing}")
 
     for ticker in targets:
         seed_path = CACHE_DIR / f"{ticker}.json"

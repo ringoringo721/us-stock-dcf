@@ -3,7 +3,7 @@
   "ticker": "0386.HK",
   "name_en": "Sinopec",
   "name_zh": "中國石油化工股份",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -138,27 +138,27 @@
       "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
       "players": [
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：化工／燃氣下游客戶代表性玩家",
-          "role_en": "ENN Energy: representative player in Chem / gas downstream customers",
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：化工／燃氣下游客戶代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Chem / gas downstream customers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1193.HK",
-          "name_en": "CR Gas",
-          "name_zh": "華潤燃氣",
-          "role_zh": "華潤燃氣：化工／燃氣下游客戶代表性玩家",
-          "role_en": "CR Gas: representative player in Chem / gas downstream customers",
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：化工／燃氣下游客戶代表性玩家",
+          "role_en": "Dongyue Group: representative player in Chem / gas downstream customers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0384.HK",
-          "name_en": "China Gas",
-          "name_zh": "中國燃氣",
-          "role_zh": "中國燃氣：化工／燃氣下游客戶代表性玩家",
-          "role_en": "China Gas: representative player in Chem / gas downstream customers",
+          "ticker": "1866.HK",
+          "name_en": "China XLX Fertiliser",
+          "name_zh": "中國心連心化肥",
+          "role_zh": "中國心連心化肥：化工／燃氣下游客戶代表性玩家",
+          "role_en": "China XLX Fertiliser: representative player in Chem / gas downstream customers",
           "exchange": "HKEX"
         }
       ]
