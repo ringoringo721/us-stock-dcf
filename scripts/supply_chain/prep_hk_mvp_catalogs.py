@@ -584,6 +584,7 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
+    players["china-coal-v1"] = {sid: list(ticks) for sid, ticks in CHINA_COAL_PLAYERS.items()}
     players["china-broker-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_BROKER_PLAYERS.items()
     }
