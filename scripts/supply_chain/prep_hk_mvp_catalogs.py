@@ -63,7 +63,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
-    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "ＴＣＬ電子", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
     "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
     "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
@@ -166,7 +166,6 @@ ENTITIES: dict[str, dict[str, str]] = {
     # Batch 4 — insurance / telecom hubs + device peer
     "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
     "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
-    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL 電子", "exchange": "HKEX"},
     "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
 }
 
@@ -644,28 +643,24 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0728.HK": {
         "equipment": ["0763.HK", "2342.HK", "0522.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
     "0762.HK": {
         "equipment": ["0763.HK", "2342.HK", "0522.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
     "6823.HK": {
         "equipment": ["0763.HK", "2342.HK", "0522.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
     "0008.HK": {
         "equipment": ["0763.HK", "2342.HK", "0522.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
