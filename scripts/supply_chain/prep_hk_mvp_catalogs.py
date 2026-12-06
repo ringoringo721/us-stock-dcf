@@ -63,6 +63,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
+    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
     "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
     "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
     "1866.HK": {"name_en": "China XLX Fertiliser", "name_zh": "中國心連心化肥", "exchange": "HKEX"},
@@ -152,6 +153,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0425.HK": {"name_en": "Minth", "name_zh": "敏實集團", "exchange": "HKEX"},
     "0868.HK": {"name_en": "Xinyi Glass", "name_zh": "信義玻璃", "exchange": "HKEX"},
     "0179.HK": {"name_en": "Johnson Electric", "name_zh": "德昌電機", "exchange": "HKEX"},
+    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
+    "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
+    "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
     "0934.HK": {"name_en": "Sinopec Kantons", "name_zh": "中石化冠德", "exchange": "HKEX"},
     "1060.HK": {"name_en": "Ali Pictures", "name_zh": "阿里影業", "exchange": "HKEX"},
     "2799.HK": {"name_en": "China CITIC Financial AMC", "name_zh": "中國中信金融資產", "exchange": "HKEX"},
@@ -179,8 +183,8 @@ CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
     "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
     # Bank / clearing / internet-insurance rails — not HKEX.
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
-    # Battery / motors / charging energy — not passenger-car OEMs or polysilicon as fake fleet.
-    "fleet": ["3750.HK", "0179.HK", "2688.HK"],
+    # Two-wheel fleet OEM / e-bike traction batteries / charging gear — not car OEMs or city-gas.
+    "fleet": ["1585.HK", "0819.HK", "2188.HK"],
     "merchants": ["2319.HK", "2020.HK", "1044.HK"],
     "ads": ["2020.HK", "2331.HK", "1044.HK"],
 }
@@ -426,8 +430,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # china-local-life-v1 — CPG on merchants/ads; platform peers stay on rival arc.
         "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
-        # Battery / motors / charging — not BYD passenger OEM or GCL polysilicon.
-        "fleet": ["3750.HK", "0179.HK", "2688.HK"],
+        # Two-wheel fleet OEM / e-bike batteries / charging gear — not car OEMs or city-gas.
+        "fleet": ["1585.HK", "0819.HK", "2188.HK"],
         "merchants": ["2319.HK", "2020.HK", "1044.HK"],
         "ads": ["2020.HK", "2331.HK", "1044.HK"],
     },
@@ -449,7 +453,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
     "0941.HK": {
-        "equipment": ["0763.HK", "2342.HK", "0522.HK"],
+        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         # Handset / CE OEM brands — AAC acoustics is a component, not a device OEM.
         "devices": ["1810.HK", "0992.HK", "1070.HK"],

@@ -159,10 +159,10 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     },
     "3690.HK": {
         "fleet": {
-            "label_zh": "兩輪／運力設備／充電",
-            "label_en": "Two-wheel / fleet gear / charging",
-            "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
-            "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
+            "label_zh": "兩輪車隊／換電電池／充電網",
+            "label_en": "Two-wheel fleet / swap batteries / charging network",
+            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
         },
     },
 }
