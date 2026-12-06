@@ -747,7 +747,13 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             "previousClose": prev,
             "changePct": chg,
             "mcap": mcap,
-            "currency": "HKD" if str(t).endswith(".HK") else "USD",
+            "currency": (
+                "HKD" if str(t).endswith(".HK")
+                else "CNY" if str(t).endswith((".SS", ".SZ"))
+                else "SGD" if str(t).endswith(".SI")
+                else "TWD" if str(t).endswith(".TW")
+                else "USD"
+            ),
             "asOf": as_of,
             "source": (
                 "FMP historical-price-eod via cache/price_charts"
