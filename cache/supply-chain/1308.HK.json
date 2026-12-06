@@ -45,21 +45,21 @@
           "listedInApp": false
         },
         {
-          "ticker": "601989.SS",
-          "name_en": "CSIC",
-          "name_zh": "中國重工",
-          "role_zh": "中國重工：造船／船廠代表性玩家",
-          "role_en": "CSIC: representative player in Shipbuilding / yards",
-          "exchange": "SSE",
-          "listedInApp": false
-        },
-        {
           "ticker": "600685.SS",
           "name_en": "CSSC Defense",
           "name_zh": "中船防務",
           "role_zh": "中船防務：造船／船廠代表性玩家",
           "role_en": "CSSC Defense: representative player in Shipbuilding / yards",
           "exchange": "SSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "BS6.SI",
+          "name_en": "Yangzijiang Shipbuilding",
+          "name_zh": "揚子江船業",
+          "role_zh": "揚子江船業：造船／船廠代表性玩家",
+          "role_en": "Yangzijiang Shipbuilding: representative player in Shipbuilding / yards",
+          "exchange": "SGX",
           "listedInApp": false
         }
       ]

@@ -91,8 +91,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6936.HK": {"name_en": "SF Holdings", "name_zh": "順豐控股", "exchange": "HKEX"},
     "0598.HK": {"name_en": "Sinotrans", "name_zh": "中國外運", "exchange": "HKEX"},
     "600150.SS": {"name_en": "CSSC", "name_zh": "中國船舶", "exchange": "SSE"},
-    "601989.SS": {"name_en": "CSIC", "name_zh": "中國重工", "exchange": "SSE"},
     "600685.SS": {"name_en": "CSSC Defense", "name_zh": "中船防務", "exchange": "SSE"},
+    # Live China private yard (SGX) — 601989.SS CSIC delisted after 600150 absorption (2025).
+    "BS6.SI": {"name_en": "Yangzijiang Shipbuilding", "name_zh": "揚子江船業", "exchange": "SGX"},
     "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
     "2020.HK": {"name_en": "ANTA", "name_zh": "安踏", "exchange": "HKEX"},
     "2331.HK": {"name_en": "Li Ning", "name_zh": "李寧", "exchange": "HKEX"},
@@ -391,28 +392,28 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
     # Batch 5k — container liners (shared SC; 1199 COSCO Ports affiliate off 1919 stages).
     "1919.HK": {
-        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "0316.HK": {
-        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "1308.HK": {
-        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "2510.HK": {
-        "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
@@ -422,7 +423,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 
 # Default players for china-container-shipping-v1.
 CHINA_CONTAINER_SHIPPING_PLAYERS: dict[str, list[str]] = {
-    "shipbuilding": ["600150.SS", "601989.SS", "600685.SS"],
+    "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
     "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
     "ports": ["0144.HK", "6198.HK", "2880.HK"],
     "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
