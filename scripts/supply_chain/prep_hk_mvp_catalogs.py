@@ -163,6 +163,17 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    # Batch 3 — internet peers logistics / cloud / games / labels
+    "3896.HK": {"name_en": "Kingsoft Cloud", "name_zh": "金山雲", "exchange": "HKEX"},
+    "6936.HK": {"name_en": "SF Holding", "name_zh": "順豐控股", "exchange": "HKEX"},
+    "0598.HK": {"name_en": "Sinotrans", "name_zh": "中外運", "exchange": "HKEX"},
+    "0152.HK": {"name_en": "Shenzhen International", "name_zh": "深圳國際", "exchange": "HKEX"},
+    "0777.HK": {"name_en": "NetDragon", "name_zh": "網龍", "exchange": "HKEX"},
+    "0799.HK": {"name_en": "IGG", "name_zh": "IGG", "exchange": "HKEX"},
+    "UMG": {"name_en": "Universal Music", "name_zh": "環球音樂", "exchange": "EURONEXT"},
+    "SONY": {"name_en": "Sony", "name_zh": "索尼", "exchange": "NYSE"},
+    "WMG": {"name_en": "Warner Music", "name_zh": "華納音樂", "exchange": "NASDAQ"},
+    "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
 }
 
 # Default players for china-local-life-v1
@@ -338,6 +349,48 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    # Batch 3 — internet / ecommerce / games
+    "9618.HK": [
+        ["9988.HK", "中國電商對手", "China e-commerce rival"],
+        ["PDD", "下沉市場電商對手", "Value e-commerce rival"],
+        ["3690.HK", "即時零售／本地生活對手", "Instant retail / local services rival"],
+        ["6618.HK", "醫藥電商／健康零售對手", "Health e-commerce rival"],
+    ],
+    "9888.HK": [
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["1024.HK", "短影音／資訊流廣告對手", "Short-video / feed-ads rival"],
+        ["9988.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["9626.HK", "影音內容／廣告對手", "Video content / ads rival"],
+    ],
+    "9999.HK": [
+        ["0700.HK", "中國遊戲對手", "China games rival"],
+        ["1119.HK", "中國手遊發行對手", "China mobile-games publishing rival"],
+        ["0777.HK", "中國遊戲開發對手", "China games development rival"],
+        ["0799.HK", "中國手遊對手", "China mobile-games rival"],
+    ],
+    "1024.HK": [
+        ["0700.HK", "短影音／資訊流廣告對手", "Short-video / feed-ads rival"],
+        ["9626.HK", "影音社區對手", "Video community rival"],
+        ["9988.HK", "中國互聯網廣告對手", "China internet ads rival"],
+        ["9888.HK", "搜尋／資訊流廣告對手", "Search / feed-ads rival"],
+    ],
+    "9626.HK": [
+        ["1024.HK", "影音社區對手", "Video community rival"],
+        ["9999.HK", "遊戲／影音內容對手", "Games / video content rival"],
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["1698.HK", "音樂／影音娛樂對手", "Music / A/V entertainment rival"],
+    ],
+    "0772.HK": [
+        ["1698.HK", "內容／娛樂平台對手", "Content / entertainment platform rival"],
+        ["9899.HK", "音樂／內容平台對手", "Music / content platform rival"],
+        ["9999.HK", "網文／遊戲內容對手", "Literature / games content rival"],
+    ],
+    "1698.HK": [
+        ["9899.HK", "中國音樂串流對手", "China music streaming rival"],
+        ["1024.HK", "短影音／音樂娛樂對手", "Short-video / music entertainment rival"],
+        ["9626.HK", "影音／音樂娛樂對手", "Video / music entertainment rival"],
+        ["SPOT", "全球音樂串流對手", "Global music streaming rival"],
     ],
 }
 
@@ -547,6 +600,55 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # retail gas marketing; not Kunlun (PetroChina) or Ganfeng lithium.
         "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
+    },
+    # Batch 3 — internet / ecommerce / games
+    "9618.HK": {
+        "supply": ["2020.HK", "2331.HK", "2319.HK"],
+        # External warehouse/logistics — not 2618 JD Logistics (group affiliate).
+        "fulfillment": ["6936.HK", "0598.HK", "0152.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["9888.HK", "1024.HK", "9626.HK"],
+        "lastmile": ["2057.HK", "1519.HK", "1308.HK"],
+    },
+    "9888.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+    },
+    "9999.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        # External UA / co-publish — not self-built studios; rivals stay off stages.
+        "ua-publish": ["1024.HK", "9626.HK", "9888.HK"],
+    },
+    "1024.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+        "game-publish": ["1119.HK", "0777.HK", "0799.HK"],
+    },
+    "9626.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+        "game-publish": ["1119.HK", "0777.HK", "0799.HK"],
+    },
+    "0772.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+    },
+    "1698.HK": {
+        "labels": ["UMG", "SONY", "WMG"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
     },
 }
 
