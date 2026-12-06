@@ -405,7 +405,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "1209.HK": {
         "energy": ["0002.HK", "0003.HK", "2688.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
-        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "insurance": ["2318.HK", "2328.HK", "1339.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # External owners only — not 1109 CR Land (group affiliate).
         "owners": ["0016.HK", "1113.HK", "1972.HK"],
@@ -413,7 +413,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "6098.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
-        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "insurance": ["2318.HK", "2328.HK", "1339.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 2007 Country Garden Holdings (group affiliate).
         "owners": ["0016.HK", "1113.HK", "1972.HK"],
@@ -421,7 +421,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "2869.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
-        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "insurance": ["2318.HK", "2328.HK", "1339.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 3900 Greentown China (group affiliate).
         "owners": ["0016.HK", "1113.HK", "1972.HK"],
@@ -429,7 +429,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "2669.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
-        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "insurance": ["2318.HK", "2328.HK", "1339.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 0688 COLI (group affiliate).
         "owners": ["0016.HK", "1113.HK", "1972.HK"],
@@ -437,7 +437,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "3316.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
-        "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+        "insurance": ["2318.HK", "2328.HK", "1339.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         "owners": ["0016.HK", "1113.HK", "1972.HK"],
     },
@@ -447,7 +447,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 CHINA_PROPERTY_MGMT_PLAYERS: dict[str, list[str]] = {
     "energy": ["2688.HK", "1193.HK", "0384.HK"],
     "tech": ["0700.HK", "3888.HK", "1810.HK"],
-    "insurance": ["2318.HK", "1299.HK", "1339.HK"],
+    # Property / public-liability P&C only — not 1299 AIA (life).
+    "insurance": ["2318.HK", "2328.HK", "1339.HK"],
     "vas": ["3690.HK", "9988.HK", "9618.HK"],
     "owners": ["0016.HK", "1113.HK", "1972.HK"],
 }
