@@ -193,6 +193,7 @@ NAME_ZH_FIXES = {
     "MTD": "Mettler-Toledo",  # never “Mettler-Toledo International”
     "WST": "西氏醫藥",  # West Pharmaceutical — never ticker-as-zh
     "QGEN": "凱傑",
+    "6823.HK": "香港電訊",  # never universe “香港電訊－ＳＳ” fullwidth SS suffix
 }
 
 
