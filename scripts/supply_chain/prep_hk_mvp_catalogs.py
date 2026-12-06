@@ -398,6 +398,36 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
         ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
     ],
+    # Batch 2 — energy mega / coal / OFS
+    "0857.HK": [
+        ["0386.HK", "中國油氣一體化對手", "China integrated oil & gas rival"],
+        ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
+        ["1088.HK", "中國能源／煤對手", "China energy / coal rival"],
+        ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    "1088.HK": [
+        ["1898.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["1171.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["0857.HK", "中國能源對手", "China energy rival"],
+        ["0386.HK", "中國能源對手", "China energy rival"],
+    ],
+    "1171.HK": [
+        ["1088.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["1898.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["0857.HK", "中國能源對手", "China energy rival"],
+        ["0386.HK", "中國能源對手", "China energy rival"],
+    ],
+    "1898.HK": [
+        ["1088.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["1171.HK", "中國煤炭開採對手", "China coal mining rival"],
+        ["0857.HK", "中國能源對手", "China energy rival"],
+        ["0883.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    "2883.HK": [
+        ["3337.HK", "中國油服對手", "China oilfield services rival"],
+        ["1033.HK", "中國油服對手", "China oilfield services rival"],
+        ["SLB", "全球油服對手", "Global oilfield services rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -670,6 +700,51 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
+    # Batch 2 — PetroChina IOC / coal / COSL
+    "0857.HK": {
+        # External OFS (2883 is listed CNOOC-group OFS — OK as PetroChina supplier).
+        "services": ["2883.HK", "3337.HK", "SLB"],
+        "midstream": ["1138.HK", "1919.HK", "0144.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "1866.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1157.HK"],
+        "customers": ["0002.HK", "1816.HK", "0293.HK"],
+    },
+    "1088.HK": {
+        "equipment": ["1157.HK", "1766.HK", "3898.HK"],
+        "logistics": ["0390.HK", "0144.HK", "1919.HK"],
+        "power": ["1816.HK", "0836.HK", "0902.HK"],
+        "chem": ["0148.HK", "0189.HK", "1866.HK"],
+    },
+    "1171.HK": {
+        "equipment": ["1157.HK", "1766.HK", "3898.HK"],
+        "logistics": ["0390.HK", "0144.HK", "1919.HK"],
+        "power": ["1816.HK", "0836.HK", "0902.HK"],
+        "chem": ["0148.HK", "0189.HK", "1866.HK"],
+    },
+    "1898.HK": {
+        "equipment": ["1157.HK", "1766.HK", "3898.HK"],
+        "logistics": ["0390.HK", "0144.HK", "1919.HK"],
+        "power": ["1816.HK", "0836.HK", "0902.HK"],
+        "chem": ["0148.HK", "0189.HK", "1866.HK"],
+    },
+    "2883.HK": {
+        # Equipment OEMs — OFS peers stay on rival arc (stage∩rival=∅).
+        "equipment": ["1072.HK", "2727.HK", "1157.HK"],
+        # EPC / project contractors — not OFS peers (label patched in builder).
+        "services": ["0390.HK", "1800.HK", "3311.HK"],
+        # Parent/group oil majors are customers, not rivals.
+        "upstream": ["0883.HK", "0857.HK", "0386.HK"],
+        "midstream": ["1138.HK", "1919.HK", "0144.HK"],
+        "customers": ["0002.HK", "1816.HK", "0293.HK"],
+    },
+}
+
+
+CHINA_COAL_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "1766.HK", "3898.HK"],
+    "logistics": ["0390.HK", "0144.HK", "1919.HK"],
+    "power": ["1816.HK", "0836.HK", "0902.HK"],
+    "chem": ["0148.HK", "0189.HK", "1866.HK"],
 }
 
 
