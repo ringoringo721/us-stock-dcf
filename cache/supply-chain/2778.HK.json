@@ -23,8 +23,8 @@
     "id": "reit-v1",
     "label_zh": "REIT／不動產價值鏈",
     "label_en": "REIT / real estate value chain",
-    "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；發起人附屬不上階段。",
-    "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; sponsor affiliate off stages."
+    "description_zh": "寫字樓為主組合：工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；對手為辦公／綜合業主（非零售 REIT 弧）；發起人附屬不上階段。",
+    "description_en": "Office-led portfolio: contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; rivals are office/mixed landlords (not retail REIT arc); sponsor affiliate off stages."
   },
   "stages": [
     {
@@ -200,35 +200,35 @@
   ],
   "competitors": [
     {
-      "ticker": "0823.HK",
-      "name_en": "Link REIT",
-      "name_zh": "領展房產基金",
-      "basis_zh": "香港零售 REIT 對手",
-      "basis_en": "Hong Kong retail REIT rival",
-      "exchange": "HKEX"
-    },
-    {
       "ticker": "1997.HK",
       "name_en": "Wharf REIC",
       "name_zh": "九龍倉置業",
-      "basis_zh": "香港商場業主對手",
-      "basis_en": "Hong Kong mall landlord rival",
+      "basis_zh": "香港辦公／綜合業主對手",
+      "basis_en": "Hong Kong office / mixed landlord rival",
       "exchange": "HKEX"
     },
     {
       "ticker": "0101.HK",
       "name_en": "Hang Lung Properties",
       "name_zh": "恒隆地產",
-      "basis_zh": "香港商場業主對手",
-      "basis_en": "Hong Kong mall landlord rival",
+      "basis_zh": "香港辦公／綜合業主對手",
+      "basis_en": "Hong Kong office / mixed landlord rival",
       "exchange": "HKEX"
     },
     {
-      "ticker": "0778.HK",
-      "name_en": "Fortune REIT",
-      "name_zh": "置富產業信託",
-      "basis_zh": "香港零售 REIT 對手",
-      "basis_en": "Hong Kong retail REIT rival",
+      "ticker": "1972.HK",
+      "name_en": "Swire Properties",
+      "name_zh": "太古地產",
+      "basis_zh": "香港辦公／綜合業主對手",
+      "basis_en": "Hong Kong office / mixed landlord rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0014.HK",
+      "name_en": "Hysan",
+      "name_zh": "希慎興業",
+      "basis_zh": "香港辦公／綜合業主對手",
+      "basis_en": "Hong Kong office / mixed landlord rival",
       "exchange": "HKEX"
     }
   ]

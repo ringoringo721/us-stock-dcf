@@ -185,8 +185,8 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
     },
     "2778.HK": {
-        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；發起人附屬不上階段。",
-        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; sponsor affiliate off stages.",
+        "description_zh": "寫字樓為主組合：工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；對手為辦公／綜合業主（非零售 REIT 弧）；發起人附屬不上階段。",
+        "description_en": "Office-led portfolio: contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; rivals are office/mixed landlords (not retail REIT arc); sponsor affiliate off stages.",
     },
     "0778.HK": {
         "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資。",

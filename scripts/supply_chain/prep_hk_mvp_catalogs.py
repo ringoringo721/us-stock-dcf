@@ -156,6 +156,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0101.HK": {"name_en": "Hang Lung Properties", "name_zh": "恒隆地產", "exchange": "HKEX"},
     "2778.HK": {"name_en": "Champion REIT", "name_zh": "冠君產業信託", "exchange": "HKEX"},
     "0778.HK": {"name_en": "Fortune REIT", "name_zh": "置富產業信託", "exchange": "HKEX"},
+    "1972.HK": {"name_en": "Swire Properties", "name_zh": "太古地產", "exchange": "HKEX"},
+    "0014.HK": {"name_en": "Hysan", "name_zh": "希慎興業", "exchange": "HKEX"},
     "1800.HK": {"name_en": "CCCC", "name_zh": "中國交建", "exchange": "HKEX"},
     "3311.HK": {"name_en": "CSCI", "name_zh": "中國建築國際", "exchange": "HKEX"},
     "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
@@ -253,36 +255,34 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
-    # Batch 5c — retail REIT / mall landlords
+    # Batch 5c — retail REIT / mall landlords vs office-led Champion split
+    # Retail arc: Link / Fortune / mall landlords only — not office-led 2778 Champion.
     "0823.HK": [
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
         ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
         ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["2778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-    ],
-    "1997.HK": [
-        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["2778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-    ],
-    "0101.HK": [
-        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["2778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-    ],
-    "2778.HK": [
-        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
-        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
     ],
     "0778.HK": [
         ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
         ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
         ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
-        ["2778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+    ],
+    "1997.HK": [
+        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    "0101.HK": [
+        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    # Office-led Champion — office / mixed landlords only (not retail REIT peers).
+    "2778.HK": [
+        ["1997.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["0101.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["1972.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["0014.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
     ],
 }
 

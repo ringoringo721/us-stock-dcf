@@ -166,16 +166,6 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0823.HK": {
-      "ticker": "0823.HK",
-      "price": 39.74,
-      "previousClose": 39.26,
-      "changePct": 1.223,
-      "mcap": 104199.2,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "1997.HK": {
       "ticker": "1997.HK",
       "price": 31.06,
@@ -196,14 +186,24 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0778.HK": {
-      "ticker": "0778.HK",
-      "price": 4.48,
-      "previousClose": 4.5,
-      "changePct": -0.444,
-      "mcap": 9292.4,
+    "1972.HK": {
+      "ticker": "1972.HK",
+      "price": 26.36,
+      "previousClose": 26.46,
+      "changePct": -0.378,
+      "mcap": 151767.3,
       "currency": "HKD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-11-06",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "0014.HK": {
+      "ticker": "0014.HK",
+      "price": 15.66,
+      "previousClose": 15.14,
+      "changePct": 3.435,
+      "mcap": 16082.9,
+      "currency": "HKD",
+      "asOf": "2026-12-01",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

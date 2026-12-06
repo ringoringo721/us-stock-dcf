@@ -208,27 +208,19 @@
       "exchange": "HKEX"
     },
     {
-      "ticker": "1997.HK",
-      "name_en": "Wharf REIC",
-      "name_zh": "九龍倉置業",
-      "basis_zh": "香港商場業主對手",
-      "basis_en": "Hong Kong mall landlord rival",
-      "exchange": "HKEX"
-    },
-    {
-      "ticker": "2778.HK",
-      "name_en": "Champion REIT",
-      "name_zh": "冠君產業信託",
-      "basis_zh": "香港零售 REIT 對手",
-      "basis_en": "Hong Kong retail REIT rival",
-      "exchange": "HKEX"
-    },
-    {
       "ticker": "0778.HK",
       "name_en": "Fortune REIT",
       "name_zh": "置富產業信託",
       "basis_zh": "香港零售 REIT 對手",
       "basis_en": "Hong Kong retail REIT rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1997.HK",
+      "name_en": "Wharf REIC",
+      "name_zh": "九龍倉置業",
+      "basis_zh": "香港商場業主對手",
+      "basis_en": "Hong Kong mall landlord rival",
       "exchange": "HKEX"
     }
   ]
