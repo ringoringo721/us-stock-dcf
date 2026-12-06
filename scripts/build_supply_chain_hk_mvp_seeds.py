@@ -54,6 +54,18 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5d — innovative biotech / biologics (CXO / distributors 另批).
+BATCH5D_BIOTECH_HUBS: list[str] = [
+    "6160.HK",
+    "1801.HK",
+    "9926.HK",
+    "9995.HK",
+    "9688.HK",
+    "1530.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5D_BIOTECH_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -134,6 +146,30 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "6160.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+    "1801.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+    "9926.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+    "9995.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+    "9688.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+    "1530.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
     },
 }
 
@@ -226,13 +262,41 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5d."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -323,7 +387,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +423,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5d-biotech",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],

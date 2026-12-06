@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp",
+  "batch": "hk-mvp+batch5d-biotech",
   "hubs": [
     "0700.HK",
     "9988.HK",
@@ -12,12 +12,23 @@
     "0388.HK",
     "0883.HK",
     "1299.HK",
-    "0386.HK"
+    "0386.HK",
+    "6160.HK",
+    "1801.HK",
+    "9926.HK",
+    "9995.HK",
+    "9688.HK",
+    "1530.HK"
   ],
   "written": [
-    "9988.HK"
+    "6160.HK",
+    "1801.HK",
+    "9926.HK",
+    "9995.HK",
+    "9688.HK",
+    "1530.HK"
   ],
   "skippedExisting": [],
   "failures": [],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-06"
 }

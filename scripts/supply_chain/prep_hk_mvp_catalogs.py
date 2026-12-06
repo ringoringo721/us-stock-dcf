@@ -150,6 +150,24 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    # Batch 5d — innovative biotech hubs + CDMO/CRO/wholesale peers
+    "6160.HK": {"name_en": "BeOne Medicines", "name_zh": "百濟神州", "exchange": "HKEX"},
+    "1801.HK": {"name_en": "Innovent", "name_zh": "信達生物", "exchange": "HKEX"},
+    "9926.HK": {"name_en": "Akeso", "name_zh": "康方生物", "exchange": "HKEX"},
+    "9995.HK": {"name_en": "RemeGen", "name_zh": "榮昌生物", "exchange": "HKEX"},
+    "9688.HK": {"name_en": "Zai Lab", "name_zh": "再鼎醫藥", "exchange": "HKEX"},
+    "1530.HK": {"name_en": "3SBio", "name_zh": "三生製藥", "exchange": "HKEX"},
+    "2269.HK": {"name_en": "WuXi Biologics", "name_zh": "藥明生物", "exchange": "HKEX"},
+    "2359.HK": {"name_en": "WuXi AppTec", "name_zh": "藥明康德", "exchange": "HKEX"},
+    "1548.HK": {"name_en": "Genscript", "name_zh": "金斯瑞", "exchange": "HKEX"},
+    "2268.HK": {"name_en": "WuXi XDC", "name_zh": "藥明合聯", "exchange": "HKEX"},
+    "6821.HK": {"name_en": "Asymchem", "name_zh": "凱萊英", "exchange": "HKEX"},
+    "3759.HK": {"name_en": "Pharmaron", "name_zh": "康龍化成", "exchange": "HKEX"},
+    "3347.HK": {"name_en": "Tigermed", "name_zh": "泰格醫藥", "exchange": "HKEX"},
+    "6127.HK": {"name_en": "Joinn", "name_zh": "昭衍新藥", "exchange": "HKEX"},
+    "1099.HK": {"name_en": "Sinopharm", "name_zh": "國藥控股", "exchange": "HKEX"},
+    "2607.HK": {"name_en": "SPH", "name_zh": "上海醫藥", "exchange": "HKEX"},
+    "3320.HK": {"name_en": "CR Pharma", "name_zh": "華潤醫藥", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -240,6 +258,43 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    # Batch 5d — innovative biotech peers (not CDMO / distributors)
+    "6160.HK": [
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9688.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "1801.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1530.HK", "中國生物製藥對手", "China biopharma rival"],
+    ],
+    "9926.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9688.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "9995.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1530.HK", "中國生物製藥對手", "China biopharma rival"],
+    ],
+    "9688.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "1530.HK": [
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
     ],
 }
 
@@ -358,6 +413,49 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # External gas / chem offtakers — drop 0338 / 0934 group affiliates.
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
+    },
+    # Batch 5d — innovative biotech (external CDMO/CRO/wholesale/payers; no cross-stage dups)
+    "6160.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "1801.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9926.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9995.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9688.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "1530.HK": {
+        "tools-cdmo": ["2269.HK", "2359.HK", "1548.HK"],
+        "api": ["2268.HK", "6821.HK", "3759.HK"],
+        "clinical": ["3347.HK", "6127.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
     },
 }
 
