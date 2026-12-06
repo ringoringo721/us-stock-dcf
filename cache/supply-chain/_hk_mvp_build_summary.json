@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp+batch5k-shipping",
+  "batch": "hk-mvp+batch2-energy",
   "hubs": [
     "0700.HK",
     "9988.HK",
@@ -13,17 +13,15 @@
     "0883.HK",
     "1299.HK",
     "0386.HK",
-    "1919.HK",
-    "0316.HK",
-    "1308.HK",
-    "2510.HK"
+    "0857.HK",
+    "1088.HK",
+    "1171.HK",
+    "1898.HK",
+    "2883.HK"
   ],
   "written": [
     "3690.HK",
-    "1810.HK",
-    "0941.HK",
-    "0883.HK",
-    "0386.HK"
+    "0941.HK"
   ],
   "skippedExisting": [],
   "failures": [],
