@@ -62,7 +62,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "CNY",
       "asOf": null,
       "source": null
     },
@@ -72,7 +72,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "CNY",
       "asOf": null,
       "source": null
     },
@@ -82,7 +82,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "CNY",
       "asOf": null,
       "source": null
     },
@@ -92,7 +92,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "CNY",
       "asOf": null,
       "source": null
     },
@@ -102,7 +102,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "CNY",
       "asOf": null,
       "source": null
     },
@@ -136,16 +136,6 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "2618.HK": {
-      "ticker": "2618.HK",
-      "price": 9.94,
-      "previousClose": 9.8,
-      "changePct": 1.429,
-      "mcap": 60897.5,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "1919.HK": {
       "ticker": "1919.HK",
       "price": 17.68,
@@ -164,6 +154,16 @@
       "mcap": 104933.3,
       "currency": "HKD",
       "asOf": "2026-10-30",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "1138.HK": {
+      "ticker": "1138.HK",
+      "price": 14.62,
+      "previousClose": 15.05,
+      "changePct": -2.857,
+      "mcap": 101426.1,
+      "currency": "HKD",
+      "asOf": "2026-11-19",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "1211.HK": {

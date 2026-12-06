@@ -177,14 +177,6 @@
       "summary_en": "Industrial and ocean logistics for cells/packs — not parcel express.",
       "players": [
         {
-          "ticker": "2618.HK",
-          "name_en": "JD Logistics",
-          "name_zh": "京東物流",
-          "role_zh": "京東物流：電池成品物流代表性玩家",
-          "role_en": "JD Logistics: representative player in Finished-battery logistics",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "1919.HK",
           "name_en": "COSCO Shipping Holdings",
           "name_zh": "中遠海控",
@@ -198,6 +190,14 @@
           "name_zh": "東方海外",
           "role_zh": "東方海外：電池成品物流代表性玩家",
           "role_en": "OOIL: representative player in Finished-battery logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1138.HK",
+          "name_en": "COSCO Shipping Energy",
+          "name_zh": "中遠海能",
+          "role_zh": "中遠海能：電池成品物流代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in Finished-battery logistics",
           "exchange": "HKEX"
         }
       ]

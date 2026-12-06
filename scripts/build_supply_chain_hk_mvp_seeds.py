@@ -63,7 +63,16 @@ BATCH5J_AUTO_BATTERY_HUBS: list[str] = [
     "0175.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5J_AUTO_BATTERY_HUBS]))
+# Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
+BATCH2_ENERGY_HUBS: list[str] = [
+    "0857.HK",
+    "1088.HK",
+    "1171.HK",
+    "1898.HK",
+    "2883.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
