@@ -23,109 +23,115 @@
     "id": "china-ev-battery-v1",
     "label_zh": "中國動力電池價值鏈",
     "label_en": "China EV battery value chain",
-    "description_zh": "上游礦產／材料 → 製程設備 → 電芯輔材 → 整車 OEM 客戶 → 物流；同業電池只列對手。",
-    "description_en": "Mining/materials → equipment → cell materials → auto OEM customers → logistics; peer batteries on rival arc."
+    "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流；同業電池只列對手。",
+    "description_en": "Li/Ni/Co materials → cell process equipment → separator/electrolyte/anode → auto OEM customers → finished-battery logistics; peer batteries on rival arc."
   },
   "stages": [
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "上游礦產／材料",
-      "label_en": "Upstream mining / materials",
-      "summary_zh": "鋰鎳等電池金屬與材料。",
-      "summary_en": "Battery metals and materials.",
+      "label_zh": "鋰鎳鈷材料",
+      "label_en": "Li / Ni / Co materials",
+      "summary_zh": "鋰鹽、鎳／鈷礦冶與電池級金屬材料（非煤炭）。",
+      "summary_en": "Lithium salts and Ni/Co battery metals — not coal miners.",
       "players": [
         {
-          "ticker": "2899.HK",
-          "name_en": "Zijin Mining",
-          "name_zh": "紫金礦業",
-          "role_zh": "紫金礦業：上游礦產／材料代表性玩家",
-          "role_en": "Zijin Mining: representative player in Upstream mining / materials",
+          "ticker": "1772.HK",
+          "name_en": "Ganfeng Lithium",
+          "name_zh": "贛鋒鋰業",
+          "role_zh": "贛鋒鋰業：鋰鎳鈷材料代表性玩家",
+          "role_en": "Ganfeng Lithium: representative player in Li / Ni / Co materials",
           "exchange": "HKEX"
         },
         {
-          "ticker": "3800.HK",
-          "name_en": "GCL Technology",
-          "name_zh": "協鑫科技",
-          "role_zh": "協鑫科技：上游礦產／材料代表性玩家",
-          "role_en": "GCL Technology: representative player in Upstream mining / materials",
+          "ticker": "3993.HK",
+          "name_en": "CMOC",
+          "name_zh": "洛陽鉬業",
+          "role_zh": "洛陽鉬業：鋰鎳鈷材料代表性玩家",
+          "role_en": "CMOC: representative player in Li / Ni / Co materials",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1088.HK",
-          "name_en": "China Shenhua",
-          "name_zh": "中國神華",
-          "role_zh": "中國神華：上游礦產／材料代表性玩家",
-          "role_en": "China Shenhua: representative player in Upstream mining / materials",
-          "exchange": "HKEX"
+          "ticker": "ALB",
+          "name_en": "Albemarle",
+          "name_zh": "Albemarle",
+          "role_zh": "Albemarle：鋰鎳鈷材料代表性玩家",
+          "role_en": "Albemarle: representative player in Li / Ni / Co materials",
+          "exchange": "NYSE"
         }
       ]
     },
     {
       "id": "equipment",
       "order": 2,
-      "label_zh": "製程設備",
-      "label_en": "Process equipment",
-      "summary_zh": "電芯製造與封裝設備。",
-      "summary_en": "Cell manufacturing and packaging tools.",
+      "label_zh": "電芯製程設備",
+      "label_en": "Cell process equipment",
+      "summary_zh": "塗布、捲繞、化成等電芯產線設備（非晶圓廠微影工具）。",
+      "summary_en": "Coating, winding, formation lines — not wafer-fab lithography tools.",
       "players": [
         {
-          "ticker": "0522.HK",
-          "name_en": "ASMPT",
-          "name_zh": "ASMPT",
-          "role_zh": "ASMPT：製程設備代表性玩家",
-          "role_en": "ASMPT: representative player in Process equipment",
-          "exchange": "HKEX"
+          "ticker": "300450.SZ",
+          "name_en": "Wuxi Lead",
+          "name_zh": "先導智能",
+          "role_zh": "先導智能：電芯製程設備代表性玩家",
+          "role_en": "Wuxi Lead: representative player in Cell process equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
         },
         {
-          "ticker": "AMAT",
-          "name_en": "Applied Materials",
-          "name_zh": "應用材料",
-          "role_zh": "應用材料：製程設備代表性玩家",
-          "role_en": "Applied Materials: representative player in Process equipment",
-          "exchange": "NASDAQ"
+          "ticker": "688006.SS",
+          "name_en": "Hangke Technology",
+          "name_zh": "杭可科技",
+          "role_zh": "杭可科技：電芯製程設備代表性玩家",
+          "role_en": "Hangke Technology: representative player in Cell process equipment",
+          "exchange": "SSE",
+          "listedInApp": false
         },
         {
-          "ticker": "ASML",
-          "name_en": "ASML",
-          "name_zh": "ASML",
-          "role_zh": "ASML：製程設備代表性玩家",
-          "role_en": "ASML: representative player in Process equipment",
-          "exchange": "NASDAQ"
+          "ticker": "300124.SZ",
+          "name_en": "Inovance",
+          "name_zh": "匯川技術",
+          "role_zh": "匯川技術：電芯製程設備代表性玩家",
+          "role_en": "Inovance: representative player in Cell process equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
         }
       ]
     },
     {
       "id": "cell-materials",
       "order": 3,
-      "label_zh": "電芯輔材／化學",
-      "label_en": "Cell materials / chemicals",
-      "summary_zh": "隔膜、電解液與化工輔材鄰近。",
-      "summary_en": "Separator, electrolyte, chem adjacency.",
+      "label_zh": "隔膜／電解液／負極",
+      "label_en": "Separator / electrolyte / anode",
+      "summary_zh": "隔膜、電解液與負極材料供應商。",
+      "summary_en": "Separator, electrolyte, and anode-material suppliers.",
       "players": [
         {
-          "ticker": "0386.HK",
-          "name_en": "Sinopec",
-          "name_zh": "中石化",
-          "role_zh": "中石化：電芯輔材／化學代表性玩家",
-          "role_en": "Sinopec: representative player in Cell materials / chemicals",
-          "exchange": "HKEX"
+          "ticker": "002812.SZ",
+          "name_en": "Enjie",
+          "name_zh": "恩捷股份",
+          "role_zh": "恩捷股份：隔膜／電解液／負極代表性玩家",
+          "role_en": "Enjie: representative player in Separator / electrolyte / anode",
+          "exchange": "SZSE",
+          "listedInApp": false
         },
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：電芯輔材／化學代表性玩家",
-          "role_en": "ENN Energy: representative player in Cell materials / chemicals",
-          "exchange": "HKEX"
+          "ticker": "002709.SZ",
+          "name_en": "Tinci Materials",
+          "name_zh": "天賜材料",
+          "role_zh": "天賜材料：隔膜／電解液／負極代表性玩家",
+          "role_en": "Tinci Materials: representative player in Separator / electrolyte / anode",
+          "exchange": "SZSE",
+          "listedInApp": false
         },
         {
-          "ticker": "0868.HK",
-          "name_en": "Xinyi Glass",
-          "name_zh": "信義玻璃",
-          "role_zh": "信義玻璃：電芯輔材／化學代表性玩家",
-          "role_en": "Xinyi Glass: representative player in Cell materials / chemicals",
-          "exchange": "HKEX"
+          "ticker": "603659.SS",
+          "name_en": "Putailai",
+          "name_zh": "璞泰來",
+          "role_zh": "璞泰來：隔膜／電解液／負極代表性玩家",
+          "role_en": "Putailai: representative player in Separator / electrolyte / anode",
+          "exchange": "SSE",
+          "listedInApp": false
         }
       ]
     },
@@ -166,33 +172,33 @@
     {
       "id": "logistics",
       "order": 5,
-      "label_zh": "物流配送",
-      "label_en": "Logistics",
-      "summary_zh": "電池成品物流。",
-      "summary_en": "Finished-battery logistics.",
+      "label_zh": "電池成品物流",
+      "label_en": "Finished-battery logistics",
+      "summary_zh": "電芯／電池包的工業與海運物流（非快遞包裹）。",
+      "summary_en": "Industrial and ocean logistics for cells/packs — not parcel express.",
       "players": [
         {
-          "ticker": "2057.HK",
-          "name_en": "ZTO Express",
-          "name_zh": "中通快遞",
-          "role_zh": "中通快遞：物流配送代表性玩家",
-          "role_en": "ZTO Express: representative player in Logistics",
+          "ticker": "2618.HK",
+          "name_en": "JD Logistics",
+          "name_zh": "京東物流",
+          "role_zh": "京東物流：電池成品物流代表性玩家",
+          "role_en": "JD Logistics: representative player in Finished-battery logistics",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1519.HK",
-          "name_en": "J&T Express",
-          "name_zh": "極兔速遞",
-          "role_zh": "極兔速遞：物流配送代表性玩家",
-          "role_en": "J&T Express: representative player in Logistics",
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：電池成品物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Finished-battery logistics",
           "exchange": "HKEX"
         },
         {
           "ticker": "0316.HK",
           "name_en": "OOIL",
           "name_zh": "東方海外",
-          "role_zh": "東方海外：物流配送代表性玩家",
-          "role_en": "OOIL: representative player in Logistics",
+          "role_zh": "東方海外：電池成品物流代表性玩家",
+          "role_en": "OOIL: representative player in Finished-battery logistics",
           "exchange": "HKEX"
         }
       ]
@@ -210,7 +216,7 @@
     {
       "ticker": "006400.KS",
       "name_en": "Samsung SDI",
-      "name_zh": "三星ＳＤＩ",
+      "name_zh": "三星SDI",
       "basis_zh": "全球動力電池對手",
       "basis_en": "Global EV battery rival",
       "exchange": "KRX",
@@ -219,7 +225,7 @@
     {
       "ticker": "373220.KS",
       "name_en": "LG Energy Solution",
-      "name_zh": "ＬＧ新能源",
+      "name_zh": "LG新能源",
       "basis_zh": "全球動力電池對手",
       "basis_en": "Global EV battery rival",
       "exchange": "KRX",

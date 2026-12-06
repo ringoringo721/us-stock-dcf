@@ -179,8 +179,8 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
     },
     "3750.HK": {
-        "description_zh": "上游礦產／材料 → 製程設備 → 電芯輔材 → 整車 OEM 客戶 → 物流；同業電池只列對手。",
-        "description_en": "Mining/materials → equipment → cell materials → auto OEM customers → logistics; peer batteries on rival arc.",
+        "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流；同業電池只列對手。",
+        "description_en": "Li/Ni/Co materials → cell process equipment → separator/electrolyte/anode → auto OEM customers → finished-battery logistics; peer batteries on rival arc.",
     },
     "2015.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",

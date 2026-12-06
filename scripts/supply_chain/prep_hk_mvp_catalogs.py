@@ -75,9 +75,18 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1958.HK": {"name_en": "BAIC Motor", "name_zh": "北京汽車", "exchange": "HKEX"},
     "9863.HK": {"name_en": "Leapmotor", "name_zh": "零跑汽車", "exchange": "HKEX"},
     "3750.HK": {"name_en": "CATL", "name_zh": "寧德時代", "exchange": "HKEX"},
-    "006400.KS": {"name_en": "Samsung SDI", "name_zh": "三星ＳＤＩ", "exchange": "KRX"},
-    "373220.KS": {"name_en": "LG Energy Solution", "name_zh": "ＬＧ新能源", "exchange": "KRX"},
+    "006400.KS": {"name_en": "Samsung SDI", "name_zh": "三星SDI", "exchange": "KRX"},
+    "373220.KS": {"name_en": "LG Energy Solution", "name_zh": "LG新能源", "exchange": "KRX"},
     "6752.T": {"name_en": "Panasonic", "name_zh": "松下", "exchange": "TSE"},
+    # Battery SC — Li/Ni/Co materials, cell equipment, separator/electrolyte/anode
+    "1772.HK": {"name_en": "Ganfeng Lithium", "name_zh": "贛鋒鋰業", "exchange": "HKEX"},
+    "3993.HK": {"name_en": "CMOC", "name_zh": "洛陽鉬業", "exchange": "HKEX"},
+    "300450.SZ": {"name_en": "Wuxi Lead", "name_zh": "先導智能", "exchange": "SZSE"},
+    "688006.SS": {"name_en": "Hangke Technology", "name_zh": "杭可科技", "exchange": "SSE"},
+    "300124.SZ": {"name_en": "Inovance", "name_zh": "匯川技術", "exchange": "SZSE"},
+    "002812.SZ": {"name_en": "Enjie", "name_zh": "恩捷股份", "exchange": "SZSE"},
+    "002709.SZ": {"name_en": "Tinci Materials", "name_zh": "天賜材料", "exchange": "SZSE"},
+    "603659.SS": {"name_en": "Putailai", "name_zh": "璞泰來", "exchange": "SSE"},
     "3800.HK": {"name_en": "GCL Technology", "name_zh": "協鑫科技", "exchange": "HKEX"},
     # Logistics / brands
     "2057.HK": {"name_en": "ZTO Express", "name_zh": "中通快遞", "exchange": "HKEX"},
@@ -398,13 +407,13 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
-    # Batch 5j — CATL battery
+    # Batch 5j — CATL battery (true Li/Ni/Co → cell equipment → separator/electrolyte/anode)
     "3750.HK": {
-        "materials": ["2899.HK", "3800.HK", "1088.HK"],
-        "equipment": ["0522.HK", "AMAT", "ASML"],
-        "cell-materials": ["0386.HK", "2688.HK", "0868.HK"],
+        "materials": ["1772.HK", "3993.HK", "ALB"],
+        "equipment": ["300450.SZ", "688006.SS", "300124.SZ"],
+        "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
-        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+        "logistics": ["2618.HK", "1919.HK", "0316.HK"],
     },
     # Batch 5j — EV / auto OEMs
     "2015.HK": {
@@ -438,11 +447,11 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 }
 
 CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
-        "materials": ["2899.HK", "3800.HK", "1088.HK"],
-        "equipment": ["0522.HK", "AMAT", "ASML"],
-        "cell-materials": ["0386.HK", "2688.HK", "0868.HK"],
+        "materials": ["1772.HK", "3993.HK", "ALB"],
+        "equipment": ["300450.SZ", "688006.SS", "300124.SZ"],
+        "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
-        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+        "logistics": ["2618.HK", "1919.HK", "0316.HK"],
 }
 
 

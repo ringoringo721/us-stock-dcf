@@ -710,14 +710,14 @@ MODELS: dict[str, dict] = {
     "china-ev-battery-v1": {
         "label_zh": "中國動力電池價值鏈",
         "label_en": "China EV battery value chain",
-        "description_zh": "上游礦產／材料 → 製程設備 → 電芯輔材 → 整車 OEM 客戶 → 物流。同業電池只列對手。",
-        "description_en": "Upstream mining/materials → process equipment → cell materials → auto OEM customers → logistics. Peer battery makers on rival arc.",
+        "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流。同業電池只列對手。",
+        "description_en": "Li/Ni/Co materials → cell process equipment → separator/electrolyte/anode → auto OEM customers → finished-battery logistics. Peer battery makers on rival arc.",
         "stages": [
-            {"id": "materials", "order": 1, "label_zh": "上游礦產／材料", "label_en": "Upstream mining / materials", "summary_zh": "鋰鎳等電池金屬與材料。", "summary_en": "Battery metals and materials."},
-            {"id": "equipment", "order": 2, "label_zh": "製程設備", "label_en": "Process equipment", "summary_zh": "電芯製造與封裝設備。", "summary_en": "Cell manufacturing and packaging tools."},
-            {"id": "cell-materials", "order": 3, "label_zh": "電芯輔材／化學", "label_en": "Cell materials / chemicals", "summary_zh": "隔膜、電解液與化工輔材鄰近。", "summary_en": "Separator, electrolyte, chem adjacency."},
+            {"id": "materials", "order": 1, "label_zh": "鋰鎳鈷材料", "label_en": "Li / Ni / Co materials", "summary_zh": "鋰鹽、鎳／鈷礦冶與電池級金屬材料（非煤炭）。", "summary_en": "Lithium salts and Ni/Co battery metals — not coal miners."},
+            {"id": "equipment", "order": 2, "label_zh": "電芯製程設備", "label_en": "Cell process equipment", "summary_zh": "塗布、捲繞、化成等電芯產線設備（非晶圓廠微影工具）。", "summary_en": "Coating, winding, formation lines — not wafer-fab lithography tools."},
+            {"id": "cell-materials", "order": 3, "label_zh": "隔膜／電解液／負極", "label_en": "Separator / electrolyte / anode", "summary_zh": "隔膜、電解液與負極材料供應商。", "summary_en": "Separator, electrolyte, and anode-material suppliers."},
             {"id": "customers", "order": 4, "label_zh": "整車 OEM 客戶", "label_en": "Auto OEM customers", "summary_zh": "電動車／整車電池委託方。", "summary_en": "EV / auto battery principals."},
-            {"id": "logistics", "order": 5, "label_zh": "物流配送", "label_en": "Logistics", "summary_zh": "電池成品物流。", "summary_en": "Finished-battery logistics."},
+            {"id": "logistics", "order": 5, "label_zh": "電池成品物流", "label_en": "Finished-battery logistics", "summary_zh": "電芯／電池包的工業與海運物流（非快遞包裹）。", "summary_en": "Industrial and ocean logistics for cells/packs — not parcel express."},
         ],
     },
     "auto-oem-v1": {
