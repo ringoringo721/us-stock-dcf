@@ -5666,5 +5666,32 @@
       "0189.HK",
       "1866.HK"
     ]
+  },
+  "china-container-shipping-v1": {
+    "shipbuilding": [
+      "600150.SS",
+      "600685.SS",
+      "BS6.SI"
+    ],
+    "bunker-fuel": [
+      "0386.HK",
+      "0857.HK",
+      "0883.HK"
+    ],
+    "ports": [
+      "0144.HK",
+      "6198.HK",
+      "2880.HK"
+    ],
+    "inland-logistics": [
+      "6936.HK",
+      "0598.HK",
+      "2618.HK"
+    ],
+    "shippers": [
+      "9988.HK",
+      "9618.HK",
+      "1810.HK"
+    ]
   }
 }
