@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "2883.HK",
+  "name_en": "COSL",
+  "name_zh": "中海油服",
+  "updatedAt": "2026-12-06",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK MVP hub curated seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "oilfield-services-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK MVP)",
+      "HKEX listings + hk_market_dcf.json hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md MVP hubs"
+    ]
+  },
+  "model": {
+    "id": "oilfield-services-v1",
+    "label_zh": "油服價值鏈",
+    "label_en": "Oilfield services value chain",
+    "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
+    "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "動力／重機裝備",
+      "label_en": "Power / heavy equipment",
+      "summary_zh": "動力電氣與重機裝備供應（非鑽完井井口油服裝備名單）。",
+      "summary_en": "Power-electrical and heavy-machinery OEMs — not drill/wellhead OFS gear pads.",
+      "players": [
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：動力／重機裝備代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Power / heavy equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2727.HK",
+          "name_en": "Shanghai Electric",
+          "name_zh": "上海電氣",
+          "role_zh": "上海電氣：動力／重機裝備代表性玩家",
+          "role_en": "Shanghai Electric: representative player in Power / heavy equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：動力／重機裝備代表性玩家",
+          "role_en": "Zoomlion: representative player in Power / heavy equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "order": 2,
+      "label_zh": "專項工程／承包",
+      "label_en": "Project EPC / contractors",
+      "summary_zh": "鐵建／交建／建築等專項工程承包（油服同業留在對手弧）。",
+      "summary_en": "Rail/CCC/construction EPC — OFS peers stay on the rival arc.",
+      "players": [
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：專項工程／承包代表性玩家",
+          "role_en": "China Railway Group: representative player in Project EPC / contractors",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：專項工程／承包代表性玩家",
+          "role_en": "CCCC: representative player in Project EPC / contractors",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：專項工程／承包代表性玩家",
+          "role_en": "CSCI: representative player in Project EPC / contractors",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "upstream",
+      "order": 3,
+      "label_zh": "上游油氣客戶",
+      "label_en": "Upstream E&P customers",
+      "summary_zh": "綜合油氣／E&P 客戶需求方（非油服同業）。",
+      "summary_en": "Integrated oil / E&P demand customers — not OFS peers.",
+      "players": [
+        {
+          "ticker": "0883.HK",
+          "name_en": "CNOOC",
+          "name_zh": "中海油",
+          "role_zh": "中海油：上游油氣客戶代表性玩家",
+          "role_en": "CNOOC: representative player in Upstream E&P customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0857.HK",
+          "name_en": "PetroChina",
+          "name_zh": "中國石油",
+          "role_zh": "中國石油：上游油氣客戶代表性玩家",
+          "role_en": "PetroChina: representative player in Upstream E&P customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0386.HK",
+          "name_en": "Sinopec",
+          "name_zh": "中石化",
+          "role_zh": "中石化：上游油氣客戶代表性玩家",
+          "role_en": "Sinopec: representative player in Upstream E&P customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "midstream",
+      "order": 4,
+      "label_zh": "港口／海運夥伴",
+      "label_en": "Port / marine shipping partners",
+      "summary_zh": "油運、集運與港口物流夥伴（非管線／LNG 營運商墊）。",
+      "summary_en": "Tanker, container, and port logistics partners — not pipeline/LNG operator pads.",
+      "players": [
+        {
+          "ticker": "1138.HK",
+          "name_en": "COSCO Shipping Energy",
+          "name_zh": "中遠海能",
+          "role_zh": "中遠海能：港口／海運夥伴代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in Port / marine shipping partners",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：港口／海運夥伴代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Port / marine shipping partners",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：港口／海運夥伴代表性玩家",
+          "role_en": "CMPort: representative player in Port / marine shipping partners",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 5,
+      "label_zh": "電／核電／航煤客戶",
+      "label_en": "Power / nuclear / jet-fuel customers",
+      "summary_zh": "電力、核電與航空燃料／能源下游客戶（非綜油煉廠客戶墊）。",
+      "summary_en": "Utility, nuclear, and airline fuel/energy offtakers — not IOC/refiner customer pads.",
+      "players": [
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP Holdings",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：電／核電／航煤客戶代表性玩家",
+          "role_en": "CLP Holdings: representative player in Power / nuclear / jet-fuel customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1816.HK",
+          "name_en": "CGN Power",
+          "name_zh": "中廣核電力",
+          "role_zh": "中廣核電力：電／核電／航煤客戶代表性玩家",
+          "role_en": "CGN Power: representative player in Power / nuclear / jet-fuel customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0293.HK",
+          "name_en": "Cathay Pacific",
+          "name_zh": "國泰航空",
+          "role_zh": "國泰航空：電／核電／航煤客戶代表性玩家",
+          "role_en": "Cathay Pacific: representative player in Power / nuclear / jet-fuel customers",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "3337.HK",
+      "name_en": "Anton Oilfield",
+      "name_zh": "安東油田",
+      "basis_zh": "中國油服對手",
+      "basis_en": "China oilfield services rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1033.HK",
+      "name_en": "Sinopec Oilfield Service",
+      "name_zh": "中石化油服",
+      "basis_zh": "中國油服對手",
+      "basis_en": "China oilfield services rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "SLB",
+      "name_en": "SLB",
+      "name_zh": "斯倫貝謝",
+      "basis_zh": "全球油服對手",
+      "basis_en": "Global oilfield services rival",
+      "exchange": "NYSE"
+    }
+  ]
+}
