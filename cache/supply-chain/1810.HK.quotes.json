@@ -1,7 +1,7 @@
 {
   "version": 1,
   "ticker": "1810.HK",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "basis": "lastTradingDayCloseVsPriorClose",
   "notes_en": "changePct from last two EOD closes in price_charts when present; mcap from HK/US universe overlays (HKD millions for .HK, USD millions for US). Missing stays null. No live FMP per pageview.",
   "notes_zh": "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫（.HK 為百萬港元，美股為百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
@@ -16,26 +16,6 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0981.HK": {
-      "ticker": "0981.HK",
-      "price": 42.6,
-      "previousClose": 44.96,
-      "changePct": -5.249,
-      "mcap": 431034.2,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "1347.HK": {
-      "ticker": "1347.HK",
-      "price": 61.25,
-      "previousClose": 64.6,
-      "changePct": -5.186,
-      "mcap": 118409.6,
-      "currency": "HKD",
-      "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
     "2899.HK": {
       "ticker": "2899.HK",
       "price": 27.56,
@@ -46,14 +26,44 @@
       "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
+    "0868.HK": {
+      "ticker": "0868.HK",
+      "price": 8.03,
+      "previousClose": 7.92,
+      "changePct": 1.389,
+      "mcap": 35618.6,
+      "currency": "HKD",
+      "asOf": "2026-10-30",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "1378.HK": {
+      "ticker": "1378.HK",
+      "price": 20.12,
+      "previousClose": 19.86,
+      "changePct": 1.309,
+      "mcap": 197762.7,
+      "currency": "HKD",
+      "asOf": "2026-10-30",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
     "TSM": {
       "ticker": "TSM",
-      "price": 398.73,
-      "previousClose": 405.49,
-      "changePct": -1.667,
-      "mcap": 1947212.1,
+      "price": 358.41,
+      "previousClose": 376.05,
+      "changePct": -4.691,
+      "mcap": 1858886.3,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-12-04",
+      "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "0981.HK": {
+      "ticker": "0981.HK",
+      "price": 42.6,
+      "previousClose": 44.96,
+      "changePct": -5.249,
+      "mcap": 431034.2,
+      "currency": "HKD",
+      "asOf": "2026-10-30",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "2382.HK": {
@@ -64,16 +74,6 @@
       "mcap": 68210.1,
       "currency": "HKD",
       "asOf": "2026-10-30",
-      "source": "FMP historical-price-eod via cache/price_charts"
-    },
-    "2018.HK": {
-      "ticker": "2018.HK",
-      "price": 37.64,
-      "previousClose": 38.02,
-      "changePct": -0.999,
-      "mcap": 43564.2,
-      "currency": "HKD",
-      "asOf": "2026-11-06",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "2317.TW": {
@@ -128,12 +128,12 @@
     },
     "0144.HK": {
       "ticker": "0144.HK",
-      "price": 16.89,
-      "previousClose": 16.97,
-      "changePct": -0.471,
-      "mcap": 70904.4,
+      "price": 17.49,
+      "previousClose": 17.37,
+      "changePct": 0.691,
+      "mcap": 73423.2,
       "currency": "HKD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-12-01",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0762.HK": {
@@ -168,12 +168,12 @@
     },
     "AAPL": {
       "ticker": "AAPL",
-      "price": 356.27,
-      "previousClose": 354.88,
-      "changePct": 0.392,
-      "mcap": 4996616.3,
+      "price": 345.87,
+      "previousClose": 346.85,
+      "changePct": -0.283,
+      "mcap": 5026252.0,
       "currency": "USD",
-      "asOf": "2026-11-13",
+      "asOf": "2026-12-04",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "005930.KS": {

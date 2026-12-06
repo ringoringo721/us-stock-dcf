@@ -3,7 +3,7 @@
   "ticker": "0941.HK",
   "name_en": "China Mobile",
   "name_zh": "中國移動",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -52,11 +52,11 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "0522.HK",
-          "name_en": "ASMPT",
-          "name_zh": "ASMPT",
-          "role_zh": "ASMPT：網路設備／無線基礎設施代表性玩家",
-          "role_en": "ASMPT: representative player in Network equipment / RAN",
+          "ticker": "6869.HK",
+          "name_en": "YOFC",
+          "name_zh": "長飛光纖",
+          "role_zh": "長飛光纖：網路設備／無線基礎設施代表性玩家",
+          "role_en": "YOFC: representative player in Network equipment / RAN",
           "exchange": "HKEX"
         }
       ]
@@ -120,11 +120,11 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "2018.HK",
-          "name_en": "AAC Technologies",
-          "name_zh": "瑞聲科技",
-          "role_zh": "瑞聲科技：終端裝置／OEM代表性玩家",
-          "role_en": "AAC Technologies: representative player in Handsets / OEMs",
+          "ticker": "1070.HK",
+          "name_en": "TCL Electronics",
+          "name_zh": "TCL電子",
+          "role_zh": "TCL電子：終端裝置／OEM代表性玩家",
+          "role_en": "TCL Electronics: representative player in Handsets / OEMs",
           "exchange": "HKEX"
         }
       ]
