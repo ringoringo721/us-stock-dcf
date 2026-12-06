@@ -54,23 +54,16 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
-# Batch 1 — ≥HKD 100B mega banks missing seeds (skip 0005 already in HUBS).
-BATCH1_BANK_HUBS: list[str] = [
-    "1398.HK",
-    "3988.HK",
-    "0939.HK",
-    "1288.HK",
-    "3968.HK",
-    "3328.HK",
-    "1658.HK",
-    "2388.HK",
-    "0998.HK",
-    "2888.HK",
-    "6818.HK",
-    "1988.HK",
+# Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
+BATCH2_ENERGY_HUBS: list[str] = [
+    "0857.HK",
+    "1088.HK",
+    "1171.HK",
+    "1898.HK",
+    "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -118,12 +111,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_zh": "海上原油外輸與集裝箱／油輪船東（非把自身 E&P 再畫成上游階段）。",
             "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
         },
-        "refining": {
-            "label_zh": "煉化／化工下游客戶",
-            "label_en": "Refining / chem offtakers",
-            "summary_zh": "獨立特化／化肥 offtaker（非中石油系燃氣、非中石化系附屬煉廠）。",
-            "summary_en": "Independent specialty-chem/fertiliser offtakers — not PetroChina gas or Sinopec-group plants.",
-        },
     },
     "0386.HK": {
         "upstream": {
@@ -133,26 +120,18 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
         },
         "refining": {
-            "label_zh": "化工下游客戶",
-            "label_en": "Chem downstream customers",
-            "summary_zh": "外部特化／化肥銷售客戶（與燃氣零售段分開；非集團附屬煉廠／中石油系燃氣）。",
-            "summary_en": "External specialty-chem/fertiliser offtakers — distinct from retail gas; not group plants or PetroChina gas.",
+            "label_zh": "化工／燃氣下游客戶",
+            "label_en": "Chem / gas downstream customers",
+            "summary_zh": "外部燃氣／化工銷售客戶（非上海石化／冠德等集團附屬煉廠）。",
+            "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
         },
     },
-    "1810.HK": {
-        "materials": {
-            "label_zh": "關鍵材料／金屬玻璃",
-            "label_en": "Key materials / metals & glass",
-            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
-            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
-        },
-    },
-    "3690.HK": {
-        "fleet": {
-            "label_zh": "兩輪／運力設備／充電",
-            "label_en": "Two-wheel / fleet gear / charging",
-            "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
-            "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
+    "2883.HK": {
+        "services": {
+            "label_zh": "專項工程／承包",
+            "label_en": "Project EPC / contractors",
+            "summary_zh": "鐵建／交建／建築等專項工程承包（油服同業留在對手弧）。",
+            "summary_en": "Rail/CCC/construction EPC — OFS peers stay on the rival arc.",
         },
     },
 }
@@ -168,12 +147,32 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
     },
     "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／燃氣客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/gas customers → retail energy.",
     },
     "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "0857.HK": {
+        "description_zh": "外部油服 → 第三方中游 → 特化／化肥夥伴 → 工程裝備 → 電／航煤客戶；同業油氣／煤只列對手。",
+        "description_en": "External OFS → third-party midstream → specialty-chem/fertiliser → engineering gear → power/jet customers; peer oil/coal on rival arc.",
+    },
+    "1088.HK": {
+        "description_zh": "礦機／軌交裝備 → 鐵運／港口物流 → 電力下游客戶 → 煤化工客戶；同業煤礦只列對手。",
+        "description_en": "Mine/rail equipment → rail/port logistics → power offtake → coal-chem customers; peer miners on rival arc.",
+    },
+    "1171.HK": {
+        "description_zh": "礦機／軌交裝備 → 鐵運／港口物流 → 電力下游客戶 → 煤化工客戶；同業煤礦只列對手。",
+        "description_en": "Mine/rail equipment → rail/port logistics → power offtake → coal-chem customers; peer miners on rival arc.",
+    },
+    "1898.HK": {
+        "description_zh": "礦機／軌交裝備 → 鐵運／港口物流 → 電力下游客戶 → 煤化工客戶；同業煤礦只列對手。",
+        "description_en": "Mine/rail equipment → rail/port logistics → power offtake → coal-chem customers; peer miners on rival arc.",
+    },
+    "2883.HK": {
+        "description_zh": "油田／動力裝備 → 專項工程承包 → 上游油氣客戶 → 中游港口船運 → 電／航煤客戶；油服同業只列對手。",
+        "description_en": "OFS/power equipment → project EPC → upstream oil customers → midstream ports → power/jet customers; OFS peers on rival arc.",
     },
 }
 
@@ -218,18 +217,18 @@ def patch_seed_source(seed: dict) -> dict:
     src = dict(seed.get("source") or {})
     src["type"] = "curated"
     src["basis"] = (
-        "Industry value-chain template + curated product/market rivals for HK SC hubs "
-        "(MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list "
-        "counters on HK pages. Preview-before-merge."
+        "Industry value-chain template + curated product/market rivals for HK MVP hubs "
+        "(trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. "
+        "Preview-before-merge."
     )
     src["notes_zh"] = traditionalize(
-        "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
+        "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
         "未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。"
         "若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。"
         "競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。"
     )
     src["notes_en"] = (
-        "HK curated supply-chain seed (industry value-chain template + curated rivals). "
+        "HK MVP hub curated seed (industry value-chain template + curated rivals). "
         "No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, "
         "stage players and rivals prefer CN/HK/regional listings — not US-company dumps. "
         "Competitors follow true product/market rivalry (AAPL lesson)."
@@ -242,10 +241,10 @@ def patch_seed_source(seed: dict) -> dict:
         "prefer .HK; China-facing hubs are not US-node dumps."
     )
     refs = [
-        "Industry model via TICKER_MODEL (HK SC)",
-        "HKEX listings + hk_market_dcf.json / expansion hub rows",
+        "Industry model via TICKER_MODEL (HK MVP)",
+        "HKEX listings + hk_market_dcf.json hub rows",
         "AAPL curated seed shape (schema reference)",
-        "docs/hk-supply-chain-plan.md + HK BM-first cascade",
+        "docs/hk-supply-chain-plan.md MVP hubs",
     ]
     src["references"] = refs
     seed["source"] = src
@@ -267,6 +266,7 @@ def patch_quotes(pack: dict) -> dict:
 
 
 def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
     exp_path = ROOT / "hkex_expansion_data.js"
     if not exp_path.exists():
         return {}
@@ -275,34 +275,30 @@ def _load_expansion_stocks() -> dict[str, dict]:
     end = text.rfind("}")
     if start < 0 or end <= start:
         return {}
-    return (json.loads(text[start : end + 1]).get("stocks") or {})
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
 
 
-def load_hub_rows(hubs: list[str] | None = None) -> dict[str, dict]:
-    """Load hub fundamentals from hk_market_dcf, else expansion + hkex_universe."""
-    targets = hubs or ALL_HK_SC_HUBS
+def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 2."""
     core = load_json(HK_MARKET_PATH)
-    exp = _load_expansion_stocks()
-    uni = {
-        (s.get("ticker") or "").strip().upper(): s
-        for s in (load_json(HK_UNIVERSE_PATH).get("stocks") or [])
-        if s.get("ticker")
-    }
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in targets:
-        s = dict(core.get(t) or {})
+    for t in ALL_HK_SC_HUBS:
+        s = core.get(t) or {}
         if not s:
-            e = dict(exp.get(t) or {})
-            u = uni.get(t) or {}
-            if not e and not u:
-                raise SystemExit(f"Missing hub fundamentals for {t} (core/expansion/universe)")
+            exp = expansion.get(t) or {}
+            if not exp:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
             s = {
-                "sector": e.get("sector") or u.get("sector") or "",
-                "industry": e.get("industry") or u.get("industry") or "",
-                "company_name": e.get("company_name") or e.get("name") or u.get("name_en") or t,
-                "name_en": u.get("name_en") or e.get("company_name") or e.get("name") or t,
-                "name_zh": u.get("name_zh") or e.get("name_zh") or u.get("name") or t,
-                "mcap": e.get("mcap"),
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
             }
         rows[t] = {
             "ticker": t,
@@ -336,10 +332,17 @@ def build_universe_tickers_and_mcap() -> tuple[set[str], dict[str, float | None]
             mcap[t] = round(float(s["mcap"]), 1)
 
     # Expansion mcaps (HKD millions) without live FMP
-    for t, s in _load_expansion_stocks().items():
-        tickers.add(t)
-        if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
-            mcap[t] = round(float(s["mcap"]), 1)
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if exp_path.exists():
+        text = exp_path.read_text(encoding="utf-8")
+        start = text.find("{")
+        end = text.rfind("}")
+        if start >= 0 and end > start:
+            exp = json.loads(text[start : end + 1])
+            for t, s in (exp.get("stocks") or {}).items():
+                tickers.add(t)
+                if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
+                    mcap[t] = round(float(s["mcap"]), 1)
 
     us = load_json(UNIVERSE_PATH)
     for r in us.get("stocks") or []:
@@ -374,6 +377,13 @@ def main() -> int:
     players_by_model = load_json(TMP_PLAYERS)
     overrides = load_json(TMP_OVERRIDES)
     competitors = load_json(TMP_COMPS)
+    hub_rows = load_hub_rows()
+    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
+    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
+    # Also pass US rows for entity name fallbacks when needed
+    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
+        universe_by_ticker.setdefault(r["ticker"], r)
+
     today = date.today().isoformat()
     only = {t.strip().upper() for t in args.only.split(",") if t.strip()}
     written: list[str] = []
@@ -382,17 +392,7 @@ def main() -> int:
 
     targets = list(ALL_HK_SC_HUBS)
     if only:
-        targets = [t for t in ALL_HK_SC_HUBS if t in only]
-        missing = sorted(only - set(targets))
-        if missing:
-            raise SystemExit(f"--only tickers not in ALL_HK_SC_HUBS: {missing}")
-
-    hub_rows = load_hub_rows(targets)
-    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
-    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
-    # Also pass US rows for entity name fallbacks when needed
-    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
-        universe_by_ticker.setdefault(r["ticker"], r)
+        targets = [t for t in targets if t in only]
 
     for ticker in targets:
         seed_path = CACHE_DIR / f"{ticker}.json"
@@ -426,8 +426,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-sc",
-        "hubs": targets,
+        "batch": "hk-mvp+batch2-energy",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],
