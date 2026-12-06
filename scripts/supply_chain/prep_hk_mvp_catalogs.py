@@ -361,7 +361,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
-    "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+    "0941.HK": {               # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         "devices": ["1810.HK", "0992.HK", "1070.HK"],
