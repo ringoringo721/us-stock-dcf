@@ -23,8 +23,8 @@
     "id": "energy-integrated-v1",
     "label_zh": "綜合油氣價值鏈",
     "label_en": "Integrated oil & gas value chain",
-    "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
-    "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy."
+    "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+    "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy."
   },
   "stages": [
     {
@@ -132,33 +132,33 @@
     {
       "id": "refining",
       "order": 4,
-      "label_zh": "化工／燃氣下游客戶",
-      "label_en": "Chem / gas downstream customers",
-      "summary_zh": "外部燃氣／化工銷售客戶（非上海石化／冠德等集團附屬煉廠）。",
-      "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
+      "label_zh": "化工下游客戶",
+      "label_en": "Chem downstream customers",
+      "summary_zh": "外部特化／化肥銷售客戶（與燃氣零售段分開；非集團附屬煉廠／中石油系燃氣）。",
+      "summary_en": "External specialty-chem/fertiliser offtakers — distinct from retail gas; not group plants or PetroChina gas.",
       "players": [
         {
           "ticker": "0148.HK",
           "name_en": "Kingboard Holdings",
           "name_zh": "建滔集團",
-          "role_zh": "建滔集團：化工／燃氣下游客戶代表性玩家",
-          "role_en": "Kingboard Holdings: representative player in Chem / gas downstream customers",
+          "role_zh": "建滔集團：化工下游客戶代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Chem downstream customers",
           "exchange": "HKEX"
         },
         {
           "ticker": "0189.HK",
           "name_en": "Dongyue Group",
           "name_zh": "東岳集團",
-          "role_zh": "東岳集團：化工／燃氣下游客戶代表性玩家",
-          "role_en": "Dongyue Group: representative player in Chem / gas downstream customers",
+          "role_zh": "東岳集團：化工下游客戶代表性玩家",
+          "role_en": "Dongyue Group: representative player in Chem downstream customers",
           "exchange": "HKEX"
         },
         {
           "ticker": "1866.HK",
           "name_en": "China XLX Fertiliser",
           "name_zh": "中國心連心化肥",
-          "role_zh": "中國心連心化肥：化工／燃氣下游客戶代表性玩家",
-          "role_en": "China XLX Fertiliser: representative player in Chem / gas downstream customers",
+          "role_zh": "中國心連心化肥：化工下游客戶代表性玩家",
+          "role_en": "China XLX Fertiliser: representative player in Chem downstream customers",
           "exchange": "HKEX"
         }
       ]

@@ -8491,96 +8491,6 @@
     "name_zh": "Franklin Electric",
     "exchange": "NASDAQ"
   },
-  "2359.HK": {
-    "name_en": "WuXi AppTec",
-    "name_zh": "藥明康德",
-    "exchange": "HKEX"
-  },
-  "2269.HK": {
-    "name_en": "WuXi Biologics",
-    "name_zh": "藥明生物",
-    "exchange": "HKEX"
-  },
-  "3759.HK": {
-    "name_en": "Pharmaron",
-    "name_zh": "康龍化成",
-    "exchange": "HKEX"
-  },
-  "2268.HK": {
-    "name_en": "WuXi XDC",
-    "name_zh": "藥明合聯",
-    "exchange": "HKEX"
-  },
-  "1548.HK": {
-    "name_en": "Genscript",
-    "name_zh": "金斯瑞",
-    "exchange": "HKEX"
-  },
-  "6821.HK": {
-    "name_en": "Asymchem",
-    "name_zh": "凱萊英",
-    "exchange": "HKEX"
-  },
-  "6160.HK": {
-    "name_en": "BeOne Medicines",
-    "name_zh": "百濟神州",
-    "exchange": "HKEX"
-  },
-  "1801.HK": {
-    "name_en": "Innovent",
-    "name_zh": "信達生物",
-    "exchange": "HKEX"
-  },
-  "9926.HK": {
-    "name_en": "Akeso",
-    "name_zh": "康方生物",
-    "exchange": "HKEX"
-  },
-  "0002.HK": {
-    "name_en": "CLP",
-    "name_zh": "中電控股",
-    "exchange": "HKEX"
-  },
-  "0003.HK": {
-    "name_en": "HKCG",
-    "name_zh": "香港中華煤氣",
-    "exchange": "HKEX"
-  },
-  "3347.HK": {
-    "name_en": "Tigermed",
-    "name_zh": "泰格醫藥",
-    "exchange": "HKEX"
-  },
-  "2196.HK": {
-    "name_en": "Fosun Pharma",
-    "name_zh": "復星醫藥",
-    "exchange": "HKEX"
-  },
-  "9995.HK": {
-    "name_en": "RemeGen",
-    "name_zh": "榮昌生物",
-    "exchange": "HKEX"
-  },
-  "1585.HK": {
-    "name_en": "Yadea",
-    "name_zh": "雅迪",
-    "exchange": "HKEX"
-  },
-  "0819.HK": {
-    "name_en": "Tianneng Power",
-    "name_zh": "天能動力",
-    "exchange": "HKEX"
-  },
-  "2188.HK": {
-    "name_en": "China Titans Energy",
-    "name_zh": "中國泰坦能源",
-    "exchange": "HKEX"
-  },
-  "6869.HK": {
-    "name_en": "YOFC",
-    "name_zh": "長飛光纖",
-    "exchange": "HKEX"
-  },
   "1070.HK": {
     "name_en": "TCL Electronics",
     "name_zh": "TCL電子",
@@ -8596,6 +8506,16 @@
     "name_zh": "建滔集團",
     "exchange": "HKEX"
   },
+  "1772.HK": {
+    "name_en": "Ganfeng Lithium",
+    "name_zh": "贛鋒鋰業",
+    "exchange": "HKEX"
+  },
+  "0135.HK": {
+    "name_en": "Kunlun Energy",
+    "name_zh": "昆侖能源",
+    "exchange": "HKEX"
+  },
   "0189.HK": {
     "name_en": "Dongyue Group",
     "name_zh": "東岳集團",
@@ -8606,9 +8526,34 @@
     "name_zh": "中國心連心化肥",
     "exchange": "HKEX"
   },
-  "6823.HK": {
-    "name_en": "HKT",
-    "name_zh": "香港電訊",
+  "3968.HK": {
+    "name_en": "CMB",
+    "name_zh": "招商銀行",
+    "exchange": "HKEX"
+  },
+  "3328.HK": {
+    "name_en": "Bank of Communications",
+    "name_zh": "交通銀行",
+    "exchange": "HKEX"
+  },
+  "1658.HK": {
+    "name_en": "PSBC",
+    "name_zh": "郵儲銀行",
+    "exchange": "HKEX"
+  },
+  "0998.HK": {
+    "name_en": "China CITIC Bank",
+    "name_zh": "中信銀行",
+    "exchange": "HKEX"
+  },
+  "6818.HK": {
+    "name_en": "China Everbright Bank",
+    "name_zh": "中國光大銀行",
+    "exchange": "HKEX"
+  },
+  "1988.HK": {
+    "name_en": "China Minsheng Bank",
+    "name_zh": "民生銀行",
     "exchange": "HKEX"
   },
   "1072.HK": {
@@ -8642,7 +8587,7 @@
     "exchange": "HKEX"
   },
   "0002.HK": {
-    "name_en": "CLP Holdings",
+    "name_en": "CLP",
     "name_zh": "中電控股",
     "exchange": "HKEX"
   },
@@ -8689,6 +8634,76 @@
   "6869.HK": {
     "name_en": "YOFC",
     "name_zh": "長飛光纖",
+    "exchange": "HKEX"
+  },
+  "2359.HK": {
+    "name_en": "WuXi AppTec",
+    "name_zh": "藥明康德",
+    "exchange": "HKEX"
+  },
+  "2269.HK": {
+    "name_en": "WuXi Biologics",
+    "name_zh": "藥明生物",
+    "exchange": "HKEX"
+  },
+  "3759.HK": {
+    "name_en": "Pharmaron",
+    "name_zh": "康龍化成",
+    "exchange": "HKEX"
+  },
+  "2268.HK": {
+    "name_en": "WuXi XDC",
+    "name_zh": "藥明合聯",
+    "exchange": "HKEX"
+  },
+  "1548.HK": {
+    "name_en": "Genscript",
+    "name_zh": "金斯瑞",
+    "exchange": "HKEX"
+  },
+  "6821.HK": {
+    "name_en": "Asymchem",
+    "name_zh": "凱萊英",
+    "exchange": "HKEX"
+  },
+  "6160.HK": {
+    "name_en": "BeOne Medicines",
+    "name_zh": "百濟神州",
+    "exchange": "HKEX"
+  },
+  "1801.HK": {
+    "name_en": "Innovent",
+    "name_zh": "信達生物",
+    "exchange": "HKEX"
+  },
+  "9926.HK": {
+    "name_en": "Akeso",
+    "name_zh": "康方生物",
+    "exchange": "HKEX"
+  },
+  "0003.HK": {
+    "name_en": "HKCG",
+    "name_zh": "香港中華煤氣",
+    "exchange": "HKEX"
+  },
+  "3347.HK": {
+    "name_en": "Tigermed",
+    "name_zh": "泰格醫藥",
+    "exchange": "HKEX"
+  },
+  "2196.HK": {
+    "name_en": "Fosun Pharma",
+    "name_zh": "復星醫藥",
+    "exchange": "HKEX"
+  },
+  "9995.HK": {
+    "name_en": "RemeGen",
+    "name_zh": "榮昌生物",
+    "exchange": "HKEX"
+  },
+  "6823.HK": {
+    "name_en": "HKT",
+    "name_zh": "香港電訊",
     "exchange": "HKEX"
   }
 }
