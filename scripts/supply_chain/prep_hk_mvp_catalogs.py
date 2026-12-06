@@ -54,6 +54,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0728.HK": {"name_en": "China Telecom", "name_zh": "中國電信", "exchange": "HKEX"},
     "0788.HK": {"name_en": "China Tower", "name_zh": "中國鐵塔", "exchange": "HKEX"},
     "0763.HK": {"name_en": "ZTE", "name_zh": "中興通訊", "exchange": "HKEX"},
+    "1888.HK": {"name_en": "Kingboard Laminates", "name_zh": "建滔積層板", "exchange": "HKEX"},
+    "0303.HK": {"name_en": "VTech", "name_zh": "偉易達", "exchange": "HKEX"},
+    "1415.HK": {"name_en": "Cowell", "name_zh": "高偉電子", "exchange": "HKEX"},
+    "3308.HK": {"name_en": "Zhongji Innolight", "name_zh": "中際旭創", "exchange": "HKEX"},
+    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
+    "6166.HK": {"name_en": "CIG", "name_zh": "劍橋科技", "exchange": "HKEX"},
+    "1879.HK": {"name_en": "Ligent", "name_zh": "光庫科技", "exchange": "HKEX"},
     "2342.HK": {"name_en": "Comba", "name_zh": "京信通信", "exchange": "HKEX"},
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
@@ -63,6 +70,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
+    "0002.HK": {"name_en": "CLP", "name_zh": "中電控股", "exchange": "HKEX"},
+    "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
+    "0501.HK": {"name_en": "OmniVision", "name_zh": "韋爾股份", "exchange": "HKEX"},
+    "6809.HK": {"name_en": "Montage", "name_zh": "瀾起科技", "exchange": "HKEX"},
     # Auto / battery
     "2015.HK": {"name_en": "Li Auto", "name_zh": "理想汽車", "exchange": "HKEX"},
     "9868.HK": {"name_en": "XPeng", "name_zh": "小鵬", "exchange": "HKEX"},
@@ -241,6 +252,36 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
+    "3308.HK": [
+        ["6166.HK", "中國光模組對手", "China optical-module rival"],
+        ["1879.HK", "中國光電／光模組對手", "China opto / optical-module rival"],
+        ["COHR", "全球光電對手", "Global photonics rival"],
+        ["LITE", "全球光模組對手", "Global optical-module rival"],
+    ],
+    "0763.HK": [
+        ["2342.HK", "中國通訊設備對手", "China telecom-equipment rival"],
+        ["ERIC", "全球通訊設備對手", "Global telecom-equipment rival"],
+        ["NOK", "全球通訊設備對手", "Global telecom-equipment rival"],
+        ["0303.HK", "通訊／電子設備對手", "Comms / electronics equipment rival"],
+    ],
+    "6869.HK": [
+        ["GLW", "全球光纖對手", "Global optical-fiber rival"],
+        ["1888.HK", "覆銅板／電子材料對手", "CCL / electronic-materials rival"],
+        ["0868.HK", "玻璃基板材料對手", "Glass-substrate materials rival"],
+        ["3800.HK", "特種材料對手", "Specialty-materials rival"],
+    ],
+    "2382.HK": [
+        ["1478.HK", "中國鏡頭模組對手", "China lens-module rival"],
+        ["2018.HK", "中國精密光學／聲學對手", "China precision optics / acoustics rival"],
+        ["1415.HK", "中國攝像頭模組對手", "China camera-module rival"],
+        ["0501.HK", "影像感測鄰近對手", "Imaging-sensor adjacent rival"],
+    ],
+    "2018.HK": [
+        ["2382.HK", "中國精密光學對手", "China precision-optics rival"],
+        ["1478.HK", "中國鏡頭模組對手", "China lens-module rival"],
+        ["1415.HK", "中國攝像頭模組對手", "China camera-module rival"],
+        ["0285.HK", "消費電子精密零件對手", "CE precision-parts rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -359,7 +400,52 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5h — optical / communications
+    "3308.HK": {
+        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "chips": ["0981.HK", "6809.HK", "0501.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["0941.HK", "0762.HK", "1810.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "0763.HK": {
+        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "chips": ["0981.HK", "1347.HK", "6809.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["0941.HK", "0762.HK", "0728.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "6869.HK": {
+        "materials": ["2688.HK", "0386.HK", "0002.HK"],
+        "chips": ["0981.HK", "1347.HK", "0522.HK"],
+        "modules": ["0285.HK", "2038.HK", "3308.HK"],
+        "customers": ["0941.HK", "0762.HK", "0763.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "2382.HK": {
+        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "chips": ["0981.HK", "6809.HK", "1347.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "2018.HK": {
+        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "chips": ["0981.HK", "6809.HK", "0501.HK"],
+        "modules": ["2038.HK", "0522.HK", "2317.TW"],
+        "customers": ["1810.HK", "0941.HK", "1211.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
 }
+
+CHINA_OPTICAL_COMMS_PLAYERS: dict[str, list[str]] = {
+        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "chips": ["0981.HK", "6809.HK", "0501.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["0941.HK", "0762.HK", "1810.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+}
+
 
 
 def _trad_comp_rows(rows: list[list[str]]) -> list[list[str]]:
@@ -392,6 +478,9 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
+    players["china-optical-comms-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_OPTICAL_COMMS_PLAYERS.items()
+    }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -399,7 +488,7 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life + optical-comms players"
     )
     return 0
 

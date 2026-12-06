@@ -2134,8 +2134,8 @@
   "china-platform-builder-v1": {
     "infra": [
       "9698.HK",
-      "3896.HK",
-      "0728.HK"
+      "3888.HK",
+      "0788.HK"
     ],
     "distribution": [
       "0941.HK",
@@ -5643,6 +5643,33 @@
       "CMCSA",
       "CHTR",
       "FOXA"
+    ]
+  },
+  "china-optical-comms-v1": {
+    "materials": [
+      "6869.HK",
+      "2899.HK",
+      "0868.HK"
+    ],
+    "chips": [
+      "0981.HK",
+      "6809.HK",
+      "0501.HK"
+    ],
+    "modules": [
+      "0285.HK",
+      "2038.HK",
+      "0522.HK"
+    ],
+    "customers": [
+      "0941.HK",
+      "0762.HK",
+      "1810.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
     ]
   }
 }

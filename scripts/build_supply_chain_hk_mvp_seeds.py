@@ -54,6 +54,17 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5h — optical / communications equipment.
+BATCH5H_OPTICAL_HUBS: list[str] = [
+    "3308.HK",
+    "0763.HK",
+    "6869.HK",
+    "2382.HK",
+    "2018.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5H_OPTICAL_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -134,6 +145,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "3308.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片／光電 → 模組組裝 → 電信／OEM 客戶 → 物流；同業光模組只列對手。",
+        "description_en": "Materials/fiber → chips/opto → module assembly → carrier/OEM customers → logistics; peer optical modules on rival arc.",
+    },
+    "0763.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片 → 整機／EMS → 電信客戶 → 物流；同業通訊設備只列對手。",
+        "description_en": "Materials/fiber → chips → EMS/systems → carrier customers → logistics; peer telecom gear on rival arc.",
+    },
+    "6869.HK": {
+        "description_zh": "能源／化工材料 → 製程／設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
+        "description_en": "Energy/chem materials → process/tools → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc.",
+    },
+    "2382.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS 組裝 → 消費電子 OEM → 物流；同業鏡頭模組只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → CE OEMs → logistics; peer lens modules on rival arc.",
+    },
+    "2018.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS／代工 → OEM／電信客戶 → 物流；同業精密零件只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → OEM/carrier customers → logistics; peer precision parts on rival arc.",
     },
 }
 
@@ -226,13 +257,41 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5h."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -323,7 +382,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +418,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5h-optical",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],

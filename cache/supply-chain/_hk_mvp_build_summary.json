@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp",
+  "batch": "hk-mvp+batch5h-optical",
   "hubs": [
     "0700.HK",
     "9988.HK",
@@ -12,12 +12,21 @@
     "0388.HK",
     "0883.HK",
     "1299.HK",
-    "0386.HK"
+    "0386.HK",
+    "3308.HK",
+    "0763.HK",
+    "6869.HK",
+    "2382.HK",
+    "2018.HK"
   ],
   "written": [
-    "9988.HK"
+    "3308.HK",
+    "0763.HK",
+    "6869.HK",
+    "2382.HK",
+    "2018.HK"
   ],
   "skippedExisting": [],
   "failures": [],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-06"
 }
