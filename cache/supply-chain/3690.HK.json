@@ -3,7 +3,7 @@
   "ticker": "3690.HK",
   "name_en": "Meituan",
   "name_zh": "美團",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -99,24 +99,24 @@
       "id": "fleet",
       "order": 3,
       "label_zh": "兩輪／運力設備／充電",
-      "label_en": "Two-wheel / fleet equipment / charging",
-      "summary_zh": "即配運力相關的兩輪、車隊設備與充電供給（非乘用車 OEM 假扮車隊）。",
-      "summary_en": "Two-wheelers, fleet equipment, and charging — not passenger-car OEMs as fake fleet.",
+      "label_en": "Two-wheel / fleet gear / charging",
+      "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
+      "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
       "players": [
         {
-          "ticker": "1211.HK",
-          "name_en": "BYD",
-          "name_zh": "比亞迪",
-          "role_zh": "比亞迪：兩輪／運力設備／充電代表性玩家",
-          "role_en": "BYD: representative player in Two-wheel / fleet equipment / charging",
+          "ticker": "3750.HK",
+          "name_en": "CATL",
+          "name_zh": "寧德時代",
+          "role_zh": "寧德時代：兩輪／運力設備／充電代表性玩家",
+          "role_en": "CATL: representative player in Two-wheel / fleet gear / charging",
           "exchange": "HKEX"
         },
         {
-          "ticker": "3800.HK",
-          "name_en": "GCL Technology",
-          "name_zh": "協鑫科技",
-          "role_zh": "協鑫科技：兩輪／運力設備／充電代表性玩家",
-          "role_en": "GCL Technology: representative player in Two-wheel / fleet equipment / charging",
+          "ticker": "0179.HK",
+          "name_en": "Johnson Electric",
+          "name_zh": "德昌電機",
+          "role_zh": "德昌電機：兩輪／運力設備／充電代表性玩家",
+          "role_en": "Johnson Electric: representative player in Two-wheel / fleet gear / charging",
           "exchange": "HKEX"
         },
         {
@@ -124,7 +124,7 @@
           "name_en": "ENN Energy",
           "name_zh": "新奧能源",
           "role_zh": "新奧能源：兩輪／運力設備／充電代表性玩家",
-          "role_en": "ENN Energy: representative player in Two-wheel / fleet equipment / charging",
+          "role_en": "ENN Energy: representative player in Two-wheel / fleet gear / charging",
           "exchange": "HKEX"
         }
       ]
