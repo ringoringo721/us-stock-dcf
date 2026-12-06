@@ -453,7 +453,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
         "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
-        "logistics": ["1919.HK", "0316.HK", "1138.HK"],
+        "logistics": ["1919.HK", "0316.HK", "1308.HK"],
     },
     # Batch 5j — EV / auto OEMs
     "2015.HK": {
