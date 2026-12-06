@@ -151,7 +151,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
     # Batch 5e — mega securities brokers (6030/6886/3908 already above)
-    "2611.HK": {"name_en": "Guotai Junan", "name_zh": "國泰君安", "exchange": "HKEX"},
+    "2611.HK": {"name_en": "Guotai Haitong", "name_zh": "國泰海通", "exchange": "HKEX"},
     "1776.HK": {"name_en": "GF Securities", "name_zh": "廣發證券", "exchange": "HKEX"},
     "6099.HK": {"name_en": "CMS", "name_zh": "招商證券", "exchange": "HKEX"},
     "6066.HK": {"name_en": "CSC Financial", "name_zh": "中信建投", "exchange": "HKEX"},
