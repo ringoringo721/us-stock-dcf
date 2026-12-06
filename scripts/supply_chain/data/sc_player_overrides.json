@@ -5697,5 +5697,140 @@
       "WMT",
       "TSLA"
     ]
+  },
+  "0981.HK": {
+    "equipment": [
+      "0522.HK",
+      "ASML",
+      "AMAT"
+    ],
+    "materials": [
+      "4063.T",
+      "2899.HK",
+      "ENTG"
+    ],
+    "osat": [
+      "600584.SS",
+      "002156.SZ",
+      "AMKR"
+    ],
+    "fabless": [
+      "6809.HK",
+      "3986.HK",
+      "0501.HK"
+    ],
+    "platforms": [
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
+    ]
+  },
+  "1347.HK": {
+    "equipment": [
+      "0522.HK",
+      "ASML",
+      "AMAT"
+    ],
+    "materials": [
+      "4063.T",
+      "2899.HK",
+      "ENTG"
+    ],
+    "osat": [
+      "600584.SS",
+      "002156.SZ",
+      "AMKR"
+    ],
+    "fabless": [
+      "6809.HK",
+      "3986.HK",
+      "0501.HK"
+    ],
+    "platforms": [
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
+    ]
+  },
+  "6809.HK": {
+    "equipment": [
+      "0522.HK",
+      "ASML",
+      "AMAT"
+    ],
+    "foundry": [
+      "0981.HK",
+      "1347.HK",
+      "TSM"
+    ],
+    "osat-memory": [
+      "600584.SS",
+      "002156.SZ",
+      "AMKR"
+    ],
+    "customers": [
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
+    ],
+    "channel": [
+      "0285.HK",
+      "2038.HK",
+      "2018.HK"
+    ]
+  },
+  "3986.HK": {
+    "equipment": [
+      "0522.HK",
+      "ASML",
+      "AMAT"
+    ],
+    "foundry": [
+      "0981.HK",
+      "1347.HK",
+      "TSM"
+    ],
+    "osat-memory": [
+      "600584.SS",
+      "002156.SZ",
+      "AMKR"
+    ],
+    "customers": [
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
+    ],
+    "channel": [
+      "0285.HK",
+      "2038.HK",
+      "2018.HK"
+    ]
+  },
+  "0501.HK": {
+    "equipment": [
+      "0522.HK",
+      "ASML",
+      "AMAT"
+    ],
+    "foundry": [
+      "0981.HK",
+      "1347.HK",
+      "TSM"
+    ],
+    "osat-memory": [
+      "600584.SS",
+      "002156.SZ",
+      "AMKR"
+    ],
+    "customers": [
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
+    ],
+    "channel": [
+      "0285.HK",
+      "2038.HK",
+      "2018.HK"
+    ]
   }
 }

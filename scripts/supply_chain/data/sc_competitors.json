@@ -33013,5 +33013,115 @@
       "消費端車輛／搬家租賃鄰近對手",
       "Consumer vehicle / moving rental adjacent rival"
     ]
+  ],
+  "0981.HK": [
+    [
+      "1347.HK",
+      "中國晶圓代工對手",
+      "China foundry rival"
+    ],
+    [
+      "TSM",
+      "先進製程代工對手",
+      "Advanced foundry rival"
+    ],
+    [
+      "GFS",
+      "全球晶圓代工對手",
+      "Global foundry rival"
+    ],
+    [
+      "2303.TW",
+      "成熟製程代工對手",
+      "Mature-node foundry rival"
+    ]
+  ],
+  "1347.HK": [
+    [
+      "0981.HK",
+      "中國晶圓代工對手",
+      "China foundry rival"
+    ],
+    [
+      "TSM",
+      "先進製程代工對手",
+      "Advanced foundry rival"
+    ],
+    [
+      "GFS",
+      "全球晶圓代工對手",
+      "Global foundry rival"
+    ],
+    [
+      "2303.TW",
+      "成熟製程代工對手",
+      "Mature-node foundry rival"
+    ]
+  ],
+  "6809.HK": [
+    [
+      "3986.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "0501.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "1385.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "3223.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ]
+  ],
+  "3986.HK": [
+    [
+      "6809.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "0501.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "1385.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "3223.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ]
+  ],
+  "0501.HK": [
+    [
+      "6809.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "3986.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "1385.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ],
+    [
+      "3223.HK",
+      "中國半導體設計對手",
+      "China fabless rival"
+    ]
   ]
 }

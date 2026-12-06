@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "ticker": "6809.HK",
+  "name_en": "Montage",
+  "name_zh": "Montage Tech",
+  "updatedAt": "2026-12-06",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK MVP hub curated seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "semiconductor-fabless-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK MVP)",
+      "HKEX listings + hk_market_dcf.json hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md MVP hubs"
+    ]
+  },
+  "model": {
+    "id": "semiconductor-fabless-v1",
+    "label_zh": "半導體設計／無晶圓廠價值鏈",
+    "label_en": "Semiconductor fabless value chain",
+    "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → EMS／通路；同業設計只列對手。",
+    "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → EMS/channel; peer fabless on rival arc."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "製程設備／材料",
+      "label_en": "Process equipment / materials",
+      "summary_zh": "微影、沉積、蝕刻與晶圓材料。",
+      "summary_en": "Lithography, deposition, etch, wafers.",
+      "players": [
+        {
+          "ticker": "0522.HK",
+          "name_en": "ASMPT",
+          "name_zh": "ASMPT",
+          "role_zh": "ASMPT：製程設備／材料代表性玩家",
+          "role_en": "ASMPT: representative player in Process equipment / materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "ASML",
+          "name_en": "ASML",
+          "name_zh": "ASML",
+          "role_zh": "ASML：製程設備／材料代表性玩家",
+          "role_en": "ASML: representative player in Process equipment / materials",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "AMAT",
+          "name_en": "Applied Materials",
+          "name_zh": "應用材料",
+          "role_zh": "應用材料：製程設備／材料代表性玩家",
+          "role_en": "Applied Materials: representative player in Process equipment / materials",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "foundry",
+      "order": 2,
+      "label_zh": "晶圓代工",
+      "label_en": "Foundry",
+      "summary_zh": "先進／成熟製程代工。",
+      "summary_en": "Advanced and mature-node foundries.",
+      "players": [
+        {
+          "ticker": "0981.HK",
+          "name_en": "SMIC",
+          "name_zh": "中芯國際",
+          "role_zh": "中芯國際：晶圓代工代表性玩家",
+          "role_en": "SMIC: representative player in Foundry",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1347.HK",
+          "name_en": "Hua Hong",
+          "name_zh": "華虹半導體",
+          "role_zh": "華虹半導體：晶圓代工代表性玩家",
+          "role_en": "Hua Hong: representative player in Foundry",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "TSM",
+          "name_en": "TSMC",
+          "name_zh": "台積電",
+          "role_zh": "台積電：晶圓代工代表性玩家",
+          "role_en": "TSMC: representative player in Foundry",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "osat-memory",
+      "order": 3,
+      "label_zh": "封測／高頻寬記憶體",
+      "label_en": "OSAT / HBM memory",
+      "summary_zh": "先進封裝與 HBM／DRAM 供應。",
+      "summary_en": "Advanced packaging and HBM/DRAM.",
+      "players": [
+        {
+          "ticker": "600584.SS",
+          "name_en": "JCET",
+          "name_zh": "長電科技",
+          "role_zh": "長電科技：封測／高頻寬記憶體代表性玩家",
+          "role_en": "JCET: representative player in OSAT / HBM memory",
+          "exchange": "SSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "002156.SZ",
+          "name_en": "TFME",
+          "name_zh": "通富微電",
+          "role_zh": "通富微電：封測／高頻寬記憶體代表性玩家",
+          "role_en": "TFME: representative player in OSAT / HBM memory",
+          "exchange": "SZSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "AMKR",
+          "name_en": "Amkor",
+          "name_zh": "艾克爾",
+          "role_zh": "艾克爾：封測／高頻寬記憶體代表性玩家",
+          "role_en": "Amkor: representative player in OSAT / HBM memory",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 4,
+      "label_zh": "系統／雲端客戶",
+      "label_en": "System / cloud customers",
+      "summary_zh": "伺服器、OEM 與超大規模雲端。",
+      "summary_en": "Servers, OEMs, and hyperscalers.",
+      "players": [
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：系統／雲端客戶代表性玩家",
+          "role_en": "Xiaomi: representative player in System / cloud customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0992.HK",
+          "name_en": "Lenovo",
+          "name_zh": "聯想",
+          "role_zh": "聯想：系統／雲端客戶代表性玩家",
+          "role_en": "Lenovo: representative player in System / cloud customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1211.HK",
+          "name_en": "BYD",
+          "name_zh": "比亞迪",
+          "role_zh": "比亞迪：系統／雲端客戶代表性玩家",
+          "role_en": "BYD: representative player in System / cloud customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "order": 5,
+      "label_zh": "通路／經銷",
+      "label_en": "Distribution channel",
+      "summary_zh": "電子零件通路與加值經銷。",
+      "summary_en": "Electronics distribution.",
+      "players": [
+        {
+          "ticker": "0285.HK",
+          "name_en": "BYD Electronic",
+          "name_zh": "比亞迪電子",
+          "role_zh": "比亞迪電子：通路／經銷代表性玩家",
+          "role_en": "BYD Electronic: representative player in Distribution channel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2038.HK",
+          "name_en": "FIH Mobile",
+          "name_zh": "富智康",
+          "role_zh": "富智康：通路／經銷代表性玩家",
+          "role_en": "FIH Mobile: representative player in Distribution channel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2018.HK",
+          "name_en": "AAC Technologies",
+          "name_zh": "瑞聲科技",
+          "role_zh": "瑞聲科技：通路／經銷代表性玩家",
+          "role_en": "AAC Technologies: representative player in Distribution channel",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "3986.HK",
+      "name_en": "Gigadevice",
+      "name_zh": "兆易創新",
+      "basis_zh": "中國半導體設計對手",
+      "basis_en": "China fabless rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0501.HK",
+      "name_en": "OmniVision",
+      "name_zh": "韋爾股份",
+      "basis_zh": "中國半導體設計對手",
+      "basis_en": "China fabless rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1385.HK",
+      "name_en": "Fudan Micro",
+      "name_zh": "復旦微電",
+      "basis_zh": "中國半導體設計對手",
+      "basis_en": "China fabless rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3223.HK",
+      "name_en": "Ingenic",
+      "name_zh": "君正",
+      "basis_zh": "中國半導體設計對手",
+      "basis_en": "China fabless rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

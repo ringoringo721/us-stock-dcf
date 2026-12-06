@@ -3438,7 +3438,7 @@
     "exchange": "SSE"
   },
   "002156.SZ": {
-    "name_en": "Tongfu Microelectronics",
+    "name_en": "TFME",
     "name_zh": "通富微電",
     "exchange": "SZSE"
   },
@@ -8490,5 +8490,35 @@
     "name_en": "Franklin Electric",
     "name_zh": "Franklin Electric",
     "exchange": "NASDAQ"
+  },
+  "6809.HK": {
+    "name_en": "Montage",
+    "name_zh": "瀾起科技",
+    "exchange": "HKEX"
+  },
+  "3986.HK": {
+    "name_en": "Gigadevice",
+    "name_zh": "兆易創新",
+    "exchange": "HKEX"
+  },
+  "0501.HK": {
+    "name_en": "OmniVision",
+    "name_zh": "韋爾股份",
+    "exchange": "HKEX"
+  },
+  "1385.HK": {
+    "name_en": "Fudan Micro",
+    "name_zh": "復旦微電",
+    "exchange": "HKEX"
+  },
+  "3223.HK": {
+    "name_en": "Ingenic",
+    "name_zh": "君正",
+    "exchange": "HKEX"
+  },
+  "0285.HK": {
+    "name_en": "BYD Electronic",
+    "name_zh": "比亞迪電子",
+    "exchange": "HKEX"
   }
 }

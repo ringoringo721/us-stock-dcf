@@ -63,6 +63,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
+    # Batch 5g — fabless / OSAT peers
+    "6809.HK": {"name_en": "Montage", "name_zh": "瀾起科技", "exchange": "HKEX"},
+    "3986.HK": {"name_en": "Gigadevice", "name_zh": "兆易創新", "exchange": "HKEX"},
+    "0501.HK": {"name_en": "OmniVision", "name_zh": "韋爾股份", "exchange": "HKEX"},
+    "1385.HK": {"name_en": "Fudan Micro", "name_zh": "復旦微電", "exchange": "HKEX"},
+    "3223.HK": {"name_en": "Ingenic", "name_zh": "君正", "exchange": "HKEX"},
+    "600584.SS": {"name_en": "JCET", "name_zh": "長電科技", "exchange": "SSE"},
+    "002156.SZ": {"name_en": "TFME", "name_zh": "通富微電", "exchange": "SZSE"},
+    "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
     # Auto / battery
     "2015.HK": {"name_en": "Li Auto", "name_zh": "理想汽車", "exchange": "HKEX"},
     "9868.HK": {"name_en": "XPeng", "name_zh": "小鵬", "exchange": "HKEX"},
@@ -241,6 +250,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
+    # Batch 5g — foundry / fabless rivals (stage ∩ rival = ∅)
+    "0981.HK": [
+        ["1347.HK", "中國晶圓代工對手", "China foundry rival"],
+        ["TSM", "先進製程代工對手", "Advanced foundry rival"],
+        ["GFS", "全球晶圓代工對手", "Global foundry rival"],
+        ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
+    ],
+    "1347.HK": [
+        ["0981.HK", "中國晶圓代工對手", "China foundry rival"],
+        ["TSM", "先進製程代工對手", "Advanced foundry rival"],
+        ["GFS", "全球晶圓代工對手", "Global foundry rival"],
+        ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
+    ],
+    "6809.HK": [
+        ["3986.HK", "中國半導體設計對手", "China fabless rival"],
+        ["0501.HK", "中國半導體設計對手", "China fabless rival"],
+        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
+        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+    ],
+    "3986.HK": [
+        ["6809.HK", "中國半導體設計對手", "China fabless rival"],
+        ["0501.HK", "中國半導體設計對手", "China fabless rival"],
+        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
+        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+    ],
+    "0501.HK": [
+        ["6809.HK", "中國半導體設計對手", "China fabless rival"],
+        ["3986.HK", "中國半導體設計對手", "China fabless rival"],
+        ["1385.HK", "中國半導體設計對手", "China fabless rival"],
+        ["3223.HK", "中國半導體設計對手", "China fabless rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -359,6 +399,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5g — foundry hubs
+    "0981.HK": {
+        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "materials": ["4063.T", "2899.HK", "ENTG"],
+        "osat": ["600584.SS", "002156.SZ", "AMKR"],
+        "fabless": ["6809.HK", "3986.HK", "0501.HK"],
+        "platforms": ["1810.HK", "0992.HK", "1211.HK"],
+    },
+    "1347.HK": {
+        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "materials": ["4063.T", "2899.HK", "ENTG"],
+        "osat": ["600584.SS", "002156.SZ", "AMKR"],
+        "fabless": ["6809.HK", "3986.HK", "0501.HK"],
+        "platforms": ["1810.HK", "0992.HK", "1211.HK"],
+    },
+    # Batch 5g — fabless hubs
+    "6809.HK": {
+        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+    },
+    "3986.HK": {
+        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+    },
+    "0501.HK": {
+        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["0285.HK", "2038.HK", "2018.HK"],
+    },
 }
 
 
@@ -392,7 +469,6 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
-
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OVERRIDE_PATH.write_text(json.dumps(overrides, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
