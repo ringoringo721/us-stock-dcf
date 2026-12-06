@@ -126,6 +126,21 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
         },
     },
+    # YOFC — align stage labels with energy/chem + process-equipment blurb
+    "6869.HK": {
+        "materials": {
+            "label_zh": "能源／化工材料",
+            "label_en": "Energy / chemical materials",
+            "summary_zh": "光纖拉製所需能源、化工原料與公用事業輸入（非把燃氣／電力標成光纖廠商）。",
+            "summary_en": "Energy, chem feedstock, and utilities for fiber drawing — not labeled as fiber makers.",
+        },
+        "chips": {
+            "label_zh": "製程／設備",
+            "label_en": "Process / equipment",
+            "summary_zh": "光纖／光纜製程與半導體級製程設備供應。",
+            "summary_en": "Fiber/cable process tools and semiconductor-grade process equipment.",
+        },
+    },
 }
 
 

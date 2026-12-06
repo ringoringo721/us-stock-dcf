@@ -44,20 +44,20 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "2899.HK",
-          "name_en": "Zijin Mining",
-          "name_zh": "紫金礦業",
-          "role_zh": "紫金礦業：關鍵材料／光纖代表性玩家",
-          "role_en": "Zijin Mining: representative player in Key materials / fiber",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "0868.HK",
           "name_en": "Xinyi Glass",
           "name_zh": "信義玻璃",
           "role_zh": "信義玻璃：關鍵材料／光纖代表性玩家",
           "role_en": "Xinyi Glass: representative player in Key materials / fiber",
           "exchange": "HKEX"
+        },
+        {
+          "ticker": "GLW",
+          "name_en": "Corning",
+          "name_zh": "康寧",
+          "role_zh": "康寧：關鍵材料／光纖代表性玩家",
+          "role_en": "Corning: representative player in Key materials / fiber",
+          "exchange": "NYSE"
         }
       ]
     },
@@ -209,8 +209,8 @@
     },
     {
       "ticker": "1879.HK",
-      "name_en": "Ligent",
-      "name_zh": "光庫科技",
+      "name_en": "Lightelligence",
+      "name_zh": "曦智科技",
       "basis_zh": "中國光電／光模組對手",
       "basis_en": "China opto / optical-module rival",
       "exchange": "HKEX"

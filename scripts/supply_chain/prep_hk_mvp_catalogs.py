@@ -60,7 +60,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "3308.HK": {"name_en": "Zhongji Innolight", "name_zh": "中際旭創", "exchange": "HKEX"},
     "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
     "6166.HK": {"name_en": "CIG", "name_zh": "劍橋科技", "exchange": "HKEX"},
-    "1879.HK": {"name_en": "Ligent", "name_zh": "光庫科技", "exchange": "HKEX"},
+    # 1879.HK = Shanghai Xizhi (曦智科技 / Lightelligence) — not 光庫科技/Ligent
+    "1879.HK": {"name_en": "Lightelligence", "name_zh": "曦智科技", "exchange": "HKEX"},
     "2342.HK": {"name_en": "Comba", "name_zh": "京信通信", "exchange": "HKEX"},
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
@@ -262,7 +263,7 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2342.HK", "中國通訊設備對手", "China telecom-equipment rival"],
         ["ERIC", "全球通訊設備對手", "Global telecom-equipment rival"],
         ["NOK", "全球通訊設備對手", "Global telecom-equipment rival"],
-        ["0303.HK", "通訊／電子設備對手", "Comms / electronics equipment rival"],
+        ["CIEN", "光傳輸／電信設備對手", "Optical-transport / telecom-equipment rival"],
     ],
     "6869.HK": [
         ["GLW", "全球光纖對手", "Global optical-fiber rival"],
@@ -287,7 +288,8 @@ COMPETITORS: dict[str, list[list[str]]] = {
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
 # External inputs/partners only — no game/IP (Tencent self-creates games).
 CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
-    "infra": ["9698.HK", "3888.HK", "0788.HK"],
+    # Keep Kingsoft Cloud + China Telecom — do not swap to 3888/0788 on prep.
+    "infra": ["9698.HK", "3896.HK", "0728.HK"],
     "distribution": ["0941.HK", "0762.HK", "1810.HK"],
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
     "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -297,7 +299,7 @@ CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
 OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0700.HK": {
         # china-platform-builder-v1 — external partners only; games/WeChat self-built ≠ SC stages.
-        "infra": ["9698.HK", "3888.HK", "0788.HK"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -400,37 +402,38 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
-    # Batch 5h — optical / communications
+    # Batch 5h — optical / communications (fiber/glass materials — not Zijin Mining)
     "3308.HK": {
-        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "materials": ["6869.HK", "0868.HK", "GLW"],
         "chips": ["0981.HK", "6809.HK", "0501.HK"],
         "modules": ["0285.HK", "2038.HK", "0522.HK"],
         "customers": ["0941.HK", "0762.HK", "1810.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
     "0763.HK": {
-        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "materials": ["6869.HK", "0868.HK", "GLW"],
         "chips": ["0981.HK", "1347.HK", "6809.HK"],
         "modules": ["0285.HK", "2038.HK", "0522.HK"],
         "customers": ["0941.HK", "0762.HK", "0728.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
+    # YOFC: energy/chem materials + process equipment (labels patched in seed builder)
     "6869.HK": {
         "materials": ["2688.HK", "0386.HK", "0002.HK"],
-        "chips": ["0981.HK", "1347.HK", "0522.HK"],
+        "chips": ["0522.HK", "ASML", "AMAT"],
         "modules": ["0285.HK", "2038.HK", "3308.HK"],
         "customers": ["0941.HK", "0762.HK", "0763.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
     "2382.HK": {
-        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "materials": ["6869.HK", "0868.HK", "GLW"],
         "chips": ["0981.HK", "6809.HK", "1347.HK"],
         "modules": ["0285.HK", "2038.HK", "0522.HK"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
     "2018.HK": {
-        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "materials": ["6869.HK", "0868.HK", "GLW"],
         "chips": ["0981.HK", "6809.HK", "0501.HK"],
         "modules": ["2038.HK", "0522.HK", "2317.TW"],
         "customers": ["1810.HK", "0941.HK", "1211.HK"],
@@ -439,7 +442,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 }
 
 CHINA_OPTICAL_COMMS_PLAYERS: dict[str, list[str]] = {
-        "materials": ["6869.HK", "2899.HK", "0868.HK"],
+        "materials": ["6869.HK", "0868.HK", "GLW"],
         "chips": ["0981.HK", "6809.HK", "0501.HK"],
         "modules": ["0285.HK", "2038.HK", "0522.HK"],
         "customers": ["0941.HK", "0762.HK", "1810.HK"],

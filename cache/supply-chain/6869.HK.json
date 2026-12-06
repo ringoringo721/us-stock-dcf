@@ -30,33 +30,33 @@
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "關鍵材料／光纖",
-      "label_en": "Key materials / fiber",
-      "summary_zh": "光纖、玻璃與特種材料。",
-      "summary_en": "Fiber, glass, and specialty materials.",
+      "label_zh": "能源／化工材料",
+      "label_en": "Energy / chemical materials",
+      "summary_zh": "光纖拉製所需能源、化工原料與公用事業輸入（非把燃氣／電力標成光纖廠商）。",
+      "summary_en": "Energy, chem feedstock, and utilities for fiber drawing — not labeled as fiber makers.",
       "players": [
         {
           "ticker": "2688.HK",
           "name_en": "ENN Energy",
           "name_zh": "新奧能源",
-          "role_zh": "新奧能源：關鍵材料／光纖代表性玩家",
-          "role_en": "ENN Energy: representative player in Key materials / fiber",
+          "role_zh": "新奧能源：能源／化工材料代表性玩家",
+          "role_en": "ENN Energy: representative player in Energy / chemical materials",
           "exchange": "HKEX"
         },
         {
           "ticker": "0386.HK",
           "name_en": "Sinopec",
           "name_zh": "中石化",
-          "role_zh": "中石化：關鍵材料／光纖代表性玩家",
-          "role_en": "Sinopec: representative player in Key materials / fiber",
+          "role_zh": "中石化：能源／化工材料代表性玩家",
+          "role_en": "Sinopec: representative player in Energy / chemical materials",
           "exchange": "HKEX"
         },
         {
           "ticker": "0002.HK",
           "name_en": "CLP",
           "name_zh": "中電控股",
-          "role_zh": "中電控股：關鍵材料／光纖代表性玩家",
-          "role_en": "CLP: representative player in Key materials / fiber",
+          "role_zh": "中電控股：能源／化工材料代表性玩家",
+          "role_en": "CLP: representative player in Energy / chemical materials",
           "exchange": "HKEX"
         }
       ]
@@ -64,34 +64,34 @@
     {
       "id": "chips",
       "order": 2,
-      "label_zh": "晶片／光電元件",
-      "label_en": "Chips / opto devices",
-      "summary_zh": "光電與邏輯／類比晶片供應。",
-      "summary_en": "Opto and logic/analog chip supply.",
+      "label_zh": "製程／設備",
+      "label_en": "Process / equipment",
+      "summary_zh": "光纖／光纜製程與半導體級製程設備供應。",
+      "summary_en": "Fiber/cable process tools and semiconductor-grade process equipment.",
       "players": [
-        {
-          "ticker": "0981.HK",
-          "name_en": "SMIC",
-          "name_zh": "中芯國際",
-          "role_zh": "中芯國際：晶片／光電元件代表性玩家",
-          "role_en": "SMIC: representative player in Chips / opto devices",
-          "exchange": "HKEX"
-        },
-        {
-          "ticker": "1347.HK",
-          "name_en": "Hua Hong",
-          "name_zh": "華虹半導體",
-          "role_zh": "華虹半導體：晶片／光電元件代表性玩家",
-          "role_en": "Hua Hong: representative player in Chips / opto devices",
-          "exchange": "HKEX"
-        },
         {
           "ticker": "0522.HK",
           "name_en": "ASMPT",
           "name_zh": "ASMPT",
-          "role_zh": "ASMPT：晶片／光電元件代表性玩家",
-          "role_en": "ASMPT: representative player in Chips / opto devices",
+          "role_zh": "ASMPT：製程／設備代表性玩家",
+          "role_en": "ASMPT: representative player in Process / equipment",
           "exchange": "HKEX"
+        },
+        {
+          "ticker": "ASML",
+          "name_en": "ASML",
+          "name_zh": "ASML",
+          "role_zh": "ASML：製程／設備代表性玩家",
+          "role_en": "ASML: representative player in Process / equipment",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "AMAT",
+          "name_en": "Applied Materials",
+          "name_zh": "應用材料",
+          "role_zh": "應用材料：製程／設備代表性玩家",
+          "role_en": "Applied Materials: representative player in Process / equipment",
+          "exchange": "NASDAQ"
         }
       ]
     },
