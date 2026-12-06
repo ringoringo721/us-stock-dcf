@@ -2696,10 +2696,10 @@ MODELS: dict[str, dict] = {
             {
                 "id": "fleet",
                 "order": 3,
-                "label_zh": "兩輪／運力設備／充電",
-                "label_en": "Two-wheel / fleet equipment / charging",
-                "summary_zh": "即配運力相關的兩輪、車隊設備與充電供給（非乘用車 OEM 假扮車隊）。",
-                "summary_en": "Two-wheelers, fleet equipment, and charging — not passenger-car OEMs as fake fleet.",
+                "label_zh": "兩輪車隊／換電電池／充電網",
+                "label_en": "Two-wheel fleet / swap batteries / charging network",
+                "summary_zh": "即配運力相關的電動兩輪車隊、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+                "summary_en": "E-two-wheel fleet, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas.",
             },
             {
                 "id": "merchants",

@@ -98,33 +98,33 @@
     {
       "id": "fleet",
       "order": 3,
-      "label_zh": "兩輪／運力設備／充電",
-      "label_en": "Two-wheel / fleet gear / charging",
-      "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
-      "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
+      "label_zh": "兩輪車隊／換電電池／充電網",
+      "label_en": "Two-wheel fleet / swap batteries / charging network",
+      "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+      "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
       "players": [
         {
-          "ticker": "3750.HK",
-          "name_en": "CATL",
-          "name_zh": "寧德時代",
-          "role_zh": "寧德時代：兩輪／運力設備／充電代表性玩家",
-          "role_en": "CATL: representative player in Two-wheel / fleet gear / charging",
+          "ticker": "1585.HK",
+          "name_en": "Yadea",
+          "name_zh": "雅迪",
+          "role_zh": "雅迪：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "Yadea: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0179.HK",
-          "name_en": "Johnson Electric",
-          "name_zh": "德昌電機",
-          "role_zh": "德昌電機：兩輪／運力設備／充電代表性玩家",
-          "role_en": "Johnson Electric: representative player in Two-wheel / fleet gear / charging",
+          "ticker": "0819.HK",
+          "name_en": "Tianneng Power",
+          "name_zh": "天能動力",
+          "role_zh": "天能動力：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "Tianneng Power: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         },
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：兩輪／運力設備／充電代表性玩家",
-          "role_en": "ENN Energy: representative player in Two-wheel / fleet gear / charging",
+          "ticker": "2188.HK",
+          "name_en": "China Titans Energy",
+          "name_zh": "中國泰坦能源",
+          "role_zh": "中國泰坦能源：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "China Titans Energy: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         }
       ]
