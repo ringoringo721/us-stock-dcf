@@ -159,6 +159,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1698.HK": {"name_en": "TME", "name_zh": "騰訊音樂", "exchange": "HKEX"},
     "0425.HK": {"name_en": "Minth", "name_zh": "敏實集團", "exchange": "HKEX"},
     "0868.HK": {"name_en": "Xinyi Glass", "name_zh": "信義玻璃", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "0179.HK": {"name_en": "Johnson Electric", "name_zh": "德昌電機", "exchange": "HKEX"},
     "0934.HK": {"name_en": "Sinopec Kantons", "name_zh": "中石化冠德", "exchange": "HKEX"},
     "1060.HK": {"name_en": "Ali Pictures", "name_zh": "阿里影業", "exchange": "HKEX"},
@@ -176,8 +178,8 @@ CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
     "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
     # Bank / clearing / internet-insurance rails — not HKEX.
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
-    # Two-wheel / fleet equipment / charging — not passenger-car OEMs as fake fleet.
-    "fleet": ["1211.HK", "3800.HK", "2688.HK"],
+    # Battery / motors / charging energy — not passenger-car OEMs or polysilicon as fake fleet.
+    "fleet": ["3750.HK", "0179.HK", "2688.HK"],
     "merchants": ["2319.HK", "2020.HK", "1044.HK"],
     "ads": ["2020.HK", "2331.HK", "1044.HK"],
 }
@@ -325,13 +327,15 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # china-local-life-v1 — CPG on merchants/ads; platform peers stay on rival arc.
         "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
-        "fleet": ["1211.HK", "3800.HK", "2688.HK"],
+        # Battery / motors / charging — not passenger-car OEMs as fake fleet.
+        "fleet": ["3750.HK", "0179.HK", "2688.HK"],
         "merchants": ["2319.HK", "2020.HK", "1044.HK"],
         "ads": ["2020.HK", "2331.HK", "1044.HK"],
     },
     "1810.HK": {
-        "materials": ["0981.HK", "1347.HK", "2899.HK"],
-        "components": ["TSM", "2382.HK", "2018.HK"],
+        # True materials (miner / glass / aluminum) — foundries belong in components.
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "2382.HK"],
         "assembly": ["2317.TW", "002475.SZ", "2038.HK"],  # FIH = ODM supplier, not rival
         "distribution": ["1308.HK", "0316.HK", "0144.HK"],
         "retail": ["0762.HK", "0728.HK", "0941.HK"],
@@ -348,7 +352,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0941.HK": {
         "equipment": ["0763.HK", "2342.HK", "0522.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
-        "devices": ["1810.HK", "0992.HK", "2018.HK"],
+        # Handset / CE OEM brands — AAC acoustics is a component, not a device OEM.
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
@@ -386,9 +391,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Crude marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # Sinopec-group plants are external offtakers for CNOOC crude.
-        # (Batch 0 #261 moves refining to independent chem — leave that tip alone.)
-        "refining": ["0338.HK", "0934.HK", "2688.HK"],
+        # Independent specialty-chem / fertiliser offtakers — not Sinopec-group plants or gas twins.
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
     "1299.HK": {
@@ -405,9 +409,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # External crude marine logistics — not affiliate OFS as fake upstream.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # External gas / chem offtakers — drop 0338 / 0934 group affiliates.
-        # (Batch 0 #261 moves refining to independent chem — leave that tip alone.)
-        "refining": ["2688.HK", "1193.HK", "0384.HK"],
+        # Independent specialty-chem / fertiliser offtakers — distinct from retail gas marketing.
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
     # Batch 2 — PetroChina IOC / coal / COSL

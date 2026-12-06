@@ -111,6 +111,12 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_zh": "海上原油外輸與集裝箱／油輪船東（非把自身 E&P 再畫成上游階段）。",
             "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
         },
+        "refining": {
+            "label_zh": "煉化／化工下游客戶",
+            "label_en": "Refining / chem offtakers",
+            "summary_zh": "獨立特化／化肥 offtaker（非中石油系燃氣、非中石化系附屬煉廠）。",
+            "summary_en": "Independent specialty-chem/fertiliser offtakers — not PetroChina gas or Sinopec-group plants.",
+        },
     },
     "0386.HK": {
         "upstream": {
@@ -120,10 +126,26 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
         },
         "refining": {
-            "label_zh": "化工／燃氣下游客戶",
-            "label_en": "Chem / gas downstream customers",
-            "summary_zh": "外部燃氣／化工銷售客戶（非上海石化／冠德等集團附屬煉廠）。",
-            "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
+            "label_zh": "化工下游客戶",
+            "label_en": "Chem downstream customers",
+            "summary_zh": "外部特化／化肥銷售客戶（與燃氣零售段分開；非集團附屬煉廠／中石油系燃氣）。",
+            "summary_en": "External specialty-chem/fertiliser offtakers — distinct from retail gas; not group plants or PetroChina gas.",
+        },
+    },
+    "1810.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+    },
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪／運力設備／充電",
+            "label_en": "Two-wheel / fleet gear / charging",
+            "summary_zh": "電池、電機與充電／能源外部供應（非乘用車 OEM 假扮車隊）。",
+            "summary_en": "Battery, motors, and charging energy — not passenger-car OEMs as fake fleet.",
         },
     },
     "2883.HK": {
@@ -171,12 +193,12 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
     },
     "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／燃氣客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/gas customers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
     },
     "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
     "0857.HK": {
         "description_zh": "外部油服 → 第三方中游 → 特化／化肥夥伴 → 工程裝備 → 電／航煤客戶；同業油氣／煤只列對手。",
@@ -416,7 +438,10 @@ def main() -> int:
 
     targets = list(ALL_HK_SC_HUBS)
     if only:
-        targets = [t for t in targets if t in only]
+        missing = sorted(only - set(ALL_HK_SC_HUBS))
+        if missing:
+            raise SystemExit(f"--only tickers not in ALL_HK_SC_HUBS: {missing}")
+        targets = [t for t in ALL_HK_SC_HUBS if t in only]
 
     for ticker in targets:
         seed_path = CACHE_DIR / f"{ticker}.json"
