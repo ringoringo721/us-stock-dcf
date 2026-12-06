@@ -23,8 +23,8 @@
     "id": "energy-integrated-v1",
     "label_zh": "綜合油氣價值鏈",
     "label_en": "Integrated oil & gas value chain",
-    "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
-    "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy."
+    "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／燃氣客戶 → 零售能源客戶。",
+    "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/gas customers → retail energy."
   },
   "stages": [
     {
@@ -132,33 +132,33 @@
     {
       "id": "refining",
       "order": 4,
-      "label_zh": "煉化／化工下游客戶",
-      "label_en": "Refining / chem offtakers",
-      "summary_zh": "獨立特化／化肥 offtaker（非中石油系燃氣、非中石化系附屬煉廠）。",
-      "summary_en": "Independent specialty-chem/fertiliser offtakers — not PetroChina gas or Sinopec-group plants.",
+      "label_zh": "煉製／化工",
+      "label_en": "Refining / chemicals",
+      "summary_zh": "煉廠與石化下游。",
+      "summary_en": "Refineries and downstream chem.",
       "players": [
         {
           "ticker": "0148.HK",
           "name_en": "Kingboard Holdings",
           "name_zh": "建滔集團",
-          "role_zh": "建滔集團：煉化／化工下游客戶代表性玩家",
-          "role_en": "Kingboard Holdings: representative player in Refining / chem offtakers",
+          "role_zh": "建滔集團：煉製／化工代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Refining / chemicals",
           "exchange": "HKEX"
         },
         {
           "ticker": "0189.HK",
           "name_en": "Dongyue Group",
           "name_zh": "東岳集團",
-          "role_zh": "東岳集團：煉化／化工下游客戶代表性玩家",
-          "role_en": "Dongyue Group: representative player in Refining / chem offtakers",
+          "role_zh": "東岳集團：煉製／化工代表性玩家",
+          "role_en": "Dongyue Group: representative player in Refining / chemicals",
           "exchange": "HKEX"
         },
         {
           "ticker": "1866.HK",
           "name_en": "China XLX Fertiliser",
           "name_zh": "中國心連心化肥",
-          "role_zh": "中國心連心化肥：煉化／化工下游客戶代表性玩家",
-          "role_en": "China XLX Fertiliser: representative player in Refining / chem offtakers",
+          "role_zh": "中國心連心化肥：煉製／化工代表性玩家",
+          "role_en": "China XLX Fertiliser: representative player in Refining / chemicals",
           "exchange": "HKEX"
         }
       ]
