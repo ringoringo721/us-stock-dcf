@@ -54,6 +54,24 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 1 — ≥HKD 100B mega banks missing seeds (skip 0005 already in HUBS).
+BATCH1_BANK_HUBS: list[str] = [
+    "1398.HK",
+    "3988.HK",
+    "0939.HK",
+    "1288.HK",
+    "3968.HK",
+    "3328.HK",
+    "1658.HK",
+    "2388.HK",
+    "0998.HK",
+    "2888.HK",
+    "6818.HK",
+    "1988.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -200,18 +218,18 @@ def patch_seed_source(seed: dict) -> dict:
     src = dict(seed.get("source") or {})
     src["type"] = "curated"
     src["basis"] = (
-        "Industry value-chain template + curated product/market rivals for HK MVP hubs "
-        "(trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. "
-        "Preview-before-merge."
+        "Industry value-chain template + curated product/market rivals for HK SC hubs "
+        "(MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list "
+        "counters on HK pages. Preview-before-merge."
     )
     src["notes_zh"] = traditionalize(
-        "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
+        "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
         "未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。"
         "若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。"
         "競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。"
     )
     src["notes_en"] = (
-        "HK MVP hub curated seed (industry value-chain template + curated rivals). "
+        "HK curated supply-chain seed (industry value-chain template + curated rivals). "
         "No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, "
         "stage players and rivals prefer CN/HK/regional listings — not US-company dumps. "
         "Competitors follow true product/market rivalry (AAPL lesson)."
@@ -224,10 +242,10 @@ def patch_seed_source(seed: dict) -> dict:
         "prefer .HK; China-facing hubs are not US-node dumps."
     )
     refs = [
-        "Industry model via TICKER_MODEL (HK MVP)",
-        "HKEX listings + hk_market_dcf.json hub rows",
+        "Industry model via TICKER_MODEL (HK SC)",
+        "HKEX listings + hk_market_dcf.json / expansion hub rows",
         "AAPL curated seed shape (schema reference)",
-        "docs/hk-supply-chain-plan.md MVP hubs",
+        "docs/hk-supply-chain-plan.md + HK BM-first cascade",
     ]
     src["references"] = refs
     seed["source"] = src
@@ -248,13 +266,44 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
-def load_hub_rows() -> dict[str, dict]:
+def _load_expansion_stocks() -> dict[str, dict]:
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    return (json.loads(text[start : end + 1]).get("stocks") or {})
+
+
+def load_hub_rows(hubs: list[str] | None = None) -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, else expansion + hkex_universe."""
+    targets = hubs or ALL_HK_SC_HUBS
     core = load_json(HK_MARKET_PATH)
+    exp = _load_expansion_stocks()
+    uni = {
+        (s.get("ticker") or "").strip().upper(): s
+        for s in (load_json(HK_UNIVERSE_PATH).get("stocks") or [])
+        if s.get("ticker")
+    }
     rows: dict[str, dict] = {}
-    for t in HUBS:
-        s = core.get(t) or {}
+    for t in targets:
+        s = dict(core.get(t) or {})
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            e = dict(exp.get(t) or {})
+            u = uni.get(t) or {}
+            if not e and not u:
+                raise SystemExit(f"Missing hub fundamentals for {t} (core/expansion/universe)")
+            s = {
+                "sector": e.get("sector") or u.get("sector") or "",
+                "industry": e.get("industry") or u.get("industry") or "",
+                "company_name": e.get("company_name") or e.get("name") or u.get("name_en") or t,
+                "name_en": u.get("name_en") or e.get("company_name") or e.get("name") or t,
+                "name_zh": u.get("name_zh") or e.get("name_zh") or u.get("name") or t,
+                "mcap": e.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -287,17 +336,10 @@ def build_universe_tickers_and_mcap() -> tuple[set[str], dict[str, float | None]
             mcap[t] = round(float(s["mcap"]), 1)
 
     # Expansion mcaps (HKD millions) without live FMP
-    exp_path = ROOT / "hkex_expansion_data.js"
-    if exp_path.exists():
-        text = exp_path.read_text(encoding="utf-8")
-        start = text.find("{")
-        end = text.rfind("}")
-        if start >= 0 and end > start:
-            exp = json.loads(text[start : end + 1])
-            for t, s in (exp.get("stocks") or {}).items():
-                tickers.add(t)
-                if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
-                    mcap[t] = round(float(s["mcap"]), 1)
+    for t, s in _load_expansion_stocks().items():
+        tickers.add(t)
+        if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
+            mcap[t] = round(float(s["mcap"]), 1)
 
     us = load_json(UNIVERSE_PATH)
     for r in us.get("stocks") or []:
@@ -332,22 +374,25 @@ def main() -> int:
     players_by_model = load_json(TMP_PLAYERS)
     overrides = load_json(TMP_OVERRIDES)
     competitors = load_json(TMP_COMPS)
-    hub_rows = load_hub_rows()
-    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
-    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
-    # Also pass US rows for entity name fallbacks when needed
-    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
-        universe_by_ticker.setdefault(r["ticker"], r)
-
     today = date.today().isoformat()
     only = {t.strip().upper() for t in args.only.split(",") if t.strip()}
     written: list[str] = []
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
-        targets = [t for t in targets if t in only]
+        targets = [t for t in ALL_HK_SC_HUBS if t in only]
+        missing = sorted(only - set(targets))
+        if missing:
+            raise SystemExit(f"--only tickers not in ALL_HK_SC_HUBS: {missing}")
+
+    hub_rows = load_hub_rows(targets)
+    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
+    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
+    # Also pass US rows for entity name fallbacks when needed
+    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
+        universe_by_ticker.setdefault(r["ticker"], r)
 
     for ticker in targets:
         seed_path = CACHE_DIR / f"{ticker}.json"
@@ -381,8 +426,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-sc",
+        "hubs": targets,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],
