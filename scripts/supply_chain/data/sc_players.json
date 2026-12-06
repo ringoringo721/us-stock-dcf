@@ -2134,8 +2134,8 @@
   "china-platform-builder-v1": {
     "infra": [
       "9698.HK",
-      "3896.HK",
-      "0728.HK"
+      "3888.HK",
+      "0788.HK"
     ],
     "distribution": [
       "0941.HK",
@@ -5643,6 +5643,33 @@
       "CMCSA",
       "CHTR",
       "FOXA"
+    ]
+  },
+  "china-broker-v1": {
+    "clearing": [
+      "0388.HK",
+      "0005.HK",
+      "2388.HK"
+    ],
+    "funding": [
+      "1398.HK",
+      "0939.HK",
+      "3988.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "9698.HK"
+    ],
+    "institutions": [
+      "2318.HK",
+      "1299.HK",
+      "1339.HK"
+    ],
+    "retail": [
+      "9988.HK",
+      "1024.HK",
+      "3690.HK"
     ]
   }
 }

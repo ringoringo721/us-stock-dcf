@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp",
+  "batch": "hk-mvp+batch5e-brokers",
   "hubs": [
     "0700.HK",
     "9988.HK",
@@ -12,12 +12,25 @@
     "0388.HK",
     "0883.HK",
     "1299.HK",
-    "0386.HK"
+    "0386.HK",
+    "6030.HK",
+    "2611.HK",
+    "1776.HK",
+    "6886.HK",
+    "3908.HK",
+    "6099.HK",
+    "6066.HK"
   ],
   "written": [
-    "9988.HK"
+    "6030.HK",
+    "2611.HK",
+    "1776.HK",
+    "6886.HK",
+    "3908.HK",
+    "6099.HK",
+    "6066.HK"
   ],
   "skippedExisting": [],
   "failures": [],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-06"
 }
