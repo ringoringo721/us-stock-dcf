@@ -65,7 +65,16 @@ BATCH5A_PROPERTY_HUBS: list[str] = [
     "0083.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5A_PROPERTY_HUBS]))
+# Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
+BATCH2_ENERGY_HUBS: list[str] = [
+    "0857.HK",
+    "1088.HK",
+    "1171.HK",
+    "1898.HK",
+    "2883.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -114,7 +123,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         },
     },
     "0883.HK": {
-        # Marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": {
             "label_zh": "原油海運／外輸物流",
             "label_en": "Crude marine / export logistics",
@@ -150,7 +158,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
         },
     },
-
 }
 
 
@@ -162,14 +169,6 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0388.HK": {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
-    },
-    "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
-    },
-    "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
     "0016.HK": {
         "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
@@ -198,6 +197,14 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0083.HK": {
         "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
         "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0883.HK": {
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+    },
+    "0386.HK": {
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
 }
 
