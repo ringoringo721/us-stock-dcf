@@ -313,12 +313,12 @@ def patch_quotes(pack: dict) -> dict:
     pack = dict(pack)
     pack["notes_en"] = (
         "changePct from last two EOD closes in price_charts when present; mcap from HK/US "
-        "universe overlays (HKD millions for .HK, USD millions for US). Missing stays null. "
-        "No live FMP per pageview."
+        "universe overlays in native listing-currency millions (.HK HKD; CNY/TWD/JPY/SGD peers; "
+        "USD US). Missing stays null. No live FMP per pageview."
     )
     pack["notes_zh"] = traditionalize(
-        "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫"
-        "（.HK 為百萬港元，美股為百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
+        "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫之上市幣別百萬"
+        "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
     )
     return pack
 
