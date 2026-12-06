@@ -3,7 +3,7 @@
   "ticker": "3690.HK",
   "name_en": "Meituan",
   "name_zh": "美團",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-06",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -98,33 +98,33 @@
     {
       "id": "fleet",
       "order": 3,
-      "label_zh": "兩輪／運力設備／充電",
-      "label_en": "Two-wheel / fleet equipment / charging",
-      "summary_zh": "即配運力相關的兩輪、車隊設備與充電供給（非乘用車 OEM 假扮車隊）。",
-      "summary_en": "Two-wheelers, fleet equipment, and charging — not passenger-car OEMs as fake fleet.",
+      "label_zh": "兩輪車隊／換電電池／充電網",
+      "label_en": "Two-wheel fleet / swap batteries / charging network",
+      "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+      "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
       "players": [
         {
-          "ticker": "1211.HK",
-          "name_en": "BYD",
-          "name_zh": "比亞迪",
-          "role_zh": "比亞迪：兩輪／運力設備／充電代表性玩家",
-          "role_en": "BYD: representative player in Two-wheel / fleet equipment / charging",
+          "ticker": "1585.HK",
+          "name_en": "Yadea",
+          "name_zh": "雅迪",
+          "role_zh": "雅迪：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "Yadea: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         },
         {
-          "ticker": "3800.HK",
-          "name_en": "GCL Technology",
-          "name_zh": "協鑫科技",
-          "role_zh": "協鑫科技：兩輪／運力設備／充電代表性玩家",
-          "role_en": "GCL Technology: representative player in Two-wheel / fleet equipment / charging",
+          "ticker": "0819.HK",
+          "name_en": "Tianneng Power",
+          "name_zh": "天能動力",
+          "role_zh": "天能動力：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "Tianneng Power: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         },
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：兩輪／運力設備／充電代表性玩家",
-          "role_en": "ENN Energy: representative player in Two-wheel / fleet equipment / charging",
+          "ticker": "2188.HK",
+          "name_en": "China Titans Energy",
+          "name_zh": "中國泰坦能源",
+          "role_zh": "中國泰坦能源：兩輪車隊／換電電池／充電網代表性玩家",
+          "role_en": "China Titans Energy: representative player in Two-wheel fleet / swap batteries / charging network",
           "exchange": "HKEX"
         }
       ]
