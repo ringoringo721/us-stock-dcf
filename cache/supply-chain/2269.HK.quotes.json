@@ -196,14 +196,14 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "3347.HK": {
-      "ticker": "3347.HK",
-      "price": 30.28,
-      "previousClose": 30.56,
-      "changePct": -0.916,
-      "mcap": 36756.3,
+    "2196.HK": {
+      "ticker": "2196.HK",
+      "price": 17.22,
+      "previousClose": 17.23,
+      "changePct": -0.058,
+      "mcap": 64507.1,
       "currency": "HKD",
-      "asOf": "2026-11-26",
+      "asOf": "2026-11-06",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

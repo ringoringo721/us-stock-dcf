@@ -203,16 +203,16 @@
       "ticker": "3759.HK",
       "name_en": "Pharmaron",
       "name_zh": "康龍化成",
-      "basis_zh": "中國 CXO 對手",
-      "basis_en": "China CXO rival",
+      "basis_zh": "中國 CXO／生物藥服務對手",
+      "basis_en": "China CXO / biologics-services rival",
       "exchange": "HKEX"
     },
     {
       "ticker": "1548.HK",
       "name_en": "Genscript",
       "name_zh": "金斯瑞",
-      "basis_zh": "中國生命科學服務對手",
-      "basis_en": "China life-science services rival",
+      "basis_zh": "中國生物藥／生命科學服務對手",
+      "basis_en": "China biologics / life-science services rival",
       "exchange": "HKEX"
     },
     {
@@ -224,11 +224,11 @@
       "exchange": "HKEX"
     },
     {
-      "ticker": "3347.HK",
-      "name_en": "Tigermed",
-      "name_zh": "泰格醫藥",
-      "basis_zh": "中國臨床 CRO 對手",
-      "basis_en": "China clinical CRO rival",
+      "ticker": "2196.HK",
+      "name_en": "Fosun Pharma",
+      "name_zh": "復星醫藥",
+      "basis_zh": "中國生物藥／醫藥製造服務對手",
+      "basis_en": "China biologics / pharma manufacturing-services rival",
       "exchange": "HKEX"
     }
   ]

@@ -164,6 +164,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0003.HK": {"name_en": "HKCG", "name_zh": "香港中華煤氣", "exchange": "HKEX"},
     "6936.HK": {"name_en": "SF Holding", "name_zh": "順豐控股", "exchange": "HKEX"},
     "3347.HK": {"name_en": "Tigermed", "name_zh": "泰格醫藥", "exchange": "HKEX"},
+    "2196.HK": {"name_en": "Fosun Pharma", "name_zh": "復星醫藥", "exchange": "HKEX"},
+    "9995.HK": {"name_en": "RemeGen", "name_zh": "榮昌生物", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -262,11 +264,12 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
         ["3347.HK", "中國臨床 CRO 對手", "China clinical CRO rival"],
     ],
+    # Biologics CDMO — not clinical CRO (3347).
     "2269.HK": [
-        ["3759.HK", "中國 CXO 對手", "China CXO rival"],
-        ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
+        ["3759.HK", "中國 CXO／生物藥服務對手", "China CXO / biologics-services rival"],
+        ["1548.HK", "中國生物藥／生命科學服務對手", "China biologics / life-science services rival"],
         ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
-        ["3347.HK", "中國臨床 CRO 對手", "China clinical CRO rival"],
+        ["2196.HK", "中國生物藥／醫藥製造服務對手", "China biologics / pharma manufacturing-services rival"],
     ],
     "3759.HK": [
         ["2359.HK", "中國 CXO 對手", "China CXO rival"],
@@ -274,11 +277,12 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
         ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
     ],
+    # ADC CRDMO — not clinical CRO (3347).
     "2268.HK": [
-        ["3759.HK", "中國 CXO 對手", "China CXO rival"],
-        ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
-        ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
-        ["3347.HK", "中國臨床 CRO 對手", "China clinical CRO rival"],
+        ["3759.HK", "中國 ADC／偶聯服務對手", "China ADC / conjugation-services rival"],
+        ["6821.HK", "中國 CDMO／偶聯對手", "China CDMO / conjugation rival"],
+        ["1548.HK", "中國生物藥服務對手", "China biologics-services rival"],
+        ["9995.HK", "中國 ADC 生物藥產業對手", "China ADC biologics industry rival"],
     ],
     "1548.HK": [
         ["2359.HK", "中國 CXO 對手", "China CXO rival"],

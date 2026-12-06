@@ -203,32 +203,32 @@
       "ticker": "3759.HK",
       "name_en": "Pharmaron",
       "name_zh": "康龍化成",
-      "basis_zh": "中國 CXO 對手",
-      "basis_en": "China CXO rival",
-      "exchange": "HKEX"
-    },
-    {
-      "ticker": "1548.HK",
-      "name_en": "Genscript",
-      "name_zh": "金斯瑞",
-      "basis_zh": "中國生命科學服務對手",
-      "basis_en": "China life-science services rival",
+      "basis_zh": "中國 ADC／偶聯服務對手",
+      "basis_en": "China ADC / conjugation-services rival",
       "exchange": "HKEX"
     },
     {
       "ticker": "6821.HK",
       "name_en": "Asymchem",
       "name_zh": "凱萊英",
-      "basis_zh": "中國 CDMO 對手",
-      "basis_en": "China CDMO rival",
+      "basis_zh": "中國 CDMO／偶聯對手",
+      "basis_en": "China CDMO / conjugation rival",
       "exchange": "HKEX"
     },
     {
-      "ticker": "3347.HK",
-      "name_en": "Tigermed",
-      "name_zh": "泰格醫藥",
-      "basis_zh": "中國臨床 CRO 對手",
-      "basis_en": "China clinical CRO rival",
+      "ticker": "1548.HK",
+      "name_en": "Genscript",
+      "name_zh": "金斯瑞",
+      "basis_zh": "中國生物藥服務對手",
+      "basis_en": "China biologics-services rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "9995.HK",
+      "name_en": "RemeGen",
+      "name_zh": "榮昌生物",
+      "basis_zh": "中國 ADC 生物藥產業對手",
+      "basis_en": "China ADC biologics industry rival",
       "exchange": "HKEX"
     }
   ]
