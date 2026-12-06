@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "2778.HK",
+  "name_en": "Champion REIT",
+  "name_zh": "冠君產業信託",
+  "updatedAt": "2026-12-06",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK MVP hubs (trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK MVP hub curated seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "reit-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK MVP)",
+      "HKEX listings + hk_market_dcf.json hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md MVP hubs"
+    ]
+  },
+  "model": {
+    "id": "reit-v1",
+    "label_zh": "REIT／不動產價值鏈",
+    "label_en": "REIT / real estate value chain",
+    "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；發起人附屬不上階段。",
+    "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; sponsor affiliate off stages."
+  },
+  "stages": [
+    {
+      "id": "construction",
+      "order": 1,
+      "label_zh": "建設／開發",
+      "label_en": "Construction / development",
+      "summary_zh": "總包與開發夥伴。",
+      "summary_en": "GCs and development partners.",
+      "players": [
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：建設／開發代表性玩家",
+          "role_en": "CCCC: representative player in Construction / development",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：建設／開發代表性玩家",
+          "role_en": "CSCI: representative player in Construction / development",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：建設／開發代表性玩家",
+          "role_en": "China Railway Group: representative player in Construction / development",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "order": 2,
+      "label_zh": "樓宇能源／燃氣",
+      "label_en": "Building energy / gas",
+      "summary_zh": "電力與燃氣公用事業供應（非美股機電墊）。",
+      "summary_en": "Power and gas utilities — not US MEP padding.",
+      "players": [
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：樓宇能源／燃氣代表性玩家",
+          "role_en": "CLP: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0003.HK",
+          "name_en": "HKCG",
+          "name_zh": "香港中華煤氣",
+          "role_zh": "香港中華煤氣：樓宇能源／燃氣代表性玩家",
+          "role_en": "HKCG: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：樓宇能源／燃氣代表性玩家",
+          "role_en": "ENN Energy: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "proptech",
+      "order": 3,
+      "label_zh": "物業數位／IoT",
+      "label_en": "Proptech / IoT",
+      "summary_zh": "物業數位營運與社區 IoT 工具。",
+      "summary_en": "Digital property ops and community IoT tools.",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：物業數位／IoT代表性玩家",
+          "role_en": "Tencent: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3888.HK",
+          "name_en": "Kingsoft",
+          "name_zh": "金山軟件",
+          "role_zh": "金山軟件：物業數位／IoT代表性玩家",
+          "role_en": "Kingsoft: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：物業數位／IoT代表性玩家",
+          "role_en": "Xiaomi: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "tenants",
+      "order": 4,
+      "label_zh": "品牌／餐飲租戶",
+      "label_en": "Brand / F&B tenants",
+      "summary_zh": "商場與街鋪的品牌／餐飲租戶（非本地生活平台）。",
+      "summary_en": "Brand and F&B mall/street tenants — not local-services platforms.",
+      "players": [
+        {
+          "ticker": "2020.HK",
+          "name_en": "ANTA",
+          "name_zh": "安踏",
+          "role_zh": "安踏：品牌／餐飲租戶代表性玩家",
+          "role_en": "ANTA: representative player in Brand / F&B tenants",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9987.HK",
+          "name_en": "Yum China",
+          "name_zh": "百勝中國",
+          "role_zh": "百勝中國：品牌／餐飲租戶代表性玩家",
+          "role_en": "Yum China: representative player in Brand / F&B tenants",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6862.HK",
+          "name_en": "Haidilao",
+          "name_zh": "海底撈",
+          "role_zh": "海底撈：品牌／餐飲租戶代表性玩家",
+          "role_en": "Haidilao: representative player in Brand / F&B tenants",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "capital",
+      "order": 5,
+      "label_zh": "資本／融資",
+      "label_en": "Capital / financing",
+      "summary_zh": "銀行、債市與資管資金。",
+      "summary_en": "Banks, bonds, AM capital.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：資本／融資代表性玩家",
+          "role_en": "HSBC: representative player in Capital / financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2388.HK",
+          "name_en": "BOCHK",
+          "name_zh": "中銀香港",
+          "role_zh": "中銀香港：資本／融資代表性玩家",
+          "role_en": "BOCHK: representative player in Capital / financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：資本／融資代表性玩家",
+          "role_en": "ICBC: representative player in Capital / financing",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0823.HK",
+      "name_en": "Link REIT",
+      "name_zh": "領展房產基金",
+      "basis_zh": "香港零售 REIT 對手",
+      "basis_en": "Hong Kong retail REIT rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1997.HK",
+      "name_en": "Wharf REIC",
+      "name_zh": "九龍倉置業",
+      "basis_zh": "香港商場業主對手",
+      "basis_en": "Hong Kong mall landlord rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0101.HK",
+      "name_en": "Hang Lung Properties",
+      "name_zh": "恒隆地產",
+      "basis_zh": "香港商場業主對手",
+      "basis_en": "Hong Kong mall landlord rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0778.HK",
+      "name_en": "Fortune REIT",
+      "name_zh": "置富產業信託",
+      "basis_zh": "香港零售 REIT 對手",
+      "basis_en": "Hong Kong retail REIT rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

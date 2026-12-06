@@ -54,6 +54,17 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5c — retail REIT / mall landlords.
+BATCH5C_REIT_LANDLORD_HUBS: list[str] = [
+    "0823.HK",
+    "1997.HK",
+    "0101.HK",
+    "2778.HK",
+    "0778.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5C_REIT_LANDLORD_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -117,6 +128,32 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     },
 }
 
+# Shared retail-landlord stage patches (systems=utilities; tenants=brand/F&B).
+_REIT_LANDLORD_STAGE_PATCH: dict[str, dict[str, str]] = {
+    "systems": {
+        "label_zh": "樓宇能源／燃氣",
+        "label_en": "Building energy / gas",
+        "summary_zh": "電力與燃氣公用事業供應（非美股機電墊）。",
+        "summary_en": "Power and gas utilities — not US MEP padding.",
+    },
+    "tenants": {
+        "label_zh": "品牌／餐飲租戶",
+        "label_en": "Brand / F&B tenants",
+        "summary_zh": "商場與街鋪的品牌／餐飲租戶（非本地生活平台）。",
+        "summary_en": "Brand and F&B mall/street tenants — not local-services platforms.",
+    },
+    "proptech": {
+        "label_zh": "物業數位／IoT",
+        "label_en": "Proptech / IoT",
+        "summary_zh": "物業數位營運與社區 IoT 工具。",
+        "summary_en": "Digital property ops and community IoT tools.",
+    },
+}
+for _t in BATCH5C_REIT_LANDLORD_HUBS:
+    HUB_STAGE_LABEL_OVERRIDES[_t] = {
+        sid: dict(patch) for sid, patch in _REIT_LANDLORD_STAGE_PATCH.items()
+    }
+
 
 HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1211.HK": {
@@ -134,6 +171,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "0823.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；同業 REIT／業主只列對手。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; peer REIT/landlords on rival arc.",
+    },
+    "1997.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+    "0101.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+    "2778.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；發起人附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; sponsor affiliate off stages.",
+    },
+    "0778.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing.",
     },
 }
 
@@ -226,13 +283,41 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5c."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -323,7 +408,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +444,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5c-reit-landlord",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],

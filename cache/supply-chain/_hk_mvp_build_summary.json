@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp",
+  "batch": "hk-mvp+batch5c-reit-landlord",
   "hubs": [
     "0700.HK",
     "9988.HK",
@@ -12,12 +12,21 @@
     "0388.HK",
     "0883.HK",
     "1299.HK",
-    "0386.HK"
+    "0386.HK",
+    "0823.HK",
+    "1997.HK",
+    "0101.HK",
+    "2778.HK",
+    "0778.HK"
   ],
   "written": [
-    "9988.HK"
+    "0823.HK",
+    "1997.HK",
+    "0101.HK",
+    "2778.HK",
+    "0778.HK"
   ],
   "skippedExisting": [],
   "failures": [],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-06"
 }
