@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import unicodedata
 import sys
 from datetime import date
 from pathlib import Path
@@ -161,16 +162,27 @@ TRAILING_LEGAL_SUFFIX_RE = re.compile(
     re.I,
 )
 
-# HKEX board/counter suffixes on Chinese short names (fullwidth): －ＳＷ / －Ｗ / －Ｒ / －ＳＳ …
-_HKEX_BOARD_SUFFIX_RE = re.compile(r"[－\-—][Ａ-ＺA-Za-z]{1,4}$")
+# HKEX board/counter suffixes only (ASCII + fullwidth). Do NOT strip arbitrary hyphen tails.
+_HKEX_BOARD_MARKERS = frozenset({"SW", "W", "R", "Z", "B", "SS"})
+_HKEX_BOARD_TAIL_RE = re.compile(r"[－\-—]([^－\-—]+)$")
 
 
 def strip_hkex_board_suffix(name_zh: str) -> str:
-    """Strip HKEX board markers from name_zh (e.g. 騰訊音樂－ＳＷ → 騰訊音樂)."""
+    """Strip known HKEX board markers from name_zh (e.g. 騰訊音樂－ＳＷ → 騰訊音樂).
+
+    Only SW / W / R / Z / B / SS (ASCII or fullwidth). Leaves hyphenated brands and
+    US ticker-as-name fallbacks untouched.
+    """
     raw = (name_zh or "").strip()
     if not raw:
         return raw
-    return _HKEX_BOARD_SUFFIX_RE.sub("", raw).strip()
+    m = _HKEX_BOARD_TAIL_RE.search(raw)
+    if not m:
+        return raw
+    marker = unicodedata.normalize("NFKC", m.group(1)).upper()
+    if marker in _HKEX_BOARD_MARKERS:
+        return raw[: m.start()].rstrip()
+    return raw
 
 
 # Known wrong / legal-dump name_zh corrections (ticker → curated 繁中 or brand).
@@ -752,14 +764,30 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             alias = MCAP_TICKER_ALIAS.get(t)
             if alias:
                 mcap = mcap_millions.get(alias)
+        listing_currency = (
+            "HKD" if str(t).endswith(".HK")
+            else "CNY" if str(t).endswith((".SS", ".SZ"))
+            else "SGD" if str(t).endswith(".SI")
+            else "TWD" if str(t).endswith(".TW")
+            else "JPY" if str(t).endswith(".T")
+            else "USD"
+        )
         # In-app / peer hubs outside the freshest screener band: borrow mcap from
         # that ticker's own quotes cache when present (avoid null rival caps).
+        # Never attach a USD-screener peer cap under a non-USD listing FX label.
         if mcap is None:
             peer_path = CACHE_DIR / f"{t}.quotes.json"
             if peer_path.exists():
                 try:
                     peer = json.loads(peer_path.read_text())
-                    mcap = (peer.get("quotes") or {}).get(t, {}).get("mcap")
+                    peer_q = (peer.get("quotes") or {}).get(t, {}) or {}
+                    peer_mcap = peer_q.get("mcap")
+                    peer_ccy = peer_q.get("currency")
+                    if peer_mcap is not None and (
+                        peer_ccy == listing_currency
+                        or (peer_ccy is None and listing_currency == "USD")
+                    ):
+                        mcap = peer_mcap
                 except Exception:
                     mcap = None
         quotes[t] = {
@@ -768,7 +796,7 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             "previousClose": prev,
             "changePct": chg,
             "mcap": mcap,
-            "currency": "HKD" if str(t).endswith(".HK") else "USD",
+            "currency": listing_currency,
             "asOf": as_of,
             "source": (
                 "FMP historical-price-eod via cache/price_charts"
@@ -782,11 +810,13 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
         "updatedAt": today,
         "basis": "lastTradingDayCloseVsPriorClose",
         "notes_en": (
-            "changePct from last two EOD closes in price_charts; mcap from US listings screener "
-            "(USD millions). Missing tickers stay null. No live FMP per pageview."
+            "changePct from last two EOD closes in price_charts; mcap in native listing-currency "
+            "millions when provided by the caller (HKD/.HK, CNY/TWD/JPY/SGD peers, USD US). "
+            "Missing tickers stay null. No live FMP per pageview."
         ),
         "notes_zh": traditionalize(
-            "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
+            "漲跌%取自 price_charts 最近兩日收盤；市值為呼叫端提供之上市幣別百萬"
+            "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
         ),
         "quotes": quotes,
     }
