@@ -54,6 +54,17 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 5j — EV battery + China auto OEMs (skip existing 1211).
+BATCH5J_AUTO_BATTERY_HUBS: list[str] = [
+    "3750.HK",
+    "2015.HK",
+    "9868.HK",
+    "9866.HK",
+    "0175.HK",
+]
+
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5J_AUTO_BATTERY_HUBS]))
+
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     "1211.HK": {
@@ -115,6 +126,38 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External gas/chem offtakers — not group affiliate refineries.",
         },
     },
+    "2015.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9868.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9866.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "0175.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
 }
 
 
@@ -134,6 +177,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+    },
+    "3750.HK": {
+        "description_zh": "上游礦產／材料 → 製程設備 → 電芯輔材 → 整車 OEM 客戶 → 物流；同業電池只列對手。",
+        "description_en": "Mining/materials → equipment → cell materials → auto OEM customers → logistics; peer batteries on rival arc.",
+    },
+    "2015.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9868.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9866.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "0175.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
     },
 }
 
@@ -226,13 +289,41 @@ def patch_quotes(pack: dict) -> dict:
     return pack
 
 
+def _load_expansion_stocks() -> dict[str, dict]:
+    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
+    exp_path = ROOT / "hkex_expansion_data.js"
+    if not exp_path.exists():
+        return {}
+    text = exp_path.read_text(encoding="utf-8")
+    start = text.find("{")
+    end = text.rfind("}")
+    if start < 0 or end <= start:
+        return {}
+    exp = json.loads(text[start : end + 1])
+    stocks = exp.get("stocks") or {}
+    return stocks if isinstance(stocks, dict) else {}
+
+
 def load_hub_rows() -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5j."""
     core = load_json(HK_MARKET_PATH)
+    expansion = _load_expansion_stocks()
     rows: dict[str, dict] = {}
-    for t in HUBS:
+    for t in ALL_HK_SC_HUBS:
         s = core.get(t) or {}
         if not s:
-            raise SystemExit(f"Missing hub fundamentals in hk_market_dcf.json: {t}")
+            exp = expansion.get(t) or {}
+            if not exp or exp.get("mcap") is None:
+                raise SystemExit(
+                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
+                )
+            s = {
+                "sector": exp.get("sector") or "",
+                "industry": exp.get("industry") or "",
+                "company_name": exp.get("name_en") or exp.get("name") or t,
+                "name_zh": exp.get("name_zh") or exp.get("name") or t,
+                "mcap": exp.get("mcap"),
+            }
         rows[t] = {
             "ticker": t,
             "sector": s.get("sector") or "",
@@ -323,7 +414,7 @@ def main() -> int:
     skipped_existing: list[str] = []
     failures: list[tuple[str, list[str]]] = []
 
-    targets = list(HUBS)
+    targets = list(ALL_HK_SC_HUBS)
     if only:
         targets = [t for t in targets if t in only]
 
@@ -359,8 +450,8 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp",
-        "hubs": HUBS,
+        "batch": "hk-mvp+batch5j-auto-battery",
+        "hubs": ALL_HK_SC_HUBS,
         "written": written,
         "skippedExisting": skipped_existing,
         "failures": [{"ticker": t, "errors": e} for t, e in failures],

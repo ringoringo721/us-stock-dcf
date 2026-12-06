@@ -75,6 +75,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1958.HK": {"name_en": "BAIC Motor", "name_zh": "北京汽車", "exchange": "HKEX"},
     "9863.HK": {"name_en": "Leapmotor", "name_zh": "零跑汽車", "exchange": "HKEX"},
     "3750.HK": {"name_en": "CATL", "name_zh": "寧德時代", "exchange": "HKEX"},
+    "006400.KS": {"name_en": "Samsung SDI", "name_zh": "三星ＳＤＩ", "exchange": "KRX"},
+    "373220.KS": {"name_en": "LG Energy Solution", "name_zh": "ＬＧ新能源", "exchange": "KRX"},
+    "6752.T": {"name_en": "Panasonic", "name_zh": "松下", "exchange": "TSE"},
     "3800.HK": {"name_en": "GCL Technology", "name_zh": "協鑫科技", "exchange": "HKEX"},
     # Logistics / brands
     "2057.HK": {"name_en": "ZTO Express", "name_zh": "中通快遞", "exchange": "HKEX"},
@@ -241,12 +244,48 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
     ],
+    # Batch 5j — battery + EV OEM rivals
+    "3750.HK": [
+        ["1211.HK", "中國動力電池／一體化對手", "China EV battery / integrated rival"],
+        ["006400.KS", "全球動力電池對手", "Global EV battery rival"],
+        ["373220.KS", "全球動力電池對手", "Global EV battery rival"],
+        ["6752.T", "全球動力電池對手", "Global EV battery rival"],
+    ],
+    "2015.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9866.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "9868.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9866.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "9866.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "0175.HK": [
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["2333.HK", "中國整車對手", "China auto OEM rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
 # External inputs/partners only — no game/IP (Tencent self-creates games).
 CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
-    "infra": ["9698.HK", "3888.HK", "0788.HK"],
+    # Keep Kingsoft Cloud + China Telecom — do not swap to 3888/0788 on prep.
+    "infra": ["9698.HK", "3896.HK", "0728.HK"],
     "distribution": ["0941.HK", "0762.HK", "1810.HK"],
     "payments": ["0005.HK", "1398.HK", "6060.HK"],
     "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -256,7 +295,7 @@ CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
 OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0700.HK": {
         # china-platform-builder-v1 — external partners only; games/WeChat self-built ≠ SC stages.
-        "infra": ["9698.HK", "3888.HK", "0788.HK"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
@@ -359,7 +398,53 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "refining": ["2688.HK", "1193.HK", "0384.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
+    # Batch 5j — CATL battery
+    "3750.HK": {
+        "materials": ["2899.HK", "3800.HK", "1088.HK"],
+        "equipment": ["0522.HK", "AMAT", "ASML"],
+        "cell-materials": ["0386.HK", "2688.HK", "0868.HK"],
+        "customers": ["2015.HK", "9868.HK", "0175.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    # Batch 5j — EV / auto OEMs
+    "2015.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "9868.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "9866.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "0175.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
 }
+
+CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
+        "materials": ["2899.HK", "3800.HK", "1088.HK"],
+        "equipment": ["0522.HK", "AMAT", "ASML"],
+        "cell-materials": ["0386.HK", "2688.HK", "0868.HK"],
+        "customers": ["2015.HK", "9868.HK", "0175.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+}
+
 
 
 def _trad_comp_rows(rows: list[list[str]]) -> list[list[str]]:
@@ -392,6 +477,9 @@ def main() -> int:
         sid: list(ticks) for sid, ticks in CHINA_PLATFORM_BUILDER_PLAYERS.items()
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
+    players["china-ev-battery-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_EV_BATTERY_PLAYERS.items()
+    }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -399,7 +487,7 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life + ev-battery players"
     )
     return 0
 

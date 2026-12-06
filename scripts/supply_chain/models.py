@@ -707,6 +707,19 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "china-ev-battery-v1": {
+        "label_zh": "中國動力電池價值鏈",
+        "label_en": "China EV battery value chain",
+        "description_zh": "上游礦產／材料 → 製程設備 → 電芯輔材 → 整車 OEM 客戶 → 物流。同業電池只列對手。",
+        "description_en": "Upstream mining/materials → process equipment → cell materials → auto OEM customers → logistics. Peer battery makers on rival arc.",
+        "stages": [
+            {"id": "materials", "order": 1, "label_zh": "上游礦產／材料", "label_en": "Upstream mining / materials", "summary_zh": "鋰鎳等電池金屬與材料。", "summary_en": "Battery metals and materials."},
+            {"id": "equipment", "order": 2, "label_zh": "製程設備", "label_en": "Process equipment", "summary_zh": "電芯製造與封裝設備。", "summary_en": "Cell manufacturing and packaging tools."},
+            {"id": "cell-materials", "order": 3, "label_zh": "電芯輔材／化學", "label_en": "Cell materials / chemicals", "summary_zh": "隔膜、電解液與化工輔材鄰近。", "summary_en": "Separator, electrolyte, chem adjacency."},
+            {"id": "customers", "order": 4, "label_zh": "整車 OEM 客戶", "label_en": "Auto OEM customers", "summary_zh": "電動車／整車電池委託方。", "summary_en": "EV / auto battery principals."},
+            {"id": "logistics", "order": 5, "label_zh": "物流配送", "label_en": "Logistics", "summary_zh": "電池成品物流。", "summary_en": "Finished-battery logistics."},
+        ],
+    },
     "auto-oem-v1": {
         "label_zh": "整車／出行價值鏈",
         "label_en": "Auto OEM / mobility value chain",
@@ -6385,6 +6398,12 @@ TICKER_MODEL: dict[str, str] = {
     "0883.HK": "energy-integrated-v1",
     "1299.HK": "insurance-v1",
     "0386.HK": "energy-integrated-v1",
+    # HK SC Batch 5j — EV battery + China auto OEMs
+    "3750.HK": "china-ev-battery-v1",
+    "2015.HK": "auto-oem-v1",
+    "9868.HK": "auto-oem-v1",
+    "9866.HK": "auto-oem-v1",
+    "0175.HK": "auto-oem-v1",
     "ATAT": "china-hotel-v1",
     "BROS": "restaurant-chain-v1",
     "CAVA": "restaurant-chain-v1",
