@@ -101,10 +101,10 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Crude marine export and tanker/container logistics — not own E&P re-labeled as upstream.",
         },
         "refining": {
-            "label_zh": "煉化／能源下游客戶",
-            "label_en": "Refining / energy offtakers",
-            "summary_zh": "獨立能源／化工 offtaker（非中石化系附屬煉廠）。",
-            "summary_en": "Independent energy/chem offtakers — not Sinopec-group affiliate plants.",
+            "label_zh": "煉化／化工下游客戶",
+            "label_en": "Refining / chem offtakers",
+            "summary_zh": "獨立特化／化肥 offtaker（非中石油系燃氣、非中石化系附屬煉廠）。",
+            "summary_en": "Independent specialty-chem/fertiliser offtakers — not PetroChina gas or Sinopec-group plants.",
         },
     },
     "0386.HK": {
@@ -115,10 +115,10 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "External crude marine/trade logistics — not affiliate OFS as fake E&P.",
         },
         "refining": {
-            "label_zh": "化工／油氣下游客戶",
-            "label_en": "Chem / energy downstream customers",
-            "summary_zh": "外部化工／油氣銷售客戶（與燃氣零售段分開；非集團附屬煉廠）。",
-            "summary_en": "External chem/energy offtakers — distinct from retail gas; not group refineries.",
+            "label_zh": "化工下游客戶",
+            "label_en": "Chem downstream customers",
+            "summary_zh": "外部特化／化肥銷售客戶（與燃氣零售段分開；非集團附屬煉廠／中石油系燃氣）。",
+            "summary_en": "External specialty-chem/fertiliser offtakers — distinct from retail gas; not group plants or PetroChina gas.",
         },
     },
     "1810.HK": {
@@ -150,12 +150,12 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
     },
     "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／燃氣客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/gas customers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
     },
     "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工／燃氣下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem/gas offtakers → retail energy.",
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
     },
 }
 

@@ -66,8 +66,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1070.HK": {"name_en": "TCL Electronics", "name_zh": "ＴＣＬ電子", "exchange": "HKEX"},
     "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
     "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
-    "1772.HK": {"name_en": "Ganfeng Lithium", "name_zh": "贛鋒鋰業", "exchange": "HKEX"},
-    "0135.HK": {"name_en": "Kunlun Energy", "name_zh": "昆侖能源", "exchange": "HKEX"},
+    "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
+    "1866.HK": {"name_en": "China XLX Fertiliser", "name_zh": "中國心連心化肥", "exchange": "HKEX"},
+    # 0135 Kunlun / 1772 Ganfeng kept out of refining — affiliate / wrong-role (Bugbot #261).
     # Auto / battery
     "2015.HK": {"name_en": "Li Auto", "name_zh": "理想汽車", "exchange": "HKEX"},
     "9868.HK": {"name_en": "XPeng", "name_zh": "小鵬", "exchange": "HKEX"},
@@ -345,8 +346,9 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Crude marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # Independent energy / chem offtakers — not Sinopec-group 0338/0934 plants.
-        "refining": ["0135.HK", "0148.HK", "1772.HK"],
+        # Independent specialty chem / fertiliser offtakers — not Kunlun (PetroChina gas)
+        # or Ganfeng lithium; not Sinopec-group 0338/0934 plants.
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
     "1299.HK": {
@@ -363,8 +365,9 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # External crude marine logistics — not affiliate OFS as fake upstream.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # Chem / energy offtakers — keep distinct from retail gas marketing.
-        "refining": ["0135.HK", "0148.HK", "1772.HK"],
+        # Independent specialty chem / fertiliser offtakers — keep distinct from
+        # retail gas marketing; not Kunlun (PetroChina) or Ganfeng lithium.
+        "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
 }
