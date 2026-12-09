@@ -1817,7 +1817,8 @@ CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
         "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
         "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
         "customers": ["2015.HK", "9868.HK", "0175.HK"],
-        "logistics": ["2618.HK", "1919.HK", "0316.HK"],
+        # Ocean / industrial battery logistics — not parcel express (2618.HK).
+        "logistics": ["1919.HK", "0316.HK", "1308.HK"],
 }
 
 
