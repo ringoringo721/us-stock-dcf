@@ -1,10 +1,10 @@
 {
   "version": 1,
   "ticker": "3986.HK",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-09",
   "basis": "lastTradingDayCloseVsPriorClose",
-  "notes_en": "changePct from last two EOD closes in price_charts when present; mcap from HK/US universe overlays (HKD millions for .HK, USD millions for US). Missing stays null. No live FMP per pageview.",
-  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫（.HK 為百萬港元，美股為百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
+  "notes_en": "changePct from last two EOD closes in price_charts when present; mcap from HK/US universe overlays in native listing-currency millions (.HK HKD; CNY/TWD/JPY/SGD peers; USD US). Missing stays null. No live FMP per pageview.",
+  "notes_zh": "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫之上市幣別百萬（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。",
   "quotes": {
     "3986.HK": {
       "ticker": "3986.HK",
@@ -28,22 +28,22 @@
     },
     "ASML": {
       "ticker": "ASML",
-      "price": 1323.35,
-      "previousClose": 1368.22,
-      "changePct": -3.279,
-      "mcap": 510042.9,
+      "price": 1333.57,
+      "previousClose": 1323.35,
+      "changePct": 0.772,
+      "mcap": 514605.1,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "AMAT": {
       "ticker": "AMAT",
-      "price": 321.6,
-      "previousClose": 344.08,
-      "changePct": -6.533,
-      "mcap": 255220.9,
+      "price": 312.06,
+      "previousClose": 321.6,
+      "changePct": -2.966,
+      "mcap": 247650.0,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0981.HK": {
@@ -68,12 +68,12 @@
     },
     "TSM": {
       "ticker": "TSM",
-      "price": 358.41,
-      "previousClose": 376.05,
-      "changePct": -4.691,
-      "mcap": 1858886.3,
+      "price": 340.8,
+      "previousClose": 358.41,
+      "changePct": -4.913,
+      "mcap": 1767552.4,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "600584.SS": {
@@ -98,12 +98,12 @@
     },
     "AMKR": {
       "ticker": "AMKR",
-      "price": 33.31,
-      "previousClose": 36.24,
-      "changePct": -8.085,
-      "mcap": 8254.6,
+      "price": 31.63,
+      "previousClose": 33.31,
+      "changePct": -5.044,
+      "mcap": 7838.2,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "1810.HK": {
@@ -138,32 +138,32 @@
     },
     "AVT": {
       "ticker": "AVT",
-      "price": 76.98,
-      "previousClose": 78.48,
-      "changePct": -1.911,
-      "mcap": 6330.4,
+      "price": 74.99,
+      "previousClose": 76.98,
+      "changePct": -2.585,
+      "mcap": 6166.8,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "ARW": {
       "ticker": "ARW",
-      "price": 180.63,
-      "previousClose": 183.2,
-      "changePct": -1.403,
-      "mcap": 9132.2,
+      "price": 175.65,
+      "previousClose": 180.63,
+      "changePct": -2.757,
+      "mcap": 8880.4,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "SNX": {
       "ticker": "SNX",
-      "price": 230.91,
-      "previousClose": 242.62,
-      "changePct": -4.826,
-      "mcap": 18421.4,
+      "price": 231.24,
+      "previousClose": 230.91,
+      "changePct": 0.143,
+      "mcap": 18447.8,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "2344.TW": {

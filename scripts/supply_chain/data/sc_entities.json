@@ -7564,7 +7564,7 @@
     "exchange": "HKEX"
   },
   "1209.HK": {
-    "name_en": "China Resources Mixc",
+    "name_en": "Mixc Lifestyle",
     "name_zh": "華潤萬象生活",
     "exchange": "HKEX"
   },
@@ -8220,7 +8220,7 @@
   },
   "2423.HK": {
     "name_en": "KE Holdings",
-    "name_zh": "貝殼找房",
+    "name_zh": "貝殼",
     "exchange": "HKEX"
   },
   "1109.HK": {
@@ -8229,7 +8229,7 @@
     "exchange": "HKEX"
   },
   "0688.HK": {
-    "name_en": "China Overseas",
+    "name_en": "COLI",
     "name_zh": "中國海外發展",
     "exchange": "HKEX"
   },
@@ -8344,18 +8344,18 @@
     "exchange": "HKEX"
   },
   "6936.HK": {
-    "name_en": "SF Holdings",
+    "name_en": "SF Holding",
     "name_zh": "順豐控股",
     "exchange": "HKEX"
   },
   "0598.HK": {
     "name_en": "Sinotrans",
-    "name_zh": "中國外運",
+    "name_zh": "中外運",
     "exchange": "HKEX"
   },
   "0152.HK": {
     "name_en": "Shenzhen International",
-    "name_zh": "深國際",
+    "name_zh": "深圳國際",
     "exchange": "HKEX"
   },
   "IGT": {
@@ -8587,7 +8587,7 @@
     "exchange": "HKEX"
   },
   "0002.HK": {
-    "name_en": "CLP Holdings",
+    "name_en": "CLP",
     "name_zh": "中電控股",
     "exchange": "HKEX"
   },
@@ -8636,6 +8636,216 @@
     "name_zh": "長飛光纖",
     "exchange": "HKEX"
   },
+  "6823.HK": {
+    "name_en": "HKT",
+    "name_zh": "香港電訊",
+    "exchange": "HKEX"
+  },
+  "0008.HK": {
+    "name_en": "PCCW",
+    "name_zh": "電訊盈科",
+    "exchange": "HKEX"
+  },
+  "0315.HK": {
+    "name_en": "SmarTone",
+    "name_zh": "數碼通",
+    "exchange": "HKEX"
+  },
+  "0016.HK": {
+    "name_en": "SHKP",
+    "name_zh": "新鴻基地產",
+    "exchange": "HKEX"
+  },
+  "1113.HK": {
+    "name_en": "CK Asset",
+    "name_zh": "長實集團",
+    "exchange": "HKEX"
+  },
+  "1972.HK": {
+    "name_en": "Swire Properties",
+    "name_zh": "太古地產",
+    "exchange": "HKEX"
+  },
+  "0012.HK": {
+    "name_en": "Henderson Land",
+    "name_zh": "恒基地產",
+    "exchange": "HKEX"
+  },
+  "0083.HK": {
+    "name_en": "Sino Land",
+    "name_zh": "信和置業",
+    "exchange": "HKEX"
+  },
+  "0914.HK": {
+    "name_en": "Conch Cement",
+    "name_zh": "海螺水泥",
+    "exchange": "HKEX"
+  },
+  "2009.HK": {
+    "name_en": "BBMG",
+    "name_zh": "金隅集團",
+    "exchange": "HKEX"
+  },
+  "2869.HK": {
+    "name_en": "Greentown Service",
+    "name_zh": "綠城服務",
+    "exchange": "HKEX"
+  },
+  "2669.HK": {
+    "name_en": "China Overseas Property",
+    "name_zh": "中海物業",
+    "exchange": "HKEX"
+  },
+  "3316.HK": {
+    "name_en": "Binjiang Service",
+    "name_zh": "濱江服務",
+    "exchange": "HKEX"
+  },
+  "0003.HK": {
+    "name_en": "HKCG",
+    "name_zh": "香港中華煤氣",
+    "exchange": "HKEX"
+  },
+  "2202.HK": {
+    "name_en": "China Vanke",
+    "name_zh": "萬科",
+    "exchange": "HKEX"
+  },
+  "0813.HK": {
+    "name_en": "Shimao Group",
+    "name_zh": "世茂集團",
+    "exchange": "HKEX"
+  },
+  "0101.HK": {
+    "name_en": "Hang Lung Properties",
+    "name_zh": "恒隆地產",
+    "exchange": "HKEX"
+  },
+  "2778.HK": {
+    "name_en": "Champion REIT",
+    "name_zh": "冠君產業信託",
+    "exchange": "HKEX"
+  },
+  "0778.HK": {
+    "name_en": "Fortune REIT",
+    "name_zh": "置富產業信託",
+    "exchange": "HKEX"
+  },
+  "6160.HK": {
+    "name_en": "BeOne Medicines",
+    "name_zh": "百濟神州",
+    "exchange": "HKEX"
+  },
+  "1801.HK": {
+    "name_en": "Innovent",
+    "name_zh": "信達生物",
+    "exchange": "HKEX"
+  },
+  "9926.HK": {
+    "name_en": "Akeso",
+    "name_zh": "康方生物",
+    "exchange": "HKEX"
+  },
+  "9995.HK": {
+    "name_en": "RemeGen",
+    "name_zh": "榮昌生物",
+    "exchange": "HKEX"
+  },
+  "9688.HK": {
+    "name_en": "Zai Lab",
+    "name_zh": "再鼎醫藥",
+    "exchange": "HKEX"
+  },
+  "1530.HK": {
+    "name_en": "3SBio",
+    "name_zh": "三生製藥",
+    "exchange": "HKEX"
+  },
+  "2269.HK": {
+    "name_en": "WuXi Biologics",
+    "name_zh": "藥明生物",
+    "exchange": "HKEX"
+  },
+  "2359.HK": {
+    "name_en": "WuXi AppTec",
+    "name_zh": "藥明康德",
+    "exchange": "HKEX"
+  },
+  "1548.HK": {
+    "name_en": "Genscript",
+    "name_zh": "金斯瑞",
+    "exchange": "HKEX"
+  },
+  "2268.HK": {
+    "name_en": "WuXi XDC",
+    "name_zh": "藥明合聯",
+    "exchange": "HKEX"
+  },
+  "6821.HK": {
+    "name_en": "Asymchem",
+    "name_zh": "凱萊英",
+    "exchange": "HKEX"
+  },
+  "3759.HK": {
+    "name_en": "Pharmaron",
+    "name_zh": "康龍化成",
+    "exchange": "HKEX"
+  },
+  "3347.HK": {
+    "name_en": "Tigermed",
+    "name_zh": "泰格醫藥",
+    "exchange": "HKEX"
+  },
+  "6127.HK": {
+    "name_en": "Joinn",
+    "name_zh": "昭衍新藥",
+    "exchange": "HKEX"
+  },
+  "1099.HK": {
+    "name_en": "Sinopharm",
+    "name_zh": "國藥控股",
+    "exchange": "HKEX"
+  },
+  "2607.HK": {
+    "name_en": "SPH",
+    "name_zh": "上海醫藥",
+    "exchange": "HKEX"
+  },
+  "3320.HK": {
+    "name_en": "CR Pharma",
+    "name_zh": "華潤醫藥",
+    "exchange": "HKEX"
+  },
+  "2228.HK": {
+    "name_en": "XtalPi",
+    "name_zh": "晶泰控股",
+    "exchange": "HKEX"
+  },
+  "2611.HK": {
+    "name_en": "Guotai Haitong",
+    "name_zh": "國泰海通",
+    "exchange": "HKEX"
+  },
+  "1776.HK": {
+    "name_en": "GF Securities",
+    "name_zh": "廣發證券",
+    "exchange": "HKEX"
+  },
+  "6099.HK": {
+    "name_en": "CMS",
+    "name_zh": "招商證券",
+    "exchange": "HKEX"
+  },
+  "6066.HK": {
+    "name_en": "CSC Financial",
+    "name_zh": "中信建投",
+    "exchange": "HKEX"
+  },
+  "2196.HK": {
+    "name_en": "Fosun Pharma",
+    "name_zh": "復星醫藥",
+    "exchange": "HKEX"
+  },
   "6809.HK": {
     "name_en": "Montage",
     "name_zh": "瀾起科技",
@@ -8661,11 +8871,6 @@
     "name_zh": "君正",
     "exchange": "HKEX"
   },
-  "0285.HK": {
-    "name_en": "BYD Electronic",
-    "name_zh": "比亞迪電子",
-    "exchange": "HKEX"
-  },
   "2344.TW": {
     "name_en": "Winbond",
     "name_zh": "華邦電子",
@@ -8680,10 +8885,5 @@
     "name_en": "Renesas",
     "name_zh": "瑞薩電子",
     "exchange": "TSE"
-  },
-  "6823.HK": {
-    "name_en": "HKT",
-    "name_zh": "香港電訊",
-    "exchange": "HKEX"
   }
 }

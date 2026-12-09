@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "6066.HK",
+  "name_en": "CSC Financial",
+  "name_zh": "中信建投",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-broker-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-broker-v1",
+    "label_zh": "中國／港券商價值鏈",
+    "label_en": "China / HK securities broker value chain",
+    "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+    "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc."
+  },
+  "stages": [
+    {
+      "id": "clearing",
+      "order": 1,
+      "label_zh": "交易所／清算託管",
+      "label_en": "Exchange / clearing custody",
+      "summary_zh": "交易場所與清算／託管銀行基建。",
+      "summary_en": "Trading venue and clearing/custody bank rails.",
+      "players": [
+        {
+          "ticker": "0388.HK",
+          "name_en": "HKEX",
+          "name_zh": "港交所",
+          "role_zh": "港交所：交易所／清算託管代表性玩家",
+          "role_en": "HKEX: representative player in Exchange / clearing custody",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：交易所／清算託管代表性玩家",
+          "role_en": "HSBC: representative player in Exchange / clearing custody",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2388.HK",
+          "name_en": "BOCHK",
+          "name_zh": "中銀香港",
+          "role_zh": "中銀香港：交易所／清算託管代表性玩家",
+          "role_en": "BOCHK: representative player in Exchange / clearing custody",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "order": 2,
+      "label_zh": "銀行融資",
+      "label_en": "Bank funding",
+      "summary_zh": "兩融／投行相關銀行融資軌道。",
+      "summary_en": "Margin and IB-related bank funding rails.",
+      "players": [
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行融資代表性玩家",
+          "role_en": "ICBC: representative player in Bank funding",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0939.HK",
+          "name_en": "CCB",
+          "name_zh": "建設銀行",
+          "role_zh": "建設銀行：銀行融資代表性玩家",
+          "role_en": "CCB: representative player in Bank funding",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3988.HK",
+          "name_en": "Bank of China",
+          "name_zh": "中國銀行",
+          "role_zh": "中國銀行：銀行融資代表性玩家",
+          "role_en": "Bank of China: representative player in Bank funding",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "order": 3,
+      "label_zh": "交易／行情科技",
+      "label_en": "Trading / market-data tech",
+      "summary_zh": "行情、雲與交易科技夥伴。",
+      "summary_en": "Market-data, cloud, and trading-tech partners.",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：交易／行情科技代表性玩家",
+          "role_en": "Tencent: representative player in Trading / market-data tech",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3888.HK",
+          "name_en": "Kingsoft",
+          "name_zh": "金山軟件",
+          "role_zh": "金山軟件：交易／行情科技代表性玩家",
+          "role_en": "Kingsoft: representative player in Trading / market-data tech",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9698.HK",
+          "name_en": "GDS",
+          "name_zh": "萬國數據",
+          "role_zh": "萬國數據：交易／行情科技代表性玩家",
+          "role_en": "GDS: representative player in Trading / market-data tech",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "order": 4,
+      "label_zh": "機構客戶",
+      "label_en": "Institutional clients",
+      "summary_zh": "保險與大型機構客戶需求方。",
+      "summary_en": "Insurers and large institutional demand.",
+      "players": [
+        {
+          "ticker": "2318.HK",
+          "name_en": "Ping An",
+          "name_zh": "中國平安",
+          "role_zh": "中國平安：機構客戶代表性玩家",
+          "role_en": "Ping An: representative player in Institutional clients",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1299.HK",
+          "name_en": "AIA",
+          "name_zh": "友邦",
+          "role_zh": "友邦：機構客戶代表性玩家",
+          "role_en": "AIA: representative player in Institutional clients",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1339.HK",
+          "name_en": "PICC Group",
+          "name_zh": "中國人保",
+          "role_zh": "中國人保：機構客戶代表性玩家",
+          "role_en": "PICC Group: representative player in Institutional clients",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "order": 5,
+      "label_zh": "零售流量入口",
+      "label_en": "Retail traffic gateways",
+      "summary_zh": "互聯流量／內容入口（非同業券商 App）。",
+      "summary_en": "Internet traffic/content gateways — not peer broker apps.",
+      "players": [
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：零售流量入口代表性玩家",
+          "role_en": "Alibaba: representative player in Retail traffic gateways",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1024.HK",
+          "name_en": "Kuaishou",
+          "name_zh": "快手",
+          "role_zh": "快手：零售流量入口代表性玩家",
+          "role_en": "Kuaishou: representative player in Retail traffic gateways",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3690.HK",
+          "name_en": "Meituan",
+          "name_zh": "美團",
+          "role_zh": "美團：零售流量入口代表性玩家",
+          "role_en": "Meituan: representative player in Retail traffic gateways",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "6030.HK",
+      "name_en": "CITIC Securities",
+      "name_zh": "中信證券",
+      "basis_zh": "中國券商對手",
+      "basis_en": "China securities broker rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3908.HK",
+      "name_en": "CICC",
+      "name_zh": "中金公司",
+      "basis_zh": "中國投行／券商對手",
+      "basis_en": "China IB / broker rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1776.HK",
+      "name_en": "GF Securities",
+      "name_zh": "廣發證券",
+      "basis_zh": "中國券商對手",
+      "basis_en": "China securities broker rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "6099.HK",
+      "name_en": "CMS",
+      "name_zh": "招商證券",
+      "basis_zh": "中國券商對手",
+      "basis_en": "China securities broker rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
