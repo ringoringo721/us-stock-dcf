@@ -18,12 +18,12 @@
     },
     "1772.HK": {
       "ticker": "1772.HK",
-      "price": 26.08,
-      "previousClose": 24.1,
-      "changePct": 8.216,
-      "mcap": 69257.8,
+      "price": 19.52,
+      "previousClose": 19.19,
+      "changePct": 1.72,
+      "mcap": 51837.1,
       "currency": "HKD",
-      "asOf": "2026-11-05",
+      "asOf": "2026-12-08",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "3993.HK": {
@@ -38,12 +38,12 @@
     },
     "ALB": {
       "ticker": "ALB",
-      "price": 84.76,
-      "previousClose": 85.76,
-      "changePct": -1.166,
-      "mcap": 10002.5,
+      "price": 84.42,
+      "previousClose": 84.76,
+      "changePct": -0.401,
+      "mcap": 9962.4,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0470.HK": {
@@ -182,7 +182,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "KRW",
       "asOf": null,
       "source": null
     },
@@ -192,7 +192,7 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "KRW",
       "asOf": null,
       "source": null
     },

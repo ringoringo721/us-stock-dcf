@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "ticker": "2018.HK",
+  "name_en": "AAC Technologies",
+  "name_zh": "瑞聲科技",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-optical-comms-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-optical-comms-v1",
+    "label_zh": "中國光通訊／光學／通訊設備價值鏈",
+    "label_en": "China optical / communications equipment value chain",
+    "description_zh": "材料／光纖 → 晶片 → EMS／代工 → OEM／電信客戶 → 物流；同業精密零件只列對手。",
+    "description_en": "Materials/fiber → chips → EMS → OEM/carrier customers → logistics; peer precision parts on rival arc."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "關鍵材料／光纖",
+      "label_en": "Key materials / fiber",
+      "summary_zh": "光纖、玻璃與特種材料。",
+      "summary_en": "Fiber, glass, and specialty materials.",
+      "players": [
+        {
+          "ticker": "6869.HK",
+          "name_en": "YOFC",
+          "name_zh": "長飛光纖",
+          "role_zh": "長飛光纖：關鍵材料／光纖代表性玩家",
+          "role_en": "YOFC: representative player in Key materials / fiber",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0868.HK",
+          "name_en": "Xinyi Glass",
+          "name_zh": "信義玻璃",
+          "role_zh": "信義玻璃：關鍵材料／光纖代表性玩家",
+          "role_en": "Xinyi Glass: representative player in Key materials / fiber",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "GLW",
+          "name_en": "Corning",
+          "name_zh": "康寧",
+          "role_zh": "康寧：關鍵材料／光纖代表性玩家",
+          "role_en": "Corning: representative player in Key materials / fiber",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "order": 2,
+      "label_zh": "晶片／光電元件",
+      "label_en": "Chips / opto devices",
+      "summary_zh": "光電與邏輯／類比晶片供應。",
+      "summary_en": "Opto and logic/analog chip supply.",
+      "players": [
+        {
+          "ticker": "0981.HK",
+          "name_en": "SMIC",
+          "name_zh": "中芯國際",
+          "role_zh": "中芯國際：晶片／光電元件代表性玩家",
+          "role_en": "SMIC: representative player in Chips / opto devices",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6809.HK",
+          "name_en": "Montage",
+          "name_zh": "瀾起科技",
+          "role_zh": "瀾起科技：晶片／光電元件代表性玩家",
+          "role_en": "Montage: representative player in Chips / opto devices",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0501.HK",
+          "name_en": "OmniVision",
+          "name_zh": "韋爾股份",
+          "role_zh": "韋爾股份：晶片／光電元件代表性玩家",
+          "role_en": "OmniVision: representative player in Chips / opto devices",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "order": 3,
+      "label_zh": "模組／整機組裝",
+      "label_en": "Modules / system assembly",
+      "summary_zh": "光模組、鏡頭模組與整機 EMS。",
+      "summary_en": "Optical modules, lens modules, and EMS.",
+      "players": [
+        {
+          "ticker": "2038.HK",
+          "name_en": "FIH Mobile",
+          "name_zh": "富智康",
+          "role_zh": "富智康：模組／整機組裝代表性玩家",
+          "role_en": "FIH Mobile: representative player in Modules / system assembly",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0522.HK",
+          "name_en": "ASMPT",
+          "name_zh": "ASMPT",
+          "role_zh": "ASMPT：模組／整機組裝代表性玩家",
+          "role_en": "ASMPT: representative player in Modules / system assembly",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2317.TW",
+          "name_en": "Hon Hai",
+          "name_zh": "鴻海",
+          "role_zh": "鴻海：模組／整機組裝代表性玩家",
+          "role_en": "Hon Hai: representative player in Modules / system assembly",
+          "exchange": "TWSE",
+          "listedInApp": false
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 4,
+      "label_zh": "電信／雲／OEM 客戶",
+      "label_en": "Carrier / cloud / OEM customers",
+      "summary_zh": "電信營運商、雲與消費電子 OEM。",
+      "summary_en": "Carriers, cloud, and CE OEMs.",
+      "players": [
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "Xiaomi: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0941.HK",
+          "name_en": "China Mobile",
+          "name_zh": "中國移動",
+          "role_zh": "中國移動：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "China Mobile: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1211.HK",
+          "name_en": "BYD",
+          "name_zh": "比亞迪",
+          "role_zh": "比亞迪：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "BYD: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 5,
+      "label_zh": "物流配送",
+      "label_en": "Logistics",
+      "summary_zh": "成品快遞／海運物流。",
+      "summary_en": "Finished-goods express / ocean logistics.",
+      "players": [
+        {
+          "ticker": "2057.HK",
+          "name_en": "ZTO Express",
+          "name_zh": "中通快遞",
+          "role_zh": "中通快遞：物流配送代表性玩家",
+          "role_en": "ZTO Express: representative player in Logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1519.HK",
+          "name_en": "J&T Express",
+          "name_zh": "極兔速遞",
+          "role_zh": "極兔速遞：物流配送代表性玩家",
+          "role_en": "J&T Express: representative player in Logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：物流配送代表性玩家",
+          "role_en": "OOIL: representative player in Logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "2382.HK",
+      "name_en": "Sunny Optical",
+      "name_zh": "舜宇光學",
+      "basis_zh": "中國精密光學對手",
+      "basis_en": "China precision-optics rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1478.HK",
+      "name_en": "Q Technology",
+      "name_zh": "丘鈦科技",
+      "basis_zh": "中國鏡頭模組對手",
+      "basis_en": "China lens-module rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1415.HK",
+      "name_en": "Cowell",
+      "name_zh": "高偉電子",
+      "basis_zh": "中國攝像頭模組對手",
+      "basis_en": "China camera-module rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0285.HK",
+      "name_en": "BYD Electronic",
+      "name_zh": "比亞迪電子",
+      "basis_zh": "消費電子精密零件對手",
+      "basis_en": "CE precision-parts rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

@@ -188,12 +188,12 @@
     },
     "TSLA": {
       "ticker": "TSLA",
-      "price": 410.65,
-      "previousClose": 424.76,
-      "changePct": -3.322,
-      "mcap": 1623200.1,
+      "price": 368.12,
+      "previousClose": 410.65,
+      "changePct": -10.357,
+      "mcap": 1455089.3,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

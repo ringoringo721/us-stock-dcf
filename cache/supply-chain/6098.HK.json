@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "6098.HK",
+  "name_en": "Country Garden Services",
+  "name_zh": "碧桂園服務",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-property-mgmt-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-property-mgmt-v1",
+    "label_zh": "中國／港物業管理價值鏈",
+    "label_en": "China / HK property management value chain",
+    "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團控股附屬不上階段。",
+    "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group holdings affiliate off stages."
+  },
+  "stages": [
+    {
+      "id": "energy",
+      "order": 1,
+      "label_zh": "樓宇能源／燃氣",
+      "label_en": "Building energy / gas",
+      "summary_zh": "電力與燃氣公用事業供應。",
+      "summary_en": "Power and gas utility supply for managed estates.",
+      "players": [
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：樓宇能源／燃氣代表性玩家",
+          "role_en": "ENN Energy: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1193.HK",
+          "name_en": "CR Gas",
+          "name_zh": "華潤燃氣",
+          "role_zh": "華潤燃氣：樓宇能源／燃氣代表性玩家",
+          "role_en": "CR Gas: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0384.HK",
+          "name_en": "China Gas",
+          "name_zh": "中國燃氣",
+          "role_zh": "中國燃氣：樓宇能源／燃氣代表性玩家",
+          "role_en": "China Gas: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "order": 2,
+      "label_zh": "物業數位／IoT",
+      "label_en": "Proptech / IoT",
+      "summary_zh": "物業數位營運與社區 IoT 工具（非自研內部平台充當上游）。",
+      "summary_en": "Digital ops and community IoT tools — not own internal platforms as upstream.",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：物業數位／IoT代表性玩家",
+          "role_en": "Tencent: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3888.HK",
+          "name_en": "Kingsoft",
+          "name_zh": "金山軟件",
+          "role_zh": "金山軟件：物業數位／IoT代表性玩家",
+          "role_en": "Kingsoft: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：物業數位／IoT代表性玩家",
+          "role_en": "Xiaomi: representative player in Proptech / IoT",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "order": 3,
+      "label_zh": "物業／責任險",
+      "label_en": "Property / liability insurance",
+      "summary_zh": "物業與公眾責任保險軌道。",
+      "summary_en": "Property and public-liability insurance rails.",
+      "players": [
+        {
+          "ticker": "2318.HK",
+          "name_en": "Ping An",
+          "name_zh": "中國平安",
+          "role_zh": "中國平安：物業／責任險代表性玩家",
+          "role_en": "Ping An: representative player in Property / liability insurance",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2328.HK",
+          "name_en": "PICC P&C",
+          "name_zh": "人保財險",
+          "role_zh": "人保財險：物業／責任險代表性玩家",
+          "role_en": "PICC P&C: representative player in Property / liability insurance",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2601.HK",
+          "name_en": "CPIC",
+          "name_zh": "中國太保",
+          "role_zh": "中國太保：物業／責任險代表性玩家",
+          "role_en": "CPIC: representative player in Property / liability insurance",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "vas",
+      "order": 4,
+      "label_zh": "社區零售／本地生活",
+      "label_en": "Community retail / local life",
+      "summary_zh": "社區增值與本地生活外部夥伴。",
+      "summary_en": "External community VAS and local-life partners.",
+      "players": [
+        {
+          "ticker": "3690.HK",
+          "name_en": "Meituan",
+          "name_zh": "美團",
+          "role_zh": "美團：社區零售／本地生活代表性玩家",
+          "role_en": "Meituan: representative player in Community retail / local life",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：社區零售／本地生活代表性玩家",
+          "role_en": "Alibaba: representative player in Community retail / local life",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9618.HK",
+          "name_en": "JD.com",
+          "name_zh": "京東",
+          "role_zh": "京東：社區零售／本地生活代表性玩家",
+          "role_en": "JD.com: representative player in Community retail / local life",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "owners",
+      "order": 5,
+      "label_zh": "外部開發商業主",
+      "label_en": "External developer owners",
+      "summary_zh": "外判物管組合的開發商業主（非本集團附屬）。",
+      "summary_en": "Developer owners of outsourced portfolios — not own-group affiliates.",
+      "players": [
+        {
+          "ticker": "0960.HK",
+          "name_en": "Longfor",
+          "name_zh": "龍湖集團",
+          "role_zh": "龍湖集團：外部開發商業主代表性玩家",
+          "role_en": "Longfor: representative player in External developer owners",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0688.HK",
+          "name_en": "COLI",
+          "name_zh": "中國海外發展",
+          "role_zh": "中國海外發展：外部開發商業主代表性玩家",
+          "role_en": "COLI: representative player in External developer owners",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1109.HK",
+          "name_en": "CR Land",
+          "name_zh": "華潤置地",
+          "role_zh": "華潤置地：外部開發商業主代表性玩家",
+          "role_en": "CR Land: representative player in External developer owners",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "1209.HK",
+      "name_en": "Mixc Lifestyle",
+      "name_zh": "華潤萬象生活",
+      "basis_zh": "中國物業管理對手",
+      "basis_en": "China property management rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2869.HK",
+      "name_en": "Greentown Service",
+      "name_zh": "綠城服務",
+      "basis_zh": "中國物業管理對手",
+      "basis_en": "China property management rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2669.HK",
+      "name_en": "China Overseas Property",
+      "name_zh": "中海物業",
+      "basis_zh": "中國物業管理對手",
+      "basis_en": "China property management rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3316.HK",
+      "name_en": "Binjiang Service",
+      "name_zh": "濱江服務",
+      "basis_zh": "中國物業管理對手",
+      "basis_en": "China property management rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
