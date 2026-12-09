@@ -250,6 +250,42 @@ ENTITIES: dict[str, dict[str, str]] = {
     # Batch 5f — CXO hubs + customers / logistics peers
     "2196.HK": {"name_en": "Fosun Pharma", "name_zh": "復星醫藥", "exchange": "HKEX"},
 
+
+    # Batch 5g — foundry / fabless / OSAT / peer entities
+    "6809.HK": {"name_en": "Montage", "name_zh": "瀾起科技", "exchange": "HKEX"},
+    "3986.HK": {"name_en": "Gigadevice", "name_zh": "兆易創新", "exchange": "HKEX"},
+    "0501.HK": {"name_en": "OmniVision", "name_zh": "韋爾股份", "exchange": "HKEX"},
+    "1385.HK": {"name_en": "Fudan Micro", "name_zh": "復旦微電", "exchange": "HKEX"},
+    "3223.HK": {"name_en": "Ingenic", "name_zh": "君正", "exchange": "HKEX"},
+    "2344.TW": {"name_en": "Winbond", "name_zh": "華邦電子", "exchange": "TWSE"},
+    "2337.TW": {"name_en": "Macronix", "name_zh": "旺宏電子", "exchange": "TWSE"},
+    "2408.TW": {"name_en": "Nanya Technology", "name_zh": "南亞科", "exchange": "TWSE"},
+    "6723.T": {"name_en": "Renesas", "name_zh": "瑞薩電子", "exchange": "TSE"},
+    "600584.SS": {"name_en": "JCET", "name_zh": "長電科技", "exchange": "SSE"},
+    "002156.SZ": {"name_en": "TFME", "name_zh": "通富微電", "exchange": "SZSE"},
+    # Wafer-fab process tools (not ASMPT packaging/SMT).
+    "002371.SZ": {"name_en": "NAURA", "name_zh": "北方華創", "exchange": "SZSE"},
+    "688012.SS": {"name_en": "AMEC", "name_zh": "中微公司", "exchange": "SSE"},
+    "8035.T": {"name_en": "Tokyo Electron", "name_zh": "東京威力科創", "exchange": "TSE"},
+    "000660.KS": {"name_en": "SK hynix", "name_zh": "SK 海力士", "exchange": "KRX"},
+    "MU": {"name_en": "Micron Technology", "name_zh": "美光科技", "exchange": "NASDAQ"},
+    "GFS": {"name_en": "GlobalFoundries", "name_zh": "GlobalFoundries", "exchange": "NASDAQ"},
+    "2303.TW": {"name_en": "UMC", "name_zh": "聯電", "exchange": "TWSE"},
+    "RMBS": {"name_en": "Rambus", "name_zh": "Rambus", "exchange": "NASDAQ"},
+    "ALAB": {"name_en": "Astera Labs", "name_zh": "Astera Labs", "exchange": "NASDAQ"},
+    "MRVL": {"name_en": "Marvell Technology", "name_zh": "邁威爾科技", "exchange": "NASDAQ"},
+    "ON": {"name_en": "onsemi", "name_zh": "安森美", "exchange": "NASDAQ"},
+    "STM": {"name_en": "STMicroelectronics", "name_zh": "意法半導體", "exchange": "NYSE"},
+    "6758.T": {"name_en": "Sony Group", "name_zh": "索尼集團", "exchange": "TSE"},
+    "ASML": {"name_en": "ASML", "name_zh": "ASML", "exchange": "NASDAQ"},
+    "AMAT": {"name_en": "Applied Materials", "name_zh": "應用材料", "exchange": "NASDAQ"},
+    "AMKR": {"name_en": "Amkor", "name_zh": "艾克爾", "exchange": "NASDAQ"},
+    "AVT": {"name_en": "Avnet", "name_zh": "安富利", "exchange": "NASDAQ"},
+    "ARW": {"name_en": "Arrow Electronics", "name_zh": "艾睿電子", "exchange": "NYSE"},
+    "SNX": {"name_en": "TD Synnex", "name_zh": "SYNNEX", "exchange": "NYSE"},
+    "ENTG": {"name_en": "Entegris", "name_zh": "Entegris", "exchange": "NASDAQ"},
+    "4063.T": {"name_en": "Shin-Etsu Chemical", "name_zh": "信越化學", "exchange": "TSE"},
+    "4091.T": {"name_en": "Nippon Sanso Holdings", "name_zh": "日本酸素控股", "exchange": "TSE"},
 }
 
 # Default players for china-local-life-v1
@@ -779,6 +815,41 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
     ],
 
+
+    # Batch 5g — foundry / fabless rivals (stage ∩ rival = ∅; product-true arcs)
+    "0981.HK": [
+        ["1347.HK", "中國晶圓代工對手", "China foundry rival"],
+        ["TSM", "先進製程代工對手", "Advanced foundry rival"],
+        ["GFS", "全球晶圓代工對手", "Global foundry rival"],
+        ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
+    ],
+    "1347.HK": [
+        ["0981.HK", "中國晶圓代工對手", "China foundry rival"],
+        ["TSM", "先進製程代工對手", "Advanced foundry rival"],
+        ["GFS", "全球晶圓代工對手", "Global foundry rival"],
+        ["2303.TW", "成熟製程代工對手", "Mature-node foundry rival"],
+    ],
+    # Montage — DDR RCD/DB + CXL memory-interface chips (merchant peers only)
+    "6809.HK": [
+        ["RMBS", "記憶體介面晶片對手", "Memory-interface chip rival"],
+        ["6723.T", "DDR RCD／介面晶片對手", "DDR RCD / memory-interface rival"],
+        ["ALAB", "CXL／高速互連對手", "CXL / high-speed interconnect rival"],
+        ["MRVL", "CXL／記憶體互連對手", "CXL / memory-interconnect rival"],
+    ],
+    # Gigadevice — NOR flash + MCU (not CIS / memory-interface peers)
+    "3986.HK": [
+        ["2344.TW", "NOR／記憶體對手", "NOR flash / memory rival"],
+        ["2337.TW", "NOR Flash對手", "NOR flash rival"],
+        ["1385.HK", "中國MCU對手", "China MCU rival"],
+        ["3223.HK", "中國MCU對手", "China MCU rival"],
+    ],
+    # OmniVision — CMOS image sensors
+    "0501.HK": [
+        ["6758.T", "CIS影像感測對手", "CIS image-sensor rival"],
+        ["005930.KS", "CIS影像感測對手", "CIS image-sensor rival"],
+        ["ON", "影像感測／模擬對手", "Image-sensor / analog rival"],
+        ["STM", "影像感測／MCU對手", "Image-sensor / sensing rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -1416,6 +1487,47 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "funding": ["0005.HK", "1398.HK", "0939.HK"],
     },
 
+
+    # Batch 5g — foundry hubs (wafers / process chem / specialty gas — not mining)
+    # equipment = wafer-fab tools (NAURA/AMEC/TEL) — not ASMPT packaging/SMT.
+    "0981.HK": {
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
+        "materials": ["4063.T", "ENTG", "4091.T"],
+        "osat": ["600584.SS", "002156.SZ", "AMKR"],
+        "fabless": ["6809.HK", "3986.HK", "0501.HK"],
+        "platforms": ["1810.HK", "0992.HK", "1211.HK"],
+    },
+    "1347.HK": {
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
+        "materials": ["4063.T", "ENTG", "4091.T"],
+        "osat": ["600584.SS", "002156.SZ", "AMKR"],
+        "fabless": ["6809.HK", "3986.HK", "0501.HK"],
+        "platforms": ["1810.HK", "0992.HK", "1211.HK"],
+    },
+    # Batch 5g — fabless hubs (channel = electronics distributors, not EMS)
+    # osat-memory = HBM/DRAM suppliers (not OSAT packaging houses).
+    # Avoid 005930.KS / 2344.TW here — they sit on OmniVision / Gigadevice rival arcs.
+    "6809.HK": {
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
+    },
+    "3986.HK": {
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
+    },
+    "0501.HK": {
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
+        "foundry": ["0981.HK", "1347.HK", "TSM"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "channel": ["AVT", "ARW", "SNX"],
+    },
 }
 
 
@@ -1459,7 +1571,6 @@ CHINA_CXO_PLAYERS: dict[str, list[str]] = {
     "logistics": ["2057.HK", "1519.HK", "6936.HK"],
     "funding": ["0005.HK", "1398.HK", "0939.HK"],
 }
-
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -1513,6 +1624,9 @@ def main() -> int:
     players["china-cxo-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CXO_PLAYERS.items()
     }
+    # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
+    # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
+    # curation lives only in OVERRIDES / hub seed label patches.
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

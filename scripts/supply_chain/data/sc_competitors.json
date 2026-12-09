@@ -34541,5 +34541,115 @@
       "中國生命科學服務對手",
       "China life-science services rival"
     ]
+  ],
+  "0981.HK": [
+    [
+      "1347.HK",
+      "中國晶圓代工對手",
+      "China foundry rival"
+    ],
+    [
+      "TSM",
+      "先進製程代工對手",
+      "Advanced foundry rival"
+    ],
+    [
+      "GFS",
+      "全球晶圓代工對手",
+      "Global foundry rival"
+    ],
+    [
+      "2303.TW",
+      "成熟製程代工對手",
+      "Mature-node foundry rival"
+    ]
+  ],
+  "1347.HK": [
+    [
+      "0981.HK",
+      "中國晶圓代工對手",
+      "China foundry rival"
+    ],
+    [
+      "TSM",
+      "先進製程代工對手",
+      "Advanced foundry rival"
+    ],
+    [
+      "GFS",
+      "全球晶圓代工對手",
+      "Global foundry rival"
+    ],
+    [
+      "2303.TW",
+      "成熟製程代工對手",
+      "Mature-node foundry rival"
+    ]
+  ],
+  "6809.HK": [
+    [
+      "RMBS",
+      "記憶體介面晶片對手",
+      "Memory-interface chip rival"
+    ],
+    [
+      "6723.T",
+      "DDR RCD／介面晶片對手",
+      "DDR RCD / memory-interface rival"
+    ],
+    [
+      "ALAB",
+      "CXL／高速互連對手",
+      "CXL / high-speed interconnect rival"
+    ],
+    [
+      "MRVL",
+      "CXL／記憶體互連對手",
+      "CXL / memory-interconnect rival"
+    ]
+  ],
+  "3986.HK": [
+    [
+      "2344.TW",
+      "NOR／記憶體對手",
+      "NOR flash / memory rival"
+    ],
+    [
+      "2337.TW",
+      "NOR Flash對手",
+      "NOR flash rival"
+    ],
+    [
+      "1385.HK",
+      "中國MCU對手",
+      "China MCU rival"
+    ],
+    [
+      "3223.HK",
+      "中國MCU對手",
+      "China MCU rival"
+    ]
+  ],
+  "0501.HK": [
+    [
+      "6758.T",
+      "CIS影像感測對手",
+      "CIS image-sensor rival"
+    ],
+    [
+      "005930.KS",
+      "CIS影像感測對手",
+      "CIS image-sensor rival"
+    ],
+    [
+      "ON",
+      "影像感測／模擬對手",
+      "Image-sensor / analog rival"
+    ],
+    [
+      "STM",
+      "影像感測／MCU對手",
+      "Image-sensor / sensing rival"
+    ]
   ]
 }

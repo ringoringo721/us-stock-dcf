@@ -150,6 +150,16 @@ BATCH5F_CXO_HUBS: list[str] = [
     "6821.HK",
 ]
 
+
+# Batch 5g — China foundry + fabless semis (optical/OEM deferred).
+BATCH5G_SEMI_HUBS: list[str] = [
+    "0981.HK",
+    "1347.HK",
+    "6809.HK",
+    "3986.HK",
+    "0501.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -159,10 +169,69 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
+    # Batch 5g — China tool peers (NAURA/AMEC/TEL): no EUV claim on shared model copy.
+    "0981.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "1347.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "6809.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "3986.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "0501.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
     "1211.HK": {
         "assembly": {
             "label_zh": "車身／底盤 Tier-1",
@@ -308,6 +377,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0388.HK": {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
+    },
+    "0981.HK": {
+        "description_zh": "製程設備 → 晶圓／化學材料 → 封測夥伴 → 外部 fabless 客戶 → 終端平台；同業代工只列對手。",
+        "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
+    },
+    "1347.HK": {
+        "description_zh": "製程設備 → 晶圓／化學材料 → 封測夥伴 → 外部 fabless 客戶 → 終端平台；同業代工只列對手。",
+        "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
+    },
+    "6809.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業介面設計只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; memory-interface peers on rival arc.",
+    },
+    "3986.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業NOR／MCU只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; NOR/MCU peers on rival arc.",
+    },
+    "0501.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; CIS peers on rival arc.",
     },
     "0883.HK": {
         "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",

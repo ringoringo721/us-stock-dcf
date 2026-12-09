@@ -3438,7 +3438,7 @@
     "exchange": "SSE"
   },
   "002156.SZ": {
-    "name_en": "Tongfu Microelectronics",
+    "name_en": "TFME",
     "name_zh": "通富微電",
     "exchange": "SZSE"
   },
@@ -8845,5 +8845,60 @@
     "name_en": "Fosun Pharma",
     "name_zh": "復星醫藥",
     "exchange": "HKEX"
+  },
+  "6809.HK": {
+    "name_en": "Montage",
+    "name_zh": "瀾起科技",
+    "exchange": "HKEX"
+  },
+  "3986.HK": {
+    "name_en": "Gigadevice",
+    "name_zh": "兆易創新",
+    "exchange": "HKEX"
+  },
+  "0501.HK": {
+    "name_en": "OmniVision",
+    "name_zh": "韋爾股份",
+    "exchange": "HKEX"
+  },
+  "1385.HK": {
+    "name_en": "Fudan Micro",
+    "name_zh": "復旦微電",
+    "exchange": "HKEX"
+  },
+  "3223.HK": {
+    "name_en": "Ingenic",
+    "name_zh": "君正",
+    "exchange": "HKEX"
+  },
+  "2344.TW": {
+    "name_en": "Winbond",
+    "name_zh": "華邦電子",
+    "exchange": "TWSE"
+  },
+  "2337.TW": {
+    "name_en": "Macronix",
+    "name_zh": "旺宏電子",
+    "exchange": "TWSE"
+  },
+  "6723.T": {
+    "name_en": "Renesas",
+    "name_zh": "瑞薩電子",
+    "exchange": "TSE"
+  },
+  "2408.TW": {
+    "name_en": "Nanya Technology",
+    "name_zh": "南亞科",
+    "exchange": "TWSE"
+  },
+  "002371.SZ": {
+    "name_en": "NAURA",
+    "name_zh": "北方華創",
+    "exchange": "SZSE"
+  },
+  "688012.SS": {
+    "name_en": "AMEC",
+    "name_zh": "中微公司",
+    "exchange": "SSE"
   }
 }
