@@ -64,6 +64,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
     "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
+    "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
+    "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
+    "1866.HK": {"name_en": "China XLX Fertiliser", "name_zh": "中國心連心化肥", "exchange": "HKEX"},
+    # 0135 Kunlun / 1772 Ganfeng kept out of refining — affiliate / wrong-role (Bugbot #261).
     # Auto / battery
     "2015.HK": {"name_en": "Li Auto", "name_zh": "理想汽車", "exchange": "HKEX"},
     "9868.HK": {"name_en": "XPeng", "name_zh": "小鵬", "exchange": "HKEX"},
@@ -98,6 +102,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2388.HK": {"name_en": "BOCHK", "name_zh": "中銀香港", "exchange": "HKEX"},
     "2888.HK": {"name_en": "Standard Chartered", "name_zh": "渣打集團", "exchange": "HKEX"},
     "0023.HK": {"name_en": "Bank of East Asia", "name_zh": "東亞銀行", "exchange": "HKEX"},
+    # Batch 1 mega banks (≥HKD 100B) not already above
+    "3968.HK": {"name_en": "CMB", "name_zh": "招商銀行", "exchange": "HKEX"},
+    "3328.HK": {"name_en": "Bank of Communications", "name_zh": "交通銀行", "exchange": "HKEX"},
+    "1658.HK": {"name_en": "PSBC", "name_zh": "郵儲銀行", "exchange": "HKEX"},
+    "0998.HK": {"name_en": "China CITIC Bank", "name_zh": "中信銀行", "exchange": "HKEX"},
+    "6818.HK": {"name_en": "China Everbright Bank", "name_zh": "中國光大銀行", "exchange": "HKEX"},
+    "1988.HK": {"name_en": "China Minsheng Bank", "name_zh": "民生銀行", "exchange": "HKEX"},
     "2628.HK": {"name_en": "China Life", "name_zh": "中國人壽", "exchange": "HKEX"},
     "2328.HK": {"name_en": "PICC P&C", "name_zh": "人保財險", "exchange": "HKEX"},
     "1339.HK": {"name_en": "PICC Group", "name_zh": "中國人保", "exchange": "HKEX"},
@@ -126,25 +137,6 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1193.HK": {"name_en": "CR Gas", "name_zh": "華潤燃氣", "exchange": "HKEX"},
     "0384.HK": {"name_en": "China Gas", "name_zh": "中國燃氣", "exchange": "HKEX"},
     "2899.HK": {"name_en": "Zijin Mining", "name_zh": "紫金礦業", "exchange": "HKEX"},
-    # Independent chem / fertiliser offtakers (Batch 0 Bugbot + Batch 2 energy)
-    "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
-    "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
-    "1866.HK": {"name_en": "China XLX Fertiliser", "name_zh": "中國心連心化肥", "exchange": "HKEX"},
-    # Power / equipment / rail / EPC for Batch 2 energy＋coal＋OFS
-    "1072.HK": {"name_en": "Dongfang Electric", "name_zh": "東方電氣", "exchange": "HKEX"},
-    "2727.HK": {"name_en": "Shanghai Electric", "name_zh": "上海電氣", "exchange": "HKEX"},
-    "1157.HK": {"name_en": "Zoomlion", "name_zh": "中聯重科", "exchange": "HKEX"},
-    "1766.HK": {"name_en": "CRRC", "name_zh": "中國中車", "exchange": "HKEX"},
-    "3898.HK": {"name_en": "Times Electric", "name_zh": "時代電氣", "exchange": "HKEX"},
-    "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
-    "0002.HK": {"name_en": "CLP Holdings", "name_zh": "中電控股", "exchange": "HKEX"},
-    "1816.HK": {"name_en": "CGN Power", "name_zh": "中廣核電力", "exchange": "HKEX"},
-    "0836.HK": {"name_en": "CR Power", "name_zh": "華潤電力", "exchange": "HKEX"},
-    "0902.HK": {"name_en": "Huaneng Power", "name_zh": "華能國際", "exchange": "HKEX"},
-    "0293.HK": {"name_en": "Cathay Pacific", "name_zh": "國泰航空", "exchange": "HKEX"},
-    "1800.HK": {"name_en": "CCCC", "name_zh": "中國交建", "exchange": "HKEX"},
-    "3311.HK": {"name_en": "CSCI", "name_zh": "中國建築國際", "exchange": "HKEX"},
-    "SLB": {"name_en": "SLB", "name_zh": "斯倫貝謝", "exchange": "NYSE"},
     # Regional non-HK (allowed when they supply/compete in CN market)
     "688036.SS": {"name_en": "Transsion", "name_zh": "傳音控股", "exchange": "SSE"},
     "002475.SZ": {"name_en": "Luxshare", "name_zh": "立訊精密", "exchange": "SZSE"},
@@ -160,10 +152,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1698.HK": {"name_en": "TME", "name_zh": "騰訊音樂", "exchange": "HKEX"},
     "0425.HK": {"name_en": "Minth", "name_zh": "敏實集團", "exchange": "HKEX"},
     "0868.HK": {"name_en": "Xinyi Glass", "name_zh": "信義玻璃", "exchange": "HKEX"},
-    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
-    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "0179.HK": {"name_en": "Johnson Electric", "name_zh": "德昌電機", "exchange": "HKEX"},
-    # Meituan fleet — two-wheel OEM / e-bike batteries / charging gear (not car OEM or city-gas).
     "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
     "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
     "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
@@ -176,6 +165,20 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1119.HK": {"name_en": "iDreamSky", "name_zh": "創夢天地", "exchange": "HKEX"},
     "9992.HK": {"name_en": "Pop Mart", "name_zh": "泡泡瑪特", "exchange": "HKEX"},
     "1357.HK": {"name_en": "Meitu", "name_zh": "美圖", "exchange": "HKEX"},
+    # Batch 3 — internet peers logistics / cloud / games / labels
+    "3896.HK": {"name_en": "Kingsoft Cloud", "name_zh": "金山雲", "exchange": "HKEX"},
+    "6936.HK": {"name_en": "SF Holding", "name_zh": "順豐控股", "exchange": "HKEX"},
+    "0598.HK": {"name_en": "Sinotrans", "name_zh": "中外運", "exchange": "HKEX"},
+    "0152.HK": {"name_en": "Shenzhen International", "name_zh": "深圳國際", "exchange": "HKEX"},
+    "0777.HK": {"name_en": "NetDragon", "name_zh": "網龍", "exchange": "HKEX"},
+    "0799.HK": {"name_en": "IGG", "name_zh": "IGG", "exchange": "HKEX"},
+    "UMG": {"name_en": "Universal Music", "name_zh": "環球音樂", "exchange": "EURONEXT"},
+    "SONY": {"name_en": "Sony", "name_zh": "索尼", "exchange": "NYSE"},
+    "WMG": {"name_en": "Warner Music", "name_zh": "華納音樂", "exchange": "NASDAQ"},
+    "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -236,6 +239,91 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1398.HK", "中國大型銀行對手", "China megabank rival"],
         ["0939.HK", "中國大型銀行對手", "China megabank rival"],
     ],
+    # Batch 1 — ≥HKD 100B mega banks (rivals = true bank peers only; ≠ stages).
+    "1398.HK": [
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3988.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1288.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["3328.HK", "中國大型銀行對手", "China megabank rival"],
+    ],
+    "3988.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1288.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["0005.HK", "亞洲國際銀行對手", "Asia international banking rival"],
+    ],
+    "0939.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3988.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1288.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["3328.HK", "中國大型銀行對手", "China megabank rival"],
+    ],
+    "1288.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3988.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1658.HK", "中國零售／縣域銀行對手", "China retail / county banking rival"],
+    ],
+    "3968.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0005.HK", "亞洲國際／財富銀行對手", "Asia international / wealth banking rival"],
+        ["2388.HK", "香港零售／企業銀行對手", "Hong Kong banking rival"],
+        ["0998.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+    ],
+    "3328.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3988.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["0998.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+    ],
+    "1658.HK": [
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1288.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1988.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+    ],
+    "2388.HK": [
+        ["0005.HK", "香港零售／企業銀行對手", "Hong Kong banking rival"],
+        ["2888.HK", "亞洲國際銀行對手", "Asia international banking rival"],
+        ["0023.HK", "香港銀行對手", "Hong Kong banking rival"],
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+    ],
+    "0998.HK": [
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+        ["3328.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1988.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+    ],
+    "2888.HK": [
+        ["0005.HK", "亞洲國際銀行對手", "Asia international banking rival"],
+        ["2388.HK", "香港零售／企業銀行對手", "Hong Kong banking rival"],
+        ["0023.HK", "香港銀行對手", "Hong Kong banking rival"],
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+    ],
+    "6818.HK": [
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["0998.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1988.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["0939.HK", "中國大型銀行對手", "China megabank rival"],
+    ],
+    "1988.HK": [
+        ["3968.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["0998.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["6818.HK", "中國股份制銀行對手", "China joint-stock bank rival"],
+        ["1398.HK", "中國大型銀行對手", "China megabank rival"],
+        ["1658.HK", "中國零售銀行對手", "China retail banking rival"],
+    ],
     "2318.HK": [
         ["1299.HK", "壽險／綜合保險對手", "Life / multi-line insurance rival"],
         ["2628.HK", "中國壽險對手", "China life insurance rival"],
@@ -266,6 +354,51 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0883.HK", "中國上游油氣對手", "China upstream oil & gas rival"],
         ["1088.HK", "中國能源對手", "China energy rival"],
         ["1171.HK", "中國能源上游對手", "China energy upstream rival"],
+    ],
+    # Batch 3 — internet / ecommerce / games
+    "9618.HK": [
+        ["9988.HK", "中國電商對手", "China e-commerce rival"],
+        ["PDD", "下沉市場電商對手", "Value e-commerce rival"],
+        ["3690.HK", "即時零售／本地生活對手", "Instant retail / local services rival"],
+        # Not 6618 JD Health — JD group affiliate, same rule as dropping 2618 from stages.
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+    ],
+    "9888.HK": [
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["1024.HK", "短影音／資訊流廣告對手", "Short-video / feed-ads rival"],
+        ["9988.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["9626.HK", "影音內容／廣告對手", "Video content / ads rival"],
+    ],
+    "9999.HK": [
+        ["0700.HK", "中國遊戲對手", "China games rival"],
+        ["1119.HK", "中國手遊發行對手", "China mobile-games publishing rival"],
+        ["0777.HK", "中國遊戲開發對手", "China games development rival"],
+        ["0799.HK", "中國手遊對手", "China mobile-games rival"],
+    ],
+    "1024.HK": [
+        ["0700.HK", "短影音／資訊流廣告對手", "Short-video / feed-ads rival"],
+        ["9626.HK", "影音社區對手", "Video community rival"],
+        ["9988.HK", "中國互聯網廣告對手", "China internet ads rival"],
+        ["9888.HK", "搜尋／資訊流廣告對手", "Search / feed-ads rival"],
+    ],
+    "9626.HK": [
+        ["1024.HK", "影音社區對手", "Video community rival"],
+        ["9999.HK", "遊戲／影音內容對手", "Games / video content rival"],
+        ["0700.HK", "中國互聯網生態對手", "China internet ecosystem rival"],
+        ["1698.HK", "音樂／影音娛樂對手", "Music / A/V entertainment rival"],
+    ],
+    "0772.HK": [
+        # Independent content peers only — not 1698 TME (Tencent sister, same rule as
+        # dropping JD Health / JD Logistics affiliates from rival arcs).
+        ["9899.HK", "音樂／內容平台對手", "Music / content platform rival"],
+        ["9626.HK", "影音／UGC 內容對手", "Video / UGC content rival"],
+        ["9999.HK", "網文／遊戲內容對手", "Literature / games content rival"],
+    ],
+    "1698.HK": [
+        ["9899.HK", "中國音樂串流對手", "China music streaming rival"],
+        ["1024.HK", "短影音／音樂娛樂對手", "Short-video / music entertainment rival"],
+        ["9626.HK", "影音／音樂娛樂對手", "Video / music entertainment rival"],
+        ["SPOT", "全球音樂串流對手", "Global music streaming rival"],
     ],
     # Batch 2 — energy mega / coal / OFS
     "0857.HK": [
@@ -354,8 +487,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
-    "0941.HK": {
-        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+    "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
         "towers": ["0788.HK", "2342.HK", "0763.HK"],
         # Handset / CE OEM brands — AAC acoustics is a component, not a device OEM.
@@ -372,6 +504,92 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
         # Corporate / institutional clients — not brokers-as-retail-channels.
         "channels": ["9988.HK", "0700.HK", "1810.HK"],
+    },
+    # Batch 1 mega banks — shared China/HK external rails; rival banks stay off stages.
+    "1398.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "3988.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "0939.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "1288.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "3968.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "3328.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "1658.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "2388.HK": {
+        # Parent 3988 stays off stages (group affiliate rule).
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "0998.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "2888.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "6818.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
+    },
+    "1988.HK": {
+        "funding": ["0388.HK", "6030.HK", "3908.HK"],
+        "tech": ["0700.HK", "9988.HK", "3888.HK"],
+        "payments": ["0700.HK", "6060.HK", "9988.HK"],
+        "data-risk": ["6030.HK", "2799.HK", "0700.HK"],
+        "channels": ["1810.HK", "1211.HK", "0941.HK"],
     },
     "2318.HK": {
         # True reinsurer only — ZhongAn ≈ peer/adjacent; HKEX ≠ reinsurance.
@@ -397,7 +615,8 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Crude marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # Independent specialty-chem / fertiliser offtakers — not Sinopec-group plants or gas twins.
+        # Independent specialty chem / fertiliser offtakers — not Kunlun (PetroChina gas)
+        # or Ganfeng lithium; not Sinopec-group 0338/0934 plants.
         "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
     },
@@ -415,9 +634,62 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # External crude marine logistics — not affiliate OFS as fake upstream.
         "upstream": ["1138.HK", "1919.HK", "0316.HK"],
         "midstream": ["0144.HK", "1138.HK", "1919.HK"],
-        # Independent specialty-chem / fertiliser offtakers — distinct from retail gas marketing.
+        # Independent specialty chem / fertiliser offtakers — keep distinct from
+        # retail gas marketing; not Kunlun (PetroChina) or Ganfeng lithium.
         "refining": ["0148.HK", "0189.HK", "1866.HK"],
         "marketing": ["2688.HK", "1193.HK", "0384.HK"],
+    },
+    # Batch 3 — internet / ecommerce / games
+    "9618.HK": {
+        "supply": ["2020.HK", "2331.HK", "2319.HK"],
+        # External warehouse/port/liner — 1308 SITC belongs here (not last-mile);
+        # not 2618 JD Logistics (group affiliate).
+        "fulfillment": ["0598.HK", "0152.HK", "1308.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["9888.HK", "1024.HK", "9626.HK"],
+        # Express/parcel only — no ocean liners; not 2618 JD Logistics affiliate.
+        "lastmile": ["2057.HK", "1519.HK", "6936.HK"],
+    },
+    "9888.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+    },
+    "9999.HK": {
+        # Cloud/IDC/CDN — China Telecom, not China Tower (tower ≠ game infra).
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        # External UA / co-publish — not self-built studios; rivals stay off stages.
+        "ua-publish": ["1024.HK", "9626.HK", "9888.HK"],
+    },
+    "1024.HK": {
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+        "game-publish": ["1119.HK", "0777.HK", "0799.HK"],
+    },
+    "9626.HK": {
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+        "game-publish": ["1119.HK", "0777.HK", "0799.HK"],
+    },
+    "0772.HK": {
+        "infra": ["9698.HK", "3896.HK", "0788.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+    },
+    "1698.HK": {
+        "labels": ["UMG", "SONY", "WMG"],
+        "infra": ["9698.HK", "3896.HK", "0728.HK"],
+        "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
     },
     # Batch 2 — PetroChina IOC / coal / COSL
     "0857.HK": {
@@ -458,7 +730,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
 }
 
-# Default players for china-coal-v1 (also written into sc_players.json).
+
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
     "logistics": ["0390.HK", "0144.HK", "1919.HK"],
@@ -505,7 +777,7 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life + china-coal players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
     )
     return 0
 

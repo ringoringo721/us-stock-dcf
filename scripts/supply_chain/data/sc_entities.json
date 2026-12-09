@@ -975,7 +975,7 @@
     "exchange": "NYSE"
   },
   "SLB": {
-    "name_en": "SLB",
+    "name_en": "Schlumberger",
     "name_zh": "斯倫貝謝",
     "exchange": "NYSE"
   },
@@ -8344,18 +8344,18 @@
     "exchange": "HKEX"
   },
   "6936.HK": {
-    "name_en": "SF Holdings",
+    "name_en": "SF Holding",
     "name_zh": "順豐控股",
     "exchange": "HKEX"
   },
   "0598.HK": {
     "name_en": "Sinotrans",
-    "name_zh": "中國外運",
+    "name_zh": "中外運",
     "exchange": "HKEX"
   },
   "0152.HK": {
     "name_en": "Shenzhen International",
-    "name_zh": "深國際",
+    "name_zh": "深圳國際",
     "exchange": "HKEX"
   },
   "IGT": {
@@ -8634,6 +8634,11 @@
   "6869.HK": {
     "name_en": "YOFC",
     "name_zh": "長飛光纖",
+    "exchange": "HKEX"
+  },
+  "6823.HK": {
+    "name_en": "HKT",
+    "name_zh": "香港電訊",
     "exchange": "HKEX"
   }
 }

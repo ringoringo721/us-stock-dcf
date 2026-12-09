@@ -160,8 +160,25 @@ TRAILING_LEGAL_SUFFIX_RE = re.compile(
     r"\b(Corporation|Enterprises|Financial|International)\s*$",
     re.I,
 )
+
+# HKEX board markers: only after ideographic hyphen － (U+FF0D).
+# Markers may be fullwidth ＳＷ/ＳＳ/Ｓ/Ｗ/Ｒ/Ｚ/Ｂ or ASCII SW/SS/S/W/R/Z/B
+# (e.g. 丹諾醫藥－B). Do NOT strip ASCII hyphen forms (BRK-B, BF-B, Snap-on, CIG-C).
+_HKEX_BOARD_SUFFIX_RE = re.compile(r"－(?:ＳＷ|ＳＳ|Ｓ|Ｗ|Ｒ|Ｚ|Ｂ|SW|SS|S|W|R|Z|B)$")
+
+
+def strip_hkex_board_suffix(name_zh: str) -> str:
+    """Strip HKEX board markers after ideographic － (fullwidth or ASCII letters)."""
+    raw = (name_zh or "").strip()
+    if not raw:
+        return raw
+    return _HKEX_BOARD_SUFFIX_RE.sub("", raw).strip()
+
+
 # Known wrong / legal-dump name_zh corrections (ticker → curated 繁中 or brand).
 NAME_ZH_FIXES = {
+    "9626.HK": "嗶哩嗶哩",  # never universe 嗶哩嗶哩－Ｗ
+    "1698.HK": "騰訊音樂",  # never universe 騰訊音樂－ＳＷ
     "IBM": "IBM",  # Latin brand; never “International Business Machines”
     "TDG": "環球透博",  # TransDigm — not Trimble 天寶集團
     "EQIX": "Equinix",  # Latin brand — never IQVIA 艾昆緯 / Cadence-ish 易華電腦
@@ -193,6 +210,7 @@ NAME_ZH_FIXES = {
     "MTD": "Mettler-Toledo",  # never “Mettler-Toledo International”
     "WST": "西氏醫藥",  # West Pharmaceutical — never ticker-as-zh
     "QGEN": "凱傑",
+    "6823.HK": "香港電訊",  # never universe fullwidth SS suffix
 }
 
 
@@ -363,6 +381,7 @@ def resolve_entity(ticker: str, entities: dict, universe_by_ticker: dict | None 
     name_zh = curated_zh or uni_zh or ""
 
     # Explicit curated fixes win (wrong CJK collisions, legal dumps, etc.).
+    name_zh = strip_hkex_board_suffix(name_zh)
     if ticker in NAME_ZH_FIXES:
         name_zh = NAME_ZH_FIXES[ticker]
     elif not name_zh:
@@ -497,13 +516,18 @@ def build_seed(
         else:
             ent["name_en"] = cand
     if row.get("name_zh"):
-        zh = traditionalize(row["name_zh"])
-        # Never let universe English legal overwrite a Latin brand or 繁中 label.
-        if not looks_like_english_legal_name(zh):
+        zh = strip_hkex_board_suffix(traditionalize(row["name_zh"]))
+        curated_zh = strip_hkex_board_suffix(traditionalize((curated.get("name_zh") or "").strip()))
+        # Prefer curated short brand; never keep HKEX －ＳＷ／－Ｗ／－Ｒ board tails.
+        if curated_zh:
+            ent["name_zh"] = curated_zh
+        elif not looks_like_english_legal_name(zh):
             ent["name_zh"] = zh
     # Do NOT promote English legal row["name"] into name_zh when name_zh == ticker (Latin brand).
     if ticker in NAME_ZH_FIXES:
         ent["name_zh"] = NAME_ZH_FIXES[ticker]
+    else:
+        ent["name_zh"] = strip_hkex_board_suffix(ent.get("name_zh") or "")
     if looks_like_english_legal_name(ent.get("name_zh") or "") or looks_like_incomplete_en_label(ent.get("name_zh") or ""):
         ent["name_zh"] = NAME_ZH_FIXES.get(ticker) or ticker
     if row.get("exchange") and not ent.get("exchange"):
@@ -730,14 +754,30 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             alias = MCAP_TICKER_ALIAS.get(t)
             if alias:
                 mcap = mcap_millions.get(alias)
+        listing_currency = (
+            "HKD" if str(t).endswith(".HK")
+            else "CNY" if str(t).endswith((".SS", ".SZ"))
+            else "SGD" if str(t).endswith(".SI")
+            else "TWD" if str(t).endswith(".TW")
+            else "JPY" if str(t).endswith(".T")
+            else "USD"
+        )
         # In-app / peer hubs outside the freshest screener band: borrow mcap from
         # that ticker's own quotes cache when present (avoid null rival caps).
+        # Never attach a USD-screener peer cap under a non-USD listing FX label.
         if mcap is None:
             peer_path = CACHE_DIR / f"{t}.quotes.json"
             if peer_path.exists():
                 try:
                     peer = json.loads(peer_path.read_text())
-                    mcap = (peer.get("quotes") or {}).get(t, {}).get("mcap")
+                    peer_q = (peer.get("quotes") or {}).get(t, {}) or {}
+                    peer_mcap = peer_q.get("mcap")
+                    peer_ccy = peer_q.get("currency")
+                    if peer_mcap is not None and (
+                        peer_ccy == listing_currency
+                        or (peer_ccy is None and listing_currency == "USD")
+                    ):
+                        mcap = peer_mcap
                 except Exception:
                     mcap = None
         quotes[t] = {
@@ -746,7 +786,7 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             "previousClose": prev,
             "changePct": chg,
             "mcap": mcap,
-            "currency": "HKD" if str(t).endswith(".HK") else "USD",
+            "currency": listing_currency,
             "asOf": as_of,
             "source": (
                 "FMP historical-price-eod via cache/price_charts"
@@ -760,11 +800,13 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
         "updatedAt": today,
         "basis": "lastTradingDayCloseVsPriorClose",
         "notes_en": (
-            "changePct from last two EOD closes in price_charts; mcap from US listings screener "
-            "(USD millions). Missing tickers stay null. No live FMP per pageview."
+            "changePct from last two EOD closes in price_charts; mcap in native listing-currency "
+            "millions when provided by the caller (HKD/.HK, CNY/TWD/JPY/SGD peers, USD US). "
+            "Missing tickers stay null. No live FMP per pageview."
         ),
         "notes_zh": traditionalize(
-            "漲跌%取自 price_charts 最近兩日收盤；市值取自美股清單（百萬美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
+            "漲跌%取自 price_charts 最近兩日收盤；市值為呼叫端提供之上市幣別百萬"
+            "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
         ),
         "quotes": quotes,
     }
