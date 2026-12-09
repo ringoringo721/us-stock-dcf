@@ -26,15 +26,15 @@
       "asOf": null,
       "source": null
     },
-    "600685.SS": {
-      "ticker": "600685.SS",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
-      "mcap": null,
-      "currency": "CNY",
-      "asOf": null,
-      "source": null
+    "0317.HK": {
+      "ticker": "0317.HK",
+      "price": 14.0,
+      "previousClose": 13.5,
+      "changePct": 3.704,
+      "mcap": 36150.7,
+      "currency": "HKD",
+      "asOf": "2026-10-16",
+      "source": "FMP historical-price-eod via cache/price_charts"
     },
     "BS6.SI": {
       "ticker": "BS6.SI",

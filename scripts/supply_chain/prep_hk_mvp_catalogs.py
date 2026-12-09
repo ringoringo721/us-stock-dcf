@@ -94,8 +94,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1919.HK": {"name_en": "COSCO Shipping Holdings", "name_zh": "中遠海控", "exchange": "HKEX"},
     "BS6.SI": {"name_en": "Yangzijiang Shipbuilding", "name_zh": "揚子江船業", "exchange": "SGX"},
     "6198.HK": {"name_en": "Qingdao Port", "name_zh": "青島港", "exchange": "HKEX"},
-    "601989.SS": {"name_en": "CSIC", "name_zh": "中國重工", "exchange": "SSE"},
-    "600685.SS": {"name_en": "CSSC Defense", "name_zh": "中船防務", "exchange": "SSE"},
+    # Prefer HK dual listing for CSSC Offshore & Marine (COMEC / 中船防務).
+    "0317.HK": {"name_en": "COMEC", "name_zh": "中船防務", "exchange": "HKEX"},
     "600150.SS": {"name_en": "CSSC", "name_zh": "中國船舶", "exchange": "SSE"},
     "2880.HK": {"name_en": "Liaoning Port", "name_zh": "遼寧港口", "exchange": "HKEX"},
     "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
@@ -1789,28 +1789,28 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
     # Batch 5k — container liners
     "1919.HK": {
-        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "0316.HK": {
-        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "1308.HK": {
-        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
     "2510.HK": {
-        "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
         "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "ports": ["0144.HK", "6198.HK", "2880.HK"],
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
@@ -1880,7 +1880,8 @@ CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
 }
 
 CHINA_CONTAINER_SHIPPING_PLAYERS: dict[str, list[str]] = {
-    "shipbuilding": ["600150.SS", "600685.SS", "BS6.SI"],
+    # Prefer HK dual listing for COMEC / 中船防務 (not A-share 600685.SS).
+    "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
     "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
     "ports": ["0144.HK", "6198.HK", "2880.HK"],
     "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
@@ -1916,6 +1917,13 @@ def main() -> int:
             "name_zh": traditionalize(meta["name_zh"]),
             "exchange": meta["exchange"],
         }
+
+    # Drop superseded / delisted tickers that must not linger after dual-list swaps.
+    for dead in (
+        "600685.SS",  # COMEC dual list → prefer 0317.HK
+        "601989.SS",  # CSIC delisted Sep 2025 after absorption
+    ):
+        entities.pop(dead, None)
 
     for hub, rows in COMPETITORS.items():
         competitors[hub] = _trad_comp_rows(rows)
