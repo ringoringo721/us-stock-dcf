@@ -8587,7 +8587,7 @@
     "exchange": "HKEX"
   },
   "0002.HK": {
-    "name_en": "CLP Holdings",
+    "name_en": "CLP",
     "name_zh": "中電控股",
     "exchange": "HKEX"
   },
@@ -8714,6 +8714,21 @@
   "0813.HK": {
     "name_en": "Shimao Group",
     "name_zh": "世茂集團",
+    "exchange": "HKEX"
+  },
+  "0101.HK": {
+    "name_en": "Hang Lung Properties",
+    "name_zh": "恒隆地產",
+    "exchange": "HKEX"
+  },
+  "2778.HK": {
+    "name_en": "Champion REIT",
+    "name_zh": "冠君產業信託",
+    "exchange": "HKEX"
+  },
+  "0778.HK": {
+    "name_en": "Fortune REIT",
+    "name_zh": "置富產業信託",
     "exchange": "HKEX"
   }
 }

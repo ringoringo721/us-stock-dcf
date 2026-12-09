@@ -179,17 +179,11 @@ ENTITIES: dict[str, dict[str, str]] = {
     "SONY": {"name_en": "Sony", "name_zh": "索尼", "exchange": "NYSE"},
     "WMG": {"name_en": "Warner Music", "name_zh": "華納音樂", "exchange": "NASDAQ"},
     "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
-    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
-    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
     # Batch 4 — insurance / telecom hubs + HK mobile peer
     "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
     "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
     "0315.HK": {"name_en": "SmarTone", "name_zh": "數碼通", "exchange": "HKEX"},
-    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
     # Meituan fleet — two-wheel OEM / e-bike batteries / charging gear (not car OEM or city-gas).
-    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
-    "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
-    "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
     # Batch 5a — property developers + materials / contractors / sales
     "0016.HK": {"name_en": "SHKP", "name_zh": "新鴻基地產", "exchange": "HKEX"},
     "1109.HK": {"name_en": "CR Land", "name_zh": "華潤置地", "exchange": "HKEX"},
@@ -199,14 +193,12 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0012.HK": {"name_en": "Henderson Land", "name_zh": "恒基地產", "exchange": "HKEX"},
     "0083.HK": {"name_en": "Sino Land", "name_zh": "信和置業", "exchange": "HKEX"},
     "0914.HK": {"name_en": "Conch Cement", "name_zh": "海螺水泥", "exchange": "HKEX"},
-    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
     "2009.HK": {"name_en": "BBMG", "name_zh": "金隅集團", "exchange": "HKEX"},
     "1800.HK": {"name_en": "CCCC", "name_zh": "中國交建", "exchange": "HKEX"},
     "3311.HK": {"name_en": "CSCI", "name_zh": "中國建築國際", "exchange": "HKEX"},
     "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
     "2423.HK": {"name_en": "KE Holdings", "name_zh": "貝殼", "exchange": "HKEX"},
     "9987.HK": {"name_en": "Yum China", "name_zh": "百勝中國", "exchange": "HKEX"},
-    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -217,6 +209,17 @@ ENTITIES: dict[str, dict[str, str]] = {
     # Mainland developers — external owners for PM chains (not hub group parents).
     "2202.HK": {"name_en": "China Vanke", "name_zh": "萬科", "exchange": "HKEX"},
     "0813.HK": {"name_en": "Shimao Group", "name_zh": "世茂集團", "exchange": "HKEX"},
+
+    # Batch 5c — retail REIT / landlords + stage peers
+    "0823.HK": {"name_en": "Link REIT", "name_zh": "領展房產基金", "exchange": "HKEX"},
+    "1997.HK": {"name_en": "Wharf REIC", "name_zh": "九龍倉置業", "exchange": "HKEX"},
+    "0101.HK": {"name_en": "Hang Lung Properties", "name_zh": "恒隆地產", "exchange": "HKEX"},
+    "2778.HK": {"name_en": "Champion REIT", "name_zh": "冠君產業信託", "exchange": "HKEX"},
+    "0778.HK": {"name_en": "Fortune REIT", "name_zh": "置富產業信託", "exchange": "HKEX"},
+    "0014.HK": {"name_en": "Hysan", "name_zh": "希慎興業", "exchange": "HKEX"},
+    "0002.HK": {"name_en": "CLP", "name_zh": "中電控股", "exchange": "HKEX"},
+    "0003.HK": {"name_en": "HKCG", "name_zh": "香港中華煤氣", "exchange": "HKEX"},
+    "6862.HK": {"name_en": "Haidilao", "name_zh": "海底撈", "exchange": "HKEX"},
 
 }
 
@@ -597,6 +600,34 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["6098.HK", "中國物業管理對手", "China property management rival"],
         ["2869.HK", "中國物業管理對手", "China property management rival"],
         ["2669.HK", "中國物業管理對手", "China property management rival"],
+    ],
+    # Batch 5c — retail REIT / mall landlords vs office-led Champion split
+    # Retail arc: Link / Fortune / mall landlords only — not office-led 2778 Champion.
+    "0823.HK": [
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    "0778.HK": [
+        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    "1997.HK": [
+        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0101.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    "0101.HK": [
+        ["0823.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["0778.HK", "香港零售 REIT 對手", "Hong Kong retail REIT rival"],
+        ["1997.HK", "香港商場業主對手", "Hong Kong mall landlord rival"],
+    ],
+    "2778.HK": [
+        ["1997.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["0101.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["1972.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+        ["0014.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
     ],
 
 }
@@ -1053,6 +1084,47 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Mainland developers who outsource PM — not HK landlords 0016/1113/1972.
         "owners": ["0960.HK", "0688.HK", "2202.HK"],
+    },
+
+    # Batch 5c — retail REIT / landlords (HK peers; tenants = brand/F&B only)
+    "0823.HK": {
+        "construction": ["1800.HK", "3311.HK", "0390.HK"],
+        "systems": ["0002.HK", "0003.HK", "2688.HK"],
+        "proptech": ["0700.HK", "3888.HK", "1810.HK"],
+        # Brand / F&B mall tenants only — not 3690 Meituan.
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+        "capital": ["0005.HK", "2388.HK", "1398.HK"],
+    },
+    "1997.HK": {
+        # External chain only — not 0004 Wharf Holdings (group affiliate).
+        "construction": ["1800.HK", "3311.HK", "0390.HK"],
+        "systems": ["0002.HK", "0003.HK", "2688.HK"],
+        "proptech": ["0700.HK", "3888.HK", "1810.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+        "capital": ["0005.HK", "2388.HK", "1398.HK"],
+    },
+    "0101.HK": {
+        # External chain only — not 0010 Hang Lung Group (group affiliate).
+        "construction": ["1800.HK", "3311.HK", "0390.HK"],
+        "systems": ["0002.HK", "0003.HK", "2688.HK"],
+        "proptech": ["0700.HK", "3888.HK", "1810.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+        "capital": ["0005.HK", "2388.HK", "1398.HK"],
+    },
+    "2778.HK": {
+        # External chain only — not 0041 Great Eagle (sponsor affiliate).
+        "construction": ["1800.HK", "3311.HK", "0390.HK"],
+        "systems": ["0002.HK", "0003.HK", "2688.HK"],
+        "proptech": ["0700.HK", "3888.HK", "1810.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+        "capital": ["0005.HK", "2388.HK", "1398.HK"],
+    },
+    "0778.HK": {
+        "construction": ["1800.HK", "3311.HK", "0390.HK"],
+        "systems": ["0002.HK", "0003.HK", "2688.HK"],
+        "proptech": ["0700.HK", "3888.HK", "1810.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+        "capital": ["0005.HK", "2388.HK", "1398.HK"],
     },
 
 }

@@ -110,6 +110,15 @@ BATCH5B_PROP_MGMT_HUBS: list[str] = [
     "3316.HK",
 ]
 
+# Batch 5c — retail REIT / mall landlords.
+BATCH5C_REIT_LANDLORD_HUBS: list[str] = [
+    "0823.HK",
+    "1997.HK",
+    "0101.HK",
+    "2778.HK",
+    "0778.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -119,7 +128,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -272,6 +281,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0883.HK": {
         "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+    },
+"0778.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing.",
+    },
+"2778.HK": {
+        "description_zh": "寫字樓為主組合：工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；對手為辦公／綜合業主（非零售 REIT 弧）；發起人附屬不上階段。",
+        "description_en": "Office-led portfolio: contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; rivals are office/mixed landlords (not retail REIT arc); sponsor affiliate off stages.",
+    },
+"0101.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+"1997.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+"0823.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；同業 REIT／業主只列對手。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; peer REIT/landlords on rival arc.",
     },
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
