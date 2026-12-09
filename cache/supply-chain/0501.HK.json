@@ -23,8 +23,8 @@
     "id": "semiconductor-fabless-v1",
     "label_zh": "半導體設計／無晶圓廠價值鏈",
     "label_en": "Semiconductor fabless value chain",
-    "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
-    "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; CIS peers on rival arc."
+    "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+    "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; CIS peers on rival arc."
   },
   "stages": [
     {
@@ -36,28 +36,31 @@
       "summary_en": "Lithography, deposition, etch, wafers.",
       "players": [
         {
-          "ticker": "0522.HK",
-          "name_en": "ASMPT",
-          "name_zh": "ASMPT",
-          "role_zh": "ASMPT：製程設備／材料代表性玩家",
-          "role_en": "ASMPT: representative player in Process equipment / materials",
-          "exchange": "HKEX"
+          "ticker": "002371.SZ",
+          "name_en": "NAURA",
+          "name_zh": "北方華創",
+          "role_zh": "北方華創：製程設備／材料代表性玩家",
+          "role_en": "NAURA: representative player in Process equipment / materials",
+          "exchange": "SZSE",
+          "listedInApp": false
         },
         {
-          "ticker": "ASML",
-          "name_en": "ASML",
-          "name_zh": "ASML",
-          "role_zh": "ASML：製程設備／材料代表性玩家",
-          "role_en": "ASML: representative player in Process equipment / materials",
-          "exchange": "NASDAQ"
+          "ticker": "688012.SS",
+          "name_en": "AMEC",
+          "name_zh": "中微公司",
+          "role_zh": "中微公司：製程設備／材料代表性玩家",
+          "role_en": "AMEC: representative player in Process equipment / materials",
+          "exchange": "SSE",
+          "listedInApp": false
         },
         {
-          "ticker": "AMAT",
-          "name_en": "Applied Materials",
-          "name_zh": "應用材料",
-          "role_zh": "應用材料：製程設備／材料代表性玩家",
-          "role_en": "Applied Materials: representative player in Process equipment / materials",
-          "exchange": "NASDAQ"
+          "ticker": "8035.T",
+          "name_en": "Tokyo Electron",
+          "name_zh": "東京威力科創",
+          "role_zh": "東京威力科創：製程設備／材料代表性玩家",
+          "role_en": "Tokyo Electron: representative player in Process equipment / materials",
+          "exchange": "TSE",
+          "listedInApp": false
         }
       ]
     },
@@ -98,36 +101,36 @@
     {
       "id": "osat-memory",
       "order": 3,
-      "label_zh": "封測／高頻寬記憶體",
-      "label_en": "OSAT / HBM memory",
-      "summary_zh": "先進封裝與 HBM／DRAM 供應。",
-      "summary_en": "Advanced packaging and HBM/DRAM.",
+      "label_zh": "HBM／DRAM 記憶體",
+      "label_en": "HBM / DRAM memory",
+      "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+      "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
       "players": [
         {
-          "ticker": "600584.SS",
-          "name_en": "JCET",
-          "name_zh": "長電科技",
-          "role_zh": "長電科技：封測／高頻寬記憶體代表性玩家",
-          "role_en": "JCET: representative player in OSAT / HBM memory",
-          "exchange": "SSE",
+          "ticker": "000660.KS",
+          "name_en": "SK hynix",
+          "name_zh": "SK 海力士",
+          "role_zh": "SK 海力士：HBM／DRAM 記憶體代表性玩家",
+          "role_en": "SK hynix: representative player in HBM / DRAM memory",
+          "exchange": "KRX",
           "listedInApp": false
         },
         {
-          "ticker": "002156.SZ",
-          "name_en": "TFME",
-          "name_zh": "通富微電",
-          "role_zh": "通富微電：封測／高頻寬記憶體代表性玩家",
-          "role_en": "TFME: representative player in OSAT / HBM memory",
-          "exchange": "SZSE",
-          "listedInApp": false
-        },
-        {
-          "ticker": "AMKR",
-          "name_en": "Amkor",
-          "name_zh": "艾克爾",
-          "role_zh": "艾克爾：封測／高頻寬記憶體代表性玩家",
-          "role_en": "Amkor: representative player in OSAT / HBM memory",
+          "ticker": "MU",
+          "name_en": "Micron Technology",
+          "name_zh": "美光科技",
+          "role_zh": "美光科技：HBM／DRAM 記憶體代表性玩家",
+          "role_en": "Micron Technology: representative player in HBM / DRAM memory",
           "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "2408.TW",
+          "name_en": "Nanya Technology",
+          "name_zh": "南亞科",
+          "role_zh": "南亞科：HBM／DRAM 記憶體代表性玩家",
+          "role_en": "Nanya Technology: representative player in HBM / DRAM memory",
+          "exchange": "TWSE",
+          "listedInApp": false
         }
       ]
     },

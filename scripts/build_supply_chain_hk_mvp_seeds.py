@@ -328,16 +328,16 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
     },
     "6809.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業介面設計只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; memory-interface peers on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業介面設計只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; memory-interface peers on rival arc.",
     },
     "3986.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業NOR／MCU只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; NOR/MCU peers on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業NOR／MCU只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; NOR/MCU peers on rival arc.",
     },
     "0501.HK": {
-        "description_zh": "製程設備／材料 → 外部代工 → 封測 → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
-        "description_en": "Equipment/materials → external foundry → OSAT → China system OEMs → electronics distribution; CIS peers on rival arc.",
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; CIS peers on rival arc.",
     },
     "0883.HK": {
         "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",

@@ -36,28 +36,31 @@
       "summary_en": "EUV, deposition, etch, metrology.",
       "players": [
         {
-          "ticker": "0522.HK",
-          "name_en": "ASMPT",
-          "name_zh": "ASMPT",
-          "role_zh": "ASMPT：製程設備代表性玩家",
-          "role_en": "ASMPT: representative player in Process equipment",
-          "exchange": "HKEX"
+          "ticker": "002371.SZ",
+          "name_en": "NAURA",
+          "name_zh": "北方華創",
+          "role_zh": "北方華創：製程設備代表性玩家",
+          "role_en": "NAURA: representative player in Process equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
         },
         {
-          "ticker": "ASML",
-          "name_en": "ASML",
-          "name_zh": "ASML",
-          "role_zh": "ASML：製程設備代表性玩家",
-          "role_en": "ASML: representative player in Process equipment",
-          "exchange": "NASDAQ"
+          "ticker": "688012.SS",
+          "name_en": "AMEC",
+          "name_zh": "中微公司",
+          "role_zh": "中微公司：製程設備代表性玩家",
+          "role_en": "AMEC: representative player in Process equipment",
+          "exchange": "SSE",
+          "listedInApp": false
         },
         {
-          "ticker": "AMAT",
-          "name_en": "Applied Materials",
-          "name_zh": "應用材料",
-          "role_zh": "應用材料：製程設備代表性玩家",
-          "role_en": "Applied Materials: representative player in Process equipment",
-          "exchange": "NASDAQ"
+          "ticker": "8035.T",
+          "name_en": "Tokyo Electron",
+          "name_zh": "東京威力科創",
+          "role_zh": "東京威力科創：製程設備代表性玩家",
+          "role_en": "Tokyo Electron: representative player in Process equipment",
+          "exchange": "TSE",
+          "listedInApp": false
         }
       ]
     },

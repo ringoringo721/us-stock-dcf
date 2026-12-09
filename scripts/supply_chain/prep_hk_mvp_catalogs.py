@@ -259,9 +259,16 @@ ENTITIES: dict[str, dict[str, str]] = {
     "3223.HK": {"name_en": "Ingenic", "name_zh": "君正", "exchange": "HKEX"},
     "2344.TW": {"name_en": "Winbond", "name_zh": "華邦電子", "exchange": "TWSE"},
     "2337.TW": {"name_en": "Macronix", "name_zh": "旺宏電子", "exchange": "TWSE"},
+    "2408.TW": {"name_en": "Nanya Technology", "name_zh": "南亞科", "exchange": "TWSE"},
     "6723.T": {"name_en": "Renesas", "name_zh": "瑞薩電子", "exchange": "TSE"},
     "600584.SS": {"name_en": "JCET", "name_zh": "長電科技", "exchange": "SSE"},
     "002156.SZ": {"name_en": "TFME", "name_zh": "通富微電", "exchange": "SZSE"},
+    # Wafer-fab process tools (not ASMPT packaging/SMT).
+    "002371.SZ": {"name_en": "NAURA", "name_zh": "北方華創", "exchange": "SZSE"},
+    "688012.SS": {"name_en": "AMEC", "name_zh": "中微公司", "exchange": "SSE"},
+    "8035.T": {"name_en": "Tokyo Electron", "name_zh": "東京威力科創", "exchange": "TSE"},
+    "000660.KS": {"name_en": "SK hynix", "name_zh": "SK 海力士", "exchange": "KRX"},
+    "MU": {"name_en": "Micron Technology", "name_zh": "美光科技", "exchange": "NASDAQ"},
     "GFS": {"name_en": "GlobalFoundries", "name_zh": "GlobalFoundries", "exchange": "NASDAQ"},
     "2303.TW": {"name_en": "UMC", "name_zh": "聯電", "exchange": "TWSE"},
     "RMBS": {"name_en": "Rambus", "name_zh": "Rambus", "exchange": "NASDAQ"},
@@ -1482,39 +1489,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 
 
     # Batch 5g — foundry hubs (wafers / process chem / specialty gas — not mining)
+    # equipment = wafer-fab tools (NAURA/AMEC/TEL) — not ASMPT packaging/SMT.
     "0981.HK": {
-        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
         "materials": ["4063.T", "ENTG", "4091.T"],
         "osat": ["600584.SS", "002156.SZ", "AMKR"],
         "fabless": ["6809.HK", "3986.HK", "0501.HK"],
         "platforms": ["1810.HK", "0992.HK", "1211.HK"],
     },
     "1347.HK": {
-        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
         "materials": ["4063.T", "ENTG", "4091.T"],
         "osat": ["600584.SS", "002156.SZ", "AMKR"],
         "fabless": ["6809.HK", "3986.HK", "0501.HK"],
         "platforms": ["1810.HK", "0992.HK", "1211.HK"],
     },
     # Batch 5g — fabless hubs (channel = electronics distributors, not EMS)
+    # osat-memory = HBM/DRAM suppliers (not OSAT packaging houses).
+    # Avoid 005930.KS / 2344.TW here — they sit on OmniVision / Gigadevice rival arcs.
     "6809.HK": {
-        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
-        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
         "channel": ["AVT", "ARW", "SNX"],
     },
     "3986.HK": {
-        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
-        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
         "channel": ["AVT", "ARW", "SNX"],
     },
     "0501.HK": {
-        "equipment": ["0522.HK", "ASML", "AMAT"],
+        "equipment": ["002371.SZ", "688012.SS", "8035.T"],
         "foundry": ["0981.HK", "1347.HK", "TSM"],
-        "osat-memory": ["600584.SS", "002156.SZ", "AMKR"],
+        "osat-memory": ["000660.KS", "MU", "2408.TW"],
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
         "channel": ["AVT", "ARW", "SNX"],
     },

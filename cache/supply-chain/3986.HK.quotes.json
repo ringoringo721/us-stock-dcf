@@ -16,35 +16,35 @@
       "asOf": "2026-11-27",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0522.HK": {
-      "ticker": "0522.HK",
-      "price": 96.1,
-      "previousClose": 94.0,
-      "changePct": 2.234,
-      "mcap": 40680.7,
-      "currency": "HKD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
+    "002371.SZ": {
+      "ticker": "002371.SZ",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "CNY",
+      "asOf": null,
+      "source": null
     },
-    "ASML": {
-      "ticker": "ASML",
-      "price": 1333.57,
-      "previousClose": 1323.35,
-      "changePct": 0.772,
-      "mcap": 514605.1,
-      "currency": "USD",
-      "asOf": "2026-12-07",
-      "source": "FMP historical-price-eod via cache/price_charts"
+    "688012.SS": {
+      "ticker": "688012.SS",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "CNY",
+      "asOf": null,
+      "source": null
     },
-    "AMAT": {
-      "ticker": "AMAT",
-      "price": 312.06,
-      "previousClose": 321.6,
-      "changePct": -2.966,
-      "mcap": 247650.0,
-      "currency": "USD",
-      "asOf": "2026-12-07",
-      "source": "FMP historical-price-eod via cache/price_charts"
+    "8035.T": {
+      "ticker": "8035.T",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "JPY",
+      "asOf": null,
+      "source": null
     },
     "0981.HK": {
       "ticker": "0981.HK",
@@ -76,35 +76,35 @@
       "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "600584.SS": {
-      "ticker": "600584.SS",
+    "000660.KS": {
+      "ticker": "000660.KS",
       "price": null,
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "CNY",
+      "currency": "KRW",
       "asOf": null,
       "source": null
     },
-    "002156.SZ": {
-      "ticker": "002156.SZ",
-      "price": null,
-      "previousClose": null,
-      "changePct": null,
-      "mcap": null,
-      "currency": "CNY",
-      "asOf": null,
-      "source": null
-    },
-    "AMKR": {
-      "ticker": "AMKR",
-      "price": 31.63,
-      "previousClose": 33.31,
-      "changePct": -5.044,
-      "mcap": 7838.2,
+    "MU": {
+      "ticker": "MU",
+      "price": 678.12,
+      "previousClose": 727.08,
+      "changePct": -6.734,
+      "mcap": 769621.7,
       "currency": "USD",
       "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
+    },
+    "2408.TW": {
+      "ticker": "2408.TW",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "TWD",
+      "asOf": null,
+      "source": null
     },
     "1810.HK": {
       "ticker": "1810.HK",

@@ -54,8 +54,8 @@ MODELS: dict[str, dict] = {
     "semiconductor-fabless-v1": {
         "label_zh": "半導體設計／無晶圓廠價值鏈",
         "label_en": "Semiconductor fabless value chain",
-        "description_zh": "設備／材料 → 晶圓代工 → 封測／記憶體 → 系統／雲端客戶 → 通路。",
-        "description_en": "Tools/materials → foundry → OSAT/memory → system/cloud customers → channel.",
+        "description_zh": "設備／材料 → 晶圓代工 → HBM／DRAM 記憶體 → 系統／雲端客戶 → 通路。",
+        "description_en": "Tools/materials → foundry → HBM/DRAM memory → system/cloud customers → channel.",
         "stages": [
             {
                 "id": "equipment",
@@ -76,10 +76,10 @@ MODELS: dict[str, dict] = {
             {
                 "id": "osat-memory",
                 "order": 3,
-                "label_zh": "封測／高頻寬記憶體",
-                "label_en": "OSAT / HBM memory",
-                "summary_zh": "先進封裝與 HBM／DRAM 供應。",
-                "summary_en": "Advanced packaging and HBM/DRAM.",
+                "label_zh": "HBM／DRAM 記憶體",
+                "label_en": "HBM / DRAM memory",
+                "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+                "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
             },
             {
                 "id": "customers",
