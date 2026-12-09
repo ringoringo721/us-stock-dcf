@@ -925,7 +925,7 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "2038.HK": [
         ["0285.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
         ["3296.HK", "中國 ODM／EMS 對手", "China ODM / EMS rival"],
-        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["4938.TW", "台灣 EMS／ODM 對手", "Taiwan EMS / ODM rival"],
         ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
     ],
     "1070.HK": [
