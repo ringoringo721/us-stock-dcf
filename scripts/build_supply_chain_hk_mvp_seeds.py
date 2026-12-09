@@ -173,6 +173,65 @@ ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
+    # Batch 5g — China tool peers (NAURA/AMEC/TEL): no EUV claim on shared model copy.
+    "0981.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "1347.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "6809.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "3986.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "0501.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
     "1211.HK": {
         "assembly": {
             "label_zh": "車身／底盤 Tier-1",

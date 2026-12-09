@@ -1572,25 +1572,6 @@ CHINA_CXO_PLAYERS: dict[str, list[str]] = {
     "funding": ["0005.HK", "1398.HK", "0939.HK"],
 }
 
-# Default stage rosters for Batch 5g semi models (must match product-true copy).
-SEMICONDUCTOR_FOUNDRY_PLAYERS: dict[str, list[str]] = {
-    # Wafer-fab process tools — NAURA/AMEC/TEL; not ASMPT packaging, not EUV-only ASML.
-    "equipment": ["002371.SZ", "688012.SS", "8035.T"],
-    "materials": ["4063.T", "ENTG", "4091.T"],
-    "osat": ["600584.SS", "002156.SZ", "AMKR"],
-    "fabless": ["6809.HK", "3986.HK", "0501.HK"],
-    "platforms": ["1810.HK", "0992.HK", "1211.HK"],
-}
-
-SEMICONDUCTOR_FABLESS_PLAYERS: dict[str, list[str]] = {
-    "equipment": ["002371.SZ", "688012.SS", "8035.T"],
-    "foundry": ["0981.HK", "1347.HK", "TSM"],
-    # HBM/DRAM only — never OSAT packaging houses (JCET/TFME/Amkor).
-    "osat-memory": ["000660.KS", "MU", "2408.TW"],
-    "customers": ["1810.HK", "0992.HK", "1211.HK"],
-    "channel": ["AVT", "ARW", "SNX"],
-}
-
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -1643,12 +1624,9 @@ def main() -> int:
     players["china-cxo-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CXO_PLAYERS.items()
     }
-    players["semiconductor-foundry-v1"] = {
-        sid: list(ticks) for sid, ticks in SEMICONDUCTOR_FOUNDRY_PLAYERS.items()
-    }
-    players["semiconductor-fabless-v1"] = {
-        sid: list(ticks) for sid, ticks in SEMICONDUCTOR_FABLESS_PLAYERS.items()
-    }
+    # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
+    # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
+    # curation lives only in OVERRIDES / hub seed label patches.
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -1656,7 +1634,7 @@ def main() -> int:
     PLAYERS_PATH.write_text(json.dumps(players, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
         f"Updated entities(+{len(ENTITIES)}), competitors hubs={len(COMPETITORS)}, "
-        f"overrides hubs={len(OVERRIDES)}, china + semiconductor model players"
+        f"overrides hubs={len(OVERRIDES)}, china-platform-builder + china-local-life players"
     )
     return 0
 
