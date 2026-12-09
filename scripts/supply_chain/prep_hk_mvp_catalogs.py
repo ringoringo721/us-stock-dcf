@@ -210,17 +210,6 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2202.HK": {"name_en": "China Vanke", "name_zh": "萬科", "exchange": "HKEX"},
     "0813.HK": {"name_en": "Shimao Group", "name_zh": "世茂集團", "exchange": "HKEX"},
 
-}
-
-# Default players for china-local-life-v1
-CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
-    "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
-    # Bank / clearing / internet-insurance rails — not HKEX.
-    "payments": ["0005.HK", "1398.HK", "6060.HK"],
-    # Two-wheel fleet OEM / e-bike traction batteries / charging gear — not car OEMs or city-gas.
-    "fleet": ["1585.HK", "0819.HK", "2188.HK"],
-    "merchants": ["2319.HK", "2020.HK", "1044.HK"],
-    "ads": ["2020.HK", "2331.HK", "1044.HK"],
     # Batch 5c — retail REIT / landlords + stage peers
     "0823.HK": {"name_en": "Link REIT", "name_zh": "領展房產基金", "exchange": "HKEX"},
     "1997.HK": {"name_en": "Wharf REIC", "name_zh": "九龍倉置業", "exchange": "HKEX"},
@@ -232,6 +221,17 @@ CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
     "0003.HK": {"name_en": "HKCG", "name_zh": "香港中華煤氣", "exchange": "HKEX"},
     "6862.HK": {"name_en": "Haidilao", "name_zh": "海底撈", "exchange": "HKEX"},
 
+}
+
+# Default players for china-local-life-v1
+CHINA_LOCAL_LIFE_PLAYERS: dict[str, list[str]] = {
+    "maps-cloud": ["9888.HK", "3888.HK", "9698.HK"],
+    # Bank / clearing / internet-insurance rails — not HKEX.
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    # Two-wheel fleet OEM / e-bike traction batteries / charging gear — not car OEMs or city-gas.
+    "fleet": ["1585.HK", "0819.HK", "2188.HK"],
+    "merchants": ["2319.HK", "2020.HK", "1044.HK"],
+    "ads": ["2020.HK", "2331.HK", "1044.HK"],
 }
 
 # Product/market rivals — China/HK first; dual-list prefer .HK.
@@ -601,16 +601,6 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2869.HK", "中國物業管理對手", "China property management rival"],
         ["2669.HK", "中國物業管理對手", "China property management rival"],
     ],
-
-}
-
-# Default players for china-platform-builder-v1 (also written into sc_players.json).
-# External inputs/partners only — no game/IP (Tencent self-creates games).
-CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
-    "infra": ["9698.HK", "3888.HK", "0788.HK"],
-    "distribution": ["0941.HK", "0762.HK", "1810.HK"],
-    "payments": ["0005.HK", "1398.HK", "6060.HK"],
-    "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
     # Batch 5c — retail REIT / mall landlords vs office-led Champion split
     # Retail arc: Link / Fortune / mall landlords only — not office-led 2778 Champion.
     "0823.HK": [
@@ -640,6 +630,15 @@ CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
         ["0014.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
     ],
 
+}
+
+# Default players for china-platform-builder-v1 (also written into sc_players.json).
+# External inputs/partners only — no game/IP (Tencent self-creates games).
+CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
+    "infra": ["9698.HK", "3888.HK", "0788.HK"],
+    "distribution": ["0941.HK", "0762.HK", "1810.HK"],
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
 }
 
 # Stage players: must fit the stage role for China/HK major market; rivals≠stage.
