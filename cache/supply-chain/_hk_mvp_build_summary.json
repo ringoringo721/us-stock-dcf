@@ -1,5 +1,5 @@
 {
-  "batch": "hk-mvp+batch5e-brokers",
+  "batch": "hk-sc",
   "hubs": [
     "6030.HK",
     "2611.HK",
@@ -20,5 +20,5 @@
   ],
   "skippedExisting": [],
   "failures": [],
-  "updatedAt": "2026-12-06"
+  "updatedAt": "2026-12-09"
 }

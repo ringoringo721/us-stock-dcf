@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "ticker": "1698.HK",
+  "name_en": "TME",
+  "name_zh": "騰訊音樂",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-music-platform-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-music-platform-v1",
+    "label_zh": "中國音樂／音頻平台價值鏈",
+    "label_en": "China music / audio platform value chain",
+    "description_zh": "唱片授權 → 雲／CDN → 電信／裝置 → 支付訂閱 → 廣告主。授權內容是外部投入；自有社交功能不拆成上游。",
+    "description_en": "Label licensing → cloud/CDN → carriers/devices → subscription payments → advertisers. Licensed catalogs are external; self-built social features are not upstream."
+  },
+  "stages": [
+    {
+      "id": "labels",
+      "order": 1,
+      "label_zh": "唱片／曲庫授權",
+      "label_en": "Record labels / catalog licensing",
+      "summary_zh": "外部唱片公司與曲庫授權（串流成本核心）。",
+      "summary_en": "External labels and catalog licenses — core streaming COGS.",
+      "players": [
+        {
+          "ticker": "UMG",
+          "name_en": "Universal Music",
+          "name_zh": "環球音樂",
+          "role_zh": "環球音樂：唱片／曲庫授權代表性玩家",
+          "role_en": "Universal Music: representative player in Record labels / catalog licensing",
+          "exchange": "EURONEXT",
+          "listedInApp": false
+        },
+        {
+          "ticker": "SONY",
+          "name_en": "Sony",
+          "name_zh": "索尼",
+          "role_zh": "索尼：唱片／曲庫授權代表性玩家",
+          "role_en": "Sony: representative player in Record labels / catalog licensing",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "WMG",
+          "name_en": "Warner Music",
+          "name_zh": "華納音樂",
+          "role_zh": "華納音樂：唱片／曲庫授權代表性玩家",
+          "role_en": "Warner Music: representative player in Record labels / catalog licensing",
+          "exchange": "NASDAQ"
+        }
+      ]
+    },
+    {
+      "id": "infra",
+      "order": 2,
+      "label_zh": "雲／CDN 基建",
+      "label_en": "Cloud / CDN infrastructure",
+      "summary_zh": "音頻分發所需的外部雲／CDN。",
+      "summary_en": "External cloud/CDN for audio delivery.",
+      "players": [
+        {
+          "ticker": "9698.HK",
+          "name_en": "GDS",
+          "name_zh": "萬國數據",
+          "role_zh": "萬國數據：雲／CDN 基建代表性玩家",
+          "role_en": "GDS: representative player in Cloud / CDN infrastructure",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3896.HK",
+          "name_en": "Kingsoft Cloud",
+          "name_zh": "金山雲",
+          "role_zh": "金山雲：雲／CDN 基建代表性玩家",
+          "role_en": "Kingsoft Cloud: representative player in Cloud / CDN infrastructure",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0728.HK",
+          "name_en": "China Telecom",
+          "name_zh": "中國電信",
+          "role_zh": "中國電信：雲／CDN 基建代表性玩家",
+          "role_en": "China Telecom: representative player in Cloud / CDN infrastructure",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "order": 3,
+      "label_zh": "電信／裝置到達",
+      "label_en": "Carrier / device reach",
+      "summary_zh": "用戶經電信與終端到達 App。",
+      "summary_en": "Carriers and devices delivering app reach.",
+      "players": [
+        {
+          "ticker": "0941.HK",
+          "name_en": "China Mobile",
+          "name_zh": "中國移動",
+          "role_zh": "中國移動：電信／裝置到達代表性玩家",
+          "role_en": "China Mobile: representative player in Carrier / device reach",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0762.HK",
+          "name_en": "China Unicom",
+          "name_zh": "中國聯通",
+          "role_zh": "中國聯通：電信／裝置到達代表性玩家",
+          "role_en": "China Unicom: representative player in Carrier / device reach",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：電信／裝置到達代表性玩家",
+          "role_en": "Xiaomi: representative player in Carrier / device reach",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 4,
+      "label_zh": "訂閱／打賞支付",
+      "label_en": "Subscription / tipping payments",
+      "summary_zh": "會員訂閱與直播打賞的支付清算軌道。",
+      "summary_en": "Payment rails for memberships and live tipping.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：訂閱／打賞支付代表性玩家",
+          "role_en": "HSBC: representative player in Subscription / tipping payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：訂閱／打賞支付代表性玩家",
+          "role_en": "ICBC: representative player in Subscription / tipping payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6060.HK",
+          "name_en": "ZhongAn",
+          "name_zh": "眾安在線",
+          "role_zh": "眾安在線：訂閱／打賞支付代表性玩家",
+          "role_en": "ZhongAn: representative player in Subscription / tipping payments",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "advertisers",
+      "order": 5,
+      "label_zh": "品牌廣告主",
+      "label_en": "Brand advertisers",
+      "summary_zh": "在音樂／直播庫存投放的品牌廣告主。",
+      "summary_en": "Brand advertisers on music/live inventory.",
+      "players": [
+        {
+          "ticker": "2020.HK",
+          "name_en": "ANTA",
+          "name_zh": "安踏",
+          "role_zh": "安踏：品牌廣告主代表性玩家",
+          "role_en": "ANTA: representative player in Brand advertisers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2331.HK",
+          "name_en": "Li Ning",
+          "name_zh": "李寧",
+          "role_zh": "李寧：品牌廣告主代表性玩家",
+          "role_en": "Li Ning: representative player in Brand advertisers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2319.HK",
+          "name_en": "Mengniu",
+          "name_zh": "蒙牛",
+          "role_zh": "蒙牛：品牌廣告主代表性玩家",
+          "role_en": "Mengniu: representative player in Brand advertisers",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "9899.HK",
+      "name_en": "Cloud Music",
+      "name_zh": "雲音樂",
+      "basis_zh": "中國音樂串流對手",
+      "basis_en": "China music streaming rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1024.HK",
+      "name_en": "Kuaishou",
+      "name_zh": "快手",
+      "basis_zh": "短影音／音樂娛樂對手",
+      "basis_en": "Short-video / music entertainment rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "9626.HK",
+      "name_en": "Bilibili",
+      "name_zh": "嗶哩嗶哩",
+      "basis_zh": "影音／音樂娛樂對手",
+      "basis_en": "Video / music entertainment rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "SPOT",
+      "name_en": "Spotify",
+      "name_zh": "Spotify",
+      "basis_zh": "全球音樂串流對手",
+      "basis_en": "Global music streaming rival",
+      "exchange": "NYSE"
+    }
+  ]
+}
