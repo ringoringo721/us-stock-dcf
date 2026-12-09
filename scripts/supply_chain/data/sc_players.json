@@ -28,24 +28,24 @@
   },
   "semiconductor-fabless-v1": {
     "equipment": [
-      "ASML",
-      "AMAT",
-      "LRCX"
+      "002371.SZ",
+      "688012.SS",
+      "8035.T"
     ],
     "foundry": [
-      "TSM",
-      "GFS",
-      "2303.TW"
+      "0981.HK",
+      "1347.HK",
+      "TSM"
     ],
     "osat-memory": [
-      "600584.SS",
+      "000660.KS",
       "MU",
-      "000660.KS"
+      "2408.TW"
     ],
     "customers": [
-      "MSFT",
-      "AMZN",
-      "META"
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
     ],
     "channel": [
       "AVT",
@@ -55,29 +55,29 @@
   },
   "semiconductor-foundry-v1": {
     "equipment": [
-      "ASML",
-      "AMAT",
-      "LRCX"
+      "002371.SZ",
+      "688012.SS",
+      "8035.T"
     ],
     "materials": [
       "4063.T",
       "ENTG",
-      "GLW"
+      "4091.T"
     ],
     "osat": [
+      "600584.SS",
       "002156.SZ",
-      "002475.SZ",
       "AMKR"
     ],
     "fabless": [
-      "NVDA",
-      "AAPL",
-      "AMD"
+      "6809.HK",
+      "3986.HK",
+      "0501.HK"
     ],
     "platforms": [
-      "MSFT",
-      "AMZN",
-      "005930.KS"
+      "1810.HK",
+      "0992.HK",
+      "1211.HK"
     ]
   },
   "semiconductor-equipment-v1": {

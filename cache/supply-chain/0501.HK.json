@@ -32,8 +32,8 @@
       "order": 1,
       "label_zh": "製程設備／材料",
       "label_en": "Process equipment / materials",
-      "summary_zh": "微影、沉積、蝕刻與晶圓材料。",
-      "summary_en": "Lithography, deposition, etch, wafers.",
+      "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+      "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
       "players": [
         {
           "ticker": "002371.SZ",
