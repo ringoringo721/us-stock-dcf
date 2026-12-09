@@ -102,6 +102,14 @@ BATCH5A_PROPERTY_HUBS: list[str] = [
     "0083.HK",
 ]
 
+BATCH5B_PROP_MGMT_HUBS: list[str] = [
+    "1209.HK",
+    "6098.HK",
+    "2869.HK",
+    "2669.HK",
+    "3316.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -111,7 +119,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -304,6 +312,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0083.HK": {
         "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
         "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1209.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團置地附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group land affiliate off stages.",
+    },
+    "6098.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團控股附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group holdings affiliate off stages.",
+    },
+    "2869.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團開發附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group developer affiliate off stages.",
+    },
+    "2669.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；中海發展附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; COLI affiliate off stages.",
+    },
+    "3316.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners.",
     },
 }
 

@@ -5924,6 +5924,54 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
+    "china-property-mgmt-v1": {
+        "label_zh": "中國／港物業管理價值鏈",
+        "label_en": "China / HK property management value chain",
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主。同業物管只列對手；集團開發商附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → property insurance → community VAS partners → external developer owners. Peer PMs stay rivals; group developer affiliates stay off stages.",
+        "stages": [
+            {
+                "id": "energy",
+                "order": 1,
+                "label_zh": "樓宇能源／燃氣",
+                "label_en": "Building energy / gas",
+                "summary_zh": "電力與燃氣公用事業供應。",
+                "summary_en": "Power and gas utility supply for managed estates.",
+            },
+            {
+                "id": "tech",
+                "order": 2,
+                "label_zh": "物業數位／IoT",
+                "label_en": "Proptech / IoT",
+                "summary_zh": "物業數位營運與社區 IoT 工具（非自研內部平台充當上游）。",
+                "summary_en": "Digital ops and community IoT tools — not own internal platforms as upstream.",
+            },
+            {
+                "id": "insurance",
+                "order": 3,
+                "label_zh": "物業／責任險",
+                "label_en": "Property / liability insurance",
+                "summary_zh": "物業與公眾責任保險軌道。",
+                "summary_en": "Property and public-liability insurance rails.",
+            },
+            {
+                "id": "vas",
+                "order": 4,
+                "label_zh": "社區零售／本地生活",
+                "label_en": "Community retail / local life",
+                "summary_zh": "社區增值與本地生活外部夥伴。",
+                "summary_en": "External community VAS and local-life partners.",
+            },
+            {
+                "id": "owners",
+                "order": 5,
+                "label_zh": "外部開發商業主",
+                "label_en": "External developer owners",
+                "summary_zh": "外判物管組合的開發商業主（非本集團附屬）。",
+                "summary_en": "Developer owners of outsourced portfolios — not own-group affiliates.",
+            },
+        ],
+    },
 
 }
 
@@ -6073,6 +6121,11 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "3316.HK": "china-property-mgmt-v1",
+    "2669.HK": "china-property-mgmt-v1",
+    "2869.HK": "china-property-mgmt-v1",
+    "6098.HK": "china-property-mgmt-v1",
+    "1209.HK": "china-property-mgmt-v1",
     "0083.HK": "china-property-dev-v1",
     "0012.HK": "china-property-dev-v1",
     "0688.HK": "china-property-dev-v1",
