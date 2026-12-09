@@ -12,7 +12,6 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import unicodedata
 import sys
 from datetime import date
 from pathlib import Path
@@ -162,27 +161,17 @@ TRAILING_LEGAL_SUFFIX_RE = re.compile(
     re.I,
 )
 
-# HKEX board/counter suffixes only (ASCII + fullwidth). Do NOT strip arbitrary hyphen tails.
-_HKEX_BOARD_MARKERS = frozenset({"SW", "W", "R", "Z", "B", "SS"})
-_HKEX_BOARD_TAIL_RE = re.compile(r"[－\-—]([^－\-—]+)$")
+# HKEX board markers: fullwidth ideographic hyphen － (U+FF0D) + fullwidth SW/W/R/Z/B/S/SS only.
+# Do NOT strip ASCII "-B"/"-W"/"-R" (keeps BRK-B, BF-B, Snap-on, CIG-C).
+_HKEX_BOARD_SUFFIX_RE = re.compile(r"－(?:ＳＷ|ＳＳ|Ｓ|Ｗ|Ｒ|Ｚ|Ｂ)$")
 
 
 def strip_hkex_board_suffix(name_zh: str) -> str:
-    """Strip known HKEX board markers from name_zh (e.g. 騰訊音樂－ＳＷ → 騰訊音樂).
-
-    Only SW / W / R / Z / B / SS (ASCII or fullwidth). Leaves hyphenated brands and
-    US ticker-as-name fallbacks untouched.
-    """
+    """Strip fullwidth HKEX board markers (e.g. 騰訊音樂－ＳＷ → 騰訊音樂; also －Ｓ)."""
     raw = (name_zh or "").strip()
     if not raw:
         return raw
-    m = _HKEX_BOARD_TAIL_RE.search(raw)
-    if not m:
-        return raw
-    marker = unicodedata.normalize("NFKC", m.group(1)).upper()
-    if marker in _HKEX_BOARD_MARKERS:
-        return raw[: m.start()].rstrip()
-    return raw
+    return _HKEX_BOARD_SUFFIX_RE.sub("", raw).strip()
 
 
 # Known wrong / legal-dump name_zh corrections (ticker → curated 繁中 or brand).
