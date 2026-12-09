@@ -37,6 +37,7 @@ from scripts.build_supply_chain_mega_seeds import (  # noqa: E402
 SUMMARY_PATH = CACHE_DIR / "_hk_mvp_build_summary.json"
 HK_MARKET_PATH = ROOT / "hk_market_dcf.json"
 HK_UNIVERSE_PATH = ROOT / "cache" / "hkex_universe.json"
+HK_SHARE_CAPITAL_PATH = ROOT / "cache" / "hkex_share_capital.json"
 
 # Plan MVP hubs (docs/hk-supply-chain-plan.md §5.3); 0386.HK = energy pick.
 HUBS: list[str] = [
@@ -843,16 +844,81 @@ def patch_seed_source(seed: dict) -> dict:
     return seed
 
 
-def patch_quotes(pack: dict) -> dict:
+def _hkex_ordinary_shares(capital_row: dict) -> int | None:
+    """Issuer-wide ordinary shares outstanding (issued − treasury) from HKEX monthly return."""
+    classes = capital_row.get("classes") or []
+    if not classes:
+        return None
+    total = 0
+    for row in classes:
+        if not isinstance(row, dict) or row.get("type") != "ordinary":
+            return None
+        issued = row.get("issuedShares")
+        treasury = row.get("treasuryShares") or 0
+        if not isinstance(issued, int) or issued <= 0:
+            return None
+        if not isinstance(treasury, int) or treasury < 0 or treasury > issued:
+            return None
+        total += issued - treasury
+    return total if total > 0 else None
+
+
+def load_hkex_share_capital_shares() -> dict[str, int]:
+    """Map .HK ticker → official ordinary shares outstanding from cache/hkex_share_capital.json."""
+    if not HK_SHARE_CAPITAL_PATH.exists():
+        return {}
+    raw = load_json(HK_SHARE_CAPITAL_PATH)
+    out: dict[str, int] = {}
+    for ticker, row in (raw or {}).items():
+        if not str(ticker).endswith(".HK") or not isinstance(row, dict):
+            continue
+        if row.get("coverage") != "allOrdinaryShareClasses":
+            continue
+        shares = _hkex_ordinary_shares(row)
+        if shares is not None:
+            out[str(ticker).strip().upper()] = shares
+    return out
+
+
+def patch_quotes(pack: dict, hkex_shares: dict[str, int] | None = None) -> dict:
+    """Patch quote notes and recompute .HK mcaps from HKEX share capital × EOD price.
+
+    Expansion / provider mcaps can retain rejected share counts (e.g. COMEC 0317.HK).
+    When official monthly-return capital exists and the quote has a price, prefer
+    price × issuer-wide ordinary shares (HKD millions).
+    """
     pack = dict(pack)
+    quotes = dict(pack.get("quotes") or {})
+    shares_map = hkex_shares if hkex_shares is not None else load_hkex_share_capital_shares()
+    for ticker, q in list(quotes.items()):
+        if not str(ticker).endswith(".HK") or not isinstance(q, dict):
+            continue
+        shares = shares_map.get(str(ticker).strip().upper())
+        price = q.get("price")
+        if shares is None or price is None:
+            continue
+        try:
+            px = float(price)
+        except (TypeError, ValueError):
+            continue
+        if px <= 0:
+            continue
+        fixed = dict(q)
+        fixed["mcap"] = round(px * shares / 1e6, 1)
+        quotes[ticker] = fixed
+    pack["quotes"] = quotes
     pack["notes_en"] = (
         "changePct from last two EOD closes in price_charts when present; mcap from HK/US "
         "universe overlays in native listing-currency millions (.HK HKD; CNY/TWD/JPY/SGD peers; "
-        "USD US). Missing stays null. No live FMP per pageview."
+        "USD US). For .HK names with cache/hkex_share_capital.json evidence, mcap is recomputed "
+        "as EOD price × issuer-wide ordinary shares (overrides rejected provider share counts). "
+        "Missing stays null. No live FMP per pageview."
     )
     pack["notes_zh"] = traditionalize(
         "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫之上市幣別百萬"
-        "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
+        "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。若有 hkex_share_capital 官方股本，"
+        "則以收盤價×已發行普通股（扣庫存）重算市值，覆蓋被否決的供應商股數。"
+        "缺資料維持 null，不造假。頁面不打即時 FMP。"
     )
     return pack
 
@@ -980,6 +1046,7 @@ def main() -> int:
 
     hub_rows = load_hub_rows(targets)
     universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
+    hkex_shares = load_hkex_share_capital_shares()
     universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
     # Also pass US rows for entity name fallbacks when needed
     for r in load_json(UNIVERSE_PATH).get("stocks") or []:
@@ -1010,7 +1077,7 @@ def main() -> int:
         if errors:
             failures.append((ticker, errors))
             continue
-        quotes = patch_quotes(build_quotes(seed, mcap_millions, today))
+        quotes = patch_quotes(build_quotes(seed, mcap_millions, today), hkex_shares)
         if not args.dry_run:
             write_json(seed_path, seed)
             write_json(CACHE_DIR / f"{ticker}.quotes.json", quotes)
