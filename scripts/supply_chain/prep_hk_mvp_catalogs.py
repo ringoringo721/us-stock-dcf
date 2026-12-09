@@ -752,7 +752,7 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["3759.HK", "中國 CXO／生物藥服務對手", "China CXO / biologics-services rival"],
         ["1548.HK", "中國生物藥／生命科學服務對手", "China biologics / life-science services rival"],
         ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
-        ["2196.HK", "中國生物藥／醫藥製造服務對手", "China biologics / pharma manufacturing-services rival"],
+        ["6127.HK", "中國臨床前／生命科學服務對手", "China preclinical / life-science services rival"],
     ],
     "3759.HK": [
         ["2359.HK", "中國 CXO 對手", "China CXO rival"],
@@ -764,7 +764,7 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["3759.HK", "中國 ADC／偶聯服務對手", "China ADC / conjugation-services rival"],
         ["6821.HK", "中國 CDMO／偶聯對手", "China CDMO / conjugation rival"],
         ["1548.HK", "中國生物藥服務對手", "China biologics-services rival"],
-        ["9995.HK", "中國 ADC 生物藥產業對手", "China ADC biologics industry rival"],
+        ["2228.HK", "中國 AI 藥物研發／CXO 服務對手", "China AI drug-discovery / CXO services rival"],
     ],
     "1548.HK": [
         ["2359.HK", "中國 CXO 對手", "China CXO rival"],
