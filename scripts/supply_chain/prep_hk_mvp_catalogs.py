@@ -1594,11 +1594,11 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "customers": ["0941.HK", "0762.HK", "0728.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
-    # YOFC: energy/chem materials + fiber drawing/cabling/coating line equipment
-    # Fiber peers (Fujikura/Furukawa/Hengtong/Corning) stay on rival arc — not chips.
+    # YOFC: energy/utilities + preform chemicals/coating resins/specialty gases
+    # Fiber peers (Fujikura/Furukawa/Hengtong/Corning) stay on rival arc — not stages.
     "6869.HK": {
         "materials": ["2688.HK", "0386.HK", "0002.HK"],
-        "chips": ["002008.SZ", "1072.HK", "2727.HK"],
+        "chips": ["4063.T", "4091.T", "0189.HK"],
         "modules": ["0285.HK", "2038.HK", "3308.HK"],
         "customers": ["0941.HK", "0762.HK", "0763.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],

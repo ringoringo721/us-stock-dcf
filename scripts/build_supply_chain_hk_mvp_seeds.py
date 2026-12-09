@@ -244,10 +244,16 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
     },
     "6869.HK": {
         "chips": {
-            "label_zh": "拉絲／成纜／塗覆設備",
-            "label_en": "Fiber drawing / cabling / coating equipment",
-            "summary_zh": "光纖拉絲、成纜與塗覆產線設備（非光纖同業）。",
-            "summary_en": "Fiber drawing, cabling, and coating line equipment — not peer fiber makers.",
+            "label_zh": "光棒／塗料／特氣",
+            "label_en": "Preform chemicals / coating resins / specialty gases",
+            "summary_zh": "光棒化學品、光纖塗覆樹脂與拉絲特氣（非光纖同業、非發電設備）。",
+            "summary_en": "Preform chemicals, fiber-coating resins, and drawing specialty gases — not peer fiber makers or power-gen OEMs.",
+        },
+        "materials": {
+            "label_zh": "能源／化工公用",
+            "label_en": "Energy / chemical utilities",
+            "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
+            "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
         },
     },
     "1211.HK": {
@@ -397,8 +403,8 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_en": "Materials/fiber → chips → EMS/systems → carrier customers → logistics; peer telecom gear on rival arc.",
     },
     "6869.HK": {
-        "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
-        "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc.",
+        "description_zh": "能源／化工公用 → 光棒／塗料／特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
+        "description_en": "Energy/chem utilities → preform chemicals/coating resins/specialty gases → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc.",
     },
     "2382.HK": {
         "description_zh": "材料／光纖 → 晶片 → EMS 組裝 → 消費電子 OEM → 物流；同業鏡頭模組只列對手。",

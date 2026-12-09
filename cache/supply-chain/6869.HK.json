@@ -23,40 +23,40 @@
     "id": "china-optical-comms-v1",
     "label_zh": "中國光通訊／光學／通訊設備價值鏈",
     "label_en": "China optical / communications equipment value chain",
-    "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
-    "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc."
+    "description_zh": "能源／化工公用 → 光棒／塗料／特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
+    "description_en": "Energy/chem utilities → preform chemicals/coating resins/specialty gases → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc."
   },
   "stages": [
     {
       "id": "materials",
       "order": 1,
-      "label_zh": "關鍵材料／光纖",
-      "label_en": "Key materials / fiber",
-      "summary_zh": "光纖、玻璃與特種材料。",
-      "summary_en": "Fiber, glass, and specialty materials.",
+      "label_zh": "能源／化工公用",
+      "label_en": "Energy / chemical utilities",
+      "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
+      "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
       "players": [
         {
           "ticker": "2688.HK",
           "name_en": "ENN Energy",
           "name_zh": "新奧能源",
-          "role_zh": "新奧能源：關鍵材料／光纖代表性玩家",
-          "role_en": "ENN Energy: representative player in Key materials / fiber",
+          "role_zh": "新奧能源：能源／化工公用代表性玩家",
+          "role_en": "ENN Energy: representative player in Energy / chemical utilities",
           "exchange": "HKEX"
         },
         {
           "ticker": "0386.HK",
           "name_en": "Sinopec",
           "name_zh": "中石化",
-          "role_zh": "中石化：關鍵材料／光纖代表性玩家",
-          "role_en": "Sinopec: representative player in Key materials / fiber",
+          "role_zh": "中石化：能源／化工公用代表性玩家",
+          "role_en": "Sinopec: representative player in Energy / chemical utilities",
           "exchange": "HKEX"
         },
         {
           "ticker": "0002.HK",
           "name_en": "CLP",
           "name_zh": "中電控股",
-          "role_zh": "中電控股：關鍵材料／光纖代表性玩家",
-          "role_en": "CLP: representative player in Key materials / fiber",
+          "role_zh": "中電控股：能源／化工公用代表性玩家",
+          "role_en": "CLP: representative player in Energy / chemical utilities",
           "exchange": "HKEX"
         }
       ]
@@ -64,34 +64,35 @@
     {
       "id": "chips",
       "order": 2,
-      "label_zh": "拉絲／成纜／塗覆設備",
-      "label_en": "Fiber drawing / cabling / coating equipment",
-      "summary_zh": "光纖拉絲、成纜與塗覆產線設備（非光纖同業）。",
-      "summary_en": "Fiber drawing, cabling, and coating line equipment — not peer fiber makers.",
+      "label_zh": "光棒／塗料／特氣",
+      "label_en": "Preform chemicals / coating resins / specialty gases",
+      "summary_zh": "光棒化學品、光纖塗覆樹脂與拉絲特氣（非光纖同業、非發電設備）。",
+      "summary_en": "Preform chemicals, fiber-coating resins, and drawing specialty gases — not peer fiber makers or power-gen OEMs.",
       "players": [
         {
-          "ticker": "002008.SZ",
-          "name_en": "Han's Laser",
-          "name_zh": "大族激光",
-          "role_zh": "大族激光：拉絲／成纜／塗覆設備代表性玩家",
-          "role_en": "Han's Laser: representative player in Fiber drawing / cabling / coating equipment",
-          "exchange": "SZSE",
+          "ticker": "4063.T",
+          "name_en": "Shin-Etsu Chemical",
+          "name_zh": "信越化學",
+          "role_zh": "信越化學：光棒／塗料／特氣代表性玩家",
+          "role_en": "Shin-Etsu Chemical: representative player in Preform chemicals / coating resins / specialty gases",
+          "exchange": "TSE",
           "listedInApp": false
         },
         {
-          "ticker": "1072.HK",
-          "name_en": "Dongfang Electric",
-          "name_zh": "東方電氣",
-          "role_zh": "東方電氣：拉絲／成纜／塗覆設備代表性玩家",
-          "role_en": "Dongfang Electric: representative player in Fiber drawing / cabling / coating equipment",
-          "exchange": "HKEX"
+          "ticker": "4091.T",
+          "name_en": "Nippon Sanso Holdings",
+          "name_zh": "日本酸素控股",
+          "role_zh": "日本酸素控股：光棒／塗料／特氣代表性玩家",
+          "role_en": "Nippon Sanso Holdings: representative player in Preform chemicals / coating resins / specialty gases",
+          "exchange": "TSE",
+          "listedInApp": false
         },
         {
-          "ticker": "2727.HK",
-          "name_en": "Shanghai Electric",
-          "name_zh": "上海電氣",
-          "role_zh": "上海電氣：拉絲／成纜／塗覆設備代表性玩家",
-          "role_en": "Shanghai Electric: representative player in Fiber drawing / cabling / coating equipment",
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：光棒／塗料／特氣代表性玩家",
+          "role_en": "Dongyue Group: representative player in Preform chemicals / coating resins / specialty gases",
           "exchange": "HKEX"
         }
       ]
