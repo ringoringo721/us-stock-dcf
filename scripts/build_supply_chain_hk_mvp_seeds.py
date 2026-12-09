@@ -70,6 +70,16 @@ BATCH1_BANK_HUBS: list[str] = [
     "1988.HK",
 ]
 
+BATCH3_INTERNET_HUBS: list[str] = [
+    "9618.HK",
+    "9888.HK",
+    "9999.HK",
+    "1024.HK",
+    "9626.HK",
+    "0772.HK",
+    "1698.HK",
+]
+
 BATCH4_INS_TELECOM_HUBS: list[str] = [
     "2628.HK",
     "2601.HK",
@@ -91,7 +101,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -137,6 +147,28 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "Two-wheel fleet / swap batteries / charging network",
             "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
             "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
+        },
+    },
+    "9618.HK": {
+        # Curated JD copy — bank rails + external warehouse/port/liner (not card networks /
+        # warehouse automation). JD Logistics 2618 stays off stages and rival arc.
+        "fulfillment": {
+            "label_zh": "倉儲／港口／幹線物流",
+            "label_en": "Warehouse / port / linehaul logistics",
+            "summary_zh": "外部倉儲、港口與幹線／海運物流（非倉儲自動化設備；非京東物流附屬）。",
+            "summary_en": "External warehouse, port, and linehaul/ocean logistics — not warehouse-automation OEMs; not JD Logistics affiliate.",
+        },
+        "payments": {
+            "label_zh": "支付／清算（銀行軌道）",
+            "label_en": "Payments / clearing (bank rails)",
+            "summary_zh": "銀行／清算／互聯網保險軌道（非卡組織／收單包裝）。",
+            "summary_en": "Bank/clearing/internet-insurance rails — not card networks/acquirer packaging.",
+        },
+        "lastmile": {
+            "label_zh": "最後一哩／快遞宅配",
+            "label_en": "Last-mile / express parcel",
+            "summary_zh": "獨立快遞／即配網絡（非京東物流附屬、非海運船東）。",
+            "summary_en": "Independent express/instant delivery — not JD Logistics affiliate or ocean liners.",
         },
     },
     "0883.HK": {
@@ -226,6 +258,10 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "0386.HK": {
         "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
         "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
+    },
+    "9618.HK": {
+        "description_zh": "品牌／賣家供應 → 外部倉儲港口幹線物流 → 銀行支付軌道 → 外部廣告流量 → 獨立快遞最後一哩（京東物流／京東健康不進階段或對手弧）。",
+        "description_en": "Brand/seller supply → external warehouse/port/linehaul → bank payment rails → external ad traffic → independent express last-mile (JD Logistics/JD Health stay off stages and rival arc).",
     },
     "2883.HK": {
         "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
