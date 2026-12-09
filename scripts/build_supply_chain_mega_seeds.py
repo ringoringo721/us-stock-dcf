@@ -211,7 +211,7 @@ NAME_ZH_FIXES = {
     "MTD": "Mettler-Toledo",  # never “Mettler-Toledo International”
     "WST": "西氏醫藥",  # West Pharmaceutical — never ticker-as-zh
     "QGEN": "凱傑",
-    "6823.HK": "香港電訊",  # never universe fullwidth SS suffix
+    "6823.HK": "香港電訊",  # never universe “香港電訊－ＳＳ” fullwidth SS suffix
 }
 
 
@@ -761,6 +761,7 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
             else "SGD" if str(t).endswith(".SI")
             else "TWD" if str(t).endswith(".TW")
             else "JPY" if str(t).endswith(".T")
+            else "KRW" if str(t).endswith(".KS")
             else "USD"
         )
         # In-app / peer hubs outside the freshest screener band: borrow mcap from
@@ -802,12 +803,12 @@ def build_quotes(seed: dict, mcap_millions: dict[str, float | None], today: str)
         "basis": "lastTradingDayCloseVsPriorClose",
         "notes_en": (
             "changePct from last two EOD closes in price_charts; mcap in native listing-currency "
-            "millions when provided by the caller (HKD/.HK, CNY/TWD/JPY/SGD peers, USD US). "
+            "millions when provided by the caller (HKD/.HK, CNY/TWD/JPY/SGD/KRW peers, USD US). "
             "Missing tickers stay null. No live FMP per pageview."
         ),
         "notes_zh": traditionalize(
             "漲跌%取自 price_charts 最近兩日收盤；市值為呼叫端提供之上市幣別百萬"
-            "（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
+            "（.HK 港元，同業 CNY/TWD/JPY/SGD/KRW，美股美元）。缺資料維持 null，不造假。頁面不打即時 FMP。"
         ),
         "quotes": quotes,
     }
