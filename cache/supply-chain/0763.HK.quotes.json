@@ -38,12 +38,12 @@
     },
     "GLW": {
       "ticker": "GLW",
-      "price": 112.93,
-      "previousClose": 119.63,
-      "changePct": -5.601,
-      "mcap": 97303.9,
+      "price": 107.08,
+      "previousClose": 112.93,
+      "changePct": -5.18,
+      "mcap": 92238.8,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0981.HK": {
@@ -178,32 +178,32 @@
     },
     "ERIC": {
       "ticker": "ERIC",
-      "price": 10.34,
-      "previousClose": 10.43,
-      "changePct": -0.863,
-      "mcap": 34159.7,
+      "price": 10.43,
+      "previousClose": 10.34,
+      "changePct": 0.87,
+      "mcap": 34656.9,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "NOK": {
       "ticker": "NOK",
-      "price": 7.92,
-      "previousClose": 8.24,
-      "changePct": -3.883,
-      "mcap": 44818.8,
+      "price": 7.75,
+      "previousClose": 7.92,
+      "changePct": -2.146,
+      "mcap": 43856.8,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "CIEN": {
       "ticker": "CIEN",
-      "price": 278.01,
-      "previousClose": 293.4,
-      "changePct": -5.245,
-      "mcap": 39424.2,
+      "price": 270.39,
+      "previousClose": 278.01,
+      "changePct": -2.741,
+      "mcap": 38343.6,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

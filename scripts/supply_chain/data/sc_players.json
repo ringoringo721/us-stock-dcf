@@ -2134,8 +2134,8 @@
   "china-platform-builder-v1": {
     "infra": [
       "9698.HK",
-      "3896.HK",
-      "0728.HK"
+      "3888.HK",
+      "0788.HK"
     ],
     "distribution": [
       "0941.HK",
@@ -5665,6 +5665,114 @@
       "0148.HK",
       "0189.HK",
       "1866.HK"
+    ]
+  },
+  "china-property-dev-v1": {
+    "materials": [
+      "0914.HK",
+      "1378.HK",
+      "2009.HK"
+    ],
+    "contractors": [
+      "1800.HK",
+      "3311.HK",
+      "0390.HK"
+    ],
+    "financing": [
+      "0005.HK",
+      "2388.HK",
+      "1398.HK"
+    ],
+    "sales": [
+      "2423.HK",
+      "0700.HK",
+      "1024.HK"
+    ],
+    "tenants": [
+      "2020.HK",
+      "9987.HK",
+      "6862.HK"
+    ]
+  },
+  "china-property-mgmt-v1": {
+    "energy": [
+      "2688.HK",
+      "1193.HK",
+      "0384.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "1810.HK"
+    ],
+    "insurance": [
+      "2318.HK",
+      "2328.HK",
+      "2601.HK"
+    ],
+    "vas": [
+      "3690.HK",
+      "9988.HK",
+      "9618.HK"
+    ],
+    "owners": [
+      "0960.HK",
+      "0688.HK",
+      "2202.HK"
+    ]
+  },
+  "china-broker-v1": {
+    "clearing": [
+      "0388.HK",
+      "0005.HK",
+      "2388.HK"
+    ],
+    "funding": [
+      "1398.HK",
+      "0939.HK",
+      "3988.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "9698.HK"
+    ],
+    "institutions": [
+      "2318.HK",
+      "1299.HK",
+      "1339.HK"
+    ],
+    "retail": [
+      "9988.HK",
+      "1024.HK",
+      "3690.HK"
+    ]
+  },
+  "china-cxo-v1": {
+    "utilities": [
+      "0002.HK",
+      "0003.HK",
+      "2688.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "9698.HK"
+    ],
+    "customers": [
+      "6160.HK",
+      "1801.HK",
+      "9926.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "6936.HK"
+    ],
+    "funding": [
+      "0005.HK",
+      "1398.HK",
+      "0939.HK"
     ]
   },
   "china-optical-comms-v1": {
