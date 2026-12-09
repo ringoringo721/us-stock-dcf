@@ -140,6 +140,16 @@ BATCH5E_BROKER_HUBS: list[str] = [
     "6066.HK",
 ]
 
+# Batch 5f — CXO / life-science services (WuXi sisters off stages/rivals of each other).
+BATCH5F_CXO_HUBS: list[str] = [
+    "2359.HK",
+    "2269.HK",
+    "3759.HK",
+    "2268.HK",
+    "1548.HK",
+    "6821.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -149,7 +159,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -314,6 +324,30 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
 "6066.HK": {
         "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
         "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6821.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"1548.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"2268.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
+    },
+"3759.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"2269.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
+    },
+"2359.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
     },
 "6099.HK": {
         "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",

@@ -247,6 +247,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6099.HK": {"name_en": "CMS", "name_zh": "招商證券", "exchange": "HKEX"},
     "6066.HK": {"name_en": "CSC Financial", "name_zh": "中信建投", "exchange": "HKEX"},
 
+    # Batch 5f — CXO hubs + customers / logistics peers
+    "2196.HK": {"name_en": "Fosun Pharma", "name_zh": "復星醫藥", "exchange": "HKEX"},
+
 }
 
 # Default players for china-local-life-v1
@@ -736,6 +739,44 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
         ["1776.HK", "中國券商對手", "China securities broker rival"],
         ["6099.HK", "中國券商對手", "China securities broker rival"],
+    ],
+
+    # Batch 5f — CXO peers (WuXi sisters are NOT rivals of each other)
+    "2359.HK": [
+        ["3759.HK", "中國 CXO 對手", "China CXO rival"],
+        ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
+        ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
+        ["3347.HK", "中國臨床 CRO 對手", "China clinical CRO rival"],
+    ],
+    "2269.HK": [
+        ["3759.HK", "中國 CXO／生物藥服務對手", "China CXO / biologics-services rival"],
+        ["1548.HK", "中國生物藥／生命科學服務對手", "China biologics / life-science services rival"],
+        ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
+        ["6127.HK", "中國臨床前／生命科學服務對手", "China preclinical / life-science services rival"],
+    ],
+    "3759.HK": [
+        ["2359.HK", "中國 CXO 對手", "China CXO rival"],
+        ["2269.HK", "中國生物 CDMO 對手", "China biologics CDMO rival"],
+        ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
+        ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
+    ],
+    "2268.HK": [
+        ["3759.HK", "中國 ADC／偶聯服務對手", "China ADC / conjugation-services rival"],
+        ["6821.HK", "中國 CDMO／偶聯對手", "China CDMO / conjugation rival"],
+        ["1548.HK", "中國生物藥服務對手", "China biologics-services rival"],
+        ["2228.HK", "中國 AI 藥物研發／CXO 服務對手", "China AI drug-discovery / CXO services rival"],
+    ],
+    "1548.HK": [
+        ["2359.HK", "中國 CXO 對手", "China CXO rival"],
+        ["2269.HK", "中國生物 CDMO 對手", "China biologics CDMO rival"],
+        ["3759.HK", "中國 CXO 對手", "China CXO rival"],
+        ["6821.HK", "中國 CDMO 對手", "China CDMO rival"],
+    ],
+    "6821.HK": [
+        ["2359.HK", "中國 CXO 對手", "China CXO rival"],
+        ["2269.HK", "中國生物 CDMO 對手", "China biologics CDMO rival"],
+        ["3759.HK", "中國 CXO 對手", "China CXO rival"],
+        ["1548.HK", "中國生命科學服務對手", "China life-science services rival"],
     ],
 
 }
@@ -1331,6 +1372,50 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "retail": ["9988.HK", "1024.HK", "3690.HK"],
     },
 
+    # Batch 5f — CXO (WuXi sisters off stages)
+    "2359.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+    "2269.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+    "3759.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+    "2268.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+    "1548.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+    "6821.HK": {
+        "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "customers": ["6160.HK", "1801.HK", "9926.HK"],
+        "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+        "funding": ["0005.HK", "1398.HK", "0939.HK"],
+    },
+
 }
 
 
@@ -1366,6 +1451,15 @@ CHINA_BROKER_PLAYERS: dict[str, list[str]] = {
     "institutions": ["2318.HK", "1299.HK", "1339.HK"],
     "retail": ["9988.HK", "1024.HK", "3690.HK"],
 }
+
+CHINA_CXO_PLAYERS: dict[str, list[str]] = {
+    "utilities": ["0002.HK", "0003.HK", "2688.HK"],
+    "tech": ["0700.HK", "3888.HK", "9698.HK"],
+    "customers": ["6160.HK", "1801.HK", "9926.HK"],
+    "logistics": ["2057.HK", "1519.HK", "6936.HK"],
+    "funding": ["0005.HK", "1398.HK", "0939.HK"],
+}
+
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -1415,6 +1509,9 @@ def main() -> int:
     }
     players["china-broker-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_BROKER_PLAYERS.items()
+    }
+    players["china-cxo-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_CXO_PLAYERS.items()
     }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
