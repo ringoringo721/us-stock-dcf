@@ -138,6 +138,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2688.HK": {"name_en": "ENN Energy", "name_zh": "新奧能源", "exchange": "HKEX"},
     "1193.HK": {"name_en": "CR Gas", "name_zh": "華潤燃氣", "exchange": "HKEX"},
     "0384.HK": {"name_en": "China Gas", "name_zh": "中國燃氣", "exchange": "HKEX"},
+    "0135.HK": {"name_en": "Kunlun Energy", "name_zh": "昆侖能源", "exchange": "HKEX"},
     "2899.HK": {"name_en": "Zijin Mining", "name_zh": "紫金礦業", "exchange": "HKEX"},
     # Regional non-HK (allowed when they supply/compete in CN market)
     "688036.SS": {"name_en": "Transsion", "name_zh": "傳音控股", "exchange": "SSE"},
@@ -213,6 +214,9 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2869.HK": {"name_en": "Greentown Service", "name_zh": "綠城服務", "exchange": "HKEX"},
     "2669.HK": {"name_en": "China Overseas Property", "name_zh": "中海物業", "exchange": "HKEX"},
     "3316.HK": {"name_en": "Binjiang Service", "name_zh": "濱江服務", "exchange": "HKEX"},
+    # Mainland developers — external owners for PM chains (not hub group parents).
+    "2202.HK": {"name_en": "China Vanke", "name_zh": "萬科", "exchange": "HKEX"},
+    "0813.HK": {"name_en": "Shimao Group", "name_zh": "世茂集團", "exchange": "HKEX"},
 
 }
 
@@ -1010,12 +1014,13 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
 
     # Batch 5b — property management (no group developer affiliates on stages)
     "1209.HK": {
-        "energy": ["0002.HK", "0003.HK", "2688.HK"],
+        # Mainland building energy — not HK CLP/Towngas; not 1193/0836 CR-group utilities.
+        "energy": ["2688.HK", "0384.HK", "0135.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
         "insurance": ["2318.HK", "2328.HK", "2601.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
-        # External owners only — not 1109 CR Land (group affiliate).
-        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+        # External mainland owners — not 1109 CR Land (group affiliate); not HK landlords.
+        "owners": ["0960.HK", "0688.HK", "2202.HK"],
     },
     "6098.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
@@ -1023,7 +1028,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "insurance": ["2318.HK", "2328.HK", "2601.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 2007 Country Garden Holdings (group affiliate).
-        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+        "owners": ["0960.HK", "0688.HK", "1109.HK"],
     },
     "2869.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
@@ -1031,7 +1036,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "insurance": ["2318.HK", "2328.HK", "2601.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 3900 Greentown China (group affiliate).
-        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+        "owners": ["0960.HK", "0688.HK", "2202.HK"],
     },
     "2669.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
@@ -1039,14 +1044,15 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "insurance": ["2318.HK", "2328.HK", "2601.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
         # Not 0688 COLI (group affiliate).
-        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+        "owners": ["0960.HK", "1109.HK", "2202.HK"],
     },
     "3316.HK": {
         "energy": ["2688.HK", "1193.HK", "0384.HK"],
         "tech": ["0700.HK", "3888.HK", "1810.HK"],
         "insurance": ["2318.HK", "2328.HK", "2601.HK"],
         "vas": ["3690.HK", "9988.HK", "9618.HK"],
-        "owners": ["0016.HK", "1113.HK", "1972.HK"],
+        # Mainland developers who outsource PM — not HK landlords 0016/1113/1972.
+        "owners": ["0960.HK", "0688.HK", "2202.HK"],
     },
 
 }
@@ -1070,7 +1076,8 @@ CHINA_PROPERTY_MGMT_PLAYERS: dict[str, list[str]] = {
     # not 1299 AIA (life); not 1339 PICC Group (parent of 2328).
     "insurance": ["2318.HK", "2328.HK", "2601.HK"],
     "vas": ["3690.HK", "9988.HK", "9618.HK"],
-    "owners": ["0016.HK", "1113.HK", "1972.HK"],
+    # Mainland developer clients of outsourced PM — not HK landlords.
+    "owners": ["0960.HK", "0688.HK", "2202.HK"],
 }
 
 

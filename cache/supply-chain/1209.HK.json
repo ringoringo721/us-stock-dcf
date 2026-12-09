@@ -36,27 +36,27 @@
       "summary_en": "Power and gas utility supply for managed estates.",
       "players": [
         {
-          "ticker": "0002.HK",
-          "name_en": "CLP Holdings",
-          "name_zh": "中電控股",
-          "role_zh": "中電控股：樓宇能源／燃氣代表性玩家",
-          "role_en": "CLP Holdings: representative player in Building energy / gas",
-          "exchange": "HKEX"
-        },
-        {
-          "ticker": "0003.HK",
-          "name_en": "HKCG",
-          "name_zh": "香港中華煤氣",
-          "role_zh": "香港中華煤氣：樓宇能源／燃氣代表性玩家",
-          "role_en": "HKCG: representative player in Building energy / gas",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "2688.HK",
           "name_en": "ENN Energy",
           "name_zh": "新奧能源",
           "role_zh": "新奧能源：樓宇能源／燃氣代表性玩家",
           "role_en": "ENN Energy: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0384.HK",
+          "name_en": "China Gas",
+          "name_zh": "中國燃氣",
+          "role_zh": "中國燃氣：樓宇能源／燃氣代表性玩家",
+          "role_en": "China Gas: representative player in Building energy / gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0135.HK",
+          "name_en": "Kunlun Energy",
+          "name_zh": "昆侖能源",
+          "role_zh": "昆侖能源：樓宇能源／燃氣代表性玩家",
+          "role_en": "Kunlun Energy: representative player in Building energy / gas",
           "exchange": "HKEX"
         }
       ]
@@ -172,27 +172,27 @@
       "summary_en": "Developer owners of outsourced portfolios — not own-group affiliates.",
       "players": [
         {
-          "ticker": "0016.HK",
-          "name_en": "SHKP",
-          "name_zh": "新鴻基地產",
-          "role_zh": "新鴻基地產：外部開發商業主代表性玩家",
-          "role_en": "SHKP: representative player in External developer owners",
+          "ticker": "0960.HK",
+          "name_en": "Longfor",
+          "name_zh": "龍湖集團",
+          "role_zh": "龍湖集團：外部開發商業主代表性玩家",
+          "role_en": "Longfor: representative player in External developer owners",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1113.HK",
-          "name_en": "CK Asset",
-          "name_zh": "長實集團",
-          "role_zh": "長實集團：外部開發商業主代表性玩家",
-          "role_en": "CK Asset: representative player in External developer owners",
+          "ticker": "0688.HK",
+          "name_en": "COLI",
+          "name_zh": "中國海外發展",
+          "role_zh": "中國海外發展：外部開發商業主代表性玩家",
+          "role_en": "COLI: representative player in External developer owners",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1972.HK",
-          "name_en": "Swire Properties",
-          "name_zh": "太古地產",
-          "role_zh": "太古地產：外部開發商業主代表性玩家",
-          "role_en": "Swire Properties: representative player in External developer owners",
+          "ticker": "2202.HK",
+          "name_en": "China Vanke",
+          "name_zh": "萬科",
+          "role_zh": "萬科：外部開發商業主代表性玩家",
+          "role_en": "China Vanke: representative player in External developer owners",
           "exchange": "HKEX"
         }
       ]
