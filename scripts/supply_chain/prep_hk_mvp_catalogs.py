@@ -92,6 +92,14 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1308.HK": {"name_en": "SITC", "name_zh": "海豐國際", "exchange": "HKEX"},
     "0144.HK": {"name_en": "CMPort", "name_zh": "招商港口", "exchange": "HKEX"},
     "1919.HK": {"name_en": "COSCO Shipping Holdings", "name_zh": "中遠海控", "exchange": "HKEX"},
+    "BS6.SI": {"name_en": "Yangzijiang Shipbuilding", "name_zh": "揚子江船業", "exchange": "SGX"},
+    "6198.HK": {"name_en": "Qingdao Port", "name_zh": "青島港", "exchange": "HKEX"},
+    # Prefer HK dual listing for CSSC Offshore & Marine (COMEC / 中船防務).
+    "0317.HK": {"name_en": "COMEC", "name_zh": "中船防務", "exchange": "HKEX"},
+    "600150.SS": {"name_en": "CSSC", "name_zh": "中國船舶", "exchange": "SSE"},
+    "2880.HK": {"name_en": "Liaoning Port", "name_zh": "遼寧港口", "exchange": "HKEX"},
+    "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
+    "2510.HK": {"name_en": "T.S. Lines", "name_zh": "德翔海運", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO Shipping Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
     "2020.HK": {"name_en": "ANTA", "name_zh": "安踏", "exchange": "HKEX"},
     "2331.HK": {"name_en": "Li Ning", "name_zh": "李寧", "exchange": "HKEX"},
@@ -969,6 +977,27 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
         ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
     ],
+    # Batch 5k — container liners (1919↔0316 parent/sub: do not mutual-rival)
+    "1919.HK": [
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2603.TW", "亞太集裝箱航運對手", "Asia-Pacific container liner rival"],
+    ],
+    "0316.HK": [
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+        ["2603.TW", "亞太集裝箱航運對手", "Asia-Pacific container liner rival"],
+    ],
+    "1308.HK": [
+        ["1919.HK", "集裝箱航運對手", "Container liner rival"],
+        ["0316.HK", "集裝箱航運對手", "Container liner rival"],
+        ["2510.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+    ],
+    "2510.HK": [
+        ["1919.HK", "集裝箱航運對手", "Container liner rival"],
+        ["0316.HK", "集裝箱航運對手", "Container liner rival"],
+        ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -1758,6 +1787,35 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
         "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
+    # Batch 5k — container liners
+    "1919.HK": {
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "0316.HK": {
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "1308.HK": {
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "2510.HK": {
+        "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
+        "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "ports": ["0144.HK", "6198.HK", "2880.HK"],
+        "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
 }
 
 
@@ -1821,6 +1879,16 @@ CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
         "logistics": ["1919.HK", "0316.HK", "1308.HK"],
 }
 
+CHINA_CONTAINER_SHIPPING_PLAYERS: dict[str, list[str]] = {
+    # Prefer HK dual listing for COMEC / 中船防務 (not A-share 600685.SS).
+    "shipbuilding": ["600150.SS", "0317.HK", "BS6.SI"],
+    "bunker-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+    "ports": ["0144.HK", "6198.HK", "2880.HK"],
+    "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
+    "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+}
+
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -1850,6 +1918,13 @@ def main() -> int:
             "exchange": meta["exchange"],
         }
 
+    # Drop superseded / delisted tickers that must not linger after dual-list swaps.
+    for dead in (
+        "600685.SS",  # COMEC dual list → prefer 0317.HK
+        "601989.SS",  # CSIC delisted Sep 2025 after absorption
+    ):
+        entities.pop(dead, None)
+
     for hub, rows in COMPETITORS.items():
         competitors[hub] = _trad_comp_rows(rows)
 
@@ -1878,6 +1953,9 @@ def main() -> int:
     }
     players["china-ev-battery-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_EV_BATTERY_PLAYERS.items()
+    }
+    players["china-container-shipping-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_CONTAINER_SHIPPING_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
