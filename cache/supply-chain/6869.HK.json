@@ -23,8 +23,8 @@
     "id": "china-optical-comms-v1",
     "label_zh": "中國光通訊／光學／通訊設備價值鏈",
     "label_en": "China optical / communications equipment value chain",
-    "description_zh": "能源／化工公用 → 光棒／塗料／特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
-    "description_en": "Energy/chem utilities → preform chemicals/coating resins/specialty gases → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc."
+    "description_zh": "能源／化工公用 → 拉絲特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；光棒／光纖同業只列對手。",
+    "description_en": "Energy/chem utilities → drawing specialty gases → optical-module partners → carrier/equipment customers → logistics; fiber/preform peers on rival arc."
   },
   "stages": [
     {
@@ -64,36 +64,35 @@
     {
       "id": "chips",
       "order": 2,
-      "label_zh": "光棒／塗料／特氣",
-      "label_en": "Preform chemicals / coating resins / specialty gases",
-      "summary_zh": "光棒化學品、光纖塗覆樹脂與拉絲特氣（非光纖同業、非發電設備）。",
-      "summary_en": "Preform chemicals, fiber-coating resins, and drawing specialty gases — not peer fiber makers or power-gen OEMs.",
+      "label_zh": "拉絲特氣",
+      "label_en": "Drawing specialty gases",
+      "summary_zh": "光纖拉絲用氦氣／特氣供應商（區域與全球工業氣體商）；光棒／光纖產品同業只列對手。",
+      "summary_en": "Helium and specialty process gases for fiber drawing from regional/global industrial-gas majors — fiber/preform product peers stay on the rival arc.",
       "players": [
-        {
-          "ticker": "4063.T",
-          "name_en": "Shin-Etsu Chemical",
-          "name_zh": "信越化學",
-          "role_zh": "信越化學：光棒／塗料／特氣代表性玩家",
-          "role_en": "Shin-Etsu Chemical: representative player in Preform chemicals / coating resins / specialty gases",
-          "exchange": "TSE",
-          "listedInApp": false
-        },
         {
           "ticker": "4091.T",
           "name_en": "Nippon Sanso Holdings",
           "name_zh": "日本酸素控股",
-          "role_zh": "日本酸素控股：光棒／塗料／特氣代表性玩家",
-          "role_en": "Nippon Sanso Holdings: representative player in Preform chemicals / coating resins / specialty gases",
+          "role_zh": "日本酸素控股：拉絲特氣代表性玩家",
+          "role_en": "Nippon Sanso Holdings: representative player in Drawing specialty gases",
           "exchange": "TSE",
           "listedInApp": false
         },
         {
-          "ticker": "0189.HK",
-          "name_en": "Dongyue Group",
-          "name_zh": "東岳集團",
-          "role_zh": "東岳集團：光棒／塗料／特氣代表性玩家",
-          "role_en": "Dongyue Group: representative player in Preform chemicals / coating resins / specialty gases",
-          "exchange": "HKEX"
+          "ticker": "LIN",
+          "name_en": "Linde",
+          "name_zh": "林德集團",
+          "role_zh": "林德集團：拉絲特氣代表性玩家",
+          "role_en": "Linde: representative player in Drawing specialty gases",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "APD",
+          "name_en": "Air Products",
+          "name_zh": "空氣化工",
+          "role_zh": "空氣化工：拉絲特氣代表性玩家",
+          "role_en": "Air Products: representative player in Drawing specialty gases",
+          "exchange": "NYSE"
         }
       ]
     },
@@ -211,6 +210,15 @@
       "listedInApp": false
     },
     {
+      "ticker": "4063.T",
+      "name_en": "Shin-Etsu Chemical",
+      "name_zh": "信越化學",
+      "basis_zh": "光棒／光纖產品對手",
+      "basis_en": "Optical-preform / fiber product rival",
+      "exchange": "TSE",
+      "listedInApp": false
+    },
+    {
       "ticker": "GLW",
       "name_en": "Corning",
       "name_zh": "康寧",
@@ -224,15 +232,6 @@
       "name_zh": "藤倉",
       "basis_zh": "日本光纖對手",
       "basis_en": "Japan optical-fiber rival",
-      "exchange": "TSE",
-      "listedInApp": false
-    },
-    {
-      "ticker": "5801.T",
-      "name_en": "Furukawa Electric",
-      "name_zh": "古河電工",
-      "basis_zh": "日本光纖／電纜對手",
-      "basis_en": "Japan optical-fiber / cable rival",
       "exchange": "TSE",
       "listedInApp": false
     }

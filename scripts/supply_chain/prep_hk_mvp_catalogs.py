@@ -297,6 +297,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "5803.T": {"name_en": "Fujikura", "name_zh": "藤倉", "exchange": "TSE"},
     "5801.T": {"name_en": "Furukawa Electric", "name_zh": "古河電工", "exchange": "TSE"},
     "600487.SS": {"name_en": "Hengtong Optic-Electric", "name_zh": "亨通光電", "exchange": "SSE"},
+    "LIN": {"name_en": "Linde", "name_zh": "林德集團", "exchange": "NASDAQ"},
+    "APD": {"name_en": "Air Products", "name_zh": "空氣化工", "exchange": "NYSE"},
     "002008.SZ": {"name_en": "Han's Laser", "name_zh": "大族激光", "exchange": "SZSE"},
     "COHR": {"name_en": "Coherent", "name_zh": "相干光電", "exchange": "NYSE"},
     "LITE": {"name_en": "Lumentum", "name_zh": "Lumentum", "exchange": "NASDAQ"},
@@ -884,9 +886,9 @@ COMPETITORS: dict[str, list[list[str]]] = {
     ],
     "6869.HK": [
         ["600487.SS", "中國光纖對手", "China optical-fiber rival"],
+        ["4063.T", "光棒／光纖產品對手", "Optical-preform / fiber product rival"],
         ["GLW", "全球光纖對手", "Global optical-fiber rival"],
         ["5803.T", "日本光纖對手", "Japan optical-fiber rival"],
-        ["5801.T", "日本光纖／電纜對手", "Japan optical-fiber / cable rival"],
     ],
     "2382.HK": [
         ["1478.HK", "中國鏡頭模組對手", "China lens-module rival"],
@@ -1594,11 +1596,11 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "customers": ["0941.HK", "0762.HK", "0728.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
-    # YOFC: energy/utilities + preform chemicals/coating resins/specialty gases
-    # Fiber peers (Fujikura/Furukawa/Hengtong/Corning) stay on rival arc — not stages.
+    # YOFC: energy/utilities + drawing specialty gases (He) / industrial gas majors.
+    # Fiber/preform product peers (Hengtong/Shin-Etsu/Corning/Fujikura) stay on rivals only.
     "6869.HK": {
         "materials": ["2688.HK", "0386.HK", "0002.HK"],
-        "chips": ["4063.T", "4091.T", "0189.HK"],
+        "chips": ["4091.T", "LIN", "APD"],
         "modules": ["0285.HK", "2038.HK", "3308.HK"],
         "customers": ["0941.HK", "0762.HK", "0763.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
