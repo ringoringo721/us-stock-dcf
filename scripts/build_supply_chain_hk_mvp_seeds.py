@@ -181,6 +181,17 @@ BATCH5I_OEM_EMS_HUBS: list[str] = [
 ]
 
 
+# Batch 5j — EV battery + China auto OEMs (skip existing 1211).
+BATCH5J_AUTO_BATTERY_HUBS: list[str] = [
+    "3750.HK",
+    "2015.HK",
+    "9868.HK",
+    "9866.HK",
+    "0175.HK",
+]
+
+
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -190,7 +201,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -265,14 +276,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "Energy / chemical utilities",
             "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
             "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
-        },
-    },
-    "1211.HK": {
-        "assembly": {
-            "label_zh": "車身／底盤 Tier-1",
-            "label_en": "Body / chassis Tier-1",
-            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（比亞迪主自製整車，非 EMS 代工段）。",
-            "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
         },
     },
     "0388.HK": {
@@ -459,6 +462,46 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
         },
     },
+    "2015.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9868.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9866.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "0175.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "1211.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（比亞迪主自製整車，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
+        },
+    },
 }
 
 
@@ -482,10 +525,6 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "2018.HK": {
         "description_zh": "材料／光纖 → 晶片 → EMS／代工 → OEM／電信客戶 → 物流；同業精密零件只列對手。",
         "description_en": "Materials/fiber → chips → EMS → OEM/carrier customers → logistics; peer precision parts on rival arc.",
-    },
-    "1211.HK": {
-        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
-        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
     },
     "0388.HK": {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
@@ -690,6 +729,30 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1070.HK": {
         "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
         "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
+    },
+    "3750.HK": {
+        "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流；同業電池只列對手。",
+        "description_en": "Li/Ni/Co materials → cell process equipment → separator/electrolyte/anode → auto OEM customers → finished-battery logistics; peer batteries on rival arc.",
+    },
+    "2015.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9868.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9866.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "0175.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "1211.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
     },
 }
 

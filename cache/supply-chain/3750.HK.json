@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "ticker": "3750.HK",
+  "name_en": "CATL",
+  "name_zh": "寧德時代",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-ev-battery-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-ev-battery-v1",
+    "label_zh": "中國動力電池價值鏈",
+    "label_en": "China EV battery value chain",
+    "description_zh": "鋰鎳鈷材料 → 電芯製程設備 → 隔膜／電解液／負極 → 整車 OEM 客戶 → 電池成品物流；同業電池只列對手。",
+    "description_en": "Li/Ni/Co materials → cell process equipment → separator/electrolyte/anode → auto OEM customers → finished-battery logistics; peer batteries on rival arc."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "鋰鎳鈷材料",
+      "label_en": "Li / Ni / Co materials",
+      "summary_zh": "鋰鹽、鎳／鈷礦冶與電池級金屬材料（非煤炭）。",
+      "summary_en": "Lithium salts and Ni/Co battery metals — not coal miners.",
+      "players": [
+        {
+          "ticker": "1772.HK",
+          "name_en": "Ganfeng Lithium",
+          "name_zh": "贛鋒鋰業",
+          "role_zh": "贛鋒鋰業：鋰鎳鈷材料代表性玩家",
+          "role_en": "Ganfeng Lithium: representative player in Li / Ni / Co materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3993.HK",
+          "name_en": "CMOC",
+          "name_zh": "洛陽鉬業",
+          "role_zh": "洛陽鉬業：鋰鎳鈷材料代表性玩家",
+          "role_en": "CMOC: representative player in Li / Ni / Co materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "ALB",
+          "name_en": "Albemarle",
+          "name_zh": "Albemarle",
+          "role_zh": "Albemarle：鋰鎳鈷材料代表性玩家",
+          "role_en": "Albemarle: representative player in Li / Ni / Co materials",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "order": 2,
+      "label_zh": "電芯製程設備",
+      "label_en": "Cell process equipment",
+      "summary_zh": "塗布、捲繞、化成等電芯產線設備（非晶圓廠微影工具）。",
+      "summary_en": "Coating, winding, formation lines — not wafer-fab lithography tools.",
+      "players": [
+        {
+          "ticker": "0470.HK",
+          "name_en": "Wuxi Lead",
+          "name_zh": "先導智能",
+          "role_zh": "先導智能：電芯製程設備代表性玩家",
+          "role_en": "Wuxi Lead: representative player in Cell process equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "688006.SS",
+          "name_en": "Hangke Technology",
+          "name_zh": "杭可科技",
+          "role_zh": "杭可科技：電芯製程設備代表性玩家",
+          "role_en": "Hangke Technology: representative player in Cell process equipment",
+          "exchange": "SSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "300124.SZ",
+          "name_en": "Inovance",
+          "name_zh": "匯川技術",
+          "role_zh": "匯川技術：電芯製程設備代表性玩家",
+          "role_en": "Inovance: representative player in Cell process equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
+        }
+      ]
+    },
+    {
+      "id": "cell-materials",
+      "order": 3,
+      "label_zh": "隔膜／電解液／負極",
+      "label_en": "Separator / electrolyte / anode",
+      "summary_zh": "隔膜、電解液與負極材料供應商。",
+      "summary_en": "Separator, electrolyte, and anode-material suppliers.",
+      "players": [
+        {
+          "ticker": "002812.SZ",
+          "name_en": "Enjie",
+          "name_zh": "恩捷股份",
+          "role_zh": "恩捷股份：隔膜／電解液／負極代表性玩家",
+          "role_en": "Enjie: representative player in Separator / electrolyte / anode",
+          "exchange": "SZSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "002709.SZ",
+          "name_en": "Tinci Materials",
+          "name_zh": "天賜材料",
+          "role_zh": "天賜材料：隔膜／電解液／負極代表性玩家",
+          "role_en": "Tinci Materials: representative player in Separator / electrolyte / anode",
+          "exchange": "SZSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "603659.SS",
+          "name_en": "Putailai",
+          "name_zh": "璞泰來",
+          "role_zh": "璞泰來：隔膜／電解液／負極代表性玩家",
+          "role_en": "Putailai: representative player in Separator / electrolyte / anode",
+          "exchange": "SSE",
+          "listedInApp": false
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 4,
+      "label_zh": "整車 OEM 客戶",
+      "label_en": "Auto OEM customers",
+      "summary_zh": "電動車／整車電池委託方。",
+      "summary_en": "EV / auto battery principals.",
+      "players": [
+        {
+          "ticker": "2015.HK",
+          "name_en": "Li Auto",
+          "name_zh": "理想汽車",
+          "role_zh": "理想汽車：整車 OEM 客戶代表性玩家",
+          "role_en": "Li Auto: representative player in Auto OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9868.HK",
+          "name_en": "XPeng",
+          "name_zh": "小鵬",
+          "role_zh": "小鵬：整車 OEM 客戶代表性玩家",
+          "role_en": "XPeng: representative player in Auto OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0175.HK",
+          "name_en": "Geely",
+          "name_zh": "吉利汽車",
+          "role_zh": "吉利汽車：整車 OEM 客戶代表性玩家",
+          "role_en": "Geely: representative player in Auto OEM customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 5,
+      "label_zh": "電池成品物流",
+      "label_en": "Finished-battery logistics",
+      "summary_zh": "電芯／電池包的工業與海運物流（非快遞包裹）。",
+      "summary_en": "Industrial and ocean logistics for cells/packs — not parcel express.",
+      "players": [
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：電池成品物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Finished-battery logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：電池成品物流代表性玩家",
+          "role_en": "OOIL: representative player in Finished-battery logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1308.HK",
+          "name_en": "SITC",
+          "name_zh": "海豐國際",
+          "role_zh": "海豐國際：電池成品物流代表性玩家",
+          "role_en": "SITC: representative player in Finished-battery logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "1211.HK",
+      "name_en": "BYD",
+      "name_zh": "比亞迪",
+      "basis_zh": "中國動力電池／一體化對手",
+      "basis_en": "China EV battery / integrated rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "006400.KS",
+      "name_en": "Samsung SDI",
+      "name_zh": "三星SDI",
+      "basis_zh": "全球動力電池對手",
+      "basis_en": "Global EV battery rival",
+      "exchange": "KRX",
+      "listedInApp": false
+    },
+    {
+      "ticker": "373220.KS",
+      "name_en": "LG Energy Solution",
+      "name_zh": "LG新能源",
+      "basis_zh": "全球動力電池對手",
+      "basis_en": "Global EV battery rival",
+      "exchange": "KRX",
+      "listedInApp": false
+    },
+    {
+      "ticker": "6752.T",
+      "name_en": "Panasonic",
+      "name_zh": "松下",
+      "basis_zh": "全球動力電池對手",
+      "basis_en": "Global EV battery rival",
+      "exchange": "TSE",
+      "listedInApp": false
+    }
+  ]
+}

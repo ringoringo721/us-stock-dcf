@@ -934,6 +934,41 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["005930.KS", "全球消費電子對手", "Global CE rival"],
         ["AAPL", "全球裝置／消費電子對手", "Global device / CE rival"],
     ],
+    # Batch 5j — battery + EV OEM rivals
+    "3750.HK": [
+        ["1211.HK", "中國動力電池／一體化對手", "China EV battery / integrated rival"],
+        ["006400.KS", "全球動力電池對手", "Global EV battery rival"],
+        ["373220.KS", "全球動力電池對手", "Global EV battery rival"],
+        ["6752.T", "全球動力電池對手", "Global EV battery rival"],
+    ],
+    "2015.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9866.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "9868.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9866.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "9866.HK": [
+        ["1211.HK", "中國電動車對手", "China EV rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
+    "0175.HK": [
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["2333.HK", "中國整車對手", "China auto OEM rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["TSLA", "在華銷售之電動車對手", "EV rival with China sales"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -945,7 +980,6 @@ CHINA_PLATFORM_BUILDER_PLAYERS: dict[str, list[str]] = {
     "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
 }
 
-# Stage players: must fit the stage role for China/HK major market; rivals≠stage.
 OVERRIDES: dict[str, dict[str, list[str]]] = {
     "0700.HK": {
         # china-platform-builder-v1 — external partners only; games/WeChat self-built ≠ SC stages.
@@ -981,15 +1015,6 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "assembly": ["2317.TW", "002475.SZ", "2038.HK"],  # FIH = ODM supplier, not rival
         "distribution": ["1308.HK", "0316.HK", "0144.HK"],
         "retail": ["0762.HK", "0728.HK", "0941.HK"],
-    },
-    "1211.HK": {
-        # CATL = battery (components), not raw materials; glass stays Tier-1 assembly.
-        "materials": ["2899.HK", "3800.HK"],
-        "components": ["3750.HK", "1316.HK", "2018.HK"],
-        "assembly": ["0425.HK", "0868.HK", "0179.HK"],  # Tier-1 body/chassis — not EMS
-        "dealers": ["0881.HK", "1268.HK", "3669.HK"],  # China auto dealerships (中升／美東／永達)
-        # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
-        "energy": ["3800.HK", "2688.HK", "1193.HK"],
     },
     "0941.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
         "equipment": ["0763.HK", "2342.HK", "6869.HK"],
@@ -1688,6 +1713,51 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "customers": ["1810.HK", "0941.HK", "1211.HK"],
         "logistics": ["2057.HK", "1519.HK", "0316.HK"],
     },
+    # Batch 5j — CATL battery + EV / auto OEMs
+    "3750.HK": {
+        "materials": ["1772.HK", "3993.HK", "ALB"],
+        "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
+        "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
+        "customers": ["2015.HK", "9868.HK", "0175.HK"],
+        "logistics": ["1919.HK", "0316.HK", "1308.HK"],
+    },
+    "2015.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "9868.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "9866.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "0175.HK": {
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
+    "1211.HK": {
+        # CATL = battery (components), not raw materials; glass stays Tier-1 assembly.
+        "materials": ["2899.HK", "3800.HK"],
+        "components": ["3750.HK", "1316.HK", "2018.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],  # Tier-1 body/chassis — not EMS
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],  # China auto dealerships (中升／美東／永達)
+        # Charging / energy services — no CATL duplicate; thin gas utilities as grid proxies.
+        "energy": ["3800.HK", "2688.HK", "1193.HK"],
+    },
 }
 
 
@@ -1742,6 +1812,16 @@ CHINA_OPTICAL_COMMS_PLAYERS: dict[str, list[str]] = {
     "logistics": ["2057.HK", "1519.HK", "0316.HK"],
 }
 
+CHINA_EV_BATTERY_PLAYERS: dict[str, list[str]] = {
+        "materials": ["1772.HK", "3993.HK", "ALB"],
+        "equipment": ["0470.HK", "688006.SS", "300124.SZ"],
+        "cell-materials": ["002812.SZ", "002709.SZ", "603659.SS"],
+        "customers": ["2015.HK", "9868.HK", "0175.HK"],
+        # Ocean / industrial battery logistics — not parcel express (2618.HK).
+        "logistics": ["1919.HK", "0316.HK", "1308.HK"],
+}
+
+
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
     "logistics": ["0390.HK", "0144.HK", "1919.HK"],
@@ -1795,6 +1875,9 @@ def main() -> int:
     }
     players["china-optical-comms-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_OPTICAL_COMMS_PLAYERS.items()
+    }
+    players["china-ev-battery-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_EV_BATTERY_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
