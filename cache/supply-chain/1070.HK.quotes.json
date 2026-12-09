@@ -48,12 +48,12 @@
     },
     "TSM": {
       "ticker": "TSM",
-      "price": 358.41,
-      "previousClose": 376.05,
-      "changePct": -4.691,
-      "mcap": 1858886.3,
+      "price": 340.8,
+      "previousClose": 358.41,
+      "changePct": -4.913,
+      "mcap": 1767552.4,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0981.HK": {
@@ -192,18 +192,18 @@
       "previousClose": null,
       "changePct": null,
       "mcap": null,
-      "currency": "USD",
+      "currency": "KRW",
       "asOf": null,
       "source": null
     },
     "AAPL": {
       "ticker": "AAPL",
-      "price": 345.87,
-      "previousClose": 346.85,
-      "changePct": -0.283,
-      "mcap": 5026252.0,
+      "price": 349.46,
+      "previousClose": 345.87,
+      "changePct": 1.038,
+      "mcap": 5078422.6,
       "currency": "USD",
-      "asOf": "2026-12-04",
+      "asOf": "2026-12-07",
       "source": "FMP historical-price-eod via cache/price_charts"
     }
   }

@@ -54,6 +54,123 @@ HUBS: list[str] = [
     "0386.HK",
 ]
 
+# Batch 1 — ≥HKD 100B mega banks missing seeds (skip 0005 already in HUBS).
+BATCH1_BANK_HUBS: list[str] = [
+    "1398.HK",
+    "3988.HK",
+    "0939.HK",
+    "1288.HK",
+    "3968.HK",
+    "3328.HK",
+    "1658.HK",
+    "2388.HK",
+    "0998.HK",
+    "2888.HK",
+    "6818.HK",
+    "1988.HK",
+]
+
+BATCH3_INTERNET_HUBS: list[str] = [
+    "9618.HK",
+    "9888.HK",
+    "9999.HK",
+    "1024.HK",
+    "9626.HK",
+    "0772.HK",
+    "1698.HK",
+]
+
+BATCH4_INS_TELECOM_HUBS: list[str] = [
+    "2628.HK",
+    "2601.HK",
+    "1339.HK",
+    "2378.HK",
+    "0966.HK",
+    "0728.HK",
+    "0762.HK",
+    "6823.HK",
+    "0008.HK",
+]
+
+BATCH5A_PROPERTY_HUBS: list[str] = [
+    "0016.HK",
+    "1109.HK",
+    "1113.HK",
+    "1972.HK",
+    "0688.HK",
+    "0012.HK",
+    "0083.HK",
+]
+
+BATCH5B_PROP_MGMT_HUBS: list[str] = [
+    "1209.HK",
+    "6098.HK",
+    "2869.HK",
+    "2669.HK",
+    "3316.HK",
+]
+
+# Batch 5c — retail REIT / mall landlords.
+BATCH5C_REIT_LANDLORD_HUBS: list[str] = [
+    "0823.HK",
+    "1997.HK",
+    "0101.HK",
+    "2778.HK",
+    "0778.HK",
+]
+
+# Batch 5d — innovative biotech / biologics (CXO / distributors 另批).
+BATCH5D_BIOTECH_HUBS: list[str] = [
+    "6160.HK",
+    "1801.HK",
+    "9926.HK",
+    "9995.HK",
+    "9688.HK",
+    "1530.HK",
+]
+
+# Batch 5e — mega securities brokers (skip 0388 exchange hub).
+BATCH5E_BROKER_HUBS: list[str] = [
+    "6030.HK",
+    "2611.HK",
+    "1776.HK",
+    "6886.HK",
+    "3908.HK",
+    "6099.HK",
+    "6066.HK",
+]
+
+# Batch 5f — CXO / life-science services (WuXi sisters off stages/rivals of each other).
+BATCH5F_CXO_HUBS: list[str] = [
+    "2359.HK",
+    "2269.HK",
+    "3759.HK",
+    "2268.HK",
+    "1548.HK",
+    "6821.HK",
+]
+
+
+# Batch 5g — China foundry + fabless semis (optical/OEM deferred).
+BATCH5G_SEMI_HUBS: list[str] = [
+    "0981.HK",
+    "1347.HK",
+    "6809.HK",
+    "3986.HK",
+    "0501.HK",
+]
+
+
+# Batch 5h — optical / communications equipment.
+BATCH5H_OPTICAL_HUBS: list[str] = [
+    "3308.HK",
+    "0763.HK",
+    "6869.HK",
+    "2382.HK",
+    "2018.HK",
+]
+
+
 # Batch 5i — PC / CE OEM + EMS / ODM.
 BATCH5I_OEM_EMS_HUBS: list[str] = [
     "0992.HK",
@@ -62,6 +179,7 @@ BATCH5I_OEM_EMS_HUBS: list[str] = [
     "2038.HK",
     "1070.HK",
 ]
+
 
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
@@ -72,16 +190,81 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
-    "3690.HK": {
-        "fleet": {
-            "label_zh": "兩輪車隊／換電電池／充電網",
-            "label_en": "Two-wheel fleet / swap batteries / charging network",
-            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
-            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
+    # Batch 5g — China tool peers (NAURA/AMEC/TEL): no EUV claim on shared model copy.
+    "0981.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "1347.HK": {
+        "equipment": {
+            "label_zh": "製程設備",
+            "label_en": "Process equipment",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+    },
+    "6809.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "3986.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "0501.HK": {
+        "equipment": {
+            "label_zh": "製程設備／材料",
+            "label_en": "Process equipment / materials",
+            "summary_zh": "沉積、蝕刻、清洗與晶圓製程設備（非 EUV 微影）。",
+            "summary_en": "Deposition, etch, clean, and wafer process tools — not EUV lithography.",
+        },
+        "osat-memory": {
+            "label_zh": "HBM／DRAM 記憶體",
+            "label_en": "HBM / DRAM memory",
+            "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
+            "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "6869.HK": {
+        "chips": {
+            "label_zh": "拉絲特氣",
+            "label_en": "Drawing specialty gases",
+            "summary_zh": "光纖拉絲用氦氣／特氣供應商（區域與全球工業氣體商）；光棒／光纖產品同業只列對手。",
+            "summary_en": "Helium and specialty process gases for fiber drawing from regional/global industrial-gas majors — fiber/preform product peers stay on the rival arc.",
+        },
+        "materials": {
+            "label_zh": "能源／化工公用",
+            "label_en": "Energy / chemical utilities",
+            "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
+            "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
         },
     },
     "1211.HK": {
@@ -120,46 +303,34 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Bank/clearing/internet-insurance rails — exchanges are not e-commerce pay.",
         },
     },
-    "0285.HK": {
-        "materials": {
-            "label_zh": "關鍵材料／金屬玻璃",
-            "label_en": "Key materials / metals & glass",
-            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
-            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
-        },
-        "assembly": {
-            "label_zh": "品牌 OEM 客戶",
-            "label_en": "Brand OEM customers",
-            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
-            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪車隊／換電電池／充電網",
+            "label_en": "Two-wheel fleet / swap batteries / charging network",
+            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
         },
     },
-    "3296.HK": {
-        "materials": {
-            "label_zh": "關鍵材料／金屬玻璃",
-            "label_en": "Key materials / metals & glass",
-            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
-            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+    "9618.HK": {
+        # Curated JD copy — bank rails + external warehouse/port/liner (not card networks /
+        # warehouse automation). JD Logistics 2618 stays off stages and rival arc.
+        "fulfillment": {
+            "label_zh": "倉儲／港口／幹線物流",
+            "label_en": "Warehouse / port / linehaul logistics",
+            "summary_zh": "外部倉儲、港口與幹線／海運物流（非倉儲自動化設備；非京東物流附屬）。",
+            "summary_en": "External warehouse, port, and linehaul/ocean logistics — not warehouse-automation OEMs; not JD Logistics affiliate.",
         },
-        "assembly": {
-            "label_zh": "品牌 OEM 客戶",
-            "label_en": "Brand OEM customers",
-            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
-            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        "payments": {
+            "label_zh": "支付／清算（銀行軌道）",
+            "label_en": "Payments / clearing (bank rails)",
+            "summary_zh": "銀行／清算／互聯網保險軌道（非卡組織／收單包裝）。",
+            "summary_en": "Bank/clearing/internet-insurance rails — not card networks/acquirer packaging.",
         },
-    },
-    "2038.HK": {
-        "materials": {
-            "label_zh": "關鍵材料／金屬玻璃",
-            "label_en": "Key materials / metals & glass",
-            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
-            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
-        },
-        "assembly": {
-            "label_zh": "品牌 OEM 客戶",
-            "label_en": "Brand OEM customers",
-            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
-            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        "lastmile": {
+            "label_zh": "最後一哩／快遞宅配",
+            "label_en": "Last-mile / express parcel",
+            "summary_zh": "獨立快遞／即配網絡（非京東物流附屬、非海運船東）。",
+            "summary_en": "Independent express/instant delivery — not JD Logistics affiliate or ocean liners.",
         },
     },
     "0883.HK": {
@@ -238,6 +409,48 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
         },
     },
+    "0285.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "3296.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "2038.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
     "1070.HK": {
         "materials": {
             "label_zh": "關鍵材料／金屬玻璃",
@@ -250,6 +463,26 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
 
 
 HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
+    "3308.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片／光電 → 模組組裝 → 電信／OEM 客戶 → 物流；同業光模組只列對手。",
+        "description_en": "Materials/fiber → chips/opto → module assembly → carrier/OEM customers → logistics; peer optical modules on rival arc.",
+    },
+    "0763.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片 → 整機／EMS → 電信客戶 → 物流；同業通訊設備只列對手。",
+        "description_en": "Materials/fiber → chips → EMS/systems → carrier customers → logistics; peer telecom gear on rival arc.",
+    },
+    "6869.HK": {
+        "description_zh": "能源／化工公用 → 拉絲特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；光棒／光纖同業只列對手。",
+        "description_en": "Energy/chem utilities → drawing specialty gases → optical-module partners → carrier/equipment customers → logistics; fiber/preform peers on rival arc.",
+    },
+    "2382.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS 組裝 → 消費電子 OEM → 物流；同業鏡頭模組只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → CE OEMs → logistics; peer lens modules on rival arc.",
+    },
+    "2018.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS／代工 → OEM／電信客戶 → 物流；同業精密零件只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → OEM/carrier customers → logistics; peer precision parts on rival arc.",
+    },
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
@@ -258,11 +491,187 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_zh": "會員／經紀 → 結算／託管銀行 → 交易科技 → 買方資管 → 上市發行人；國際交易所在對手弧。",
         "description_en": "Members/brokers → settlement/custody banks → trading tech → buy-side → issuers; peer exchanges on rival arc.",
     },
-    "0992.HK": {
-        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
-        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
+    "0981.HK": {
+        "description_zh": "製程設備 → 晶圓／化學材料 → 封測夥伴 → 外部 fabless 客戶 → 終端平台；同業代工只列對手。",
+        "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
     },
-    "1070.HK": {
+    "1347.HK": {
+        "description_zh": "製程設備 → 晶圓／化學材料 → 封測夥伴 → 外部 fabless 客戶 → 終端平台；同業代工只列對手。",
+        "description_en": "Equipment → wafers/chemicals → OSAT → external fabless customers → end platforms; peer foundries on rival arc.",
+    },
+    "6809.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業介面設計只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; memory-interface peers on rival arc.",
+    },
+    "3986.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業NOR／MCU只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; NOR/MCU peers on rival arc.",
+    },
+    "0501.HK": {
+        "description_zh": "製程設備／材料 → 外部代工 → HBM／DRAM → 中國系統／整機客戶 → 電子通路／經銷；同業CIS只列對手。",
+        "description_en": "Equipment/materials → external foundry → HBM/DRAM → China system OEMs → electronics distribution; CIS peers on rival arc.",
+    },
+    "0883.HK": {
+        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
+    },
+"0778.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing.",
+    },
+"1530.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"6066.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6821.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"1548.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"2268.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
+    },
+"3759.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc.",
+    },
+"2269.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
+    },
+"2359.HK": {
+        "description_zh": "樓宇能源 → 數位／雲科技 → 創新生技客戶 → 冷鏈／快遞 → 銀行融資；同業 CXO 只列對手，集團姊妹不上階段。",
+        "description_en": "Building energy → digital/cloud → biotech customers → cold-chain/express → bank funding; peer CXOs on rival arc, sisters off stages.",
+    },
+"6099.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"3908.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6886.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"1776.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"2611.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6030.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"9688.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"9995.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"9926.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"1801.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"6160.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"2778.HK": {
+        "description_zh": "寫字樓為主組合：工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；對手為辦公／綜合業主（非零售 REIT 弧）；發起人附屬不上階段。",
+        "description_en": "Office-led portfolio: contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; rivals are office/mixed landlords (not retail REIT arc); sponsor affiliate off stages.",
+    },
+"0101.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+"1997.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；集團控股附屬不上階段。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; group holdings affiliate off stages.",
+    },
+"0823.HK": {
+        "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；同業 REIT／業主只列對手。",
+        "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing; peer REIT/landlords on rival arc.",
+    },
+    "0386.HK": {
+        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
+        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
+    },
+    "9618.HK": {
+        "description_zh": "品牌／賣家供應 → 外部倉儲港口幹線物流 → 銀行支付軌道 → 外部廣告流量 → 獨立快遞最後一哩（京東物流／京東健康不進階段或對手弧）。",
+        "description_en": "Brand/seller supply → external warehouse/port/linehaul → bank payment rails → external ad traffic → independent express last-mile (JD Logistics/JD Health stay off stages and rival arc).",
+    },
+    "2883.HK": {
+        "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
+        "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc.",
+    },
+    "0016.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1109.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手；集團物管不上階段。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc; group PM off stages.",
+    },
+    "1113.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1972.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0688.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0012.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0083.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1209.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團置地附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group land affiliate off stages.",
+    },
+    "6098.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團控股附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group holdings affiliate off stages.",
+    },
+    "2869.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；集團開發附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; group developer affiliate off stages.",
+    },
+    "2669.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主；中海發展附屬不上階段。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners; COLI affiliate off stages.",
+    },
+    "3316.HK": {
+        "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主。",
+        "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners.",
+    },
+    "0992.HK": {
         "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
         "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
     },
@@ -278,17 +687,9 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
         "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
         "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc.",
     },
-    "0883.HK": {
-        "description_zh": "外部油服 → 原油海運／外輸 → 中游港口船運 → 煉化／化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/export → midstream ports/shipping → refining/chem offtakers → retail energy.",
-    },
-    "0386.HK": {
-        "description_zh": "外部油服 → 原油海運／貿易物流 → 油品運輸 → 化工下游客戶 → 零售能源客戶。",
-        "description_en": "External OFS → crude marine/trade logistics → product transport → chem offtakers → retail energy.",
-    },
-    "2883.HK": {
-        "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
-        "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc.",
+    "1070.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
+        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
     },
 }
 
@@ -333,18 +734,18 @@ def patch_seed_source(seed: dict) -> dict:
     src = dict(seed.get("source") or {})
     src["type"] = "curated"
     src["basis"] = (
-        "Industry value-chain template + curated product/market rivals for HK MVP hubs "
-        "(trial batch). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. "
-        "Preview-before-merge."
+        "Industry value-chain template + curated product/market rivals for HK SC hubs "
+        "(MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list "
+        "counters on HK pages. Preview-before-merge."
     )
     src["notes_zh"] = traditionalize(
-        "本頁為港股 MVP 龍頭供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
+        "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。"
         "未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。"
         "若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。"
         "競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。"
     )
     src["notes_en"] = (
-        "HK MVP hub curated seed (industry value-chain template + curated rivals). "
+        "HK curated supply-chain seed (industry value-chain template + curated rivals). "
         "No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, "
         "stage players and rivals prefer CN/HK/regional listings — not US-company dumps. "
         "Competitors follow true product/market rivalry (AAPL lesson)."
@@ -357,10 +758,10 @@ def patch_seed_source(seed: dict) -> dict:
         "prefer .HK; China-facing hubs are not US-node dumps."
     )
     refs = [
-        "Industry model via TICKER_MODEL (HK MVP)",
-        "HKEX listings + hk_market_dcf.json hub rows",
+        "Industry model via TICKER_MODEL (HK SC)",
+        "HKEX listings + hk_market_dcf.json / expansion hub rows",
         "AAPL curated seed shape (schema reference)",
-        "docs/hk-supply-chain-plan.md MVP hubs",
+        "docs/hk-supply-chain-plan.md + HK BM-first cascade",
     ]
     src["references"] = refs
     seed["source"] = src
@@ -382,7 +783,6 @@ def patch_quotes(pack: dict) -> dict:
 
 
 def _load_expansion_stocks() -> dict[str, dict]:
-    """Parse hkex_expansion_data.js stocks map (HKD mcap in millions)."""
     exp_path = ROOT / "hkex_expansion_data.js"
     if not exp_path.exists():
         return {}
@@ -391,30 +791,34 @@ def _load_expansion_stocks() -> dict[str, dict]:
     end = text.rfind("}")
     if start < 0 or end <= start:
         return {}
-    exp = json.loads(text[start : end + 1])
-    stocks = exp.get("stocks") or {}
-    return stocks if isinstance(stocks, dict) else {}
+    return (json.loads(text[start : end + 1]).get("stocks") or {})
 
 
-def load_hub_rows() -> dict[str, dict]:
-    """Load hub fundamentals from hk_market_dcf, falling back to expansion for Batch 5i."""
+def load_hub_rows(hubs: list[str] | None = None) -> dict[str, dict]:
+    """Load hub fundamentals from hk_market_dcf, else expansion + hkex_universe."""
+    targets = hubs or ALL_HK_SC_HUBS
     core = load_json(HK_MARKET_PATH)
-    expansion = _load_expansion_stocks()
+    exp = _load_expansion_stocks()
+    uni = {
+        (s.get("ticker") or "").strip().upper(): s
+        for s in (load_json(HK_UNIVERSE_PATH).get("stocks") or [])
+        if s.get("ticker")
+    }
     rows: dict[str, dict] = {}
-    for t in ALL_HK_SC_HUBS:
-        s = core.get(t) or {}
+    for t in targets:
+        s = dict(core.get(t) or {})
         if not s:
-            exp = expansion.get(t) or {}
-            if not exp or exp.get("mcap") is None:
-                raise SystemExit(
-                    f"Missing hub fundamentals in hk_market_dcf.json / expansion: {t}"
-                )
+            e = dict(exp.get(t) or {})
+            u = uni.get(t) or {}
+            if not e and not u:
+                raise SystemExit(f"Missing hub fundamentals for {t} (core/expansion/universe)")
             s = {
-                "sector": exp.get("sector") or "",
-                "industry": exp.get("industry") or "",
-                "company_name": exp.get("name_en") or exp.get("name") or t,
-                "name_zh": exp.get("name_zh") or exp.get("name") or t,
-                "mcap": exp.get("mcap"),
+                "sector": e.get("sector") or u.get("sector") or "",
+                "industry": e.get("industry") or u.get("industry") or "",
+                "company_name": e.get("company_name") or e.get("name") or u.get("name_en") or t,
+                "name_en": u.get("name_en") or e.get("company_name") or e.get("name") or t,
+                "name_zh": u.get("name_zh") or e.get("name_zh") or u.get("name") or t,
+                "mcap": e.get("mcap"),
             }
         rows[t] = {
             "ticker": t,
@@ -448,17 +852,10 @@ def build_universe_tickers_and_mcap() -> tuple[set[str], dict[str, float | None]
             mcap[t] = round(float(s["mcap"]), 1)
 
     # Expansion mcaps (HKD millions) without live FMP
-    exp_path = ROOT / "hkex_expansion_data.js"
-    if exp_path.exists():
-        text = exp_path.read_text(encoding="utf-8")
-        start = text.find("{")
-        end = text.rfind("}")
-        if start >= 0 and end > start:
-            exp = json.loads(text[start : end + 1])
-            for t, s in (exp.get("stocks") or {}).items():
-                tickers.add(t)
-                if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
-                    mcap[t] = round(float(s["mcap"]), 1)
+    for t, s in _load_expansion_stocks().items():
+        tickers.add(t)
+        if t not in mcap and isinstance(s, dict) and s.get("mcap") is not None:
+            mcap[t] = round(float(s["mcap"]), 1)
 
     us = load_json(UNIVERSE_PATH)
     for r in us.get("stocks") or []:
@@ -493,13 +890,6 @@ def main() -> int:
     players_by_model = load_json(TMP_PLAYERS)
     overrides = load_json(TMP_OVERRIDES)
     competitors = load_json(TMP_COMPS)
-    hub_rows = load_hub_rows()
-    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
-    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
-    # Also pass US rows for entity name fallbacks when needed
-    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
-        universe_by_ticker.setdefault(r["ticker"], r)
-
     today = date.today().isoformat()
     only = {t.strip().upper() for t in args.only.split(",") if t.strip()}
     written: list[str] = []
@@ -512,6 +902,13 @@ def main() -> int:
         missing = sorted(only - set(targets))
         if missing:
             raise SystemExit(f"--only tickers not in ALL_HK_SC_HUBS: {missing}")
+
+    hub_rows = load_hub_rows(targets)
+    universe_tickers, mcap_millions = build_universe_tickers_and_mcap()
+    universe_by_ticker = {t: hub_rows[t] for t in hub_rows}
+    # Also pass US rows for entity name fallbacks when needed
+    for r in load_json(UNIVERSE_PATH).get("stocks") or []:
+        universe_by_ticker.setdefault(r["ticker"], r)
 
     for ticker in targets:
         seed_path = CACHE_DIR / f"{ticker}.json"
@@ -545,7 +942,7 @@ def main() -> int:
         written.append(ticker)
 
     summary = {
-        "batch": "hk-mvp+batch5i-oem-ems",
+        "batch": "hk-sc",
         "hubs": targets,
         "written": written,
         "skippedExisting": skipped_existing,
