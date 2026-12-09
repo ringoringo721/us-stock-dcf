@@ -129,6 +129,17 @@ BATCH5D_BIOTECH_HUBS: list[str] = [
     "1530.HK",
 ]
 
+# Batch 5e — mega securities brokers (skip 0388 exchange hub).
+BATCH5E_BROKER_HUBS: list[str] = [
+    "6030.HK",
+    "2611.HK",
+    "1776.HK",
+    "6886.HK",
+    "3908.HK",
+    "6099.HK",
+    "6066.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -138,7 +149,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -299,6 +310,34 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
 "1530.HK": {
         "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
         "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"6066.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6099.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"3908.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6886.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"1776.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"2611.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
+    },
+"6030.HK": {
+        "description_zh": "交易所／清算託管 → 銀行融資 → 交易科技 → 機構客戶 → 零售流量入口；同業券商只列對手。",
+        "description_en": "Exchange/clearing custody → bank funding → trading tech → institutional clients → retail traffic; peer brokers on rival arc.",
     },
 "9688.HK": {
         "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",

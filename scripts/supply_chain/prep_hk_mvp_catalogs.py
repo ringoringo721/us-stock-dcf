@@ -241,6 +241,12 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2607.HK": {"name_en": "SPH", "name_zh": "上海醫藥", "exchange": "HKEX"},
     "3320.HK": {"name_en": "CR Pharma", "name_zh": "華潤醫藥", "exchange": "HKEX"},
 
+    # Batch 5e — mega securities brokers
+    "2611.HK": {"name_en": "Guotai Haitong", "name_zh": "國泰海通", "exchange": "HKEX"},
+    "1776.HK": {"name_en": "GF Securities", "name_zh": "廣發證券", "exchange": "HKEX"},
+    "6099.HK": {"name_en": "CMS", "name_zh": "招商證券", "exchange": "HKEX"},
+    "6066.HK": {"name_en": "CSC Financial", "name_zh": "中信建投", "exchange": "HKEX"},
+
 }
 
 # Default players for china-local-life-v1
@@ -686,6 +692,50 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
         ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
         ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+
+    # Batch 5e — mega securities brokers (peers only; HKEX not a rival)
+    "6030.HK": [
+        ["2611.HK", "中國券商對手", "China securities broker rival"],
+        ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
+        ["6886.HK", "中國券商對手", "China securities broker rival"],
+        ["1776.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "2611.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
+        ["6886.HK", "中國券商對手", "China securities broker rival"],
+        ["6099.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "1776.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["2611.HK", "中國券商對手", "China securities broker rival"],
+        ["6886.HK", "中國券商對手", "China securities broker rival"],
+        ["6066.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "6886.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["2611.HK", "中國券商對手", "China securities broker rival"],
+        ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
+        ["1776.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "3908.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["2611.HK", "中國券商對手", "China securities broker rival"],
+        ["6886.HK", "中國券商對手", "China securities broker rival"],
+        ["6066.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "6099.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["2611.HK", "中國券商對手", "China securities broker rival"],
+        ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
+        ["6066.HK", "中國券商對手", "China securities broker rival"],
+    ],
+    "6066.HK": [
+        ["6030.HK", "中國券商對手", "China securities broker rival"],
+        ["3908.HK", "中國投行／券商對手", "China IB / broker rival"],
+        ["1776.HK", "中國券商對手", "China securities broker rival"],
+        ["6099.HK", "中國券商對手", "China securities broker rival"],
     ],
 
 }
@@ -1230,6 +1280,57 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "payers": ["2318.HK", "1299.HK", "1339.HK"],
     },
 
+    # Batch 5e — securities brokers (HKEX on clearing only; peer brokers on rival arc)
+    "6030.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "2611.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "1776.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "6886.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "3908.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "6099.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+    "6066.HK": {
+        "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+        "funding": ["1398.HK", "0939.HK", "3988.HK"],
+        "tech": ["0700.HK", "3888.HK", "9698.HK"],
+        "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+        "retail": ["9988.HK", "1024.HK", "3690.HK"],
+    },
+
 }
 
 
@@ -1255,6 +1356,16 @@ CHINA_PROPERTY_MGMT_PLAYERS: dict[str, list[str]] = {
     "owners": ["0960.HK", "0688.HK", "2202.HK"],
 }
 
+
+
+
+CHINA_BROKER_PLAYERS: dict[str, list[str]] = {
+    "clearing": ["0388.HK", "0005.HK", "2388.HK"],
+    "funding": ["1398.HK", "0939.HK", "3988.HK"],
+    "tech": ["0700.HK", "3888.HK", "9698.HK"],
+    "institutions": ["2318.HK", "1299.HK", "1339.HK"],
+    "retail": ["9988.HK", "1024.HK", "3690.HK"],
+}
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -1301,6 +1412,9 @@ def main() -> int:
     }
     players["china-property-mgmt-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_PROPERTY_MGMT_PLAYERS.items()
+    }
+    players["china-broker-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_BROKER_PLAYERS.items()
     }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
