@@ -2129,6 +2129,51 @@
       "2020.HK",
       "2331.HK",
       "1044.HK"
+    ],
+    "0823.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "1997.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "0101.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "2778.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "0778.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "0014.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "0002.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "0003.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
+    ],
+    "6862.HK": [
+      "name_en",
+      "name_zh",
+      "exchange"
     ]
   },
   "china-platform-builder-v1": {
@@ -2151,6 +2196,96 @@
       "2020.HK",
       "2331.HK",
       "2319.HK"
+    ],
+    "0823.HK": [
+      [
+        "0778.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "1997.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ],
+      [
+        "0101.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ]
+    ],
+    "0778.HK": [
+      [
+        "0823.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "1997.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ],
+      [
+        "0101.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ]
+    ],
+    "1997.HK": [
+      [
+        "0823.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "0778.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "0101.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ]
+    ],
+    "0101.HK": [
+      [
+        "0823.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "0778.HK",
+        "香港零售 REIT 對手",
+        "Hong Kong retail REIT rival"
+      ],
+      [
+        "1997.HK",
+        "香港商場業主對手",
+        "Hong Kong mall landlord rival"
+      ]
+    ],
+    "2778.HK": [
+      [
+        "1997.HK",
+        "香港辦公／綜合業主對手",
+        "Hong Kong office / mixed landlord rival"
+      ],
+      [
+        "0101.HK",
+        "香港辦公／綜合業主對手",
+        "Hong Kong office / mixed landlord rival"
+      ],
+      [
+        "1972.HK",
+        "香港辦公／綜合業主對手",
+        "Hong Kong office / mixed landlord rival"
+      ],
+      [
+        "0014.HK",
+        "香港辦公／綜合業主對手",
+        "Hong Kong office / mixed landlord rival"
+      ]
     ]
   },
   "sea-superapp-v1": {
@@ -5665,6 +5800,60 @@
       "0148.HK",
       "0189.HK",
       "1866.HK"
+    ]
+  },
+  "china-property-dev-v1": {
+    "materials": [
+      "0914.HK",
+      "1378.HK",
+      "2009.HK"
+    ],
+    "contractors": [
+      "1800.HK",
+      "3311.HK",
+      "0390.HK"
+    ],
+    "financing": [
+      "0005.HK",
+      "2388.HK",
+      "1398.HK"
+    ],
+    "sales": [
+      "2423.HK",
+      "0700.HK",
+      "1024.HK"
+    ],
+    "tenants": [
+      "2020.HK",
+      "9987.HK",
+      "6862.HK"
+    ]
+  },
+  "china-property-mgmt-v1": {
+    "energy": [
+      "2688.HK",
+      "1193.HK",
+      "0384.HK"
+    ],
+    "tech": [
+      "0700.HK",
+      "3888.HK",
+      "1810.HK"
+    ],
+    "insurance": [
+      "2318.HK",
+      "2328.HK",
+      "2601.HK"
+    ],
+    "vas": [
+      "3690.HK",
+      "9988.HK",
+      "9618.HK"
+    ],
+    "owners": [
+      "0960.HK",
+      "0688.HK",
+      "2202.HK"
     ]
   }
 }
