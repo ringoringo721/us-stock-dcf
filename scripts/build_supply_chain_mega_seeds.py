@@ -161,13 +161,14 @@ TRAILING_LEGAL_SUFFIX_RE = re.compile(
     re.I,
 )
 
-# HKEX board markers: fullwidth ideographic hyphen － (U+FF0D) + fullwidth SW/W/R/Z/B/S/SS only.
-# Do NOT strip ASCII "-B"/"-W"/"-R" (keeps BRK-B, BF-B, Snap-on, CIG-C).
-_HKEX_BOARD_SUFFIX_RE = re.compile(r"－(?:ＳＷ|ＳＳ|Ｓ|Ｗ|Ｒ|Ｚ|Ｂ)$")
+# HKEX board markers: only after ideographic hyphen － (U+FF0D).
+# Markers may be fullwidth ＳＷ/ＳＳ/Ｓ/Ｗ/Ｒ/Ｚ/Ｂ or ASCII SW/SS/S/W/R/Z/B
+# (e.g. 丹諾醫藥－B). Do NOT strip ASCII hyphen forms (BRK-B, BF-B, Snap-on, CIG-C).
+_HKEX_BOARD_SUFFIX_RE = re.compile(r"－(?:ＳＷ|ＳＳ|Ｓ|Ｗ|Ｒ|Ｚ|Ｂ|SW|SS|S|W|R|Z|B)$")
 
 
 def strip_hkex_board_suffix(name_zh: str) -> str:
-    """Strip fullwidth HKEX board markers (e.g. 騰訊音樂－ＳＷ → 騰訊音樂; also －Ｓ)."""
+    """Strip HKEX board markers after ideographic － (fullwidth or ASCII letters)."""
     raw = (name_zh or "").strip()
     if not raw:
         return raw
