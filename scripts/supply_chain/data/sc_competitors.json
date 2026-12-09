@@ -34761,5 +34761,115 @@
       "消費電子精密零件對手",
       "CE precision-parts rival"
     ]
+  ],
+  "0992.HK": [
+    [
+      "1810.HK",
+      "中國 PC／裝置 OEM 對手",
+      "China PC / device OEM rival"
+    ],
+    [
+      "1070.HK",
+      "中國消費電子 OEM 對手",
+      "China CE OEM rival"
+    ],
+    [
+      "005930.KS",
+      "全球／中國 PC／裝置對手",
+      "Global / China PC / device rival"
+    ],
+    [
+      "AAPL",
+      "全球裝置生態對手",
+      "Global device ecosystem rival"
+    ]
+  ],
+  "0285.HK": [
+    [
+      "2038.HK",
+      "中國 EMS／ODM 對手",
+      "China EMS / ODM rival"
+    ],
+    [
+      "3296.HK",
+      "中國 ODM／EMS 對手",
+      "China ODM / EMS rival"
+    ],
+    [
+      "2317.TW",
+      "全球 EMS 對手",
+      "Global EMS rival"
+    ],
+    [
+      "002475.SZ",
+      "中國電子製造對手",
+      "China electronics manufacturing rival"
+    ]
+  ],
+  "3296.HK": [
+    [
+      "0285.HK",
+      "中國 EMS／ODM 對手",
+      "China EMS / ODM rival"
+    ],
+    [
+      "2038.HK",
+      "中國 EMS／ODM 對手",
+      "China EMS / ODM rival"
+    ],
+    [
+      "2317.TW",
+      "全球 EMS 對手",
+      "Global EMS rival"
+    ],
+    [
+      "002475.SZ",
+      "中國電子製造對手",
+      "China electronics manufacturing rival"
+    ]
+  ],
+  "2038.HK": [
+    [
+      "0285.HK",
+      "中國 EMS／ODM 對手",
+      "China EMS / ODM rival"
+    ],
+    [
+      "3296.HK",
+      "中國 ODM／EMS 對手",
+      "China ODM / EMS rival"
+    ],
+    [
+      "4938.TW",
+      "台灣 EMS／ODM 對手",
+      "Taiwan EMS / ODM rival"
+    ],
+    [
+      "002475.SZ",
+      "中國電子製造對手",
+      "China electronics manufacturing rival"
+    ]
+  ],
+  "1070.HK": [
+    [
+      "0992.HK",
+      "中國消費電子／裝置 OEM 對手",
+      "China CE / device OEM rival"
+    ],
+    [
+      "1810.HK",
+      "中國裝置 OEM 對手",
+      "China device OEM rival"
+    ],
+    [
+      "005930.KS",
+      "全球消費電子對手",
+      "Global CE rival"
+    ],
+    [
+      "AAPL",
+      "全球裝置／消費電子對手",
+      "Global device / CE rival"
+    ]
   ]
 }

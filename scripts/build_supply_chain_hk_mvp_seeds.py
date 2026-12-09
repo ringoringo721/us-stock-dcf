@@ -170,6 +170,17 @@ BATCH5H_OPTICAL_HUBS: list[str] = [
     "2018.HK",
 ]
 
+
+# Batch 5i — PC / CE OEM + EMS / ODM.
+BATCH5I_OEM_EMS_HUBS: list[str] = [
+    "0992.HK",
+    "0285.HK",
+    "3296.HK",
+    "2038.HK",
+    "1070.HK",
+]
+
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -179,7 +190,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -388,6 +399,64 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "Power / nuclear / jet-fuel customers",
             "summary_zh": "電力、核電與航空燃料／能源下游客戶（非綜油煉廠客戶墊）。",
             "summary_en": "Utility, nuclear, and airline fuel/energy offtakers — not IOC/refiner customer pads.",
+        },
+    },
+    "0992.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+    },
+    "0285.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "3296.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "2038.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+        },
+        "assembly": {
+            "label_zh": "品牌 OEM 客戶",
+            "label_en": "Brand OEM customers",
+            "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+            "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+        },
+    },
+    "1070.HK": {
+        "materials": {
+            "label_zh": "關鍵材料／金屬玻璃",
+            "label_en": "Key materials / metals & glass",
+            "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+            "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
         },
     },
 }
@@ -601,6 +670,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "3316.HK": {
         "description_zh": "樓宇能源 → 物業數位／IoT → 物業保險 → 社區增值夥伴 → 外部開發商業主。",
         "description_en": "Building energy → proptech/IoT → insurance → community VAS → external developer owners.",
+    },
+    "0992.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
+        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
+    },
+    "0285.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc.",
+    },
+    "3296.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 ODM／EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer ODM/EMS on rival arc.",
+    },
+    "2038.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
+        "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc.",
+    },
+    "1070.HK": {
+        "description_zh": "材料／晶圓 → 零組件 → EMS 組裝 → 物流 → 電信／零售通路；同業 OEM 只列對手。",
+        "description_en": "Materials/wafers → components → EMS → logistics → carrier/retail; peer OEMs on rival arc.",
     },
 }
 

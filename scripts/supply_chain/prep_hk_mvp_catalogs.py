@@ -58,6 +58,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0992.HK": {"name_en": "Lenovo", "name_zh": "聯想", "exchange": "HKEX"},
     "2018.HK": {"name_en": "AAC Technologies", "name_zh": "瑞聲科技", "exchange": "HKEX"},
     "2038.HK": {"name_en": "FIH Mobile", "name_zh": "富智康", "exchange": "HKEX"},
+    "3296.HK": {"name_en": "Huaqin", "name_zh": "華勤技術", "exchange": "HKEX"},
     "2382.HK": {"name_en": "Sunny Optical", "name_zh": "舜宇光學", "exchange": "HKEX"},
     "1478.HK": {"name_en": "Q Technology", "name_zh": "丘鈦科技", "exchange": "HKEX"},
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
@@ -902,6 +903,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1415.HK", "中國攝像頭模組對手", "China camera-module rival"],
         ["0285.HK", "消費電子精密零件對手", "CE precision-parts rival"],
     ],
+    # Batch 5i — PC/CE OEM + EMS/ODM rivals
+    "0992.HK": [
+        ["1810.HK", "中國 PC／裝置 OEM 對手", "China PC / device OEM rival"],
+        ["1070.HK", "中國消費電子 OEM 對手", "China CE OEM rival"],
+        ["005930.KS", "全球／中國 PC／裝置對手", "Global / China PC / device rival"],
+        ["AAPL", "全球裝置生態對手", "Global device ecosystem rival"],
+    ],
+    "0285.HK": [
+        ["2038.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["3296.HK", "中國 ODM／EMS 對手", "China ODM / EMS rival"],
+        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "3296.HK": [
+        ["0285.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["2038.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["2317.TW", "全球 EMS 對手", "Global EMS rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "2038.HK": [
+        ["0285.HK", "中國 EMS／ODM 對手", "China EMS / ODM rival"],
+        ["3296.HK", "中國 ODM／EMS 對手", "China ODM / EMS rival"],
+        ["4938.TW", "台灣 EMS／ODM 對手", "Taiwan EMS / ODM rival"],
+        ["002475.SZ", "中國電子製造對手", "China electronics manufacturing rival"],
+    ],
+    "1070.HK": [
+        ["0992.HK", "中國消費電子／裝置 OEM 對手", "China CE / device OEM rival"],
+        ["1810.HK", "中國裝置 OEM 對手", "China device OEM rival"],
+        ["005930.KS", "全球消費電子對手", "Global CE rival"],
+        ["AAPL", "全球裝置／消費電子對手", "Global device / CE rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -1225,6 +1257,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "devices": ["1810.HK", "0992.HK", "1070.HK"],
         "content": ["0700.HK", "0772.HK", "1698.HK"],
         "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    # Batch 5i — OEM
+    "0992.HK": {
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "1347.HK"],
+        "assembly": ["3296.HK", "0285.HK", "2038.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "0728.HK"],
+    },
+    "1070.HK": {
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "1347.HK"],
+        "assembly": ["3296.HK", "0285.HK", "2038.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "0728.HK"],
+    },
+    # Batch 5i — EMS / ODM (assembly stage = brand OEM customers)
+    "0285.HK": {
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "1347.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
+    },
+    "3296.HK": {
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "1347.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
+    },
+    "2038.HK": {
+        "materials": ["2899.HK", "0868.HK", "1378.HK"],
+        "components": ["TSM", "0981.HK", "1347.HK"],
+        "assembly": ["1810.HK", "0992.HK", "1070.HK"],
+        "distribution": ["2057.HK", "1519.HK", "0316.HK"],
+        "retail": ["0941.HK", "0762.HK", "9988.HK"],
     },
     # Batch 2 — PetroChina IOC / coal / COSL
     "0857.HK": {

@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "ticker": "2038.HK",
+  "name_en": "FIH Mobile",
+  "name_zh": "富智康",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "hardware-value-chain-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "hardware-value-chain-v1",
+    "label_zh": "硬體價值鏈（五階段）",
+    "label_en": "Hardware value chain (5 stages)",
+    "description_zh": "材料／晶圓 → 零組件 → 品牌 OEM 客戶 → 物流 → 電信／電商通路；同業 EMS 只列對手。",
+    "description_en": "Materials/wafers → components → brand OEM customers → logistics → carrier/e-comm; peer EMS on rival arc."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "關鍵材料／金屬玻璃",
+      "label_en": "Key materials / metals & glass",
+      "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
+      "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
+      "players": [
+        {
+          "ticker": "2899.HK",
+          "name_en": "Zijin Mining",
+          "name_zh": "紫金礦業",
+          "role_zh": "紫金礦業：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "Zijin Mining: representative player in Key materials / metals & glass",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0868.HK",
+          "name_en": "Xinyi Glass",
+          "name_zh": "信義玻璃",
+          "role_zh": "信義玻璃：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "Xinyi Glass: representative player in Key materials / metals & glass",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1378.HK",
+          "name_en": "China Hongqiao",
+          "name_zh": "中國宏橋",
+          "role_zh": "中國宏橋：關鍵材料／金屬玻璃代表性玩家",
+          "role_en": "China Hongqiao: representative player in Key materials / metals & glass",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "order": 2,
+      "label_zh": "關鍵零組件／半導體",
+      "label_en": "Key components / semiconductors",
+      "summary_zh": "核心晶片與模組供應。",
+      "summary_en": "Core chips and modules.",
+      "players": [
+        {
+          "ticker": "TSM",
+          "name_en": "TSMC",
+          "name_zh": "台積電",
+          "role_zh": "台積電：關鍵零組件／半導體代表性玩家",
+          "role_en": "TSMC: representative player in Key components / semiconductors",
+          "exchange": "NYSE"
+        },
+        {
+          "ticker": "0981.HK",
+          "name_en": "SMIC",
+          "name_zh": "中芯國際",
+          "role_zh": "中芯國際：關鍵零組件／半導體代表性玩家",
+          "role_en": "SMIC: representative player in Key components / semiconductors",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1347.HK",
+          "name_en": "Hua Hong",
+          "name_zh": "華虹半導體",
+          "role_zh": "華虹半導體：關鍵零組件／半導體代表性玩家",
+          "role_en": "Hua Hong: representative player in Key components / semiconductors",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "order": 3,
+      "label_zh": "品牌 OEM 客戶",
+      "label_en": "Brand OEM customers",
+      "summary_zh": "消費電子／PC 品牌委託方（非同業 EMS 假扮組裝段）。",
+      "summary_en": "CE/PC brand principals — not peer EMS re-labeled as assembly.",
+      "players": [
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：品牌 OEM 客戶代表性玩家",
+          "role_en": "Xiaomi: representative player in Brand OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0992.HK",
+          "name_en": "Lenovo",
+          "name_zh": "聯想",
+          "role_zh": "聯想：品牌 OEM 客戶代表性玩家",
+          "role_en": "Lenovo: representative player in Brand OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1070.HK",
+          "name_en": "TCL Electronics",
+          "name_zh": "TCL電子",
+          "role_zh": "TCL電子：品牌 OEM 客戶代表性玩家",
+          "role_en": "TCL Electronics: representative player in Brand OEM customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "order": 4,
+      "label_zh": "物流／通路配送",
+      "label_en": "Logistics / distribution",
+      "summary_zh": "成品物流與配送。",
+      "summary_en": "Finished-goods logistics.",
+      "players": [
+        {
+          "ticker": "2057.HK",
+          "name_en": "ZTO Express",
+          "name_zh": "中通快遞",
+          "role_zh": "中通快遞：物流／通路配送代表性玩家",
+          "role_en": "ZTO Express: representative player in Logistics / distribution",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1519.HK",
+          "name_en": "J&T Express",
+          "name_zh": "極兔速遞",
+          "role_zh": "極兔速遞：物流／通路配送代表性玩家",
+          "role_en": "J&T Express: representative player in Logistics / distribution",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：物流／通路配送代表性玩家",
+          "role_en": "OOIL: representative player in Logistics / distribution",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "order": 5,
+      "label_zh": "零售／電信通路",
+      "label_en": "Retail / carrier channels",
+      "summary_zh": "終端零售與電信通路。",
+      "summary_en": "Retail and carrier channels.",
+      "players": [
+        {
+          "ticker": "0941.HK",
+          "name_en": "China Mobile",
+          "name_zh": "中國移動",
+          "role_zh": "中國移動：零售／電信通路代表性玩家",
+          "role_en": "China Mobile: representative player in Retail / carrier channels",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0762.HK",
+          "name_en": "China Unicom",
+          "name_zh": "中國聯通",
+          "role_zh": "中國聯通：零售／電信通路代表性玩家",
+          "role_en": "China Unicom: representative player in Retail / carrier channels",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：零售／電信通路代表性玩家",
+          "role_en": "Alibaba: representative player in Retail / carrier channels",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0285.HK",
+      "name_en": "BYD Electronic",
+      "name_zh": "比亞迪電子",
+      "basis_zh": "中國 EMS／ODM 對手",
+      "basis_en": "China EMS / ODM rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3296.HK",
+      "name_en": "Huaqin",
+      "name_zh": "華勤技術",
+      "basis_zh": "中國 ODM／EMS 對手",
+      "basis_en": "China ODM / EMS rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "4938.TW",
+      "name_en": "Pegatron",
+      "name_zh": "和碩",
+      "basis_zh": "台灣 EMS／ODM 對手",
+      "basis_en": "Taiwan EMS / ODM rival",
+      "exchange": "TWSE",
+      "listedInApp": false
+    },
+    {
+      "ticker": "002475.SZ",
+      "name_en": "Luxshare",
+      "name_zh": "立訊精密",
+      "basis_zh": "中國電子製造對手",
+      "basis_en": "China electronics manufacturing rival",
+      "exchange": "SZSE",
+      "listedInApp": false
+    }
+  ]
+}
