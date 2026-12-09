@@ -119,6 +119,16 @@ BATCH5C_REIT_LANDLORD_HUBS: list[str] = [
     "0778.HK",
 ]
 
+# Batch 5d — innovative biotech / biologics (CXO / distributors 另批).
+BATCH5D_BIOTECH_HUBS: list[str] = [
+    "6160.HK",
+    "1801.HK",
+    "9926.HK",
+    "9995.HK",
+    "9688.HK",
+    "1530.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -128,7 +138,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -285,6 +295,30 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
 "0778.HK": {
         "description_zh": "工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資。",
         "description_en": "Contractors → building energy → proptech/IoT → brand/F&B tenants → bank financing.",
+    },
+"1530.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"9688.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"9995.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"9926.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"1801.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
+    },
+"6160.HK": {
+        "description_zh": "外部 CDMO／工具 → 生物製程產能 → 臨床 CRO → 醫藥批發 → 保險支付方；同業創新藥企只列對手。",
+        "description_en": "External CDMO/tools → biologics capacity → clinical CRO → wholesale → insurance payers; peer innovators on rival arc.",
     },
 "2778.HK": {
         "description_zh": "寫字樓為主組合：工程總包 → 樓宇能源 → 物業數位／IoT → 品牌／餐飲租戶 → 銀行融資；對手為辦公／綜合業主（非零售 REIT 弧）；發起人附屬不上階段。",

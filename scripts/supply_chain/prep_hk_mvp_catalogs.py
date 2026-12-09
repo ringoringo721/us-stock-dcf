@@ -221,6 +221,26 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0003.HK": {"name_en": "HKCG", "name_zh": "香港中華煤氣", "exchange": "HKEX"},
     "6862.HK": {"name_en": "Haidilao", "name_zh": "海底撈", "exchange": "HKEX"},
 
+    # Batch 5d — innovative biotech hubs + CDMO/CRO/wholesale peers
+    "6160.HK": {"name_en": "BeOne Medicines", "name_zh": "百濟神州", "exchange": "HKEX"},
+    "1801.HK": {"name_en": "Innovent", "name_zh": "信達生物", "exchange": "HKEX"},
+    "9926.HK": {"name_en": "Akeso", "name_zh": "康方生物", "exchange": "HKEX"},
+    "9995.HK": {"name_en": "RemeGen", "name_zh": "榮昌生物", "exchange": "HKEX"},
+    "9688.HK": {"name_en": "Zai Lab", "name_zh": "再鼎醫藥", "exchange": "HKEX"},
+    "1530.HK": {"name_en": "3SBio", "name_zh": "三生製藥", "exchange": "HKEX"},
+    "2269.HK": {"name_en": "WuXi Biologics", "name_zh": "藥明生物", "exchange": "HKEX"},
+    "2359.HK": {"name_en": "WuXi AppTec", "name_zh": "藥明康德", "exchange": "HKEX"},
+    "1548.HK": {"name_en": "Genscript", "name_zh": "金斯瑞", "exchange": "HKEX"},
+    "2228.HK": {"name_en": "XtalPi", "name_zh": "晶泰控股", "exchange": "HKEX"},
+    "2268.HK": {"name_en": "WuXi XDC", "name_zh": "藥明合聯", "exchange": "HKEX"},
+    "6821.HK": {"name_en": "Asymchem", "name_zh": "凱萊英", "exchange": "HKEX"},
+    "3759.HK": {"name_en": "Pharmaron", "name_zh": "康龍化成", "exchange": "HKEX"},
+    "3347.HK": {"name_en": "Tigermed", "name_zh": "泰格醫藥", "exchange": "HKEX"},
+    "6127.HK": {"name_en": "Joinn", "name_zh": "昭衍新藥", "exchange": "HKEX"},
+    "1099.HK": {"name_en": "Sinopharm", "name_zh": "國藥控股", "exchange": "HKEX"},
+    "2607.HK": {"name_en": "SPH", "name_zh": "上海醫藥", "exchange": "HKEX"},
+    "3320.HK": {"name_en": "CR Pharma", "name_zh": "華潤醫藥", "exchange": "HKEX"},
+
 }
 
 # Default players for china-local-life-v1
@@ -628,6 +648,44 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0101.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
         ["1972.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
         ["0014.HK", "香港辦公／綜合業主對手", "Hong Kong office / mixed landlord rival"],
+    ],
+
+    # Batch 5d — innovative biotech peers (not CDMO / distributors)
+    "6160.HK": [
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9688.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "1801.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1530.HK", "中國生物製藥對手", "China biopharma rival"],
+    ],
+    "9926.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9688.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "9995.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1530.HK", "中國生物製藥對手", "China biopharma rival"],
+    ],
+    "9688.HK": [
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+    ],
+    "1530.HK": [
+        ["1801.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["6160.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9995.HK", "中國創新生技對手", "China innovative biotech rival"],
+        ["9926.HK", "中國創新生技對手", "China innovative biotech rival"],
     ],
 
 }
@@ -1125,6 +1183,51 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "proptech": ["0700.HK", "3888.HK", "1810.HK"],
         "tenants": ["2020.HK", "9987.HK", "6862.HK"],
         "capital": ["0005.HK", "2388.HK", "1398.HK"],
+    },
+
+    # Batch 5d — innovative biotech (external CDMO/CRO/wholesale/payers; no cross-stage dups)
+    # api = manufacturing CDMO only (XDC/Asymchem/WuXi Bio); Pharmaron 3759 is CRO → clinical.
+    "6160.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "1801.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9926.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9995.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "9688.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
+    },
+    "1530.HK": {
+        "tools-cdmo": ["2359.HK", "1548.HK", "2228.HK"],
+        "api": ["2268.HK", "6821.HK", "2269.HK"],
+        "clinical": ["3347.HK", "6127.HK", "3759.HK"],
+        "wholesale": ["1099.HK", "2607.HK", "3320.HK"],
+        "payers": ["2318.HK", "1299.HK", "1339.HK"],
     },
 
 }

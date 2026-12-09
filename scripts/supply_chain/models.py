@@ -6128,6 +6128,13 @@ TICKER_MODEL: dict[str, str] = {
     "0101.HK": "reit-v1",
     "2778.HK": "reit-v1",
     "0778.HK": "reit-v1",
+    # HK SC Batch 5d — innovative biotech / biologics
+    "6160.HK": "pharma-v1",
+    "1801.HK": "pharma-v1",
+    "9926.HK": "pharma-v1",
+    "9995.HK": "pharma-v1",
+    "9688.HK": "pharma-v1",
+    "1530.HK": "pharma-v1",
     "ATAT": "china-hotel-v1",
     "BROS": "restaurant-chain-v1",
     "CAVA": "restaurant-chain-v1",
