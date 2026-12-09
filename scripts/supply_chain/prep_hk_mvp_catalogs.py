@@ -63,6 +63,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0981.HK": {"name_en": "SMIC", "name_zh": "中芯國際", "exchange": "HKEX"},
     "1347.HK": {"name_en": "Hua Hong", "name_zh": "華虹半導體", "exchange": "HKEX"},
     "0522.HK": {"name_en": "ASMPT", "name_zh": "ASMPT", "exchange": "HKEX"},
+    "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
     "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
     "0148.HK": {"name_en": "Kingboard Holdings", "name_zh": "建滔集團", "exchange": "HKEX"},
     "0189.HK": {"name_en": "Dongyue Group", "name_zh": "東岳集團", "exchange": "HKEX"},
@@ -178,7 +180,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
     "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    # Batch 4 — insurance / telecom hubs + HK mobile peer
     "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
+    "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
+    "0315.HK": {"name_en": "SmarTone", "name_zh": "數碼通", "exchange": "HKEX"},
+    "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
+    # Meituan fleet — two-wheel OEM / e-bike batteries / charging gear (not car OEM or city-gas).
+    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
+    "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
+    "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
 }
 
 # Default players for china-local-life-v1
@@ -399,6 +409,60 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1024.HK", "短影音／音樂娛樂對手", "Short-video / music entertainment rival"],
         ["9626.HK", "影音／音樂娛樂對手", "Video / music entertainment rival"],
         ["SPOT", "全球音樂串流對手", "Global music streaming rival"],
+    ],
+    # Batch 4 — insurance / telecom
+    "2628.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "2601.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["1339.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "1339.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+    ],
+    "2378.HK": [
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["0966.HK", "中國保險集團對手", "China insurance group rival"],
+    ],
+    "0966.HK": [
+        ["2318.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["2628.HK", "中國壽險對手", "China life insurance rival"],
+        ["2601.HK", "中國綜合保險對手", "China multi-line insurance rival"],
+        ["1299.HK", "亞洲壽險對手", "Asia life insurance rival"],
+    ],
+    "0728.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
+        # Prefer HKT operating telco as the single HK rival — not PCCW parent (group).
+        ["6823.HK", "香港電信對手", "Hong Kong telecom rival"],
+    ],
+    "0762.HK": [
+        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
+        # Same HK rival as 0728 — do not split PCCW/HKT group across hubs.
+        ["6823.HK", "香港電信對手", "Hong Kong telecom rival"],
+    ],
+    # HKT / PCCW: HK-market rivals only. Never list each other (PCCW controls HKT).
+    "6823.HK": [
+        ["0941.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0315.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0728.HK", "中國電信對手", "China telecom rival"],
+    ],
+    "0008.HK": [
+        ["0941.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0315.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0728.HK", "中國電信對手", "China telecom rival"],
     ],
     # Batch 2 — energy mega / coal / OFS
     "0857.HK": [
@@ -690,6 +754,69 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "distribution": ["0941.HK", "0762.HK", "1810.HK"],
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "advertisers": ["2020.HK", "2331.HK", "2319.HK"],
+    },
+    # Batch 4 — insurance (align 2318/1299 scrub)
+    "2628.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "2601.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "1339.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "2378.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["0005.HK", "1398.HK", "0388.HK"],
+        "distribution": ["0005.HK", "2388.HK", "2888.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    "0966.HK": {
+        "reinsurance": ["1508.HK"],
+        "data": ["6030.HK", "0700.HK", "3888.HK"],
+        "investments": ["1398.HK", "0939.HK", "0388.HK"],
+        "distribution": ["1398.HK", "0939.HK", "3988.HK"],
+        "claims": ["1093.HK", "1177.HK"],
+    },
+    # Batch 4 — telecom (align 0941 Batch0 devices scrub)
+    "0728.HK": {        # Optical / RAN / antenna — YOFC fiber, not ASMPT semiconductor assembly gear.
+        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        # Keep devices pinned to HK OEMs — do not fall through to telecom-v1 AAPL/Samsung/SONY.
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "0762.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "6823.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
+    },
+    "0008.HK": {        "equipment": ["0763.HK", "2342.HK", "6869.HK"],
+        "towers": ["0788.HK", "2342.HK", "0763.HK"],
+        "devices": ["1810.HK", "0992.HK", "1070.HK"],
+        "content": ["0700.HK", "0772.HK", "1698.HK"],
+        "customers": ["9988.HK", "3888.HK", "1398.HK"],
     },
     # Batch 2 — PetroChina IOC / coal / COSL
     "0857.HK": {

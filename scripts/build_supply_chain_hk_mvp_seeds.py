@@ -80,6 +80,18 @@ BATCH3_INTERNET_HUBS: list[str] = [
     "1698.HK",
 ]
 
+BATCH4_INS_TELECOM_HUBS: list[str] = [
+    "2628.HK",
+    "2601.HK",
+    "1339.HK",
+    "2378.HK",
+    "0966.HK",
+    "0728.HK",
+    "0762.HK",
+    "6823.HK",
+    "0008.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -89,7 +101,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -129,6 +141,14 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Bank/clearing/internet-insurance rails — exchanges are not e-commerce pay.",
         },
     },
+    "3690.HK": {
+        "fleet": {
+            "label_zh": "兩輪車隊／換電電池／充電網",
+            "label_en": "Two-wheel fleet / swap batteries / charging network",
+            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
+            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
+        },
+    },
     "9618.HK": {
         # Curated JD copy — bank rails + external warehouse/port/liner (not card networks /
         # warehouse automation). JD Logistics 2618 stays off stages and rival arc.
@@ -152,7 +172,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
         },
     },
     "0883.HK": {
-        # Marine logistics stand-in — not affiliate OFS as fake E&P.
         "upstream": {
             "label_zh": "原油海運／外輸物流",
             "label_en": "Crude marine / export logistics",
@@ -186,14 +205,6 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "Key materials / metals & glass",
             "summary_zh": "礦產、玻璃與鋁等真材料（晶圓代工改放零組件段）。",
             "summary_en": "Minerals, glass, and aluminum — foundries sit in components.",
-        },
-    },
-    "3690.HK": {
-        "fleet": {
-            "label_zh": "兩輪車隊／換電電池／充電網",
-            "label_en": "Two-wheel fleet / swap batteries / charging network",
-            "summary_zh": "電動兩輪車隊 OEM、換電／動力電池與充電設備／網絡（非乘用車 OEM、非城市燃氣）。",
-            "summary_en": "E-two-wheel fleet OEMs, swap/traction batteries, and charging gear/network — not passenger-car OEMs or city-gas utilities.",
         },
     },
     "2883.HK": {

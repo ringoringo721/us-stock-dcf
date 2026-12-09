@@ -975,7 +975,7 @@
     "exchange": "NYSE"
   },
   "SLB": {
-    "name_en": "Schlumberger",
+    "name_en": "SLB",
     "name_zh": "斯倫貝謝",
     "exchange": "NYSE"
   },
@@ -8639,6 +8639,16 @@
   "6823.HK": {
     "name_en": "HKT",
     "name_zh": "香港電訊",
+    "exchange": "HKEX"
+  },
+  "0008.HK": {
+    "name_en": "PCCW",
+    "name_zh": "電訊盈科",
+    "exchange": "HKEX"
+  },
+  "0315.HK": {
+    "name_en": "SmarTone",
+    "name_zh": "數碼通",
     "exchange": "HKEX"
   }
 }

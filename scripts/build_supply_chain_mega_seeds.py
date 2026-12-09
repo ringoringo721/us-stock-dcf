@@ -177,6 +177,7 @@ def strip_hkex_board_suffix(name_zh: str) -> str:
 
 # Known wrong / legal-dump name_zh corrections (ticker → curated 繁中 or brand).
 NAME_ZH_FIXES = {
+    "1339.HK": "中國人保",  # short brand — not 中國人民保險集團
     "9626.HK": "嗶哩嗶哩",  # never universe 嗶哩嗶哩－Ｗ
     "1698.HK": "騰訊音樂",  # never universe 騰訊音樂－ＳＷ
     "IBM": "IBM",  # Latin brand; never “International Business Machines”
@@ -210,7 +211,7 @@ NAME_ZH_FIXES = {
     "MTD": "Mettler-Toledo",  # never “Mettler-Toledo International”
     "WST": "西氏醫藥",  # West Pharmaceutical — never ticker-as-zh
     "QGEN": "凱傑",
-    "6823.HK": "香港電訊",  # never universe fullwidth SS suffix
+    "6823.HK": "香港電訊",  # never universe “香港電訊－ＳＳ” fullwidth SS suffix
 }
 
 
