@@ -23,8 +23,8 @@
     "id": "china-optical-comms-v1",
     "label_zh": "中國光通訊／光學／通訊設備價值鏈",
     "label_en": "China optical / communications equipment value chain",
-    "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖材料只列對手。",
-    "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber materials on rival arc."
+    "description_zh": "能源／化工材料 → 拉絲／成纜／塗覆設備 → 光模組夥伴 → 電信／設備客戶 → 物流；同業光纖只列對手。",
+    "description_en": "Energy/chem materials → fiber drawing/cabling/coating equipment → optical-module partners → carrier/equipment customers → logistics; peer fiber makers on rival arc."
   },
   "stages": [
     {
@@ -64,37 +64,35 @@
     {
       "id": "chips",
       "order": 2,
-      "label_zh": "晶片／光電元件",
-      "label_en": "Chips / opto devices",
-      "summary_zh": "光電與邏輯／類比晶片供應。",
-      "summary_en": "Opto and logic/analog chip supply.",
+      "label_zh": "拉絲／成纜／塗覆設備",
+      "label_en": "Fiber drawing / cabling / coating equipment",
+      "summary_zh": "光纖拉絲、成纜與塗覆產線設備（非光纖同業）。",
+      "summary_en": "Fiber drawing, cabling, and coating line equipment — not peer fiber makers.",
       "players": [
-        {
-          "ticker": "5803.T",
-          "name_en": "Fujikura",
-          "name_zh": "藤倉",
-          "role_zh": "藤倉：晶片／光電元件代表性玩家",
-          "role_en": "Fujikura: representative player in Chips / opto devices",
-          "exchange": "TSE",
-          "listedInApp": false
-        },
-        {
-          "ticker": "5801.T",
-          "name_en": "Furukawa Electric",
-          "name_zh": "古河電工",
-          "role_zh": "古河電工：晶片／光電元件代表性玩家",
-          "role_en": "Furukawa Electric: representative player in Chips / opto devices",
-          "exchange": "TSE",
-          "listedInApp": false
-        },
         {
           "ticker": "002008.SZ",
           "name_en": "Han's Laser",
           "name_zh": "大族激光",
-          "role_zh": "大族激光：晶片／光電元件代表性玩家",
-          "role_en": "Han's Laser: representative player in Chips / opto devices",
+          "role_zh": "大族激光：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Han's Laser: representative player in Fiber drawing / cabling / coating equipment",
           "exchange": "SZSE",
           "listedInApp": false
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Fiber drawing / cabling / coating equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2727.HK",
+          "name_en": "Shanghai Electric",
+          "name_zh": "上海電氣",
+          "role_zh": "上海電氣：拉絲／成纜／塗覆設備代表性玩家",
+          "role_en": "Shanghai Electric: representative player in Fiber drawing / cabling / coating equipment",
+          "exchange": "HKEX"
         }
       ]
     },
@@ -203,6 +201,15 @@
   ],
   "competitors": [
     {
+      "ticker": "600487.SS",
+      "name_en": "Hengtong Optic-Electric",
+      "name_zh": "亨通光電",
+      "basis_zh": "中國光纖對手",
+      "basis_en": "China optical-fiber rival",
+      "exchange": "SSE",
+      "listedInApp": false
+    },
+    {
       "ticker": "GLW",
       "name_en": "Corning",
       "name_zh": "康寧",
@@ -211,28 +218,22 @@
       "exchange": "NYSE"
     },
     {
-      "ticker": "1888.HK",
-      "name_en": "Kingboard Laminates",
-      "name_zh": "建滔積層板",
-      "basis_zh": "覆銅板／電子材料對手",
-      "basis_en": "CCL / electronic-materials rival",
-      "exchange": "HKEX"
+      "ticker": "5803.T",
+      "name_en": "Fujikura",
+      "name_zh": "藤倉",
+      "basis_zh": "日本光纖對手",
+      "basis_en": "Japan optical-fiber rival",
+      "exchange": "TSE",
+      "listedInApp": false
     },
     {
-      "ticker": "0868.HK",
-      "name_en": "Xinyi Glass",
-      "name_zh": "信義玻璃",
-      "basis_zh": "玻璃基板材料對手",
-      "basis_en": "Glass-substrate materials rival",
-      "exchange": "HKEX"
-    },
-    {
-      "ticker": "3800.HK",
-      "name_en": "GCL Technology",
-      "name_zh": "協鑫科技",
-      "basis_zh": "特種材料對手",
-      "basis_en": "Specialty-materials rival",
-      "exchange": "HKEX"
+      "ticker": "5801.T",
+      "name_en": "Furukawa Electric",
+      "name_zh": "古河電工",
+      "basis_zh": "日本光纖／電纜對手",
+      "basis_en": "Japan optical-fiber / cable rival",
+      "exchange": "TSE",
+      "listedInApp": false
     }
   ]
 }
