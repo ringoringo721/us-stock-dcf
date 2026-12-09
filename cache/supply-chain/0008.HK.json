@@ -203,24 +203,24 @@
       "ticker": "0941.HK",
       "name_en": "China Mobile",
       "name_zh": "中國移動",
-      "basis_zh": "中國移動通信對手",
-      "basis_en": "China wireless telecom rival",
+      "basis_zh": "香港流動電信對手",
+      "basis_en": "Hong Kong mobile telecom rival",
       "exchange": "HKEX"
     },
     {
-      "ticker": "0762.HK",
-      "name_en": "China Unicom",
-      "name_zh": "中國聯通",
-      "basis_zh": "中國移動通信對手",
-      "basis_en": "China wireless telecom rival",
+      "ticker": "0315.HK",
+      "name_en": "SmarTone",
+      "name_zh": "數碼通",
+      "basis_zh": "香港流動電信對手",
+      "basis_en": "Hong Kong mobile telecom rival",
       "exchange": "HKEX"
     },
     {
       "ticker": "0728.HK",
       "name_en": "China Telecom",
       "name_zh": "中國電信",
-      "basis_zh": "中國移動通信對手",
-      "basis_en": "China wireless telecom rival",
+      "basis_zh": "中國電信對手",
+      "basis_en": "China telecom rival",
       "exchange": "HKEX"
     }
   ]

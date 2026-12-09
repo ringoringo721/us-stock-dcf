@@ -180,10 +180,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "SPOT": {"name_en": "Spotify", "name_zh": "Spotify", "exchange": "NYSE"},
     "1070.HK": {"name_en": "TCL Electronics", "name_zh": "TCL電子", "exchange": "HKEX"},
     "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
-    "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
-    # Batch 4 — insurance / telecom hubs + device peer
+    # Batch 4 — insurance / telecom hubs + HK mobile peer
     "6823.HK": {"name_en": "HKT", "name_zh": "香港電訊", "exchange": "HKEX"},
     "0008.HK": {"name_en": "PCCW", "name_zh": "電訊盈科", "exchange": "HKEX"},
+    "0315.HK": {"name_en": "SmarTone", "name_zh": "數碼通", "exchange": "HKEX"},
     "6869.HK": {"name_en": "YOFC", "name_zh": "長飛光纖", "exchange": "HKEX"},
     # Meituan fleet — two-wheel OEM / e-bike batteries / charging gear (not car OEM or city-gas).
     "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
@@ -444,22 +444,25 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "0728.HK": [
         ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
         ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
+        # Prefer HKT operating telco as the single HK rival — not PCCW parent (group).
         ["6823.HK", "香港電信對手", "Hong Kong telecom rival"],
     ],
     "0762.HK": [
         ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
         ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
-        ["0008.HK", "香港電信對手", "Hong Kong telecom rival"],
+        # Same HK rival as 0728 — do not split PCCW/HKT group across hubs.
+        ["6823.HK", "香港電信對手", "Hong Kong telecom rival"],
     ],
+    # HKT / PCCW: HK-market rivals only. Never list each other (PCCW controls HKT).
     "6823.HK": [
-        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
-        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
-        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0941.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0315.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0728.HK", "中國電信對手", "China telecom rival"],
     ],
     "0008.HK": [
-        ["0941.HK", "中國移動通信對手", "China wireless telecom rival"],
-        ["0762.HK", "中國移動通信對手", "China wireless telecom rival"],
-        ["0728.HK", "中國移動通信對手", "China wireless telecom rival"],
+        ["0941.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0315.HK", "香港流動電信對手", "Hong Kong mobile telecom rival"],
+        ["0728.HK", "中國電信對手", "China telecom rival"],
     ],
     # Batch 2 — energy mega / coal / OFS
     "0857.HK": [
