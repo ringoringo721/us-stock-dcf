@@ -8344,18 +8344,18 @@
     "exchange": "HKEX"
   },
   "6936.HK": {
-    "name_en": "SF Holdings",
+    "name_en": "SF Holding",
     "name_zh": "順豐控股",
     "exchange": "HKEX"
   },
   "0598.HK": {
     "name_en": "Sinotrans",
-    "name_zh": "中國外運",
+    "name_zh": "中外運",
     "exchange": "HKEX"
   },
   "0152.HK": {
     "name_en": "Shenzhen International",
-    "name_zh": "深國際",
+    "name_zh": "深圳國際",
     "exchange": "HKEX"
   },
   "IGT": {
@@ -8636,6 +8636,21 @@
     "name_zh": "長飛光纖",
     "exchange": "HKEX"
   },
+  "6823.HK": {
+    "name_en": "HKT",
+    "name_zh": "香港電訊",
+    "exchange": "HKEX"
+  },
+  "0008.HK": {
+    "name_en": "PCCW",
+    "name_zh": "電訊盈科",
+    "exchange": "HKEX"
+  },
+  "0315.HK": {
+    "name_en": "SmarTone",
+    "name_zh": "數碼通",
+    "exchange": "HKEX"
+  },
   "0016.HK": {
     "name_en": "SHKP",
     "name_zh": "新鴻基地產",
@@ -8669,11 +8684,6 @@
   "2009.HK": {
     "name_en": "BBMG",
     "name_zh": "金隅集團",
-    "exchange": "HKEX"
-  },
-  "6823.HK": {
-    "name_en": "HKT",
-    "name_zh": "香港電訊",
     "exchange": "HKEX"
   }
 }

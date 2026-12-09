@@ -1275,54 +1275,6 @@ MODELS: dict[str, dict] = {
             },
         ],
     },
-    "china-property-dev-v1": {
-        "label_zh": "中國／港房地產開發價值鏈",
-        "label_en": "China / HK property development value chain",
-        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶。同業開發商只列對手；物管附屬不上階段。",
-        "description_en": "Building materials → contractors → bank financing → sales/marketing reach → retail tenants. Peer developers stay rivals; affiliate property managers stay off stages.",
-        "stages": [
-            {
-                "id": "materials",
-                "order": 1,
-                "label_zh": "水泥／金屬建材",
-                "label_en": "Cement / metals building materials",
-                "summary_zh": "水泥、鋁材與建材供應。",
-                "summary_en": "Cement, aluminum, and building-materials supply.",
-            },
-            {
-                "id": "contractors",
-                "order": 2,
-                "label_zh": "工程／總包",
-                "label_en": "Engineering / general contractors",
-                "summary_zh": "基建與建築總包工程夥伴。",
-                "summary_en": "Infra and building general-contractor partners.",
-            },
-            {
-                "id": "financing",
-                "order": 3,
-                "label_zh": "銀行融資",
-                "label_en": "Bank financing",
-                "summary_zh": "開發貸與按揭相關銀行融資軌道。",
-                "summary_en": "Development-loan and mortgage-related bank financing rails.",
-            },
-            {
-                "id": "sales",
-                "order": 4,
-                "label_zh": "銷售／行銷到達",
-                "label_en": "Sales / marketing reach",
-                "summary_zh": "外部交易平台與數位行銷到達（非自有銷售團隊）。",
-                "summary_en": "External transaction platforms and digital marketing reach — not own sales teams.",
-            },
-            {
-                "id": "tenants",
-                "order": 5,
-                "label_zh": "零售／商場租戶",
-                "label_en": "Retail / mall tenants",
-                "summary_zh": "商場與街鋪的品牌／餐飲租戶需求方。",
-                "summary_en": "Brand and F&B tenants for malls/street retail.",
-            },
-        ],
-    },
     "industrials-v1": {
         "label_zh": "工業製造價值鏈",
         "label_en": "Industrial manufacturing value chain",
@@ -5924,6 +5876,55 @@ MODELS: dict[str, dict] = {
             {"id": "distribution", "order": 5, "label_zh": "有線／網台分銷", "label_en": "MVPD / network distribution", "summary_zh": "有線分銷與網台聯播夥伴。", "summary_en": "MVPD distribution and network-affiliation partners."},
         ],
     },
+    "china-property-dev-v1": {
+        "label_zh": "中國／港房地產開發價值鏈",
+        "label_en": "China / HK property development value chain",
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶。同業開發商只列對手；物管附屬不上階段。",
+        "description_en": "Building materials → contractors → bank financing → sales/marketing reach → retail tenants. Peer developers stay rivals; affiliate property managers stay off stages.",
+        "stages": [
+            {
+                "id": "materials",
+                "order": 1,
+                "label_zh": "水泥／金屬建材",
+                "label_en": "Cement / metals building materials",
+                "summary_zh": "水泥、鋁材與建材供應。",
+                "summary_en": "Cement, aluminum, and building-materials supply.",
+            },
+            {
+                "id": "contractors",
+                "order": 2,
+                "label_zh": "工程／總包",
+                "label_en": "Engineering / general contractors",
+                "summary_zh": "基建與建築總包工程夥伴。",
+                "summary_en": "Infra and building general-contractor partners.",
+            },
+            {
+                "id": "financing",
+                "order": 3,
+                "label_zh": "銀行融資",
+                "label_en": "Bank financing",
+                "summary_zh": "開發貸與按揭相關銀行融資軌道。",
+                "summary_en": "Development-loan and mortgage-related bank financing rails.",
+            },
+            {
+                "id": "sales",
+                "order": 4,
+                "label_zh": "銷售／行銷到達",
+                "label_en": "Sales / marketing reach",
+                "summary_zh": "外部交易平台與數位行銷到達（非自有銷售團隊）。",
+                "summary_en": "External transaction platforms and digital marketing reach — not own sales teams.",
+            },
+            {
+                "id": "tenants",
+                "order": 5,
+                "label_zh": "零售／商場租戶",
+                "label_en": "Retail / mall tenants",
+                "summary_zh": "商場與街鋪的品牌／餐飲租戶需求方。",
+                "summary_en": "Brand and F&B tenants for malls/street retail.",
+            },
+        ],
+    },
+
 }
 
 
@@ -6072,6 +6073,13 @@ INDUSTRY_MODEL: dict[tuple[str, str], str] = {
 
 # Ticker-level model overrides (semiconductor subtypes, special cases)
 TICKER_MODEL: dict[str, str] = {
+    "0083.HK": "china-property-dev-v1",
+    "0012.HK": "china-property-dev-v1",
+    "0688.HK": "china-property-dev-v1",
+    "1972.HK": "china-property-dev-v1",
+    "1113.HK": "china-property-dev-v1",
+    "1109.HK": "china-property-dev-v1",
+    "0016.HK": "china-property-dev-v1",
     "GPC": "us-auto-parts-distribution-v1",  # NAPA aftermarket distribution — not industrials pad
     "MOD": "us-thermal-management-v1",  # Modine thermal — not HVAC stage peer-as-hub
     "MAIR": "hvac-equip-v1",  # Madison Air / HVAC — not industrials pad
@@ -6464,6 +6472,14 @@ TICKER_MODEL: dict[str, str] = {
     "0700.HK": "china-platform-builder-v1",
     "9988.HK": "ecommerce-retail-v1",
     "3690.HK": "china-local-life-v1",
+    # HK SC Batch 3 — internet / ecommerce / games peers
+    "9618.HK": "ecommerce-retail-v1",
+    "9888.HK": "china-platform-builder-v1",
+    "9999.HK": "china-games-operator-v1",
+    "1024.HK": "china-video-community-v1",
+    "9626.HK": "china-video-community-v1",
+    "0772.HK": "china-platform-builder-v1",
+    "1698.HK": "china-music-platform-v1",
     "1810.HK": "hardware-value-chain-v1",
     "1211.HK": "auto-oem-v1",
     "0941.HK": "telecom-v1",
@@ -6491,14 +6507,16 @@ TICKER_MODEL: dict[str, str] = {
     "1171.HK": "china-coal-v1",
     "1898.HK": "china-coal-v1",
     "2883.HK": "oilfield-services-v1",
-    # HK SC Batch 5a — mega property developers
-    "0016.HK": "china-property-dev-v1",
-    "1109.HK": "china-property-dev-v1",
-    "1113.HK": "china-property-dev-v1",
-    "1972.HK": "china-property-dev-v1",
-    "0688.HK": "china-property-dev-v1",
-    "0012.HK": "china-property-dev-v1",
-    "0083.HK": "china-property-dev-v1",
+    # HK SC Batch 4 — insurance / telecom missing seeds
+    "2628.HK": "insurance-v1",
+    "2601.HK": "insurance-v1",
+    "1339.HK": "insurance-v1",
+    "2378.HK": "insurance-v1",
+    "0966.HK": "insurance-v1",
+    "0728.HK": "telecom-v1",
+    "0762.HK": "telecom-v1",
+    "6823.HK": "telecom-v1",
+    "0008.HK": "telecom-v1",
     "ATAT": "china-hotel-v1",
     "BROS": "restaurant-chain-v1",
     "CAVA": "restaurant-chain-v1",
