@@ -23,8 +23,8 @@
     "id": "china-port-operator-v1",
     "label_zh": "中國港口營運價值鏈",
     "label_en": "China port operator value chain",
-    "description_zh": "碼頭設備／港口工程 → 航運客戶 → 內陸物流銜接 → 港口能源鄰近 → 貨主／出貨需求。同業港口營運商只列對手。",
-    "description_en": "Terminal equipment / port engineering → carrier customers → inland logistics → port energy adjacency → shipper demand. Peer port operators on rival arc only."
+    "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路內陸銜接 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
+    "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail hinterland → power offtakers → coal shippers; peer ports on rival arc only."
   },
   "stages": [
     {
@@ -65,33 +65,33 @@
     {
       "id": "carriers",
       "order": 2,
-      "label_zh": "航運客戶",
-      "label_en": "Carrier customers",
-      "summary_zh": "付碼頭費的集裝箱船東客戶（非港口對手）。",
-      "summary_en": "Container liners that pay terminal fees — not port rivals.",
+      "label_zh": "乾散／能源海運客戶",
+      "label_en": "Dry-bulk / energy marine customers",
+      "summary_zh": "付碼頭費的乾散與能源海運客戶（非集裝箱船東）。",
+      "summary_en": "Dry-bulk and energy marine customers paying terminal fees — not container liners.",
       "players": [
         {
-          "ticker": "1919.HK",
-          "name_en": "COSCO Shipping Holdings",
-          "name_zh": "中遠海控",
-          "role_zh": "中遠海控：航運客戶代表性玩家",
-          "role_en": "COSCO Shipping Holdings: representative player in Carrier customers",
+          "ticker": "2343.HK",
+          "name_en": "Pacific Basin",
+          "name_zh": "太平洋航運",
+          "role_zh": "太平洋航運：乾散／能源海運客戶代表性玩家",
+          "role_en": "Pacific Basin: representative player in Dry-bulk / energy marine customers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0316.HK",
-          "name_en": "OOIL",
-          "name_zh": "東方海外",
-          "role_zh": "東方海外：航運客戶代表性玩家",
-          "role_en": "OOIL: representative player in Carrier customers",
+          "ticker": "1138.HK",
+          "name_en": "COSCO Shipping Energy",
+          "name_zh": "中遠海能",
+          "role_zh": "中遠海能：乾散／能源海運客戶代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in Dry-bulk / energy marine customers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1308.HK",
-          "name_en": "SITC",
-          "name_zh": "海豐國際",
-          "role_zh": "海豐國際：航運客戶代表性玩家",
-          "role_en": "SITC: representative player in Carrier customers",
+          "ticker": "2866.HK",
+          "name_en": "COSCO Shipping Development",
+          "name_zh": "中遠海發",
+          "role_zh": "中遠海發：乾散／能源海運客戶代表性玩家",
+          "role_en": "COSCO Shipping Development: representative player in Dry-bulk / energy marine customers",
           "exchange": "HKEX"
         }
       ]
@@ -99,33 +99,33 @@
     {
       "id": "inland-logistics",
       "order": 3,
-      "label_zh": "內陸物流銜接",
-      "label_en": "Inland logistics links",
-      "summary_zh": "港口後倉配／綜合物流銜接。",
-      "summary_en": "Hinterland warehouse and integrated logistics links.",
+      "label_zh": "鐵路／內陸物流銜接",
+      "label_en": "Rail / inland logistics links",
+      "summary_zh": "煤炭疏運鐵路與內陸貨運銜接。",
+      "summary_en": "Coal hinterland rail and inland freight links.",
       "players": [
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：鐵路／內陸物流銜接代表性玩家",
+          "role_en": "China Railway Group: representative player in Rail / inland logistics links",
+          "exchange": "HKEX"
+        },
         {
           "ticker": "0598.HK",
           "name_en": "Sinotrans",
           "name_zh": "中外運",
-          "role_zh": "中外運：內陸物流銜接代表性玩家",
-          "role_en": "Sinotrans: representative player in Inland logistics links",
-          "exchange": "HKEX"
-        },
-        {
-          "ticker": "6936.HK",
-          "name_en": "SF Holding",
-          "name_zh": "順豐控股",
-          "role_zh": "順豐控股：內陸物流銜接代表性玩家",
-          "role_en": "SF Holding: representative player in Inland logistics links",
+          "role_zh": "中外運：鐵路／內陸物流銜接代表性玩家",
+          "role_en": "Sinotrans: representative player in Rail / inland logistics links",
           "exchange": "HKEX"
         },
         {
           "ticker": "2618.HK",
           "name_en": "JD Logistics",
           "name_zh": "京東物流",
-          "role_zh": "京東物流：內陸物流銜接代表性玩家",
-          "role_en": "JD Logistics: representative player in Inland logistics links",
+          "role_zh": "京東物流：鐵路／內陸物流銜接代表性玩家",
+          "role_en": "JD Logistics: representative player in Rail / inland logistics links",
           "exchange": "HKEX"
         }
       ]
@@ -133,33 +133,33 @@
     {
       "id": "energy",
       "order": 4,
-      "label_zh": "港口能源鄰近",
-      "label_en": "Port energy adjacency",
-      "summary_zh": "船用燃料／燃氣等港口能源鄰近（非對手港口）。",
-      "summary_en": "Bunker and gas utilities adjacency at ports — not rival ports.",
+      "label_zh": "電力／能源客戶",
+      "label_en": "Power / energy offtakers",
+      "summary_zh": "燃煤發電等能源 offtaker（非電商貨主）。",
+      "summary_en": "Thermal power and energy offtakers — not e-comm shippers.",
       "players": [
         {
-          "ticker": "0386.HK",
-          "name_en": "Sinopec",
-          "name_zh": "中石化",
-          "role_zh": "中石化：港口能源鄰近代表性玩家",
-          "role_en": "Sinopec: representative player in Port energy adjacency",
+          "ticker": "0836.HK",
+          "name_en": "CR Power",
+          "name_zh": "華潤電力",
+          "role_zh": "華潤電力：電力／能源客戶代表性玩家",
+          "role_en": "CR Power: representative player in Power / energy offtakers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0857.HK",
-          "name_en": "PetroChina",
-          "name_zh": "中國石油",
-          "role_zh": "中國石油：港口能源鄰近代表性玩家",
-          "role_en": "PetroChina: representative player in Port energy adjacency",
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：電力／能源客戶代表性玩家",
+          "role_en": "Huaneng Power: representative player in Power / energy offtakers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "2688.HK",
-          "name_en": "ENN Energy",
-          "name_zh": "新奧能源",
-          "role_zh": "新奧能源：港口能源鄰近代表性玩家",
-          "role_en": "ENN Energy: representative player in Port energy adjacency",
+          "ticker": "1816.HK",
+          "name_en": "CGN Power",
+          "name_zh": "中廣核電力",
+          "role_zh": "中廣核電力：電力／能源客戶代表性玩家",
+          "role_en": "CGN Power: representative player in Power / energy offtakers",
           "exchange": "HKEX"
         }
       ]
@@ -167,33 +167,33 @@
     {
       "id": "shippers",
       "order": 5,
-      "label_zh": "貨主／出貨需求",
-      "label_en": "Shipper demand",
-      "summary_zh": "電商／裝置等貨主吞吐量需求。",
-      "summary_en": "E-comm and device shipper throughput demand.",
+      "label_zh": "煤炭貨主",
+      "label_en": "Coal shippers",
+      "summary_zh": "煤炭生產與出運貨主。",
+      "summary_en": "Coal producers shipping through the port.",
       "players": [
         {
-          "ticker": "9988.HK",
-          "name_en": "Alibaba",
-          "name_zh": "阿里巴巴",
-          "role_zh": "阿里巴巴：貨主／出貨需求代表性玩家",
-          "role_en": "Alibaba: representative player in Shipper demand",
+          "ticker": "1088.HK",
+          "name_en": "China Shenhua",
+          "name_zh": "中國神華",
+          "role_zh": "中國神華：煤炭貨主代表性玩家",
+          "role_en": "China Shenhua: representative player in Coal shippers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "9618.HK",
-          "name_en": "JD.com",
-          "name_zh": "京東",
-          "role_zh": "京東：貨主／出貨需求代表性玩家",
-          "role_en": "JD.com: representative player in Shipper demand",
+          "ticker": "1171.HK",
+          "name_en": "Yankuang Energy",
+          "name_zh": "兗礦能源",
+          "role_zh": "兗礦能源：煤炭貨主代表性玩家",
+          "role_en": "Yankuang Energy: representative player in Coal shippers",
           "exchange": "HKEX"
         },
         {
-          "ticker": "1810.HK",
-          "name_en": "Xiaomi",
-          "name_zh": "小米",
-          "role_zh": "小米：貨主／出貨需求代表性玩家",
-          "role_en": "Xiaomi: representative player in Shipper demand",
+          "ticker": "1898.HK",
+          "name_en": "China Coal",
+          "name_zh": "中煤能源",
+          "role_zh": "中煤能源：煤炭貨主代表性玩家",
+          "role_en": "China Coal: representative player in Coal shippers",
           "exchange": "HKEX"
         }
       ]
@@ -209,9 +209,9 @@
       "exchange": "HKEX"
     },
     {
-      "ticker": "6198.HK",
-      "name_en": "Qingdao Port",
-      "name_zh": "青島港",
+      "ticker": "1199.HK",
+      "name_en": "COSCO Shipping Ports",
+      "name_zh": "中遠海運港口",
       "basis_zh": "中國港口營運對手",
       "basis_en": "China port operator rival",
       "exchange": "HKEX"

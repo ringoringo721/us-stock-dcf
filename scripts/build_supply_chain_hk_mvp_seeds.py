@@ -522,6 +522,33 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
         },
     },
+    # Batch 5l — Qinhuangdao coal / bulk port (not container e-comm pad).
+    "3369.HK": {
+        "carriers": {
+            "label_zh": "乾散／能源海運客戶",
+            "label_en": "Dry-bulk / energy marine customers",
+            "summary_zh": "付碼頭費的乾散與能源海運客戶（非集裝箱船東）。",
+            "summary_en": "Dry-bulk and energy marine customers paying terminal fees — not container liners.",
+        },
+        "inland-logistics": {
+            "label_zh": "鐵路／內陸物流銜接",
+            "label_en": "Rail / inland logistics links",
+            "summary_zh": "煤炭疏運鐵路與內陸貨運銜接。",
+            "summary_en": "Coal hinterland rail and inland freight links.",
+        },
+        "energy": {
+            "label_zh": "電力／能源客戶",
+            "label_en": "Power / energy offtakers",
+            "summary_zh": "燃煤發電等能源 offtaker（非電商貨主）。",
+            "summary_en": "Thermal power and energy offtakers — not e-comm shippers.",
+        },
+        "shippers": {
+            "label_zh": "煤炭貨主",
+            "label_en": "Coal shippers",
+            "summary_zh": "煤炭生產與出運貨主。",
+            "summary_en": "Coal producers shipping through the port.",
+        },
+    },
 
 }
 
@@ -774,6 +801,10 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "3369.HK": {
+        "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路內陸銜接 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
+        "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail hinterland → power offtakers → coal shippers; peer ports on rival arc only.",
     },
 
 }
