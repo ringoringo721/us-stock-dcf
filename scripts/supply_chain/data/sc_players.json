@@ -5774,5 +5774,32 @@
       "1398.HK",
       "0939.HK"
     ]
+  },
+  "china-optical-comms-v1": {
+    "materials": [
+      "6869.HK",
+      "0868.HK",
+      "GLW"
+    ],
+    "chips": [
+      "0981.HK",
+      "6809.HK",
+      "0501.HK"
+    ],
+    "modules": [
+      "0285.HK",
+      "2038.HK",
+      "0522.HK"
+    ],
+    "customers": [
+      "0941.HK",
+      "0762.HK",
+      "1810.HK"
+    ],
+    "logistics": [
+      "2057.HK",
+      "1519.HK",
+      "0316.HK"
+    ]
   }
 }

@@ -286,6 +286,26 @@ ENTITIES: dict[str, dict[str, str]] = {
     "ENTG": {"name_en": "Entegris", "name_zh": "Entegris", "exchange": "NASDAQ"},
     "4063.T": {"name_en": "Shin-Etsu Chemical", "name_zh": "信越化學", "exchange": "TSE"},
     "4091.T": {"name_en": "Nippon Sanso Holdings", "name_zh": "日本酸素控股", "exchange": "TSE"},
+
+    # Batch 5h — optical / communications peers
+    "3308.HK": {"name_en": "Zhongji Innolight", "name_zh": "中際旭創", "exchange": "HKEX"},
+    "6166.HK": {"name_en": "CIG", "name_zh": "劍橋科技", "exchange": "HKEX"},
+    "1879.HK": {"name_en": "Lightelligence", "name_zh": "曦智科技", "exchange": "HKEX"},
+    "1888.HK": {"name_en": "Kingboard Laminates", "name_zh": "建滔積層板", "exchange": "HKEX"},
+    "1415.HK": {"name_en": "Cowell", "name_zh": "高偉電子", "exchange": "HKEX"},
+    "0285.HK": {"name_en": "BYD Electronic", "name_zh": "比亞迪電子", "exchange": "HKEX"},
+    "5803.T": {"name_en": "Fujikura", "name_zh": "藤倉", "exchange": "TSE"},
+    "5801.T": {"name_en": "Furukawa Electric", "name_zh": "古河電工", "exchange": "TSE"},
+    "600487.SS": {"name_en": "Hengtong Optic-Electric", "name_zh": "亨通光電", "exchange": "SSE"},
+    "LIN": {"name_en": "Linde", "name_zh": "林德集團", "exchange": "NASDAQ"},
+    "APD": {"name_en": "Air Products", "name_zh": "空氣化工", "exchange": "NYSE"},
+    "002008.SZ": {"name_en": "Han's Laser", "name_zh": "大族激光", "exchange": "SZSE"},
+    "COHR": {"name_en": "Coherent", "name_zh": "相干光電", "exchange": "NYSE"},
+    "LITE": {"name_en": "Lumentum", "name_zh": "Lumentum", "exchange": "NASDAQ"},
+    "ERIC": {"name_en": "Ericsson", "name_zh": "Ericsson", "exchange": "NASDAQ"},
+    "NOK": {"name_en": "Nokia", "name_zh": "Nokia", "exchange": "NYSE"},
+    "CIEN": {"name_en": "Ciena", "name_zh": "Ciena", "exchange": "NYSE"},
+    "GLW": {"name_en": "Corning", "name_zh": "康寧", "exchange": "NYSE"},
 }
 
 # Default players for china-local-life-v1
@@ -849,6 +869,38 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["005930.KS", "CIS影像感測對手", "CIS image-sensor rival"],
         ["ON", "影像感測／模擬對手", "Image-sensor / analog rival"],
         ["STM", "影像感測／MCU對手", "Image-sensor / sensing rival"],
+    ],
+
+    # Batch 5h — optical / communications rivals
+    "3308.HK": [
+        ["6166.HK", "中國光模組對手", "China optical-module rival"],
+        ["1879.HK", "中國光電／光模組對手", "China opto / optical-module rival"],
+        ["COHR", "全球光電對手", "Global photonics rival"],
+        ["LITE", "全球光模組對手", "Global optical-module rival"],
+    ],
+    "0763.HK": [
+        ["2342.HK", "中國通訊設備對手", "China telecom-equipment rival"],
+        ["ERIC", "全球通訊設備對手", "Global telecom-equipment rival"],
+        ["NOK", "全球通訊設備對手", "Global telecom-equipment rival"],
+        ["CIEN", "光傳輸／電信設備對手", "Optical-transport / telecom-equipment rival"],
+    ],
+    "6869.HK": [
+        ["600487.SS", "中國光纖對手", "China optical-fiber rival"],
+        ["4063.T", "光棒／光纖產品對手", "Optical-preform / fiber product rival"],
+        ["GLW", "全球光纖對手", "Global optical-fiber rival"],
+        ["5803.T", "日本光纖對手", "Japan optical-fiber rival"],
+    ],
+    "2382.HK": [
+        ["1478.HK", "中國鏡頭模組對手", "China lens-module rival"],
+        ["2018.HK", "中國精密光學／聲學對手", "China precision optics / acoustics rival"],
+        ["1415.HK", "中國攝像頭模組對手", "China camera-module rival"],
+        ["0501.HK", "影像感測鄰近對手", "Imaging-sensor adjacent rival"],
+    ],
+    "2018.HK": [
+        ["2382.HK", "中國精密光學對手", "China precision-optics rival"],
+        ["1478.HK", "中國鏡頭模組對手", "China lens-module rival"],
+        ["1415.HK", "中國攝像頭模組對手", "China camera-module rival"],
+        ["0285.HK", "消費電子精密零件對手", "CE precision-parts rival"],
     ],
 }
 
@@ -1528,6 +1580,45 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "customers": ["1810.HK", "0992.HK", "1211.HK"],
         "channel": ["AVT", "ARW", "SNX"],
     },
+
+    # Batch 5h — optical / communications (fiber/glass materials — not Zijin Mining)
+    "3308.HK": {
+        "materials": ["6869.HK", "0868.HK", "GLW"],
+        "chips": ["0981.HK", "6809.HK", "0501.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["0941.HK", "0762.HK", "1810.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "0763.HK": {
+        "materials": ["6869.HK", "0868.HK", "GLW"],
+        "chips": ["0981.HK", "1347.HK", "6809.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["0941.HK", "0762.HK", "0728.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    # YOFC: energy/utilities + drawing specialty gases (He) / industrial gas majors.
+    # Fiber/preform product peers (Hengtong/Shin-Etsu/Corning/Fujikura) stay on rivals only.
+    "6869.HK": {
+        "materials": ["2688.HK", "0386.HK", "0002.HK"],
+        "chips": ["4091.T", "LIN", "APD"],
+        "modules": ["0285.HK", "2038.HK", "3308.HK"],
+        "customers": ["0941.HK", "0762.HK", "0763.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "2382.HK": {
+        "materials": ["6869.HK", "0868.HK", "GLW"],
+        "chips": ["0981.HK", "6809.HK", "1347.HK"],
+        "modules": ["0285.HK", "2038.HK", "0522.HK"],
+        "customers": ["1810.HK", "0992.HK", "1211.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
+    "2018.HK": {
+        "materials": ["6869.HK", "0868.HK", "GLW"],
+        "chips": ["0981.HK", "6809.HK", "0501.HK"],
+        "modules": ["2038.HK", "0522.HK", "2317.TW"],
+        "customers": ["1810.HK", "0941.HK", "1211.HK"],
+        "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+    },
 }
 
 
@@ -1572,6 +1663,15 @@ CHINA_CXO_PLAYERS: dict[str, list[str]] = {
     "funding": ["0005.HK", "1398.HK", "0939.HK"],
 }
 
+
+
+CHINA_OPTICAL_COMMS_PLAYERS: dict[str, list[str]] = {
+    "materials": ["6869.HK", "0868.HK", "GLW"],
+    "chips": ["0981.HK", "6809.HK", "0501.HK"],
+    "modules": ["0285.HK", "2038.HK", "0522.HK"],
+    "customers": ["0941.HK", "0762.HK", "1810.HK"],
+    "logistics": ["2057.HK", "1519.HK", "0316.HK"],
+}
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -1623,6 +1723,9 @@ def main() -> int:
     }
     players["china-cxo-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CXO_PLAYERS.items()
+    }
+    players["china-optical-comms-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_OPTICAL_COMMS_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

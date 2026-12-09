@@ -160,6 +160,16 @@ BATCH5G_SEMI_HUBS: list[str] = [
     "0501.HK",
 ]
 
+
+# Batch 5h — optical / communications equipment.
+BATCH5H_OPTICAL_HUBS: list[str] = [
+    "3308.HK",
+    "0763.HK",
+    "6869.HK",
+    "2382.HK",
+    "2018.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -169,7 +179,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -230,6 +240,20 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "label_en": "HBM / DRAM memory",
             "summary_zh": "高頻寬與 DRAM 記憶體供應（非封測代工）。",
             "summary_en": "HBM and DRAM memory suppliers — not OSAT packaging houses.",
+        },
+    },
+    "6869.HK": {
+        "chips": {
+            "label_zh": "拉絲特氣",
+            "label_en": "Drawing specialty gases",
+            "summary_zh": "光纖拉絲用氦氣／特氣供應商（區域與全球工業氣體商）；光棒／光纖產品同業只列對手。",
+            "summary_en": "Helium and specialty process gases for fiber drawing from regional/global industrial-gas majors — fiber/preform product peers stay on the rival arc.",
+        },
+        "materials": {
+            "label_zh": "能源／化工公用",
+            "label_en": "Energy / chemical utilities",
+            "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
+            "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
         },
     },
     "1211.HK": {
@@ -370,6 +394,26 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
 
 
 HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
+    "3308.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片／光電 → 模組組裝 → 電信／OEM 客戶 → 物流；同業光模組只列對手。",
+        "description_en": "Materials/fiber → chips/opto → module assembly → carrier/OEM customers → logistics; peer optical modules on rival arc.",
+    },
+    "0763.HK": {
+        "description_zh": "關鍵材料／光纖 → 晶片 → 整機／EMS → 電信客戶 → 物流；同業通訊設備只列對手。",
+        "description_en": "Materials/fiber → chips → EMS/systems → carrier customers → logistics; peer telecom gear on rival arc.",
+    },
+    "6869.HK": {
+        "description_zh": "能源／化工公用 → 拉絲特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；光棒／光纖同業只列對手。",
+        "description_en": "Energy/chem utilities → drawing specialty gases → optical-module partners → carrier/equipment customers → logistics; fiber/preform peers on rival arc.",
+    },
+    "2382.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS 組裝 → 消費電子 OEM → 物流；同業鏡頭模組只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → CE OEMs → logistics; peer lens modules on rival arc.",
+    },
+    "2018.HK": {
+        "description_zh": "材料／光纖 → 晶片 → EMS／代工 → OEM／電信客戶 → 物流；同業精密零件只列對手。",
+        "description_en": "Materials/fiber → chips → EMS → OEM/carrier customers → logistics; peer precision parts on rival arc.",
+    },
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",

@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "ticker": "6869.HK",
+  "name_en": "YOFC",
+  "name_zh": "長飛光纖",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-optical-comms-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-optical-comms-v1",
+    "label_zh": "中國光通訊／光學／通訊設備價值鏈",
+    "label_en": "China optical / communications equipment value chain",
+    "description_zh": "能源／化工公用 → 拉絲特氣 → 光模組夥伴 → 電信／設備客戶 → 物流；光棒／光纖同業只列對手。",
+    "description_en": "Energy/chem utilities → drawing specialty gases → optical-module partners → carrier/equipment customers → logistics; fiber/preform peers on rival arc."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "能源／化工公用",
+      "label_en": "Energy / chemical utilities",
+      "summary_zh": "燃氣、煉化與電力公用輸入（非光纖同業）。",
+      "summary_en": "Gas, refining, and power utility inputs — not peer fiber makers.",
+      "players": [
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：能源／化工公用代表性玩家",
+          "role_en": "ENN Energy: representative player in Energy / chemical utilities",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0386.HK",
+          "name_en": "Sinopec",
+          "name_zh": "中石化",
+          "role_zh": "中石化：能源／化工公用代表性玩家",
+          "role_en": "Sinopec: representative player in Energy / chemical utilities",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：能源／化工公用代表性玩家",
+          "role_en": "CLP: representative player in Energy / chemical utilities",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "chips",
+      "order": 2,
+      "label_zh": "拉絲特氣",
+      "label_en": "Drawing specialty gases",
+      "summary_zh": "光纖拉絲用氦氣／特氣供應商（區域與全球工業氣體商）；光棒／光纖產品同業只列對手。",
+      "summary_en": "Helium and specialty process gases for fiber drawing from regional/global industrial-gas majors — fiber/preform product peers stay on the rival arc.",
+      "players": [
+        {
+          "ticker": "4091.T",
+          "name_en": "Nippon Sanso Holdings",
+          "name_zh": "日本酸素控股",
+          "role_zh": "日本酸素控股：拉絲特氣代表性玩家",
+          "role_en": "Nippon Sanso Holdings: representative player in Drawing specialty gases",
+          "exchange": "TSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "LIN",
+          "name_en": "Linde",
+          "name_zh": "林德集團",
+          "role_zh": "林德集團：拉絲特氣代表性玩家",
+          "role_en": "Linde: representative player in Drawing specialty gases",
+          "exchange": "NASDAQ"
+        },
+        {
+          "ticker": "APD",
+          "name_en": "Air Products",
+          "name_zh": "空氣化工",
+          "role_zh": "空氣化工：拉絲特氣代表性玩家",
+          "role_en": "Air Products: representative player in Drawing specialty gases",
+          "exchange": "NYSE"
+        }
+      ]
+    },
+    {
+      "id": "modules",
+      "order": 3,
+      "label_zh": "模組／整機組裝",
+      "label_en": "Modules / system assembly",
+      "summary_zh": "光模組、鏡頭模組與整機 EMS。",
+      "summary_en": "Optical modules, lens modules, and EMS.",
+      "players": [
+        {
+          "ticker": "0285.HK",
+          "name_en": "BYD Electronic",
+          "name_zh": "比亞迪電子",
+          "role_zh": "比亞迪電子：模組／整機組裝代表性玩家",
+          "role_en": "BYD Electronic: representative player in Modules / system assembly",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2038.HK",
+          "name_en": "FIH Mobile",
+          "name_zh": "富智康",
+          "role_zh": "富智康：模組／整機組裝代表性玩家",
+          "role_en": "FIH Mobile: representative player in Modules / system assembly",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3308.HK",
+          "name_en": "Zhongji Innolight",
+          "name_zh": "中際旭創",
+          "role_zh": "中際旭創：模組／整機組裝代表性玩家",
+          "role_en": "Zhongji Innolight: representative player in Modules / system assembly",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 4,
+      "label_zh": "電信／雲／OEM 客戶",
+      "label_en": "Carrier / cloud / OEM customers",
+      "summary_zh": "電信營運商、雲與消費電子 OEM。",
+      "summary_en": "Carriers, cloud, and CE OEMs.",
+      "players": [
+        {
+          "ticker": "0941.HK",
+          "name_en": "China Mobile",
+          "name_zh": "中國移動",
+          "role_zh": "中國移動：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "China Mobile: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0762.HK",
+          "name_en": "China Unicom",
+          "name_zh": "中國聯通",
+          "role_zh": "中國聯通：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "China Unicom: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0763.HK",
+          "name_en": "ZTE",
+          "name_zh": "中興通訊",
+          "role_zh": "中興通訊：電信／雲／OEM 客戶代表性玩家",
+          "role_en": "ZTE: representative player in Carrier / cloud / OEM customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 5,
+      "label_zh": "物流配送",
+      "label_en": "Logistics",
+      "summary_zh": "成品快遞／海運物流。",
+      "summary_en": "Finished-goods express / ocean logistics.",
+      "players": [
+        {
+          "ticker": "2057.HK",
+          "name_en": "ZTO Express",
+          "name_zh": "中通快遞",
+          "role_zh": "中通快遞：物流配送代表性玩家",
+          "role_en": "ZTO Express: representative player in Logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1519.HK",
+          "name_en": "J&T Express",
+          "name_zh": "極兔速遞",
+          "role_zh": "極兔速遞：物流配送代表性玩家",
+          "role_en": "J&T Express: representative player in Logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：物流配送代表性玩家",
+          "role_en": "OOIL: representative player in Logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "600487.SS",
+      "name_en": "Hengtong Optic-Electric",
+      "name_zh": "亨通光電",
+      "basis_zh": "中國光纖對手",
+      "basis_en": "China optical-fiber rival",
+      "exchange": "SSE",
+      "listedInApp": false
+    },
+    {
+      "ticker": "4063.T",
+      "name_en": "Shin-Etsu Chemical",
+      "name_zh": "信越化學",
+      "basis_zh": "光棒／光纖產品對手",
+      "basis_en": "Optical-preform / fiber product rival",
+      "exchange": "TSE",
+      "listedInApp": false
+    },
+    {
+      "ticker": "GLW",
+      "name_en": "Corning",
+      "name_zh": "康寧",
+      "basis_zh": "全球光纖對手",
+      "basis_en": "Global optical-fiber rival",
+      "exchange": "NYSE"
+    },
+    {
+      "ticker": "5803.T",
+      "name_en": "Fujikura",
+      "name_zh": "藤倉",
+      "basis_zh": "日本光纖對手",
+      "basis_en": "Japan optical-fiber rival",
+      "exchange": "TSE",
+      "listedInApp": false
+    }
+  ]
+}
