@@ -189,6 +189,24 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
     "0819.HK": {"name_en": "Tianneng Power", "name_zh": "天能動力", "exchange": "HKEX"},
     "2188.HK": {"name_en": "China Titans Energy", "name_zh": "中國泰坦能源", "exchange": "HKEX"},
+    # Batch 5a — property developers + materials / contractors / sales
+    "0016.HK": {"name_en": "SHKP", "name_zh": "新鴻基地產", "exchange": "HKEX"},
+    "1109.HK": {"name_en": "CR Land", "name_zh": "華潤置地", "exchange": "HKEX"},
+    "1113.HK": {"name_en": "CK Asset", "name_zh": "長實集團", "exchange": "HKEX"},
+    "1972.HK": {"name_en": "Swire Properties", "name_zh": "太古地產", "exchange": "HKEX"},
+    "0688.HK": {"name_en": "COLI", "name_zh": "中國海外發展", "exchange": "HKEX"},
+    "0012.HK": {"name_en": "Henderson Land", "name_zh": "恒基地產", "exchange": "HKEX"},
+    "0083.HK": {"name_en": "Sino Land", "name_zh": "信和置業", "exchange": "HKEX"},
+    "0914.HK": {"name_en": "Conch Cement", "name_zh": "海螺水泥", "exchange": "HKEX"},
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "2009.HK": {"name_en": "BBMG", "name_zh": "金隅集團", "exchange": "HKEX"},
+    "1800.HK": {"name_en": "CCCC", "name_zh": "中國交建", "exchange": "HKEX"},
+    "3311.HK": {"name_en": "CSCI", "name_zh": "中國建築國際", "exchange": "HKEX"},
+    "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
+    "2423.HK": {"name_en": "KE Holdings", "name_zh": "貝殼", "exchange": "HKEX"},
+    "9987.HK": {"name_en": "Yum China", "name_zh": "百勝中國", "exchange": "HKEX"},
+    "1585.HK": {"name_en": "Yadea", "name_zh": "雅迪", "exchange": "HKEX"},
+
 }
 
 # Default players for china-local-life-v1
@@ -494,6 +512,50 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1033.HK", "中國油服對手", "China oilfield services rival"],
         ["SLB", "全球油服對手", "Global oilfield services rival"],
     ],
+    # Batch 5a — mega property developers
+    "0016.HK": [
+        ["1113.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0012.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0083.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1972.HK", "香港地產開發對手", "Hong Kong property development rival"],
+    ],
+    "1109.HK": [
+        ["0688.HK", "中國地產開發對手", "China property development rival"],
+        ["0016.HK", "港／內地地產開發對手", "HK/China property development rival"],
+        ["1113.HK", "港／內地地產開發對手", "HK/China property development rival"],
+        ["0012.HK", "港／內地地產開發對手", "HK/China property development rival"],
+    ],
+    "1113.HK": [
+        ["0016.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0012.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0083.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1109.HK", "港／內地地產開發對手", "HK/China property development rival"],
+    ],
+    "1972.HK": [
+        ["0016.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1113.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0012.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0083.HK", "香港地產開發對手", "Hong Kong property development rival"],
+    ],
+    "0688.HK": [
+        ["1109.HK", "中國地產開發對手", "China property development rival"],
+        ["0016.HK", "港／內地地產開發對手", "HK/China property development rival"],
+        ["1113.HK", "港／內地地產開發對手", "HK/China property development rival"],
+        ["0012.HK", "港／內地地產開發對手", "HK/China property development rival"],
+    ],
+    "0012.HK": [
+        ["0016.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1113.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0083.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1972.HK", "香港地產開發對手", "Hong Kong property development rival"],
+    ],
+    "0083.HK": [
+        ["0016.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1113.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["0012.HK", "香港地產開發對手", "Hong Kong property development rival"],
+        ["1972.HK", "香港地產開發對手", "Hong Kong property development rival"],
+    ],
+
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -855,7 +917,70 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "midstream": ["1138.HK", "1919.HK", "0144.HK"],
         "customers": ["0002.HK", "1816.HK", "0293.HK"],
     },
+    # Batch 5a — property developers (shared stages; no affiliate PM)
+    "0016.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["0005.HK", "2388.HK", "1398.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "1109.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["1398.HK", "0939.HK", "0005.HK"],
+        # External sales reach — not 1209 Mixc (CR group affiliate).
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "1113.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["0005.HK", "2388.HK", "1398.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "1972.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["0005.HK", "2388.HK", "1398.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "0688.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["1398.HK", "0939.HK", "0005.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "0012.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["0005.HK", "2388.HK", "1398.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+    "0083.HK": {
+        "materials": ["0914.HK", "1378.HK", "2009.HK"],
+        "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+        "financing": ["0005.HK", "2388.HK", "1398.HK"],
+        "sales": ["2423.HK", "0700.HK", "1024.HK"],
+        "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+    },
+
 }
+
+
+CHINA_PROPERTY_DEV_PLAYERS: dict[str, list[str]] = {
+    "materials": ["0914.HK", "1378.HK", "2009.HK"],
+    "contractors": ["1800.HK", "3311.HK", "0390.HK"],
+    "financing": ["0005.HK", "2388.HK", "1398.HK"],
+    "sales": ["2423.HK", "0700.HK", "1024.HK"],
+    # Brand / F&B mall tenants only — not 3690 Meituan (local-services platform).
+    "tenants": ["2020.HK", "9987.HK", "6862.HK"],
+}
+
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -897,6 +1022,9 @@ def main() -> int:
     }
     players["china-local-life-v1"] = {sid: list(ticks) for sid, ticks in CHINA_LOCAL_LIFE_PLAYERS.items()}
     players["china-coal-v1"] = {sid: list(ticks) for sid, ticks in CHINA_COAL_PLAYERS.items()}
+    players["china-property-dev-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_PROPERTY_DEV_PLAYERS.items()
+    }
 
     ENT_PATH.write_text(json.dumps(entities, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     COMP_PATH.write_text(json.dumps(competitors, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

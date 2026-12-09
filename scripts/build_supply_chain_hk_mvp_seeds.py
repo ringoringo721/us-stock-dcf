@@ -92,6 +92,16 @@ BATCH4_INS_TELECOM_HUBS: list[str] = [
     "0008.HK",
 ]
 
+BATCH5A_PROPERTY_HUBS: list[str] = [
+    "0016.HK",
+    "1109.HK",
+    "1113.HK",
+    "1972.HK",
+    "0688.HK",
+    "0012.HK",
+    "0083.HK",
+]
+
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
     "0857.HK",
@@ -101,7 +111,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -266,6 +276,34 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "2883.HK": {
         "description_zh": "動力／重機裝備 → 專項工程承包 → 上游油氣客戶 → 港口／海運 → 電／核電／航煤客戶；油服同業只列對手。",
         "description_en": "Power/heavy equipment → project EPC → upstream E&P customers → port/marine → power/nuclear/jet customers; OFS peers on rival arc.",
+    },
+    "0016.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1109.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手；集團物管不上階段。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc; group PM off stages.",
+    },
+    "1113.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "1972.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0688.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0012.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
+    },
+    "0083.HK": {
+        "description_zh": "建材 → 工程承包 → 銀行融資 → 銷售／行銷到達 → 零售租戶；同業開發商只列對手。",
+        "description_en": "Materials → contractors → bank financing → sales/marketing reach → retail tenants; peer developers on rival arc.",
     },
 }
 
