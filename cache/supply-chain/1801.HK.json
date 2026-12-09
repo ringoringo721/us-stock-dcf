@@ -36,14 +36,6 @@
       "summary_en": "Life-science tools and CDMO.",
       "players": [
         {
-          "ticker": "2269.HK",
-          "name_en": "WuXi Biologics",
-          "name_zh": "藥明生物",
-          "role_zh": "藥明生物：研發工具／CDMO代表性玩家",
-          "role_en": "WuXi Biologics: representative player in R&D tools / CDMO",
-          "exchange": "HKEX"
-        },
-        {
           "ticker": "2359.HK",
           "name_en": "WuXi AppTec",
           "name_zh": "藥明康德",
@@ -57,6 +49,14 @@
           "name_zh": "金斯瑞",
           "role_zh": "金斯瑞：研發工具／CDMO代表性玩家",
           "role_en": "Genscript: representative player in R&D tools / CDMO",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2228.HK",
+          "name_en": "XtalPi",
+          "name_zh": "晶泰控股",
+          "role_zh": "晶泰控股：研發工具／CDMO代表性玩家",
+          "role_en": "XtalPi: representative player in R&D tools / CDMO",
           "exchange": "HKEX"
         }
       ]
@@ -86,11 +86,11 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "3759.HK",
-          "name_en": "Pharmaron",
-          "name_zh": "康龍化成",
-          "role_zh": "康龍化成：原料藥／生物製程代表性玩家",
-          "role_en": "Pharmaron: representative player in API / biologics manufacturing",
+          "ticker": "2269.HK",
+          "name_en": "WuXi Biologics",
+          "name_zh": "藥明生物",
+          "role_zh": "藥明生物：原料藥／生物製程代表性玩家",
+          "role_en": "WuXi Biologics: representative player in API / biologics manufacturing",
           "exchange": "HKEX"
         }
       ]
@@ -117,6 +117,14 @@
           "name_zh": "昭衍新藥",
           "role_zh": "昭衍新藥：臨床試驗／CRO代表性玩家",
           "role_en": "Joinn: representative player in Clinical trials / CRO",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3759.HK",
+          "name_en": "Pharmaron",
+          "name_zh": "康龍化成",
+          "role_zh": "康龍化成：臨床試驗／CRO代表性玩家",
+          "role_en": "Pharmaron: representative player in Clinical trials / CRO",
           "exchange": "HKEX"
         }
       ]
