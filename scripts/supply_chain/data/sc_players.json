@@ -5882,5 +5882,32 @@
       "9618.HK",
       "1810.HK"
     ]
+  },
+  "china-express-logistics-v1": {
+    "equipment": [
+      "300124.SZ",
+      "1157.HK",
+      "0179.HK"
+    ],
+    "linehaul": [
+      "0753.HK",
+      "1055.HK",
+      "0670.HK"
+    ],
+    "shippers": [
+      "9988.HK",
+      "3690.HK",
+      "1810.HK"
+    ],
+    "packaging": [
+      "2689.HK",
+      "2314.HK",
+      "1812.HK"
+    ],
+    "settlement": [
+      "0005.HK",
+      "1398.HK",
+      "6060.HK"
+    ]
   }
 }

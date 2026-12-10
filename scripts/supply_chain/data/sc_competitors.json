@@ -35154,5 +35154,90 @@
       "中國港口營運對手",
       "China port operator rival"
     ]
+  ],
+  "6936.HK": [
+    [
+      "2057.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "1519.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2618.HK",
+      "中國倉配／快遞對手",
+      "China warehouse/express rival"
+    ]
+  ],
+  "2057.HK": [
+    [
+      "6936.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "1519.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2618.HK",
+      "中國倉配／快遞對手",
+      "China warehouse/express rival"
+    ]
+  ],
+  "1519.HK": [
+    [
+      "6936.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2057.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2618.HK",
+      "中國倉配／快遞對手",
+      "China warehouse/express rival"
+    ]
+  ],
+  "2618.HK": [
+    [
+      "6936.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2057.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "1519.HK",
+      "中國快遞對手",
+      "China express rival"
+    ]
+  ],
+  "0636.HK": [
+    [
+      "2057.HK",
+      "中國快遞對手",
+      "China express rival"
+    ],
+    [
+      "2618.HK",
+      "中國倉配／物流對手",
+      "China warehouse/logistics rival"
+    ],
+    [
+      "0598.HK",
+      "中國貨運／物流對手",
+      "China freight/logistics rival"
+    ]
   ]
 }
