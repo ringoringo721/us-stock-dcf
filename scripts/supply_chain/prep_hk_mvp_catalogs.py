@@ -92,6 +92,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1055.HK": {"name_en": "China Southern Airlines", "name_zh": "中國南航", "exchange": "HKEX"},
     "2689.HK": {"name_en": "Nine Dragons Paper", "name_zh": "玖龍紙業", "exchange": "HKEX"},
     "2314.HK": {"name_en": "Lee & Man Paper", "name_zh": "理文造紙", "exchange": "HKEX"},
+    "1812.HK": {"name_en": "Chenming Paper", "name_zh": "晨鳴紙業", "exchange": "HKEX"},
     "0316.HK": {"name_en": "OOIL", "name_zh": "東方海外", "exchange": "HKEX"},
     "1308.HK": {"name_en": "SITC", "name_zh": "海豐國際", "exchange": "HKEX"},
     "0144.HK": {"name_en": "CMPort", "name_zh": "招商港口", "exchange": "HKEX"},
@@ -1054,8 +1055,9 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2057.HK", "中國快遞對手", "China express rival"],
         ["1519.HK", "中國快遞對手", "China express rival"],
     ],
+    # KLN — no 6936 SF parent (~51% controller) on rival arc.
     "0636.HK": [
-        ["6936.HK", "中國快遞／物流對手", "China express/logistics rival"],
+        ["2057.HK", "中國快遞對手", "China express rival"],
         ["2618.HK", "中國倉配／物流對手", "China warehouse/logistics rival"],
         ["0598.HK", "中國貨運／物流對手", "China freight/logistics rival"],
     ],
@@ -1922,21 +1924,21 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
         "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
         "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
     "2057.HK": {
         "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
         "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
         "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
     "1519.HK": {
         "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
         "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
         "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
     # JD Logistics — no 9618 JD.com parent on shippers.
@@ -1944,14 +1946,15 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
         "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
         "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
+    # KLN — no 6936 SF parent on rivals (see COMPETITORS).
     "0636.HK": {
         "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
         "linehaul": ["0753.HK", "1055.HK", "0293.HK"],
         "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
 }
@@ -2038,7 +2041,8 @@ CHINA_EXPRESS_LOGISTICS_PLAYERS: dict[str, list[str]] = {
     "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
     "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
     "shippers": ["9988.HK", "3690.HK", "1810.HK"],
-    "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+    # Containerboard / packaging paper only — not Kingboard laminates (0148).
+    "packaging": ["2689.HK", "2314.HK", "1812.HK"],
     "settlement": ["0005.HK", "1398.HK", "6060.HK"],
 }
 
