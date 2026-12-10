@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "ticker": "0144.HK",
+  "name_en": "CMPort",
+  "name_zh": "招商港口",
+  "updatedAt": "2026-12-09",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-port-operator-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-port-operator-v1",
+    "label_zh": "中國港口營運價值鏈",
+    "label_en": "China port operator value chain",
+    "description_zh": "碼頭設備／港口工程 → 航運客戶 → 內陸物流銜接 → 港口能源鄰近 → 貨主／出貨需求。同業港口營運商只列對手。",
+    "description_en": "Terminal equipment / port engineering → carrier customers → inland logistics → port energy adjacency → shipper demand. Peer port operators on rival arc only."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "碼頭設備／港口工程",
+      "label_en": "Terminal equipment / port engineering",
+      "summary_zh": "岸橋／重工與港口疏浚基建（非對手港口）。",
+      "summary_en": "Quay cranes, heavy equipment, and port engineering — not rival ports.",
+      "players": [
+        {
+          "ticker": "600320.SS",
+          "name_en": "ZPMC",
+          "name_zh": "振華重工",
+          "role_zh": "振華重工：碼頭設備／港口工程代表性玩家",
+          "role_en": "ZPMC: representative player in Terminal equipment / port engineering",
+          "exchange": "SSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：碼頭設備／港口工程代表性玩家",
+          "role_en": "Zoomlion: representative player in Terminal equipment / port engineering",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：碼頭設備／港口工程代表性玩家",
+          "role_en": "CCCC: representative player in Terminal equipment / port engineering",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "carriers",
+      "order": 2,
+      "label_zh": "航運客戶",
+      "label_en": "Carrier customers",
+      "summary_zh": "付碼頭費的集裝箱船東客戶（非港口對手）。",
+      "summary_en": "Container liners that pay terminal fees — not port rivals.",
+      "players": [
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：航運客戶代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Carrier customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：航運客戶代表性玩家",
+          "role_en": "OOIL: representative player in Carrier customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1308.HK",
+          "name_en": "SITC",
+          "name_zh": "海豐國際",
+          "role_zh": "海豐國際：航運客戶代表性玩家",
+          "role_en": "SITC: representative player in Carrier customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "inland-logistics",
+      "order": 3,
+      "label_zh": "內陸物流銜接",
+      "label_en": "Inland logistics links",
+      "summary_zh": "港口後倉配／綜合物流銜接。",
+      "summary_en": "Hinterland warehouse and integrated logistics links.",
+      "players": [
+        {
+          "ticker": "0598.HK",
+          "name_en": "Sinotrans",
+          "name_zh": "中外運",
+          "role_zh": "中外運：內陸物流銜接代表性玩家",
+          "role_en": "Sinotrans: representative player in Inland logistics links",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6936.HK",
+          "name_en": "SF Holding",
+          "name_zh": "順豐控股",
+          "role_zh": "順豐控股：內陸物流銜接代表性玩家",
+          "role_en": "SF Holding: representative player in Inland logistics links",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2618.HK",
+          "name_en": "JD Logistics",
+          "name_zh": "京東物流",
+          "role_zh": "京東物流：內陸物流銜接代表性玩家",
+          "role_en": "JD Logistics: representative player in Inland logistics links",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 4,
+      "label_zh": "港口能源鄰近",
+      "label_en": "Port energy adjacency",
+      "summary_zh": "船用燃料／燃氣等港口能源鄰近（非對手港口）。",
+      "summary_en": "Bunker and gas utilities adjacency at ports — not rival ports.",
+      "players": [
+        {
+          "ticker": "0386.HK",
+          "name_en": "Sinopec",
+          "name_zh": "中石化",
+          "role_zh": "中石化：港口能源鄰近代表性玩家",
+          "role_en": "Sinopec: representative player in Port energy adjacency",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0857.HK",
+          "name_en": "PetroChina",
+          "name_zh": "中國石油",
+          "role_zh": "中國石油：港口能源鄰近代表性玩家",
+          "role_en": "PetroChina: representative player in Port energy adjacency",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：港口能源鄰近代表性玩家",
+          "role_en": "ENN Energy: representative player in Port energy adjacency",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "shippers",
+      "order": 5,
+      "label_zh": "貨主／出貨需求",
+      "label_en": "Shipper demand",
+      "summary_zh": "電商／裝置等貨主吞吐量需求。",
+      "summary_en": "E-comm and device shipper throughput demand.",
+      "players": [
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：貨主／出貨需求代表性玩家",
+          "role_en": "Alibaba: representative player in Shipper demand",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9618.HK",
+          "name_en": "JD.com",
+          "name_zh": "京東",
+          "role_zh": "京東：貨主／出貨需求代表性玩家",
+          "role_en": "JD.com: representative player in Shipper demand",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：貨主／出貨需求代表性玩家",
+          "role_en": "Xiaomi: representative player in Shipper demand",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "6198.HK",
+      "name_en": "Qingdao Port",
+      "name_zh": "青島港",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2880.HK",
+      "name_en": "Liaoning Port",
+      "name_zh": "遼寧港口",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1199.HK",
+      "name_en": "COSCO Shipping Ports",
+      "name_zh": "中遠海運港口",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

@@ -98,6 +98,11 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0317.HK": {"name_en": "COMEC", "name_zh": "中船防務", "exchange": "HKEX"},
     "600150.SS": {"name_en": "CSSC", "name_zh": "中國船舶", "exchange": "SSE"},
     "2880.HK": {"name_en": "Liaoning Port", "name_zh": "遼寧港口", "exchange": "HKEX"},
+    "1199.HK": {"name_en": "COSCO Shipping Ports", "name_zh": "中遠海運港口", "exchange": "HKEX"},
+    "3369.HK": {"name_en": "Qinhuangdao Port", "name_zh": "秦港股份", "exchange": "HKEX"},
+    "600320.SS": {"name_en": "ZPMC", "name_zh": "振華重工", "exchange": "SSE"},
+    "2343.HK": {"name_en": "Pacific Basin", "name_zh": "太平洋航運", "exchange": "HKEX"},
+    "1186.HK": {"name_en": "CRCC", "name_zh": "中國鐵建", "exchange": "HKEX"},
     "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
     "2510.HK": {"name_en": "T.S. Lines", "name_zh": "德翔海運", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO Shipping Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
@@ -998,6 +1003,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0316.HK", "集裝箱航運對手", "Container liner rival"],
         ["1308.HK", "亞洲集裝箱航運對手", "Asia container liner rival"],
     ],
+    # Batch 5l — port operators (peer ports only; liners stay on carriers stage)
+    "0144.HK": [
+        ["6198.HK", "中國港口營運對手", "China port operator rival"],
+        ["2880.HK", "中國港口營運對手", "China port operator rival"],
+        ["1199.HK", "中國港口營運對手", "China port operator rival"],
+    ],
+    "6198.HK": [
+        ["0144.HK", "中國港口營運對手", "China port operator rival"],
+        ["2880.HK", "中國港口營運對手", "China port operator rival"],
+        ["1199.HK", "中國港口營運對手", "China port operator rival"],
+    ],
+    "2880.HK": [
+        ["0144.HK", "中國港口營運對手", "China port operator rival"],
+        ["6198.HK", "中國港口營運對手", "China port operator rival"],
+        ["1199.HK", "中國港口營運對手", "China port operator rival"],
+    ],
+    "1199.HK": [
+        ["0144.HK", "中國港口營運對手", "China port operator rival"],
+        ["6198.HK", "中國港口營運對手", "China port operator rival"],
+        ["2880.HK", "中國港口營運對手", "China port operator rival"],
+    ],
+    "3369.HK": [
+        ["0144.HK", "中國港口營運對手", "China port operator rival"],
+        ["1199.HK", "中國港口營運對手", "China port operator rival"],
+        ["2880.HK", "中國港口營運對手", "China port operator rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -1816,6 +1847,46 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "inland-logistics": ["6936.HK", "0598.HK", "2618.HK"],
         "shippers": ["9988.HK", "9618.HK", "1810.HK"],
     },
+    # Batch 5l — port operators (peer ports on rival arc only)
+    "0144.HK": {
+        "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+        "carriers": ["1919.HK", "0316.HK", "1308.HK"],
+        "inland-logistics": ["0598.HK", "6936.HK", "2618.HK"],
+        "energy": ["0386.HK", "0857.HK", "2688.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "6198.HK": {
+        "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+        "carriers": ["1919.HK", "0316.HK", "1308.HK"],
+        "inland-logistics": ["0598.HK", "6936.HK", "2618.HK"],
+        "energy": ["0386.HK", "0857.HK", "2688.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "2880.HK": {
+        "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+        "carriers": ["1919.HK", "0316.HK", "1308.HK"],
+        "inland-logistics": ["0598.HK", "6936.HK", "2618.HK"],
+        "energy": ["0386.HK", "0857.HK", "2688.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    "1199.HK": {
+        "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+        # COSCO Holdings is a liner customer of COSCO Ports — not a rival.
+        "carriers": ["1919.HK", "0316.HK", "1308.HK"],
+        "inland-logistics": ["0598.HK", "6936.HK", "2618.HK"],
+        "energy": ["0386.HK", "0857.HK", "2688.HK"],
+        "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+    },
+    # Qinhuangdao = coal / bulk port — not container e-comm template.
+    "3369.HK": {
+        "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+        # Dry-bulk / energy marine callers + freight forwarder — not container lessor 2866.
+        "carriers": ["2343.HK", "1138.HK", "0598.HK"],
+        # Coal rail hinterland — not JD parcel 2618.
+        "inland-logistics": ["0390.HK", "1766.HK", "1186.HK"],
+        "energy": ["0836.HK", "0902.HK", "1816.HK"],  # thermal / power offtakers
+        "shippers": ["1088.HK", "1171.HK", "1898.HK"],  # coal producers
+    },
 }
 
 
@@ -1888,6 +1959,14 @@ CHINA_CONTAINER_SHIPPING_PLAYERS: dict[str, list[str]] = {
     "shippers": ["9988.HK", "9618.HK", "1810.HK"],
 }
 
+CHINA_PORT_OPERATOR_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["600320.SS", "1157.HK", "1800.HK"],
+    "carriers": ["1919.HK", "0316.HK", "1308.HK"],
+    "inland-logistics": ["0598.HK", "6936.HK", "2618.HK"],
+    "energy": ["0386.HK", "0857.HK", "2688.HK"],
+    "shippers": ["9988.HK", "9618.HK", "1810.HK"],
+}
+
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -1956,6 +2035,9 @@ def main() -> int:
     }
     players["china-container-shipping-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CONTAINER_SHIPPING_PLAYERS.items()
+    }
+    players["china-port-operator-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_PORT_OPERATOR_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

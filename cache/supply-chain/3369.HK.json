@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "ticker": "3369.HK",
+  "name_en": "Qinhuangdao Port",
+  "name_zh": "秦港股份",
+  "updatedAt": "2026-12-10",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-port-operator-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-port-operator-v1",
+    "label_zh": "中國港口營運價值鏈",
+    "label_en": "China port operator value chain",
+    "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
+    "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail/locomotive hinterland → power offtakers → coal shippers; peer ports on rival arc only."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "碼頭設備／港口工程",
+      "label_en": "Terminal equipment / port engineering",
+      "summary_zh": "岸橋／重工與港口疏浚基建（非對手港口）。",
+      "summary_en": "Quay cranes, heavy equipment, and port engineering — not rival ports.",
+      "players": [
+        {
+          "ticker": "600320.SS",
+          "name_en": "ZPMC",
+          "name_zh": "振華重工",
+          "role_zh": "振華重工：碼頭設備／港口工程代表性玩家",
+          "role_en": "ZPMC: representative player in Terminal equipment / port engineering",
+          "exchange": "SSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：碼頭設備／港口工程代表性玩家",
+          "role_en": "Zoomlion: representative player in Terminal equipment / port engineering",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：碼頭設備／港口工程代表性玩家",
+          "role_en": "CCCC: representative player in Terminal equipment / port engineering",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "carriers",
+      "order": 2,
+      "label_zh": "乾散／能源海運客戶",
+      "label_en": "Dry-bulk / energy marine customers",
+      "summary_zh": "付碼頭費的乾散、能源海運與貨運客戶（非集裝箱船東／租箱）。",
+      "summary_en": "Dry-bulk, energy marine, and freight customers paying terminal fees — not container liners or lessors.",
+      "players": [
+        {
+          "ticker": "2343.HK",
+          "name_en": "Pacific Basin",
+          "name_zh": "太平洋航運",
+          "role_zh": "太平洋航運：乾散／能源海運客戶代表性玩家",
+          "role_en": "Pacific Basin: representative player in Dry-bulk / energy marine customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1138.HK",
+          "name_en": "COSCO Shipping Energy",
+          "name_zh": "中遠海能",
+          "role_zh": "中遠海能：乾散／能源海運客戶代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in Dry-bulk / energy marine customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0598.HK",
+          "name_en": "Sinotrans",
+          "name_zh": "中外運",
+          "role_zh": "中外運：乾散／能源海運客戶代表性玩家",
+          "role_en": "Sinotrans: representative player in Dry-bulk / energy marine customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "inland-logistics",
+      "order": 3,
+      "label_zh": "鐵路／機車疏運",
+      "label_en": "Rail / locomotive hinterland",
+      "summary_zh": "煤炭疏運鐵路、機車與鐵建（非快遞包裹網路）。",
+      "summary_en": "Coal hinterland rail, locomotives, and rail construction — not parcel express networks.",
+      "players": [
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：鐵路／機車疏運代表性玩家",
+          "role_en": "China Railway Group: representative player in Rail / locomotive hinterland",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1766.HK",
+          "name_en": "CRRC",
+          "name_zh": "中國中車",
+          "role_zh": "中國中車：鐵路／機車疏運代表性玩家",
+          "role_en": "CRRC: representative player in Rail / locomotive hinterland",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1186.HK",
+          "name_en": "CRCC",
+          "name_zh": "中國鐵建",
+          "role_zh": "中國鐵建：鐵路／機車疏運代表性玩家",
+          "role_en": "CRCC: representative player in Rail / locomotive hinterland",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 4,
+      "label_zh": "電力／能源客戶",
+      "label_en": "Power / energy offtakers",
+      "summary_zh": "燃煤發電等能源 offtaker（非電商貨主）。",
+      "summary_en": "Thermal power and energy offtakers — not e-comm shippers.",
+      "players": [
+        {
+          "ticker": "0836.HK",
+          "name_en": "CR Power",
+          "name_zh": "華潤電力",
+          "role_zh": "華潤電力：電力／能源客戶代表性玩家",
+          "role_en": "CR Power: representative player in Power / energy offtakers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：電力／能源客戶代表性玩家",
+          "role_en": "Huaneng Power: representative player in Power / energy offtakers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1816.HK",
+          "name_en": "CGN Power",
+          "name_zh": "中廣核電力",
+          "role_zh": "中廣核電力：電力／能源客戶代表性玩家",
+          "role_en": "CGN Power: representative player in Power / energy offtakers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "shippers",
+      "order": 5,
+      "label_zh": "煤炭貨主",
+      "label_en": "Coal shippers",
+      "summary_zh": "煤炭生產與出運貨主。",
+      "summary_en": "Coal producers shipping through the port.",
+      "players": [
+        {
+          "ticker": "1088.HK",
+          "name_en": "China Shenhua",
+          "name_zh": "中國神華",
+          "role_zh": "中國神華：煤炭貨主代表性玩家",
+          "role_en": "China Shenhua: representative player in Coal shippers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1171.HK",
+          "name_en": "Yankuang Energy",
+          "name_zh": "兗礦能源",
+          "role_zh": "兗礦能源：煤炭貨主代表性玩家",
+          "role_en": "Yankuang Energy: representative player in Coal shippers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1898.HK",
+          "name_en": "China Coal",
+          "name_zh": "中煤能源",
+          "role_zh": "中煤能源：煤炭貨主代表性玩家",
+          "role_en": "China Coal: representative player in Coal shippers",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0144.HK",
+      "name_en": "CMPort",
+      "name_zh": "招商港口",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1199.HK",
+      "name_en": "COSCO Shipping Ports",
+      "name_zh": "中遠海運港口",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2880.HK",
+      "name_en": "Liaoning Port",
+      "name_zh": "遼寧港口",
+      "basis_zh": "中國港口營運對手",
+      "basis_en": "China port operator rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

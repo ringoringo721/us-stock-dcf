@@ -200,6 +200,15 @@ BATCH5K_SHIPPING_HUBS: list[str] = [
     "2510.HK",
 ]
 
+# Batch 5l — China / HK port operators.
+BATCH5L_PORT_HUBS: list[str] = [
+    "0144.HK",
+    "6198.HK",
+    "2880.HK",
+    "1199.HK",
+    "3369.HK",
+]
+
 
 
 
@@ -212,7 +221,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -513,6 +522,33 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
         },
     },
+    # Batch 5l — Qinhuangdao coal / bulk port (not container e-comm pad).
+    "3369.HK": {
+        "carriers": {
+            "label_zh": "乾散／能源海運客戶",
+            "label_en": "Dry-bulk / energy marine customers",
+            "summary_zh": "付碼頭費的乾散、能源海運與貨運客戶（非集裝箱船東／租箱）。",
+            "summary_en": "Dry-bulk, energy marine, and freight customers paying terminal fees — not container liners or lessors.",
+        },
+        "inland-logistics": {
+            "label_zh": "鐵路／機車疏運",
+            "label_en": "Rail / locomotive hinterland",
+            "summary_zh": "煤炭疏運鐵路、機車與鐵建（非快遞包裹網路）。",
+            "summary_en": "Coal hinterland rail, locomotives, and rail construction — not parcel express networks.",
+        },
+        "energy": {
+            "label_zh": "電力／能源客戶",
+            "label_en": "Power / energy offtakers",
+            "summary_zh": "燃煤發電等能源 offtaker（非電商貨主）。",
+            "summary_en": "Thermal power and energy offtakers — not e-comm shippers.",
+        },
+        "shippers": {
+            "label_zh": "煤炭貨主",
+            "label_en": "Coal shippers",
+            "summary_zh": "煤炭生產與出運貨主。",
+            "summary_en": "Coal producers shipping through the port.",
+        },
+    },
 
 }
 
@@ -765,6 +801,10 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "3369.HK": {
+        "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
+        "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail/locomotive hinterland → power offtakers → coal shippers; peer ports on rival arc only.",
     },
 
 }
