@@ -158,6 +158,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1193.HK": {"name_en": "CR Gas", "name_zh": "華潤燃氣", "exchange": "HKEX"},
     "0384.HK": {"name_en": "China Gas", "name_zh": "中國燃氣", "exchange": "HKEX"},
     "0135.HK": {"name_en": "Kunlun Energy", "name_zh": "昆侖能源", "exchange": "HKEX"},
+    # Batch 5o — city-gas meters / network equipment peer
+    "3393.HK": {"name_en": "Wasion", "name_zh": "威勝控股", "exchange": "HKEX"},
     "2899.HK": {"name_en": "Zijin Mining", "name_zh": "紫金礦業", "exchange": "HKEX"},
     # Regional non-HK (allowed when they supply/compete in CN market)
     "688036.SS": {"name_en": "Transsion", "name_zh": "傳音控股", "exchange": "SSE"},
@@ -1094,6 +1096,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1186.HK", "中國基建 EPC 對手", "China infra EPC rival"],
         ["1800.HK", "中國基建 EPC 對手", "China infra EPC rival"],
     ],
+    # Batch 5o — city-gas distributors (no 1083 Towngas Smart = HKCG affiliate).
+    "0003.HK": [
+        ["2688.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["1193.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["0384.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
+    "2688.HK": [
+        ["0003.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["1193.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["0384.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
+    "0135.HK": [
+        ["0003.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["2688.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["1193.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
+    "1193.HK": [
+        ["0003.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["2688.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["0384.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
+    "0384.HK": [
+        ["0003.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["2688.HK", "中國城市燃氣對手", "China city-gas rival"],
+        ["1193.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -2026,6 +2054,44 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
         "owners": ["0144.HK", "0995.HK", "0002.HK"],
     },
+    # Batch 5o — city-gas (external wholesale/logistics/equipment/EPC/offtake).
+    "0003.HK": {
+        "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+    },
+    "2688.HK": {
+        "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+    },
+    # Kunlun — no 0857 PetroChina parent on wholesale.
+    "0135.HK": {
+        "wholesale": ["0883.HK", "0386.HK", "0934.HK"],
+        "logistics": ["1138.HK", "1919.HK", "0144.HK"],
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+    },
+    # CR Gas — offtake uses CLP/CGN/Xinyi; not 0836 CR Power (same group).
+    "1193.HK": {
+        "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+    },
+    "0384.HK": {
+        "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+    },
 }
 
 
@@ -2125,6 +2191,15 @@ CHINA_INFRA_EPC_PLAYERS: dict[str, list[str]] = {
     "owners": ["0144.HK", "0995.HK", "0002.HK"],
 }
 
+CHINA_CITY_GAS_PLAYERS: dict[str, list[str]] = {
+    # Wholesale prefers Kunlun midstream/city-gas adjacency over PetroChina parent pad.
+    "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
+    "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+    "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+    "epc": ["1800.HK", "0390.HK", "3311.HK"],
+    # Power/industrial offtake — not peer city-gas; not CR Power on CR Gas hubs.
+    "offtake": ["0002.HK", "1816.HK", "0868.HK"],
+}
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -2202,6 +2277,9 @@ def main() -> int:
     }
     players["china-infra-epc-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_INFRA_EPC_PLAYERS.items()
+    }
+    players["china-city-gas-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_CITY_GAS_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
