@@ -2057,14 +2057,14 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # Batch 5o — city-gas (external wholesale/logistics/equipment/EPC/offtake).
     "0003.HK": {
         "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
-        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1199.HK"],
         "equipment": ["3393.HK", "1072.HK", "1157.HK"],
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
     },
     "2688.HK": {
         "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
-        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1199.HK"],
         "equipment": ["3393.HK", "1072.HK", "1157.HK"],
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
@@ -2072,7 +2072,7 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # Kunlun — no 0857 PetroChina parent on wholesale.
     "0135.HK": {
         "wholesale": ["0883.HK", "0386.HK", "0934.HK"],
-        "logistics": ["1138.HK", "1919.HK", "0144.HK"],
+        "logistics": ["1138.HK", "1199.HK", "0144.HK"],
         "equipment": ["3393.HK", "1072.HK", "1157.HK"],
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
@@ -2080,14 +2080,14 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # CR Gas — offtake uses CLP/CGN/Xinyi; not 0836 CR Power (same group).
     "1193.HK": {
         "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
-        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1199.HK"],
         "equipment": ["3393.HK", "1072.HK", "1157.HK"],
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
     },
     "0384.HK": {
         "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
-        "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+        "logistics": ["1138.HK", "0934.HK", "1199.HK"],
         "equipment": ["3393.HK", "1072.HK", "1157.HK"],
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
@@ -2194,7 +2194,8 @@ CHINA_INFRA_EPC_PLAYERS: dict[str, list[str]] = {
 CHINA_CITY_GAS_PLAYERS: dict[str, list[str]] = {
     # Wholesale prefers Kunlun midstream/city-gas adjacency over PetroChina parent pad.
     "wholesale": ["0135.HK", "0883.HK", "0386.HK"],
-    "logistics": ["1138.HK", "0934.HK", "1919.HK"],
+    # LNG tanker / terminals / energy-import ports — not 1919 container liner.
+    "logistics": ["1138.HK", "0934.HK", "1199.HK"],
     "equipment": ["3393.HK", "1072.HK", "1157.HK"],
     "epc": ["1800.HK", "0390.HK", "3311.HK"],
     # Power/industrial offtake — not peer city-gas; not CR Power on CR Gas hubs.
