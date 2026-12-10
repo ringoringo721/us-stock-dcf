@@ -44,12 +44,13 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "0631.HK",
-          "name_en": "Sany Heavy Equipment",
-          "name_zh": "三一重裝",
-          "role_zh": "三一重裝：施工機械代表性玩家",
-          "role_en": "Sany Heavy Equipment: representative player in Construction equipment",
-          "exchange": "HKEX"
+          "ticker": "600031.SS",
+          "name_en": "Sany Heavy Industry",
+          "name_zh": "三一重工",
+          "role_zh": "三一重工：施工機械代表性玩家",
+          "role_en": "Sany Heavy Industry: representative player in Construction equipment",
+          "exchange": "SSE",
+          "listedInApp": false
         },
         {
           "ticker": "3339.HK",

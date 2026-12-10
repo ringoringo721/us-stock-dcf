@@ -218,7 +218,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
     # Batch 5n — infra EPC hubs + stage peers (1186 already above with ports peers)
     "1618.HK": {"name_en": "MCC", "name_zh": "中國中冶", "exchange": "HKEX"},
-    "0631.HK": {"name_en": "Sany Heavy Equipment", "name_zh": "三一重裝", "exchange": "HKEX"},
+    # Construction excavators/cranes — not 0631 Sany Heavy Equipment (mining OEM).
+    "600031.SS": {"name_en": "Sany Heavy Industry", "name_zh": "三一重工", "exchange": "SSE"},
     "3339.HK": {"name_en": "Lonking", "name_zh": "龍工", "exchange": "HKEX"},
     "0323.HK": {"name_en": "Maanshan Iron & Steel", "name_zh": "馬鞍山鋼鐵", "exchange": "HKEX"},
     "0995.HK": {"name_en": "Anhui Expressway", "name_zh": "安徽皖通高速", "exchange": "HKEX"},
@@ -1991,35 +1992,35 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
     # Batch 5n — infra EPC (external equipment/materials; peer EPC on rivals only)
     "0390.HK": {
-        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "equipment": ["1157.HK", "600031.SS", "3339.HK"],
         "materials": ["0914.HK", "2009.HK", "0323.HK"],
         "systems": ["1766.HK", "3898.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
         "owners": ["0144.HK", "0995.HK", "0002.HK"],
     },
     "1186.HK": {
-        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "equipment": ["1157.HK", "600031.SS", "3339.HK"],
         "materials": ["0914.HK", "2009.HK", "0323.HK"],
         "systems": ["1766.HK", "3898.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
         "owners": ["0144.HK", "0995.HK", "0002.HK"],
     },
     "1800.HK": {
-        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "equipment": ["1157.HK", "600031.SS", "3339.HK"],
         "materials": ["0914.HK", "2009.HK", "0323.HK"],
         "systems": ["1766.HK", "3898.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
         "owners": ["0144.HK", "0995.HK", "0002.HK"],
     },
     "3311.HK": {
-        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "equipment": ["1157.HK", "600031.SS", "3339.HK"],
         "materials": ["0914.HK", "2009.HK", "0323.HK"],
         "systems": ["1766.HK", "3898.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
         "owners": ["0144.HK", "0995.HK", "0002.HK"],
     },
     "1618.HK": {
-        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "equipment": ["1157.HK", "600031.SS", "3339.HK"],
         "materials": ["0914.HK", "2009.HK", "0323.HK"],
         "systems": ["1766.HK", "3898.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
@@ -2115,7 +2116,9 @@ CHINA_EXPRESS_LOGISTICS_PLAYERS: dict[str, list[str]] = {
 }
 
 CHINA_INFRA_EPC_PLAYERS: dict[str, list[str]] = {
-    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    # Civil construction OEMs — Zoomlion / Sany Heavy Industry / Lonking
+    # (not 0631 Sany Heavy Equipment mining).
+    "equipment": ["1157.HK", "600031.SS", "3339.HK"],
     "materials": ["0914.HK", "2009.HK", "0323.HK"],
     "systems": ["1766.HK", "3898.HK", "1072.HK"],
     "financing": ["0939.HK", "1398.HK", "3988.HK"],

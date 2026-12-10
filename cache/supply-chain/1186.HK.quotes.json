@@ -26,15 +26,15 @@
       "asOf": "2026-11-19",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0631.HK": {
-      "ticker": "0631.HK",
-      "price": 6.99,
-      "previousClose": 6.93,
-      "changePct": 0.866,
-      "mcap": 22912.9,
-      "currency": "HKD",
-      "asOf": "2026-12-03",
-      "source": "FMP historical-price-eod via cache/price_charts"
+    "600031.SS": {
+      "ticker": "600031.SS",
+      "price": null,
+      "previousClose": null,
+      "changePct": null,
+      "mcap": null,
+      "currency": "CNY",
+      "asOf": null,
+      "source": null
     },
     "3339.HK": {
       "ticker": "3339.HK",
