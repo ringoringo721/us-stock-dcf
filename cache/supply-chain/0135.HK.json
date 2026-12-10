@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "0135.HK",
+  "name_en": "Kunlun Energy",
+  "name_zh": "昆侖能源",
+  "updatedAt": "2026-12-10",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-city-gas-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-city-gas-v1",
+    "label_zh": "中國城市燃氣價值鏈",
+    "label_en": "China city-gas distribution value chain",
+    "description_zh": "氣源批發 → LNG／管輸物流 → 表具／管網設備 → 管網 EPC → 工業／電力承銷。同業城燃只列對手；不以自有配氣網／集團附屬當上游。",
+    "description_en": "Wholesale gas → LNG/pipeline logistics → meters/network gear → network EPC → industrial/power offtake. Peer city-gas on rival arc only; own grids and group affiliates stay off stages."
+  },
+  "stages": [
+    {
+      "id": "wholesale",
+      "order": 1,
+      "label_zh": "氣源批發",
+      "label_en": "Wholesale gas supply",
+      "summary_zh": "上游油氣與城燃／中游批發氣源（非對手城燃）。",
+      "summary_en": "Upstream oil & gas and midstream wholesale supply — not rival city-gas.",
+      "players": [
+        {
+          "ticker": "0883.HK",
+          "name_en": "CNOOC",
+          "name_zh": "中海油",
+          "role_zh": "中海油：氣源批發代表性玩家",
+          "role_en": "CNOOC: representative player in Wholesale gas supply",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0386.HK",
+          "name_en": "Sinopec",
+          "name_zh": "中石化",
+          "role_zh": "中石化：氣源批發代表性玩家",
+          "role_en": "Sinopec: representative player in Wholesale gas supply",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0934.HK",
+          "name_en": "Sinopec Kantons",
+          "name_zh": "中石化冠德",
+          "role_zh": "中石化冠德：氣源批發代表性玩家",
+          "role_en": "Sinopec Kantons: representative player in Wholesale gas supply",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 2,
+      "label_zh": "LNG／管輸物流",
+      "label_en": "LNG / pipeline logistics",
+      "summary_zh": "油氣運輸、碼頭與幹線物流。",
+      "summary_en": "Oil/gas shipping, terminals, and trunk logistics.",
+      "players": [
+        {
+          "ticker": "1138.HK",
+          "name_en": "COSCO Shipping Energy",
+          "name_zh": "中遠海能",
+          "role_zh": "中遠海能：LNG／管輸物流代表性玩家",
+          "role_en": "COSCO Shipping Energy: representative player in LNG / pipeline logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1199.HK",
+          "name_en": "COSCO Shipping Ports",
+          "name_zh": "中遠海運港口",
+          "role_zh": "中遠海運港口：LNG／管輸物流代表性玩家",
+          "role_en": "COSCO Shipping Ports: representative player in LNG / pipeline logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：LNG／管輸物流代表性玩家",
+          "role_en": "CMPort: representative player in LNG / pipeline logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "order": 3,
+      "label_zh": "表具／管網設備",
+      "label_en": "Meters / network equipment",
+      "summary_zh": "智慧表具、電氣與管網施工裝備。",
+      "summary_en": "Smart meters, electrical gear, and network construction equipment.",
+      "players": [
+        {
+          "ticker": "3393.HK",
+          "name_en": "Wasion",
+          "name_zh": "威勝控股",
+          "role_zh": "威勝控股：表具／管網設備代表性玩家",
+          "role_en": "Wasion: representative player in Meters / network equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：表具／管網設備代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Meters / network equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：表具／管網設備代表性玩家",
+          "role_en": "Zoomlion: representative player in Meters / network equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "order": 4,
+      "label_zh": "管網 EPC",
+      "label_en": "Network EPC",
+      "summary_zh": "燃氣管網與市政工程承攬（非對手城燃）。",
+      "summary_en": "Gas-network and municipal EPC — not rival city-gas.",
+      "players": [
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：管網 EPC代表性玩家",
+          "role_en": "CCCC: representative player in Network EPC",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：管網 EPC代表性玩家",
+          "role_en": "China Railway Group: representative player in Network EPC",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：管網 EPC代表性玩家",
+          "role_en": "CSCI: representative player in Network EPC",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "offtake",
+      "order": 5,
+      "label_zh": "工業／電力承銷",
+      "label_en": "Industrial / power offtake",
+      "summary_zh": "電力公用與工業用氣客戶（非對手城燃、非同集團發電）。",
+      "summary_en": "Power utility and industrial gas customers — not rival city-gas or same-group IPPs.",
+      "players": [
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：工業／電力承銷代表性玩家",
+          "role_en": "CLP: representative player in Industrial / power offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1816.HK",
+          "name_en": "CGN Power",
+          "name_zh": "中廣核電力",
+          "role_zh": "中廣核電力：工業／電力承銷代表性玩家",
+          "role_en": "CGN Power: representative player in Industrial / power offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0868.HK",
+          "name_en": "Xinyi Glass",
+          "name_zh": "信義玻璃",
+          "role_zh": "信義玻璃：工業／電力承銷代表性玩家",
+          "role_en": "Xinyi Glass: representative player in Industrial / power offtake",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0003.HK",
+      "name_en": "HKCG",
+      "name_zh": "香港中華煤氣",
+      "basis_zh": "中國城市燃氣對手",
+      "basis_en": "China city-gas rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2688.HK",
+      "name_en": "ENN Energy",
+      "name_zh": "新奧能源",
+      "basis_zh": "中國城市燃氣對手",
+      "basis_en": "China city-gas rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1193.HK",
+      "name_en": "CR Gas",
+      "name_zh": "華潤燃氣",
+      "basis_zh": "中國城市燃氣對手",
+      "basis_en": "China city-gas rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
