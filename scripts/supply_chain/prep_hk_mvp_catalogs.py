@@ -88,6 +88,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2057.HK": {"name_en": "ZTO Express", "name_zh": "中通快遞", "exchange": "HKEX"},
     "1519.HK": {"name_en": "J&T Express", "name_zh": "極兔速遞", "exchange": "HKEX"},
     "2618.HK": {"name_en": "JD Logistics", "name_zh": "京東物流", "exchange": "HKEX"},
+    "0636.HK": {"name_en": "KLN", "name_zh": "嘉里物流", "exchange": "HKEX"},
+    "1055.HK": {"name_en": "China Southern Airlines", "name_zh": "中國南航", "exchange": "HKEX"},
+    "2689.HK": {"name_en": "Nine Dragons Paper", "name_zh": "玖龍紙業", "exchange": "HKEX"},
+    "2314.HK": {"name_en": "Lee & Man Paper", "name_zh": "理文造紙", "exchange": "HKEX"},
     "0316.HK": {"name_en": "OOIL", "name_zh": "東方海外", "exchange": "HKEX"},
     "1308.HK": {"name_en": "SITC", "name_zh": "海豐國際", "exchange": "HKEX"},
     "0144.HK": {"name_en": "CMPort", "name_zh": "招商港口", "exchange": "HKEX"},
@@ -1029,6 +1033,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1199.HK", "中國港口營運對手", "China port operator rival"],
         ["2880.HK", "中國港口營運對手", "China port operator rival"],
     ],
+    # Batch 5m — express / parcel logistics
+    "6936.HK": [
+        ["2057.HK", "中國快遞對手", "China express rival"],
+        ["1519.HK", "中國快遞對手", "China express rival"],
+        ["2618.HK", "中國倉配／快遞對手", "China warehouse/express rival"],
+    ],
+    "2057.HK": [
+        ["6936.HK", "中國快遞對手", "China express rival"],
+        ["1519.HK", "中國快遞對手", "China express rival"],
+        ["2618.HK", "中國倉配／快遞對手", "China warehouse/express rival"],
+    ],
+    "1519.HK": [
+        ["6936.HK", "中國快遞對手", "China express rival"],
+        ["2057.HK", "中國快遞對手", "China express rival"],
+        ["2618.HK", "中國倉配／快遞對手", "China warehouse/express rival"],
+    ],
+    "2618.HK": [
+        ["6936.HK", "中國快遞對手", "China express rival"],
+        ["2057.HK", "中國快遞對手", "China express rival"],
+        ["1519.HK", "中國快遞對手", "China express rival"],
+    ],
+    "0636.HK": [
+        ["6936.HK", "中國快遞／物流對手", "China express/logistics rival"],
+        ["2618.HK", "中國倉配／物流對手", "China warehouse/logistics rival"],
+        ["0598.HK", "中國貨運／物流對手", "China freight/logistics rival"],
+    ],
 }
 
 # Default players for china-platform-builder-v1 (also written into sc_players.json).
@@ -1887,6 +1917,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "energy": ["0836.HK", "0902.HK", "1816.HK"],  # thermal / power offtakers
         "shippers": ["1088.HK", "1171.HK", "1898.HK"],  # coal producers
     },
+    # Batch 5m — express / parcel (external linehaul; no hub-owned fleet as upstream)
+    "6936.HK": {
+        "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+        "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
+        "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+    },
+    "2057.HK": {
+        "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+        "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
+        "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+    },
+    "1519.HK": {
+        "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+        "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
+        "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+    },
+    # JD Logistics — no 9618 JD.com parent on shippers.
+    "2618.HK": {
+        "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+        "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
+        "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+    },
+    "0636.HK": {
+        "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+        "linehaul": ["0753.HK", "1055.HK", "0293.HK"],
+        "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+        "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+        "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+    },
 }
 
 
@@ -1967,6 +2034,14 @@ CHINA_PORT_OPERATOR_PLAYERS: dict[str, list[str]] = {
     "shippers": ["9988.HK", "9618.HK", "1810.HK"],
 }
 
+CHINA_EXPRESS_LOGISTICS_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["300124.SZ", "1157.HK", "0179.HK"],
+    "linehaul": ["0753.HK", "1055.HK", "0670.HK"],
+    "shippers": ["9988.HK", "3690.HK", "1810.HK"],
+    "packaging": ["2689.HK", "2314.HK", "0148.HK"],
+    "settlement": ["0005.HK", "1398.HK", "6060.HK"],
+}
+
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -2038,6 +2113,9 @@ def main() -> int:
     }
     players["china-port-operator-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_PORT_OPERATOR_PLAYERS.items()
+    }
+    players["china-express-logistics-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_EXPRESS_LOGISTICS_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

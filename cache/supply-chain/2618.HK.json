@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "ticker": "2618.HK",
+  "name_en": "JD Logistics",
+  "name_zh": "京東物流",
+  "updatedAt": "2026-12-10",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-express-logistics-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-express-logistics-v1",
+    "label_zh": "中國快遞／宅配價值鏈",
+    "label_en": "China express / parcel logistics value chain",
+    "description_zh": "分揀／自動化設備 → 航空／幹線運力 → 電商出貨客戶 → 包裝耗材 → 代收／清算。同業快遞只列對手；不以 hub 自有運力當上游。",
+    "description_en": "Sortation / automation → air/linehaul → e-comm shippers → packaging → COD/settlement. Peer express on rival arc only; hub-owned fleets stay off stages."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "分揀／自動化設備",
+      "label_en": "Sortation / automation equipment",
+      "summary_zh": "分揀線、倉儲自動化與工業設備（非對手快遞）。",
+      "summary_en": "Sortation, warehouse automation, and industrial equipment — not rival express.",
+      "players": [
+        {
+          "ticker": "300124.SZ",
+          "name_en": "Inovance",
+          "name_zh": "匯川技術",
+          "role_zh": "匯川技術：分揀／自動化設備代表性玩家",
+          "role_en": "Inovance: representative player in Sortation / automation equipment",
+          "exchange": "SZSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：分揀／自動化設備代表性玩家",
+          "role_en": "Zoomlion: representative player in Sortation / automation equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0179.HK",
+          "name_en": "Johnson Electric",
+          "name_zh": "德昌電機",
+          "role_zh": "德昌電機：分揀／自動化設備代表性玩家",
+          "role_en": "Johnson Electric: representative player in Sortation / automation equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "linehaul",
+      "order": 2,
+      "label_zh": "航空／幹線運力",
+      "label_en": "Air / linehaul capacity",
+      "summary_zh": "外部航司與幹線貨運運力（非 hub 自有機隊／車隊）。",
+      "summary_en": "External airlines and trunk freight capacity — not hub-owned fleets.",
+      "players": [
+        {
+          "ticker": "0753.HK",
+          "name_en": "Air China",
+          "name_zh": "中國國航",
+          "role_zh": "中國國航：航空／幹線運力代表性玩家",
+          "role_en": "Air China: representative player in Air / linehaul capacity",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1055.HK",
+          "name_en": "China Southern Airlines",
+          "name_zh": "中國南航",
+          "role_zh": "中國南航：航空／幹線運力代表性玩家",
+          "role_en": "China Southern Airlines: representative player in Air / linehaul capacity",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0670.HK",
+          "name_en": "China Eastern",
+          "name_zh": "東方航空",
+          "role_zh": "東方航空：航空／幹線運力代表性玩家",
+          "role_en": "China Eastern: representative player in Air / linehaul capacity",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "shippers",
+      "order": 3,
+      "label_zh": "電商／出貨客戶",
+      "label_en": "E-commerce / shipper customers",
+      "summary_zh": "產生包裹量的電商與品牌出貨方（非集團母公司墊）。",
+      "summary_en": "E-comm and brand shippers — not group-parent pads.",
+      "players": [
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：電商／出貨客戶代表性玩家",
+          "role_en": "Alibaba: representative player in E-commerce / shipper customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3690.HK",
+          "name_en": "Meituan",
+          "name_zh": "美團",
+          "role_zh": "美團：電商／出貨客戶代表性玩家",
+          "role_en": "Meituan: representative player in E-commerce / shipper customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1810.HK",
+          "name_en": "Xiaomi",
+          "name_zh": "小米",
+          "role_zh": "小米：電商／出貨客戶代表性玩家",
+          "role_en": "Xiaomi: representative player in E-commerce / shipper customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "packaging",
+      "order": 4,
+      "label_zh": "包裝／紙箱耗材",
+      "label_en": "Packaging / carton consumables",
+      "summary_zh": "包裝紙、紙箱與包材供給。",
+      "summary_en": "Packaging paper, cartons, and consumables.",
+      "players": [
+        {
+          "ticker": "2689.HK",
+          "name_en": "Nine Dragons Paper",
+          "name_zh": "玖龍紙業",
+          "role_zh": "玖龍紙業：包裝／紙箱耗材代表性玩家",
+          "role_en": "Nine Dragons Paper: representative player in Packaging / carton consumables",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2314.HK",
+          "name_en": "Lee & Man Paper",
+          "name_zh": "理文造紙",
+          "role_zh": "理文造紙：包裝／紙箱耗材代表性玩家",
+          "role_en": "Lee & Man Paper: representative player in Packaging / carton consumables",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：包裝／紙箱耗材代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Packaging / carton consumables",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "settlement",
+      "order": 5,
+      "label_zh": "代收／清算",
+      "label_en": "COD / settlement rails",
+      "summary_zh": "貨到付款與運費清算銀行軌道。",
+      "summary_en": "COD and freight-settlement bank rails.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：代收／清算代表性玩家",
+          "role_en": "HSBC: representative player in COD / settlement rails",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：代收／清算代表性玩家",
+          "role_en": "ICBC: representative player in COD / settlement rails",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6060.HK",
+          "name_en": "ZhongAn",
+          "name_zh": "眾安在線",
+          "role_zh": "眾安在線：代收／清算代表性玩家",
+          "role_en": "ZhongAn: representative player in COD / settlement rails",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "6936.HK",
+      "name_en": "SF Holding",
+      "name_zh": "順豐控股",
+      "basis_zh": "中國快遞對手",
+      "basis_en": "China express rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2057.HK",
+      "name_en": "ZTO Express",
+      "name_zh": "中通快遞",
+      "basis_zh": "中國快遞對手",
+      "basis_en": "China express rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1519.HK",
+      "name_en": "J&T Express",
+      "name_zh": "極兔速遞",
+      "basis_zh": "中國快遞對手",
+      "basis_en": "China express rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
