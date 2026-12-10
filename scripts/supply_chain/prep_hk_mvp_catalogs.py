@@ -216,6 +216,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1800.HK": {"name_en": "CCCC", "name_zh": "中國交建", "exchange": "HKEX"},
     "3311.HK": {"name_en": "CSCI", "name_zh": "中國建築國際", "exchange": "HKEX"},
     "0390.HK": {"name_en": "China Railway Group", "name_zh": "中國中鐵", "exchange": "HKEX"},
+    # Batch 5n — infra EPC hubs + stage peers (1186 already above with ports peers)
+    "1618.HK": {"name_en": "MCC", "name_zh": "中國中冶", "exchange": "HKEX"},
+    # Construction excavators/cranes H-share — not 0631 Sany Heavy Equipment (mining OEM).
+    "6031.HK": {"name_en": "Sany Heavy Industry", "name_zh": "三一重工", "exchange": "HKEX"},
+    "3339.HK": {"name_en": "Lonking", "name_zh": "龍工", "exchange": "HKEX"},
+    "0323.HK": {"name_en": "Maanshan Iron & Steel", "name_zh": "馬鞍山鋼鐵", "exchange": "HKEX"},
+    "0995.HK": {"name_en": "Anhui Expressway", "name_zh": "安徽皖通高速", "exchange": "HKEX"},
     "2423.HK": {"name_en": "KE Holdings", "name_zh": "貝殼", "exchange": "HKEX"},
     "9987.HK": {"name_en": "Yum China", "name_zh": "百勝中國", "exchange": "HKEX"},
 
@@ -1060,6 +1067,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2057.HK", "中國快遞對手", "China express rival"],
         ["2618.HK", "中國倉配／物流對手", "China warehouse/logistics rival"],
         ["0598.HK", "中國貨運／物流對手", "China freight/logistics rival"],
+    ],
+    # Batch 5n — infrastructure EPC / civil contractors
+    "0390.HK": [
+        ["1186.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1800.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1618.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+    ],
+    "1186.HK": [
+        ["0390.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1800.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["3311.HK", "中國建築／基建對手", "China construction / infra rival"],
+    ],
+    "1800.HK": [
+        ["0390.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1186.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1618.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+    ],
+    "3311.HK": [
+        ["1800.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["0390.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1618.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+    ],
+    "1618.HK": [
+        ["0390.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1186.HK", "中國基建 EPC 對手", "China infra EPC rival"],
+        ["1800.HK", "中國基建 EPC 對手", "China infra EPC rival"],
     ],
 }
 
@@ -1957,6 +1990,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "packaging": ["2689.HK", "2314.HK", "1812.HK"],
         "settlement": ["0005.HK", "1398.HK", "6060.HK"],
     },
+    # Batch 5n — infra EPC (external equipment/materials; peer EPC on rivals only)
+    "0390.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "systems": ["1766.HK", "3898.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+        "owners": ["0144.HK", "0995.HK", "0002.HK"],
+    },
+    "1186.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "systems": ["1766.HK", "3898.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+        "owners": ["0144.HK", "0995.HK", "0002.HK"],
+    },
+    "1800.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "systems": ["1766.HK", "3898.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+        "owners": ["0144.HK", "0995.HK", "0002.HK"],
+    },
+    "3311.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "systems": ["1766.HK", "3898.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+        "owners": ["0144.HK", "0995.HK", "0002.HK"],
+    },
+    "1618.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "systems": ["1766.HK", "3898.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+        "owners": ["0144.HK", "0995.HK", "0002.HK"],
+    },
 }
 
 
@@ -2046,6 +2115,16 @@ CHINA_EXPRESS_LOGISTICS_PLAYERS: dict[str, list[str]] = {
     "settlement": ["0005.HK", "1398.HK", "6060.HK"],
 }
 
+CHINA_INFRA_EPC_PLAYERS: dict[str, list[str]] = {
+    # Civil construction OEMs — Zoomlion / Sany Heavy Industry / Lonking
+    # (not 0631 Sany Heavy Equipment mining).
+    "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+    "materials": ["0914.HK", "2009.HK", "0323.HK"],
+    "systems": ["1766.HK", "3898.HK", "1072.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    "owners": ["0144.HK", "0995.HK", "0002.HK"],
+}
+
 
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
@@ -2120,6 +2199,9 @@ def main() -> int:
     }
     players["china-express-logistics-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_EXPRESS_LOGISTICS_PLAYERS.items()
+    }
+    players["china-infra-epc-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_INFRA_EPC_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

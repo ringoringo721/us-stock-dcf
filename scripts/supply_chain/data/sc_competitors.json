@@ -35239,5 +35239,90 @@
       "中國貨運／物流對手",
       "China freight/logistics rival"
     ]
+  ],
+  "0390.HK": [
+    [
+      "1186.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1800.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1618.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ]
+  ],
+  "1186.HK": [
+    [
+      "0390.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1800.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "3311.HK",
+      "中國建築／基建對手",
+      "China construction / infra rival"
+    ]
+  ],
+  "1800.HK": [
+    [
+      "0390.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1186.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1618.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ]
+  ],
+  "3311.HK": [
+    [
+      "1800.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "0390.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1618.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ]
+  ],
+  "1618.HK": [
+    [
+      "0390.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1186.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ],
+    [
+      "1800.HK",
+      "中國基建 EPC 對手",
+      "China infra EPC rival"
+    ]
   ]
 }

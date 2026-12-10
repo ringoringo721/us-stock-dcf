@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "0390.HK",
+  "name_en": "China Railway Group",
+  "name_zh": "中國中鐵",
+  "updatedAt": "2026-12-10",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-infra-epc-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-infra-epc-v1",
+    "label_zh": "中國基建 EPC／土木承攬價值鏈",
+    "label_en": "China infrastructure EPC / civil contracting value chain",
+    "description_zh": "施工機械 → 水泥／鋼材 → 軌道／電氣系統 → 項目融資 → 基建業主。同業土木／EPC 只列對手；不以 hub 自有施工隊當上游。",
+    "description_en": "Construction equipment → cement/steel → rail/electrical systems → project finance → infra owners. Peer civil/EPC on rival arc only; hub crews stay off stages."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "施工機械",
+      "label_en": "Construction equipment",
+      "summary_zh": "重機與工程機械（非對手 EPC）。",
+      "summary_en": "Heavy and construction machinery — not rival EPC.",
+      "players": [
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：施工機械代表性玩家",
+          "role_en": "Zoomlion: representative player in Construction equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6031.HK",
+          "name_en": "Sany Heavy Industry",
+          "name_zh": "三一重工",
+          "role_zh": "三一重工：施工機械代表性玩家",
+          "role_en": "Sany Heavy Industry: representative player in Construction equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3339.HK",
+          "name_en": "Lonking",
+          "name_zh": "龍工",
+          "role_zh": "龍工：施工機械代表性玩家",
+          "role_en": "Lonking: representative player in Construction equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "order": 2,
+      "label_zh": "水泥／鋼材",
+      "label_en": "Cement / steel",
+      "summary_zh": "水泥、建材與結構鋼供給。",
+      "summary_en": "Cement, building materials, and structural steel.",
+      "players": [
+        {
+          "ticker": "0914.HK",
+          "name_en": "Conch Cement",
+          "name_zh": "海螺水泥",
+          "role_zh": "海螺水泥：水泥／鋼材代表性玩家",
+          "role_en": "Conch Cement: representative player in Cement / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2009.HK",
+          "name_en": "BBMG",
+          "name_zh": "金隅集團",
+          "role_zh": "金隅集團：水泥／鋼材代表性玩家",
+          "role_en": "BBMG: representative player in Cement / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0323.HK",
+          "name_en": "Maanshan Iron & Steel",
+          "name_zh": "馬鞍山鋼鐵",
+          "role_zh": "馬鞍山鋼鐵：水泥／鋼材代表性玩家",
+          "role_en": "Maanshan Iron & Steel: representative player in Cement / steel",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "order": 3,
+      "label_zh": "軌道／電氣系統",
+      "label_en": "Rail / electrical systems",
+      "summary_zh": "軌道車輛、牽引電氣與機電設備供應。",
+      "summary_en": "Rolling stock, traction electrics, and M&E gear.",
+      "players": [
+        {
+          "ticker": "1766.HK",
+          "name_en": "CRRC",
+          "name_zh": "中國中車",
+          "role_zh": "中國中車：軌道／電氣系統代表性玩家",
+          "role_en": "CRRC: representative player in Rail / electrical systems",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3898.HK",
+          "name_en": "Times Electric",
+          "name_zh": "時代電氣",
+          "role_zh": "時代電氣：軌道／電氣系統代表性玩家",
+          "role_en": "Times Electric: representative player in Rail / electrical systems",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：軌道／電氣系統代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Rail / electrical systems",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "financing",
+      "order": 4,
+      "label_zh": "項目融資銀行",
+      "label_en": "Project-finance banks",
+      "summary_zh": "基建項目貸款與銀團融資銀行。",
+      "summary_en": "Infra project lending and syndicate banks.",
+      "players": [
+        {
+          "ticker": "0939.HK",
+          "name_en": "CCB",
+          "name_zh": "建設銀行",
+          "role_zh": "建設銀行：項目融資銀行代表性玩家",
+          "role_en": "CCB: representative player in Project-finance banks",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：項目融資銀行代表性玩家",
+          "role_en": "ICBC: representative player in Project-finance banks",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3988.HK",
+          "name_en": "Bank of China",
+          "name_zh": "中國銀行",
+          "role_zh": "中國銀行：項目融資銀行代表性玩家",
+          "role_en": "Bank of China: representative player in Project-finance banks",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "owners",
+      "order": 5,
+      "label_zh": "基建業主／資產方",
+      "label_en": "Infrastructure owners / asset holders",
+      "summary_zh": "港口、公路與公用事業等業主客戶（非對手 EPC）。",
+      "summary_en": "Port, highway, and utility owner customers — not rival EPC.",
+      "players": [
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：基建業主／資產方代表性玩家",
+          "role_en": "CMPort: representative player in Infrastructure owners / asset holders",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0995.HK",
+          "name_en": "Anhui Expressway",
+          "name_zh": "安徽皖通高速",
+          "role_zh": "安徽皖通高速：基建業主／資產方代表性玩家",
+          "role_en": "Anhui Expressway: representative player in Infrastructure owners / asset holders",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：基建業主／資產方代表性玩家",
+          "role_en": "CLP: representative player in Infrastructure owners / asset holders",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "1186.HK",
+      "name_en": "CRCC",
+      "name_zh": "中國鐵建",
+      "basis_zh": "中國基建 EPC 對手",
+      "basis_en": "China infra EPC rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1800.HK",
+      "name_en": "CCCC",
+      "name_zh": "中國交建",
+      "basis_zh": "中國基建 EPC 對手",
+      "basis_en": "China infra EPC rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1618.HK",
+      "name_en": "MCC",
+      "name_zh": "中國中冶",
+      "basis_zh": "中國基建 EPC 對手",
+      "basis_en": "China infra EPC rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
