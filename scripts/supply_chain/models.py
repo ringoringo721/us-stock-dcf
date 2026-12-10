@@ -4736,7 +4736,7 @@ MODELS: dict[str, dict] = {
         "stages": [
             {"id": "inputs", "order": 1, "label_zh": "中港食材／飲料", "label_en": "Greater-China food / beverage", "summary_zh": "乳品、方便麵與休閒食品供應。", "summary_en": "Dairy, noodles, and snack supply."},
             {"id": "logistics", "order": 2, "label_zh": "快遞／冷鏈物流", "label_en": "Express / cold-chain logistics", "summary_zh": "中國快遞與倉配網絡。", "summary_en": "China express and fulfillment networks."},
-            {"id": "stores", "order": 3, "label_zh": "商場／地主據點", "label_en": "Mall / landlord sites", "summary_zh": "港口商場與住宅／商辦地主。", "summary_en": "Mall and residential/commercial landlords."},
+            {"id": "stores", "order": 3, "label_zh": "商場／地主據點", "label_en": "Mall / landlord sites", "summary_zh": "商場與住宅／商辦地主。", "summary_en": "Mall and residential/commercial landlords."},
             {"id": "payments", "order": 4, "label_zh": "銀行／支付", "label_en": "Banks / payments", "summary_zh": "銀行與保險科技支付鄰近。", "summary_en": "Bank and insurtech payment adjacency."},
             {"id": "traffic", "order": 5, "label_zh": "中國流量／行銷", "label_en": "China traffic / marketing", "summary_zh": "社群、短影音與搜尋獲客（非美系搜尋墊）。", "summary_en": "Social, short-video, and search acquisition (not US search pad)."},
         ],
