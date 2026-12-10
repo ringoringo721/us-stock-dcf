@@ -102,7 +102,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "3369.HK": {"name_en": "Qinhuangdao Port", "name_zh": "秦港股份", "exchange": "HKEX"},
     "600320.SS": {"name_en": "ZPMC", "name_zh": "振華重工", "exchange": "SSE"},
     "2343.HK": {"name_en": "Pacific Basin", "name_zh": "太平洋航運", "exchange": "HKEX"},
-    "2866.HK": {"name_en": "COSCO Shipping Development", "name_zh": "中遠海發", "exchange": "HKEX"},
+    "1186.HK": {"name_en": "CRCC", "name_zh": "中國鐵建", "exchange": "HKEX"},
     "2603.TW": {"name_en": "Evergreen Marine", "name_zh": "長榮海運", "exchange": "TWSE"},
     "2510.HK": {"name_en": "T.S. Lines", "name_zh": "德翔海運", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO Shipping Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
@@ -1880,8 +1880,10 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     # Qinhuangdao = coal / bulk port — not container e-comm template.
     "3369.HK": {
         "equipment": ["600320.SS", "1157.HK", "1800.HK"],
-        "carriers": ["2343.HK", "1138.HK", "2866.HK"],  # dry-bulk / energy marine
-        "inland-logistics": ["0390.HK", "0598.HK", "2618.HK"],  # rail + freight hinterland
+        # Dry-bulk / energy marine callers + freight forwarder — not container lessor 2866.
+        "carriers": ["2343.HK", "1138.HK", "0598.HK"],
+        # Coal rail hinterland — not JD parcel 2618.
+        "inland-logistics": ["0390.HK", "1766.HK", "1186.HK"],
         "energy": ["0836.HK", "0902.HK", "1816.HK"],  # thermal / power offtakers
         "shippers": ["1088.HK", "1171.HK", "1898.HK"],  # coal producers
     },

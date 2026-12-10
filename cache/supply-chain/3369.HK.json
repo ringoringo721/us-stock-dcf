@@ -3,7 +3,7 @@
   "ticker": "3369.HK",
   "name_en": "Qinhuangdao Port",
   "name_zh": "秦港股份",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "source": {
     "type": "curated",
     "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
@@ -23,8 +23,8 @@
     "id": "china-port-operator-v1",
     "label_zh": "中國港口營運價值鏈",
     "label_en": "China port operator value chain",
-    "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路內陸銜接 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
-    "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail hinterland → power offtakers → coal shippers; peer ports on rival arc only."
+    "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
+    "description_en": "Terminal equipment / port engineering → dry-bulk/energy marine customers → rail/locomotive hinterland → power offtakers → coal shippers; peer ports on rival arc only."
   },
   "stages": [
     {
@@ -67,8 +67,8 @@
       "order": 2,
       "label_zh": "乾散／能源海運客戶",
       "label_en": "Dry-bulk / energy marine customers",
-      "summary_zh": "付碼頭費的乾散與能源海運客戶（非集裝箱船東）。",
-      "summary_en": "Dry-bulk and energy marine customers paying terminal fees — not container liners.",
+      "summary_zh": "付碼頭費的乾散、能源海運與貨運客戶（非集裝箱船東／租箱）。",
+      "summary_en": "Dry-bulk, energy marine, and freight customers paying terminal fees — not container liners or lessors.",
       "players": [
         {
           "ticker": "2343.HK",
@@ -87,11 +87,11 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "2866.HK",
-          "name_en": "COSCO Shipping Development",
-          "name_zh": "中遠海發",
-          "role_zh": "中遠海發：乾散／能源海運客戶代表性玩家",
-          "role_en": "COSCO Shipping Development: representative player in Dry-bulk / energy marine customers",
+          "ticker": "0598.HK",
+          "name_en": "Sinotrans",
+          "name_zh": "中外運",
+          "role_zh": "中外運：乾散／能源海運客戶代表性玩家",
+          "role_en": "Sinotrans: representative player in Dry-bulk / energy marine customers",
           "exchange": "HKEX"
         }
       ]
@@ -99,33 +99,33 @@
     {
       "id": "inland-logistics",
       "order": 3,
-      "label_zh": "鐵路／內陸物流銜接",
-      "label_en": "Rail / inland logistics links",
-      "summary_zh": "煤炭疏運鐵路與內陸貨運銜接。",
-      "summary_en": "Coal hinterland rail and inland freight links.",
+      "label_zh": "鐵路／機車疏運",
+      "label_en": "Rail / locomotive hinterland",
+      "summary_zh": "煤炭疏運鐵路、機車與鐵建（非快遞包裹網路）。",
+      "summary_en": "Coal hinterland rail, locomotives, and rail construction — not parcel express networks.",
       "players": [
         {
           "ticker": "0390.HK",
           "name_en": "China Railway Group",
           "name_zh": "中國中鐵",
-          "role_zh": "中國中鐵：鐵路／內陸物流銜接代表性玩家",
-          "role_en": "China Railway Group: representative player in Rail / inland logistics links",
+          "role_zh": "中國中鐵：鐵路／機車疏運代表性玩家",
+          "role_en": "China Railway Group: representative player in Rail / locomotive hinterland",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0598.HK",
-          "name_en": "Sinotrans",
-          "name_zh": "中外運",
-          "role_zh": "中外運：鐵路／內陸物流銜接代表性玩家",
-          "role_en": "Sinotrans: representative player in Rail / inland logistics links",
+          "ticker": "1766.HK",
+          "name_en": "CRRC",
+          "name_zh": "中國中車",
+          "role_zh": "中國中車：鐵路／機車疏運代表性玩家",
+          "role_en": "CRRC: representative player in Rail / locomotive hinterland",
           "exchange": "HKEX"
         },
         {
-          "ticker": "2618.HK",
-          "name_en": "JD Logistics",
-          "name_zh": "京東物流",
-          "role_zh": "京東物流：鐵路／內陸物流銜接代表性玩家",
-          "role_en": "JD Logistics: representative player in Rail / inland logistics links",
+          "ticker": "1186.HK",
+          "name_en": "CRCC",
+          "name_zh": "中國鐵建",
+          "role_zh": "中國鐵建：鐵路／機車疏運代表性玩家",
+          "role_en": "CRCC: representative player in Rail / locomotive hinterland",
           "exchange": "HKEX"
         }
       ]

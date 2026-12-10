@@ -1,7 +1,7 @@
 {
   "version": 1,
   "ticker": "3369.HK",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "basis": "lastTradingDayCloseVsPriorClose",
   "notes_en": "changePct from last two EOD closes in price_charts when present; mcap from HK/US universe overlays in native listing-currency millions (.HK HKD; CNY/TWD/JPY/SGD peers; USD US). For .HK names with cache/hkex_share_capital.json evidence, mcap is recomputed as EOD price × issuer-wide ordinary shares (overrides rejected provider share counts). Missing stays null. No live FMP per pageview.",
   "notes_zh": "漲跌%取自 price_charts 最近兩日收盤（若有）；市值取自港股／美股宇宙覆寫之上市幣別百萬（.HK 港元，同業 CNY/TWD/JPY/SGD，美股美元）。若有 hkex_share_capital 官方股本，則以收盤價×已發行普通股（扣庫存）重算市值，覆蓋被否決的供應商股數。缺資料維持 null，不造假。頁面不打即時 FMP。",
@@ -66,14 +66,14 @@
       "asOf": "2026-11-19",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "2866.HK": {
-      "ticker": "2866.HK",
-      "price": 0.835,
-      "previousClose": 0.835,
-      "changePct": 0.0,
-      "mcap": 10965.3,
+    "0598.HK": {
+      "ticker": "0598.HK",
+      "price": 4.855,
+      "previousClose": 4.89,
+      "changePct": -0.716,
+      "mcap": 34828.6,
       "currency": "HKD",
-      "asOf": "2026-11-26",
+      "asOf": "2026-12-03",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0390.HK": {
@@ -86,24 +86,24 @@
       "asOf": "2026-10-16",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "0598.HK": {
-      "ticker": "0598.HK",
-      "price": 4.855,
-      "previousClose": 4.89,
-      "changePct": -0.716,
-      "mcap": 34828.6,
+    "1766.HK": {
+      "ticker": "1766.HK",
+      "price": 5.63,
+      "previousClose": 5.71,
+      "changePct": -1.401,
+      "mcap": 161574.6,
       "currency": "HKD",
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-08",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
-    "2618.HK": {
-      "ticker": "2618.HK",
-      "price": 9.94,
-      "previousClose": 9.8,
-      "changePct": 1.429,
-      "mcap": 60897.5,
+    "1186.HK": {
+      "ticker": "1186.HK",
+      "price": 3.85,
+      "previousClose": 3.94,
+      "changePct": -2.284,
+      "mcap": 52281.2,
       "currency": "HKD",
-      "asOf": "2026-10-30",
+      "asOf": "2026-11-19",
       "source": "FMP historical-price-eod via cache/price_charts"
     },
     "0836.HK": {
