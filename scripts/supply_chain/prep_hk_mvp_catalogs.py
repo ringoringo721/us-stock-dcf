@@ -250,6 +250,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0293.HK": {"name_en": "Cathay Pacific", "name_zh": "國泰航空", "exchange": "HKEX"},
     "0753.HK": {"name_en": "Air China", "name_zh": "中國國航", "exchange": "HKEX"},
     "1055.HK": {"name_en": "China Southern Airlines", "name_zh": "中國南航", "exchange": "HKEX"},
+    # Batch 5s — beverage CPG hubs + packaging / duty-free / grocery peers
+    "9633.HK": {"name_en": "Nongfu Spring", "name_zh": "農夫山泉", "exchange": "HKEX"},
+    "1876.HK": {"name_en": "Budweiser APAC", "name_zh": "百威亞太", "exchange": "HKEX"},
+    "0168.HK": {"name_en": "Tsingtao Brewery", "name_zh": "青島啤酒", "exchange": "HKEX"},
+    "0291.HK": {"name_en": "CR Beer", "name_zh": "華潤啤酒", "exchange": "HKEX"},
+    "0220.HK": {"name_en": "Uni-President China", "name_zh": "統一企業中國", "exchange": "HKEX"},
+    # Packaging peer uses live 1812 Chenming (not delisted 0468 Greatview).
+    "1880.HK": {"name_en": "CTG Duty Free", "name_zh": "中國中免", "exchange": "HKEX"},
+    "6808.HK": {"name_en": "Sun Art", "name_zh": "高鑫零售", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1223,6 +1232,29 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0027.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
         ["1928.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
         ["2282.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+    ],
+    # Batch 5s — soft-drink vs beer rival arcs (1880 is retail stage, not rival).
+    "9633.HK": [
+        ["0220.HK", "中國軟飲／飲料對手", "China soft-drink / beverage rival"],
+        ["0322.HK", "中國軟飲／方便食品對手", "China soft-drink / convenience-food rival"],
+        ["0151.HK", "中國休閒／飲料對手", "China snack / beverage rival"],
+    ],
+    "0220.HK": [
+        ["9633.HK", "中國軟飲／包裝水對手", "China soft-drink / bottled-water rival"],
+        ["0322.HK", "中國軟飲／方便食品對手", "China soft-drink / convenience-food rival"],
+        ["0151.HK", "中國休閒／飲料對手", "China snack / beverage rival"],
+    ],
+    "1876.HK": [
+        ["0168.HK", "中國啤酒對手", "China beer rival"],
+        ["0291.HK", "中國啤酒對手", "China beer rival"],
+    ],
+    "0168.HK": [
+        ["1876.HK", "中國啤酒對手", "China beer rival"],
+        ["0291.HK", "中國啤酒對手", "China beer rival"],
+    ],
+    "0291.HK": [
+        ["1876.HK", "中國啤酒對手", "China beer rival"],
+        ["0168.HK", "中國啤酒對手", "China beer rival"],
     ],
 }
 
@@ -2304,6 +2336,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "traffic": ["0700.HK", "1024.HK", "9988.HK"],
     },
+    # Batch 5s — beverage CPG (packaging / express / retail+duty-free / payments / traffic).
+    "9633.HK": {
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "retail": ["1880.HK", "6808.HK", "9988.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "1876.HK": {
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "retail": ["1880.HK", "6808.HK", "9988.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "0168.HK": {
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "retail": ["1880.HK", "6808.HK", "9988.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "0291.HK": {
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "retail": ["1880.HK", "6808.HK", "9988.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "0220.HK": {
+        "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "retail": ["1880.HK", "6808.HK", "9988.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
 }
 
 
@@ -2442,6 +2510,17 @@ MACAU_CASINO_PLAYERS: dict[str, list[str]] = {
     "traffic": ["0700.HK", "1024.HK", "9988.HK"],
 }
 
+CHINA_BEVERAGE_CPG_PLAYERS: dict[str, list[str]] = {
+    # Live containerboard / packaging paper — not delisted 0468 Greatview; not US KO/PEP pad.
+    "packaging": ["2689.HK", "2314.HK", "1812.HK"],
+    "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+    # Duty-free + grocery + ecommerce — 1880 in-band channel, not rival.
+    "retail": ["1880.HK", "6808.HK", "9988.HK"],
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    # China social / short-video / local-services — not US search pad.
+    "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2530,6 +2609,9 @@ def main() -> int:
     }
     players["macau-casino-v1"] = {
         sid: list(ticks) for sid, ticks in MACAU_CASINO_PLAYERS.items()
+    }
+    players["china-beverage-cpg-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_BEVERAGE_CPG_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

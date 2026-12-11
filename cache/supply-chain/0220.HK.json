@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "0220.HK",
+  "name_en": "Uni-President China",
+  "name_zh": "統一企業中國",
+  "updatedAt": "2026-12-11",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-beverage-cpg-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-beverage-cpg-v1",
+    "label_zh": "中國飲料 CPG 價值鏈",
+    "label_en": "China beverage CPG value chain",
+    "description_zh": "包裝材料 → 快遞／倉配 → 零售／免稅通路 → 銀行／支付 → 中國流量獲客。",
+    "description_en": "Packaging → express / fulfillment → retail / duty-free → banks/payments → China traffic."
+  },
+  "stages": [
+    {
+      "id": "packaging",
+      "order": 1,
+      "label_zh": "包裝材料",
+      "label_en": "Packaging materials",
+      "summary_zh": "紙包、無菌包與包裝材料供應。",
+      "summary_en": "Paper, aseptic, and packaging-material supply.",
+      "players": [
+        {
+          "ticker": "2689.HK",
+          "name_en": "Nine Dragons Paper",
+          "name_zh": "玖龍紙業",
+          "role_zh": "玖龍紙業：包裝材料代表性玩家",
+          "role_en": "Nine Dragons Paper: representative player in Packaging materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2314.HK",
+          "name_en": "Lee & Man Paper",
+          "name_zh": "理文造紙",
+          "role_zh": "理文造紙：包裝材料代表性玩家",
+          "role_en": "Lee & Man Paper: representative player in Packaging materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1812.HK",
+          "name_en": "Chenming Paper",
+          "name_zh": "晨鳴紙業",
+          "role_zh": "晨鳴紙業：包裝材料代表性玩家",
+          "role_en": "Chenming Paper: representative player in Packaging materials",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 2,
+      "label_zh": "快遞／倉配物流",
+      "label_en": "Express / fulfillment logistics",
+      "summary_zh": "中國快遞與倉配網絡。",
+      "summary_en": "China express and fulfillment networks.",
+      "players": [
+        {
+          "ticker": "2057.HK",
+          "name_en": "ZTO Express",
+          "name_zh": "中通快遞",
+          "role_zh": "中通快遞：快遞／倉配物流代表性玩家",
+          "role_en": "ZTO Express: representative player in Express / fulfillment logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1519.HK",
+          "name_en": "J&T Express",
+          "name_zh": "極兔速遞",
+          "role_zh": "極兔速遞：快遞／倉配物流代表性玩家",
+          "role_en": "J&T Express: representative player in Express / fulfillment logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2618.HK",
+          "name_en": "JD Logistics",
+          "name_zh": "京東物流",
+          "role_zh": "京東物流：快遞／倉配物流代表性玩家",
+          "role_en": "JD Logistics: representative player in Express / fulfillment logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "order": 3,
+      "label_zh": "零售／免稅通路",
+      "label_en": "Retail / duty-free channel",
+      "summary_zh": "免稅、商超與電商通路（非對手品牌墊）。",
+      "summary_en": "Duty-free, grocery, and ecommerce channels — not rival-brand pads.",
+      "players": [
+        {
+          "ticker": "1880.HK",
+          "name_en": "CTG Duty Free",
+          "name_zh": "中國中免",
+          "role_zh": "中國中免：零售／免稅通路代表性玩家",
+          "role_en": "CTG Duty Free: representative player in Retail / duty-free channel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6808.HK",
+          "name_en": "Sun Art",
+          "name_zh": "高鑫零售",
+          "role_zh": "高鑫零售：零售／免稅通路代表性玩家",
+          "role_en": "Sun Art: representative player in Retail / duty-free channel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：零售／免稅通路代表性玩家",
+          "role_en": "Alibaba: representative player in Retail / duty-free channel",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 4,
+      "label_zh": "銀行／支付",
+      "label_en": "Banks / payments",
+      "summary_zh": "銀行與保險科技支付鄰近。",
+      "summary_en": "Bank and insurtech payment adjacency.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：銀行／支付代表性玩家",
+          "role_en": "HSBC: representative player in Banks / payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行／支付代表性玩家",
+          "role_en": "ICBC: representative player in Banks / payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6060.HK",
+          "name_en": "ZhongAn",
+          "name_zh": "眾安在線",
+          "role_zh": "眾安在線：銀行／支付代表性玩家",
+          "role_en": "ZhongAn: representative player in Banks / payments",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "order": 5,
+      "label_zh": "中國流量／行銷",
+      "label_en": "China traffic / marketing",
+      "summary_zh": "社群、短影音與到店獲客（非美系搜尋墊）。",
+      "summary_en": "Social, short-video, and local-services acquisition (not US search pad).",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：中國流量／行銷代表性玩家",
+          "role_en": "Tencent: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1024.HK",
+          "name_en": "Kuaishou",
+          "name_zh": "快手",
+          "role_zh": "快手：中國流量／行銷代表性玩家",
+          "role_en": "Kuaishou: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3690.HK",
+          "name_en": "Meituan",
+          "name_zh": "美團",
+          "role_zh": "美團：中國流量／行銷代表性玩家",
+          "role_en": "Meituan: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "9633.HK",
+      "name_en": "Nongfu Spring",
+      "name_zh": "農夫山泉",
+      "basis_zh": "中國軟飲／包裝水對手",
+      "basis_en": "China soft-drink / bottled-water rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0322.HK",
+      "name_en": "Tingyi",
+      "name_zh": "康師傅",
+      "basis_zh": "中國軟飲／方便食品對手",
+      "basis_en": "China soft-drink / convenience-food rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0151.HK",
+      "name_en": "Want Want",
+      "name_zh": "旺旺",
+      "basis_zh": "中國休閒／飲料對手",
+      "basis_en": "China snack / beverage rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

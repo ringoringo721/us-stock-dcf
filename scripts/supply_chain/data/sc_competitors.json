@@ -35664,5 +35664,75 @@
       "澳門博彩度假對手",
       "Macau casino-resort rival"
     ]
+  ],
+  "9633.HK": [
+    [
+      "0220.HK",
+      "中國軟飲／飲料對手",
+      "China soft-drink / beverage rival"
+    ],
+    [
+      "0322.HK",
+      "中國軟飲／方便食品對手",
+      "China soft-drink / convenience-food rival"
+    ],
+    [
+      "0151.HK",
+      "中國休閒／飲料對手",
+      "China snack / beverage rival"
+    ]
+  ],
+  "0220.HK": [
+    [
+      "9633.HK",
+      "中國軟飲／包裝水對手",
+      "China soft-drink / bottled-water rival"
+    ],
+    [
+      "0322.HK",
+      "中國軟飲／方便食品對手",
+      "China soft-drink / convenience-food rival"
+    ],
+    [
+      "0151.HK",
+      "中國休閒／飲料對手",
+      "China snack / beverage rival"
+    ]
+  ],
+  "1876.HK": [
+    [
+      "0168.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ],
+    [
+      "0291.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ]
+  ],
+  "0168.HK": [
+    [
+      "1876.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ],
+    [
+      "0291.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ]
+  ],
+  "0291.HK": [
+    [
+      "1876.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ],
+    [
+      "0168.HK",
+      "中國啤酒對手",
+      "China beer rival"
+    ]
   ]
 }
