@@ -61,7 +61,7 @@
   <script src="/dcf_drivers.js?v=official-operating-2"></script>
   <script src="/fcff.js"></script>
   <script src="/market_ev.js?v=front-table-ev-2"></script>
-  <script src="/fcff_view.js?v=front-table-ev-2"></script>
+  <script src="/fcff_view.js?v=leverage-na-labels-1"></script>
   <script src="/usd_currency.js"></script>
   <script src="/liquidation.js"></script>
   <script src="/peer_comparison.js?v=hk-full-fy-3"></script>
@@ -7703,7 +7703,6 @@
 
   function leverageRatioNote(item, kind) {
     const source = item.reportedMultiples;
-    if (!source) return '';
     const en = currentLang === 'en';
     const reasons = {
       missingEbitdaPeriod: en ? 'Compatible actual twelve-month income periods are unavailable.' : '缺少相容的實際十二個月損益期間。',
@@ -7714,22 +7713,52 @@
       missingReportedCapital: en ? 'Required reported debt, cash or priority-claim inputs are unavailable.' : '缺少所需已報債務、現金或優先權益數據。',
       invalidCalculation: en ? 'Inputs cannot form a finite multiple.' : '來源數據無法得出有限倍數。'
     };
+    const naCode = !Number.isFinite(item?.[kind]) && typeof FcffView !== 'undefined'
+      ? FcffView.leverageUnavailableReason(item, kind) : null;
+    const naHint = {
+      netCash: en ? 'Net cash (cash ≥ debt); net-debt multiple is not shown as a bare N/A.'
+        : '淨現金（現金 ≥ 債務）；淨債務倍數不以空白 N/A 顯示。',
+      negativeEbitda: reasons.nonPositiveEbitda,
+      negativeFcf: en ? 'TTM/latest FCF is zero or negative; debt/FCF multiples are not meaningful.'
+        : 'TTM／最新 FCF 為零或負數，負債／FCF 倍數不具可比性。',
+      missingFx: reasons.missingFx,
+      missingEbitda: reasons.missingEbitda,
+      missingFcf: en ? 'Required FCF is unavailable.' : '缺少所需 FCF。',
+      missingMcap: reasons.currentMarketCapUnavailable,
+      missingCapital: reasons.missingReportedCapital,
+      missingData: en ? 'Required inputs are missing.' : '缺少所需數據。'
+    }[naCode];
+    if (!source) return naHint || '';
     const numerator = kind === 'ev_to_ebitda' ? (en
       ? 'Quoted EV = market cap + reported debt − cash/short-term investments + preferred/noncontrolling book proxies.'
       : '報價 EV＝市值＋已報總債務－現金及短投＋優先股及非控制權益帳面代理。')
       : kind === 'debt_to_ebitda' ? (en ? 'Reported total debt, including reported leases.' : '採用已報總債務，包括已列示租賃。')
-        : (en ? 'Net debt = reported debt − cash/short-term investments; negative means net cash.'
-          : '淨債務＝已報總債務－現金及短投；負值表示淨現金。');
-    return [numerator, en ? 'Actual or explicitly derived EBITDA, not a forecast or adjusted EBITDA.'
-      : '採用實績或已明示推導的 EBITDA，並非預測或 adjusted EBITDA。',
+        : kind === 'debt_to_fcf' ? (en ? 'Total debt ÷ TTM/latest FCF.' : '總有息負債 ÷ TTM／最新 FCF。')
+          : kind === 'net_debt_to_fcf'
+            ? (en ? 'Net debt ÷ TTM/latest FCF; negative net debt = net cash.'
+              : '淨負債 ÷ TTM／最新 FCF；負淨債務＝淨現金。')
+            : (en ? 'Net debt = reported debt − cash/short-term investments; negative means net cash.'
+              : '淨債務＝已報總債務－現金及短投；負值表示淨現金。');
+    return [numerator, (kind === 'debt_to_fcf' || kind === 'net_debt_to_fcf')
+      ? (en ? 'Uses catalogue / statement FCF; N/A when FCF ≤ 0.' : '採目錄／財報 FCF；FCF ≤ 0 時不可用。')
+      : (en ? 'Actual or explicitly derived EBITDA, not a forecast or adjusted EBITDA.'
+        : '採用實績或已明示推導的 EBITDA，並非預測或 adjusted EBITDA。'),
     source.periodBasis === 'reportedTwelveMonthSecondInterim' && (en
       ? 'Reported twelve-month second interim; overlapping first interim is not added.'
       : '採用實報十二個月第二次中期業績，不另加重疊的第一次中期業績。'),
-    source.incomeDates.length && `${en ? 'Income periods' : '損益期間'}: ${source.incomeDates.join(', ')}`,
+    source.incomeDates?.length && `${en ? 'Income periods' : '損益期間'}: ${source.incomeDates.join(', ')}`,
     source.balanceDate && `${en ? 'Balance date' : '資產負債表日期'}: ${source.balanceDate}`,
     kind === 'ev_to_ebitda' && source.quoteDate && `${en ? 'Quote date' : '報價日期'}: ${source.quoteDate}`,
     Number.isFinite(source.ebitda) && `EBITDA: ${source.currency} ${source.ebitda.toLocaleString('en-US', { maximumFractionDigits: 3 })} ${en ? 'million' : '百萬'}`,
-    source.reasons[kind] && reasons[source.reasons[kind]]].filter(Boolean).join(' · ');
+    source.reasons?.[kind] && reasons[source.reasons[kind]],
+    naHint].filter(Boolean).join(' · ');
+  }
+
+  function leverageCellText(item, kind, digits) {
+    if (typeof FcffView !== 'undefined' && FcffView.formatLeverageMultiple) {
+      return FcffView.formatLeverageMultiple(item, kind, digits, currentLang);
+    }
+    return Number.isFinite(item?.[kind]) ? `${Number(item[kind]).toFixed(digits)}x` : 'N/A';
   }
 
   function renderLiquidationCell(item, index) {
@@ -8063,13 +8092,13 @@
             <span class="badge-mscore ${mHealth.className}" title="${ratingProvenance(item, 'mScore').replace(/"/g, '&quot;')}" onclick="openMScore('${item.ticker}')">${mVal == null ? 'N/A' : mVal.toFixed(2)} · ${mLabel}</span>
             ${ratingState(item, 'mScore') ? `<small class="liquidation-asof">${ratingState(item, 'mScore')}</small>` : ''}
           </td>
-          <td data-metric="ev_to_ebitda" title="${escapeAttribute(leverageRatioNote(item, 'ev_to_ebitda'))}" style="font-weight: 700; color: ${Number.isFinite(item.ev_to_ebitda) ? 'var(--accent)' : 'var(--text-muted)'};">${Number.isFinite(item.ev_to_ebitda) ? item.ev_to_ebitda.toFixed(1) + 'x' : 'N/A'}</td>
-          <td data-metric="debt_to_ebitda" title="${escapeAttribute(leverageRatioNote(item, 'debt_to_ebitda'))}" style="color: var(--text-secondary);">${Number.isFinite(item.debt_to_ebitda) ? item.debt_to_ebitda.toFixed(2) + 'x' : 'N/A'}</td>
+          <td data-metric="ev_to_ebitda" title="${escapeAttribute(leverageRatioNote(item, 'ev_to_ebitda'))}" style="font-weight: 700; color: ${Number.isFinite(item.ev_to_ebitda) ? 'var(--accent)' : 'var(--text-muted)'};">${leverageCellText(item, 'ev_to_ebitda', 1)}</td>
+          <td data-metric="debt_to_ebitda" title="${escapeAttribute(leverageRatioNote(item, 'debt_to_ebitda'))}" style="color: var(--text-secondary);">${leverageCellText(item, 'debt_to_ebitda', 2)}</td>
           <td data-metric="net_debt_to_ebitda" title="${escapeAttribute(leverageRatioNote(item, 'net_debt_to_ebitda'))}" style="${!Number.isFinite(item.net_debt_to_ebitda) ? 'color: var(--text-muted);' : item.net_debt_to_ebitda < 0 ? 'color: var(--green); font-weight: 700;' : item.net_debt_to_ebitda > 3.5 ? 'color: var(--red); font-weight: 700;' : 'color: var(--text-secondary);'}">
-            ${Number.isFinite(item.net_debt_to_ebitda) ? item.net_debt_to_ebitda.toFixed(2) + 'x' : 'N/A'}
+            ${leverageCellText(item, 'net_debt_to_ebitda', 2)}
           </td>
-          <td data-metric="debt_to_fcf" title="${escapeAttribute(currentLang === 'en' ? 'Total debt ÷ TTM/latest FCF (N/A when FCF ≤ 0).' : '總有息負債 ÷ TTM／最新 FCF（FCF ≤ 0 為 N/A）。')}" style="color: var(--text-secondary);">${Number.isFinite(item.debt_to_fcf) ? item.debt_to_fcf.toFixed(2) + 'x' : 'N/A'}</td>
-          <td data-metric="net_debt_to_fcf" title="${escapeAttribute(currentLang === 'en' ? 'Net debt ÷ TTM/latest FCF (negative = net cash; N/A when FCF ≤ 0).' : '淨負債 ÷ TTM／最新 FCF（負值＝淨現金；FCF ≤ 0 為 N/A）。')}" style="${!Number.isFinite(item.net_debt_to_fcf) ? 'color: var(--text-muted);' : item.net_debt_to_fcf < 0 ? 'color: var(--green); font-weight: 700;' : item.net_debt_to_fcf > 5 ? 'color: var(--red); font-weight: 700;' : 'color: var(--text-secondary);'}">${Number.isFinite(item.net_debt_to_fcf) ? item.net_debt_to_fcf.toFixed(2) + 'x' : 'N/A'}</td>
+          <td data-metric="debt_to_fcf" title="${escapeAttribute(leverageRatioNote(item, 'debt_to_fcf'))}" style="color: var(--text-secondary);">${leverageCellText(item, 'debt_to_fcf', 2)}</td>
+          <td data-metric="net_debt_to_fcf" title="${escapeAttribute(leverageRatioNote(item, 'net_debt_to_fcf'))}" style="${!Number.isFinite(item.net_debt_to_fcf) ? 'color: var(--text-muted);' : item.net_debt_to_fcf < 0 ? 'color: var(--green); font-weight: 700;' : item.net_debt_to_fcf > 5 ? 'color: var(--red); font-weight: 700;' : 'color: var(--text-secondary);'}">${leverageCellText(item, 'net_debt_to_fcf', 2)}</td>
         </tr>
       `;
     }).join('');
@@ -12420,7 +12449,42 @@
         && Number.isFinite(stock.peerAnnual?.income?.ebitda) && stock.peerAnnual.income.ebitda <= 0
         ? nonPositiveMultipleTitle(stock, 'EBITDA', stock.peerAnnual.income.ebitda)
         : (annual ? annualNote(stock) : leverageRatioNote(stock, kind));
-      return `<span data-peer-metric="${kind}" title="${escapeAttribute(title)}">${Number.isFinite(stock[kind]) ? stock[kind].toFixed(2) + 'x' : 'N/A'}</span>`;
+      const text = Number.isFinite(stock[kind])
+        ? `${stock[kind].toFixed(2)}x`
+        : (typeof FcffView !== 'undefined' && FcffView.leverageUnavailableLabel
+          ? FcffView.leverageUnavailableLabel(
+            annual && kind.endsWith('_to_ebitda') && Number.isFinite(stock.peerAnnual?.income?.ebitda)
+              ? { ...stock, reportedEbitda: stock.peerAnnual.income.ebitda,
+                reportedMultiples: {
+                  ...(stock.reportedMultiples || {}),
+                  ebitda: stock.peerAnnual.income.ebitda,
+                  reasons: {
+                    ...(stock.reportedMultiples?.reasons || {}),
+                    [kind]: stock.peerAnnual.income.ebitda <= 0 ? 'nonPositiveEbitda' : stock.reportedMultiples?.reasons?.[kind]
+                  }
+                } }
+              : stock,
+            kind,
+            currentLang
+          )
+          : 'N/A');
+      return `<span data-peer-metric="${kind}" title="${escapeAttribute(title)}">${text}</span>`;
+    };
+    const fcfLeverageCell = (stock, debtOrNet, kind) => {
+      if (peerUnavailable(stock)) return unavailableCell();
+      const f = getFinVal(stock, 'cashflow', 'freeCashFlow');
+      if (Number.isFinite(f) && f > 0 && Number.isFinite(debtOrNet)) return fmtX(debtOrNet / f);
+      const proxy = {
+        ...stock,
+        localFCF0: Number.isFinite(f) ? f : stock.localFCF0 ?? stock.fcf0,
+        fcf0: Number.isFinite(f) ? f : stock.fcf0,
+        debt: kind === 'debt_to_fcf' ? debtOrNet : stock.debt,
+        net_debt: kind === 'net_debt_to_fcf' ? debtOrNet : stock.net_debt,
+        [kind]: null
+      };
+      const label = typeof FcffView !== 'undefined' && FcffView.leverageUnavailableLabel
+        ? FcffView.leverageUnavailableLabel(proxy, kind, currentLang) : (annual ? 'N/A' : '--');
+      return `<span data-peer-metric="${kind}" title="${escapeAttribute(leverageRatioNote(proxy, kind))}">${label}</span>`;
     };
     const valuationMultiple = (numerator, denominator) => Number.isFinite(numerator) && denominator > 0
       ? numerator / denominator : null;
@@ -12528,8 +12592,8 @@
         items: [
           { labelZh: "有息負債 / EBITDA", labelEn: "Debt / EBITDA", fn: x => leverageCell(x, 'debt_to_ebitda') },
           { labelZh: "淨有息負債 / EBITDA", labelEn: "Net Debt / EBITDA", fn: x => leverageCell(x, 'net_debt_to_ebitda') },
-          { labelZh: "有息負債 / FCF", labelEn: "Debt / FCF", fn: x => { const d = getFinVal(x, 'balance', 'totalDebt'), f = getFinVal(x, 'cashflow', 'freeCashFlow'); return f > 0 ? fmtX(d/f) : '--'; } },
-          { labelZh: "淨負債 / FCF", labelEn: "Net Debt / FCF", fn: x => { const nd = getFinVal(x, 'balance', 'netDebt'), f = getFinVal(x, 'cashflow', 'freeCashFlow'); return f > 0 ? fmtX(nd/f) : '--'; } },
+          { labelZh: "有息負債 / FCF", labelEn: "Debt / FCF", fn: x => fcfLeverageCell(x, getFinVal(x, 'balance', 'totalDebt'), 'debt_to_fcf') },
+          { labelZh: "淨負債 / FCF", labelEn: "Net Debt / FCF", fn: x => fcfLeverageCell(x, getFinVal(x, 'balance', 'netDebt'), 'net_debt_to_fcf') },
           { labelZh: "流動比率 (Current Ratio)", labelEn: "Current Ratio", fn: x => Number.isFinite(x.current_ratio) ? x.current_ratio.toFixed(2) : 'N/A' },
           { labelZh: "利息保障倍數 (EBITDA / 利息)", labelEn: "EBITDA Interest Coverage", fn: x => {
               const eb = getFinVal(x, 'income', 'ebitda');
@@ -13194,8 +13258,8 @@
     }
 
     document.getElementById('det-res-ev').innerText = Number.isFinite(dcf.EV) ? `${moneyPrefix()}${dcf.EV.toLocaleString(undefined, {maximumFractionDigits: 0})} M` : 'N/A';
-    document.getElementById('det-res-evebitda').innerText = `${Number(dcf.ev_to_ebitda).toFixed(1)}x`;
-    document.getElementById('det-res-nde').innerText = `${Number(dcf.net_debt_to_ebitda).toFixed(2)}x`;
+    document.getElementById('det-res-evebitda').innerText = leverageCellText({ ...s, ...dcf }, 'ev_to_ebitda', 1);
+    document.getElementById('det-res-nde').innerText = leverageCellText({ ...s, ...dcf }, 'net_debt_to_ebitda', 2);
 
     const confidenceEl = document.getElementById('det-res-confidence');
     if (confidenceEl) {
