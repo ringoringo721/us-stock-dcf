@@ -1310,42 +1310,68 @@
     #screener-view .filter-panel { border-radius: 0; border: 0; border-bottom: 1px solid var(--card-border); padding: 8px 0 0; gap: 0; background: transparent; box-shadow: none; }
     /* Opaque sticky chrome — #screener-view .filter-panel sets background:transparent,
        and the old color-mix + backdrop-filter frosted thead when the table scrolled under it.
-       Park #main-scroll-box below measured chrome height so column headers stay readable
+       Park #screener-table-park below measured chrome height so column headers stay readable
        (without parking, sticky chrome covers thead once the page scrolls). Industries live
        OUTSIDE .screener-chrome so expanding them cannot inflate sticky top / shove the grid
-       off-screen (Bugbot #102). Pagination (#screener-more) lives INSIDE the scroll box so
-       the parked table cannot cover it. */
+       off-screen (Bugbot #102). Cap chrome max-height so wrapped chips cannot zero the
+       parked table. Pagination sits beside (not inside) the h-scroll table box. */
     #screener-view .filter-panel.screener-chrome {
       position: sticky; top: 0; z-index: 25;
       background: var(--bg) !important;
       backdrop-filter: none !important;
       -webkit-backdrop-filter: none !important;
       padding-bottom: 0; margin-bottom: 0;
+      max-height: 45vh;
+      overflow-x: hidden;
+      overflow-y: auto;
     }
-    /* Tall pane so sticky scroll-box can stay parked below chrome (sticky is
+    /* Tall pane so sticky park shell can stay parked below chrome (sticky is
        clipped by the ancestor’s box — a short parent releases thead under chrome). */
     #screener-view .tv-screener-body,
     #screener-view .tv-table-pane {
       min-height: 100dvh;
     }
-    /* Park the scroll box below sticky chrome so thead stays fully readable.
-       Must beat .table-scroll-wrapper { position: relative !important }. */
-    #screener-view #main-scroll-box.table-scroll-wrapper {
-      position: sticky !important;
+    /* Park shell below sticky chrome; table scrolls inside, pagination stays put. */
+    #screener-view .screener-table-park {
+      position: sticky;
       top: var(--screener-chrome-height, 12rem);
       z-index: 5;
-      /* 3rem slack: body padding + pane bottom gap so sticky park cannot shove thead under chrome. */
-      max-height: calc(100dvh - var(--screener-chrome-height, 12rem) - 3rem) !important;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      /* Extra rem slack: sticky park is shoved up when the pane bottom arrives;
+         without it thead slips under chrome (~6–16px) at max window scroll. */
+      max-height: max(36vh, calc(100dvh - var(--screener-chrome-height, 12rem) - 4rem));
       margin-bottom: 0;
       background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
     }
-    #screener-view #main-scroll-box #screener-more,
-    #screener-view #main-scroll-box #screener-page-tip {
+    #screener-view .screener-table-park #main-scroll-box.table-scroll-wrapper {
+      position: relative !important;
+      top: auto !important;
+      flex: 1 1 auto;
+      min-height: 0;
+      max-height: none !important;
+      margin-bottom: 0 !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      width: 100% !important;
+    }
+    #screener-view .screener-pagination {
+      flex: 0 0 auto;
+      padding: 10px 12px 12px;
+      background: var(--card-bg);
+      border-top: 1px solid var(--card-border);
+    }
+    #screener-view .screener-pagination #screener-more,
+    #screener-view .screener-pagination #screener-page-tip {
       display: block;
       width: fit-content;
-      margin: 10px 12px 12px;
+      margin: 0;
     }
-    #screener-view #main-scroll-box #screener-page-tip { margin-top: 0; }
+    #screener-view .screener-pagination #screener-page-tip { margin-top: 6px; }
     .tv-filter-bar { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 10px; }
     .tv-filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .tv-filter-chip, #screener-view .f-btn.tv-filter-chip {
@@ -2244,6 +2270,7 @@
     </details>
 
     <p class="analysis-note" data-i18n="property_fv_coverage"></p>
+    <div class="screener-table-park" id="screener-table-park">
     <div class="table-scroll-wrapper" id="main-scroll-box">
       <table id="screener-table">
         <thead>
@@ -2328,6 +2355,8 @@
         <tbody id="screener-tbody"></tbody>
       </table>
     </div>
+    <div class="screener-pagination" id="screener-pagination"></div>
+    </div><!-- /.screener-table-park -->
     </div><!-- /.tv-table-pane -->
     <aside class="tv-detail-drawer" id="screener-detail-drawer" hidden aria-live="polite">
       <div class="tv-drawer-head">
@@ -6655,8 +6684,17 @@
     const panel = document.getElementById('screener-industries');
     if (!panel) return;
     panel.open = !panel.open;
-    if (panel.open) panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    requestAnimationFrame(syncScreenerChromeMetrics);
+    if (panel.open) {
+      requestAnimationFrame(() => {
+        const chrome = document.querySelector('#screener-view .screener-chrome');
+        const chromeH = chrome ? chrome.getBoundingClientRect().height : 0;
+        const y = panel.getBoundingClientRect().top + window.scrollY - chromeH - 8;
+        window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+        syncScreenerChromeMetrics();
+      });
+    } else {
+      requestAnimationFrame(syncScreenerChromeMetrics);
+    }
   }
 
   // Pattern: every numeric All-columns indicator/ratio must have a filter entry here.
@@ -7603,15 +7641,23 @@
     const chrome = document.querySelector('#screener-view .screener-chrome');
     const hint = document.querySelector('#screener-view .scroll-hint-bar');
     const pane = document.querySelector('#screener-view .tv-table-pane');
+    const park = document.getElementById('screener-table-park');
     const box = document.getElementById('main-scroll-box');
     if (!chrome) return;
-    const chromeH = Math.ceil(chrome.getBoundingClientRect().height);
-    document.documentElement.style.setProperty('--screener-chrome-height', `${Math.max(chromeH, 1)}px`);
+    const rect = chrome.getBoundingClientRect();
+    // When pinned, use bottom edge so park top tracks live chrome (avoids under-measure cover).
+    const pinned = rect.top <= 1;
+    const raw = pinned ? Math.ceil(rect.bottom) : Math.ceil(rect.height);
+    // Cap so wrapped chips / notes cannot park the table off-screen or zero max-height.
+    const cap = Math.max(120, Math.floor(window.innerHeight * 0.45));
+    const chromeH = Math.min(Math.max(raw, 1), cap);
+    document.documentElement.style.setProperty('--screener-chrome-height', `${chromeH}px`);
     let above = 0;
-    if (pane && box) {
+    const anchor = park || box;
+    if (pane && anchor) {
       const paneTop = pane.getBoundingClientRect().top;
-      const boxTop = box.getBoundingClientRect().top;
-      above = Math.max(0, Math.ceil(boxTop - paneTop));
+      const anchorTop = anchor.getBoundingClientRect().top;
+      above = Math.max(0, Math.ceil(anchorTop - paneTop));
     } else if (hint) {
       above = Math.ceil(hint.getBoundingClientRect().height) + 24;
     }
@@ -7931,14 +7977,15 @@
     // can freeze the main thread (boot「載入中…」after #74;「顯示全部」Chrome hang after #75).
     const visible = list.length > 200 ? list.slice(0, screenerVisibleRows) : list;
     const scrollBox = document.getElementById('main-scroll-box');
+    const pagination = document.getElementById('screener-pagination') || scrollBox;
     let more = document.getElementById('screener-more');
     if (!more) {
       more = document.createElement('button'); more.id = 'screener-more'; more.className = 'f-btn';
       more.onclick = showMoreStocks;
-      // Inside the scroll box so sticky-parked table cannot cover pagination (Bugbot #102).
-      scrollBox.appendChild(more);
-    } else if (more.parentElement !== scrollBox) {
-      scrollBox.appendChild(more);
+      // Outside #main-scroll-box so horizontal table pan cannot hide pagination.
+      pagination.appendChild(more);
+    } else if (more.parentElement !== pagination) {
+      pagination.appendChild(more);
     }
     more.hidden = visible.length >= list.length;
     more.textContent = currentLang === 'en' ? `Show 100 more (${visible.length} / ${list.length})` : `再顯示 100 家（${visible.length} / ${list.length}）`;
@@ -7950,7 +7997,7 @@
       pageTip.id = 'screener-page-tip';
       pageTip.className = 'screener-table-tip';
       more.after(pageTip);
-    } else if (pageTip.parentElement !== scrollBox) {
+    } else if (pageTip.parentElement !== pagination) {
       more.after(pageTip);
     }
     pageTip.hidden = more.hidden;
@@ -14131,13 +14178,22 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    let screenerChromeSyncRaf = 0;
+    const scheduleScreenerChromeSync = () => {
+      if (screenerChromeSyncRaf) return;
+      screenerChromeSyncRaf = requestAnimationFrame(() => {
+        screenerChromeSyncRaf = 0;
+        syncScreenerChromeMetrics();
+      });
+    };
     syncScreenerChromeMetrics();
-    window.addEventListener('resize', syncScreenerChromeMetrics);
+    window.addEventListener('resize', scheduleScreenerChromeSync);
+    window.addEventListener('scroll', scheduleScreenerChromeSync, { passive: true });
     const industries = document.getElementById('screener-industries');
-    if (industries) industries.addEventListener('toggle', syncScreenerChromeMetrics);
+    if (industries) industries.addEventListener('toggle', scheduleScreenerChromeSync);
     if (typeof ResizeObserver === 'function') {
       const chrome = document.querySelector('#screener-view .screener-chrome');
-      if (chrome) new ResizeObserver(() => syncScreenerChromeMetrics()).observe(chrome);
+      if (chrome) new ResizeObserver(scheduleScreenerChromeSync).observe(chrome);
     }
     if (typeof SmartMoney !== 'undefined') ensureSmartMoneyNames(SmartMoney);
     if (typeof UsIndexBelt !== 'undefined') UsIndexBelt.mount();
