@@ -12449,22 +12449,29 @@
       const ebitda = stock.peerAnnual.income?.ebitda;
       const net = stock.peerAnnual.balance?.netDebt;
       const debt = stock.peerAnnual.balance?.totalDebt;
+      const cash = stock.peerAnnual.balance?.cashAndShortTermInvestments;
       const reasons = { ...(stock.reportedMultiples?.reasons || {}) };
       // FY basis only — do not keep a TTM nonPositiveEbitda / missing reason.
       if (Number.isFinite(ebitda)) reasons[kind] = ebitda <= 0 ? 'nonPositiveEbitda' : null;
       else delete reasons[kind];
+      const fy = value => Number.isFinite(value) ? value : null;
       return {
         ...stock,
-        reportedEbitda: Number.isFinite(ebitda) ? ebitda : null,
-        net_debt: Number.isFinite(net) ? net : null,
-        quotedNetDebt: Number.isFinite(net) ? net : null,
-        debt: Number.isFinite(debt) ? debt : stock.debt,
-        localDebt: Number.isFinite(debt) ? debt : stock.localDebt,
+        leverageStatementBasis: true,
+        reportedEbitda: fy(ebitda),
+        net_debt: fy(net),
+        quotedNetDebt: fy(net),
+        debt: fy(debt),
+        localDebt: fy(debt),
+        cash_and_short_term: fy(cash),
+        localCash: fy(cash),
+        cash: fy(cash),
         reportedMultiples: {
           ...(stock.reportedMultiples || {}),
-          ebitda: Number.isFinite(ebitda) ? ebitda : null,
-          netDebt: Number.isFinite(net) ? net : null,
-          debt: Number.isFinite(debt) ? debt : stock.reportedMultiples?.debt,
+          ebitda: fy(ebitda),
+          netDebt: fy(net),
+          debt: fy(debt),
+          cash: fy(cash),
           reasons
         }
       };
@@ -12488,15 +12495,26 @@
       if (peerUnavailable(stock)) return unavailableCell();
       const f = getFinVal(stock, 'cashflow', 'freeCashFlow');
       if (Number.isFinite(f) && f > 0 && Number.isFinite(debtOrNet)) return fmtX(debtOrNet / f);
-      // Use only this statement FCF — do not fall back to catalogue TTM fcf0.
+      // Statement-only numerator/FCF — clear TTM reportedMultiples capital so Net Cash cannot leak.
+      const amount = Number.isFinite(debtOrNet) ? debtOrNet : null;
       const proxy = {
         ...stock,
+        leverageStatementBasis: true,
         localFCF0: Number.isFinite(f) ? f : null,
         fcf0: Number.isFinite(f) ? f : null,
-        debt: kind === 'debt_to_fcf' ? debtOrNet : stock.debt,
-        localDebt: kind === 'debt_to_fcf' ? debtOrNet : stock.localDebt,
-        net_debt: kind === 'net_debt_to_fcf' ? debtOrNet : stock.net_debt,
-        quotedNetDebt: kind === 'net_debt_to_fcf' && Number.isFinite(debtOrNet) ? debtOrNet : null,
+        debt: kind === 'debt_to_fcf' ? amount : null,
+        localDebt: kind === 'debt_to_fcf' ? amount : null,
+        net_debt: kind === 'net_debt_to_fcf' ? amount : null,
+        quotedNetDebt: kind === 'net_debt_to_fcf' ? amount : null,
+        cash_and_short_term: null,
+        localCash: null,
+        cash: null,
+        reportedMultiples: {
+          ...(stock.reportedMultiples || {}),
+          netDebt: kind === 'net_debt_to_fcf' ? amount : null,
+          debt: kind === 'debt_to_fcf' ? amount : null,
+          cash: null
+        },
         [kind]: null
       };
       const label = typeof FcffView !== 'undefined' && FcffView.leverageUnavailableLabel

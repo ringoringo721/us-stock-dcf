@@ -83,6 +83,25 @@ test('finite positive EBITDA beats a stale nonPositiveEbitda reason', () => {
   assert.notEqual(FcffView.leverageUnavailableReason(stock, 'debt_to_ebitda'), 'negativeEbitda');
 });
 
+test('statement-basis lock ignores TTM reported net debt and MarketEv EBITDA', () => {
+  const locked = {
+    leverageStatementBasis: true,
+    quotedNetDebt: null,
+    net_debt: null,
+    localFCF0: null,
+    fcf0: null,
+    reportedEbitda: null,
+    reportedMultiples: { netDebt: -100, ebitda: -50, cash: 200, debt: 50 },
+    cash_and_short_term: 999,
+    debt: 10,
+    statements_raw: { income: { ebitda: [-9] } }
+  };
+  assert.equal(FcffView.netDebtMillions(locked), null);
+  assert.equal(FcffView.leverageUnavailableReason(locked, 'net_debt_to_fcf'), 'missingFcf');
+  assert.notEqual(FcffView.leverageUnavailableReason(locked, 'net_debt_to_ebitda'), 'netCash');
+  assert.equal(FcffView.leverageUnavailableReason(locked, 'ev_to_ebitda'), 'missingEbitda');
+});
+
 test('index.html wires leverageCellText into screener leverage columns', () => {
   const html = require('node:fs').readFileSync(require.resolve('../index.html'), 'utf8');
   assert.match(html, /function leverageCellText\(/);

@@ -78,6 +78,8 @@
         : finite(stock?.reportedMultiples?.cash) ? stock.reportedMultiples.cash
           : finite(stock?.cash) ? stock.cash : null;
     if (finite(debt) && finite(cash)) return debt - cash;
+    // Statement/FY-locked proxies must not fall back to catalogue / MarketEv TTM capital.
+    if (stock?.leverageStatementBasis) return null;
     const marketEv = resolveMarketEv();
     return marketEv?.netDebtMillions ? marketEv.netDebtMillions(stock) : null;
   }
@@ -85,6 +87,7 @@
   function reportedEbitdaMillions(stock) {
     if (finite(stock?.reportedEbitda)) return stock.reportedEbitda;
     if (finite(stock?.reportedMultiples?.ebitda)) return stock.reportedMultiples.ebitda;
+    if (stock?.leverageStatementBasis) return null;
     const marketEv = resolveMarketEv();
     return marketEv?.ttmEbitdaMillions ? marketEv.ttmEbitdaMillions(stock) : null;
   }
