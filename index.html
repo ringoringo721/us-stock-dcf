@@ -3982,6 +3982,9 @@
       analysis_growth_negativeToPositive: "負轉正",
       analysis_growth_positiveToNegative: "正轉負",
       analysis_growth_transition_note: "前後完整財年數值正負翻轉，以方向標示取代百分比。",
+      fin_ttm_fmp_gap_note: " · TTM 欄 N/A：FMP 未提供可組成連續兩個半年（或四季）的期中欄位，或該列在供應商資料中缺值；年度欄有數字不代表 TTM 可加總。不補造、不以 EDGAR 覆寫。",
+      fin_half_fmp_gap_note: " · 半年欄 N/A：該 H1／H2 在 FMP 缺對應期中報表或欄位（常見於只有全年、或 H1 未入庫）。相鄰 H2 有值不代表可反推缺失的 H1。不補造。",
+      fin_field_fmp_gap_note: " · 列級 N/A：FMP 該欄位在對應期間為空（含穩定版欄位更名後仍無對應值）；不以其他期間或推算填補。",
       analysis_annual_growth_missingField: "年度來源缺少所需欄位，無法計算可比較的年增率；不代表財報載入失敗。",
       analysis_annual_growth_missingPeriod: "缺少同一口徑的完整財年或前一完整財年資料。",
       analysis_annual_growth_nonConsecutive: "兩個完整財年的期間不連續，不直接計算年增率。",
@@ -4705,6 +4708,9 @@
       analysis_growth_negativeToPositive: "Negative to positive",
       analysis_growth_positiveToNegative: "Positive to negative",
       analysis_growth_transition_note: "The values change sign between complete fiscal years; the direction is shown instead of a percentage.",
+      fin_ttm_fmp_gap_note: " · TTM column N/A: FMP lacks consecutive half-year (or four-quarter) interim fields for this line, or the provider value is blank. Populated annual columns do not imply a TTM sum. No invented figures; no EDGAR overwrite.",
+      fin_half_fmp_gap_note: " · Half-year column N/A: FMP has no matching interim statement/field for that H1/H2 (often FY-only or missing H1). A populated adjacent H2 does not justify inventing the missing H1.",
+      fin_field_fmp_gap_note: " · Row-level N/A: FMP left this field blank for the period (including after stable-API renames). No other-period fill or estimate.",
       analysis_annual_growth_missingField: "A required annual source field is missing; comparable growth cannot be calculated. This is not a statement-loading failure.",
       analysis_annual_growth_missingPeriod: "A matching complete fiscal year or prior complete fiscal year is missing.",
       analysis_annual_growth_nonConsecutive: "The complete fiscal-year periods are not consecutive and cannot be compared directly.",
@@ -9446,6 +9452,25 @@
         ? ' · Reviewed cash totals and cash bridge; unverified component breakdowns remain N/A, not zero. Original FMP components are preserved in the source archive.'
         : ' · 現金合計及現金餘額調節已核實；未核實的分項維持 N/A，而非零。原始 FMP 分項保存在來源審核資料。'));
     }
+    // Honest FMP-gap notes: populated annual/H2 columns must not imply invented TTM/H1.
+    const flowItems = sections.flatMap(sec => sec.items || []);
+    if (!isQuarter && activeStatementType !== 'balance' && flowItems.length) {
+      const annualPopulated = flowItems.some(item => item.series.slice(0, 5).some(Number.isFinite));
+      const ttmBlank = flowItems.filter(item => item.series.slice(0, 5).some(Number.isFinite)
+        && !Number.isFinite(item.series[5]));
+      if (annualPopulated && ttmBlank.length >= Math.max(3, Math.floor(flowItems.length * 0.35))) {
+        status.append(document.createTextNode(I18N_DICT[currentLang].fin_ttm_fmp_gap_note));
+      } else if (ttmBlank.length) {
+        status.append(document.createTextNode(I18N_DICT[currentLang].fin_field_fmp_gap_note));
+      }
+    }
+    if (activeStatementPeriod === 'semiannual' && flowItems.length) {
+      const halfGap = flowItems.some(item => {
+        const finiteCols = item.series.map(Number.isFinite);
+        return finiteCols.some(Boolean) && finiteCols.some(ok => !ok);
+      });
+      if (halfGap) status.append(document.createTextNode(I18N_DICT[currentLang].fin_half_fmp_gap_note));
+    }
     let rowsHtml = '';
     sections.forEach(sec => {
       const groupTitle = isEn ? sec.groupTitleEn : sec.groupTitleZh;
@@ -9467,8 +9492,12 @@
         rowsHtml += `<tr><td class="table-sticky-col" style="text-align: left; ${highlightStyle} padding-left: 24px;">${label}</td>`;
         it.series.forEach((val, colIdx) => {
           if (!Number.isFinite(val)) {
-            rowsHtml += `<td class="text-muted" title="${s.propertyFvProvenance
-              ? MarketContext.propertyFvNote(s, currentLang) : I18N_DICT[currentLang].currency_missing}">N/A</td>`;
+            const naTitle = s.propertyFvProvenance
+              ? MarketContext.propertyFvNote(s, currentLang)
+              : (!isQuarter && colIdx === 5 ? I18N_DICT[currentLang].fin_ttm_fmp_gap_note
+                : activeStatementPeriod === 'semiannual' ? I18N_DICT[currentLang].fin_half_fmp_gap_note
+                  : I18N_DICT[currentLang].fin_field_fmp_gap_note);
+            rowsHtml += `<td class="text-muted" title="${naTitle.replace(/"/g, '&quot;')}">N/A</td>`;
             return;
           }
           // 只在季度模式且當期標籤為 Q4（且非最後一欄）時加上直線

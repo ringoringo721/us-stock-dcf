@@ -27,6 +27,38 @@
     return rows.length >= 2 && rows.every(row => row.period === 'Q2' || row.period === 'Q4'
       || row.periodLength === 6);
   }
+  // FMP sometimes inserts synthetic Q1/Q3 stubs beside real H1/H2 rows labeled Q2/Q4
+  // (0179.HK). When Q2+Q4 ≈ full-year revenue across enough FYs, treat as semiannual.
+  function economicHalfYearFilings(data) {
+    const income = (data?.quarterly?.income || []).filter(row => row && /^Q[1-4]$/.test(row.period));
+    const annual = (data?.annual?.income || []).filter(row => row && Number(row.revenue) > 0);
+    if (income.length < 4 || annual.length < 2) return false;
+    const byFy = new Map();
+    for (const row of income) {
+      const fy = String(row.fiscalYear || row.calendarYear || '');
+      if (!fy) continue;
+      if (!byFy.has(fy)) byFy.set(fy, []);
+      byFy.get(fy).push(row);
+    }
+    let checked = 0, hits = 0;
+    for (const row of annual) {
+      const fy = String(row.fiscalYear || row.calendarYear || '');
+      const rows = byFy.get(fy) || [];
+      const q2 = rows.find(item => item.period === 'Q2');
+      const q4 = rows.find(item => item.period === 'Q4');
+      const q2Rev = numeric(q2?.revenue), q4Rev = numeric(q4?.revenue), fyRev = numeric(row.revenue);
+      if (q2Rev === null || q4Rev === null || !(fyRev > 0)) continue;
+      checked += 1;
+      const sumRatio = (q2Rev + q4Rev) / fyRev;
+      const q2Share = q2Rev / fyRev;
+      if (sumRatio > 0.97 && sumRatio < 1.03 && q2Share > 0.35 && q2Share < 0.65) hits += 1;
+    }
+    return checked >= 2 && hits >= 2 && hits / checked >= 0.75;
+  }
+  function halfYearInterimRows(rows) {
+    return (rows || []).filter(row => row && (row.period === 'Q2' || row.period === 'Q4'
+      || row.periodLength === 6));
+  }
   function inferReportingFrequency(data) {
     if (data?.reportingFrequency === 'semiannual' || data?.reportingFrequency === 'annual') {
       return data.reportingFrequency;
@@ -39,6 +71,7 @@
     if (recent.length >= 4 && halfYearLabeled(recent)) return 'semiannual';
     const last4 = rows.slice(-4);
     if (last4.length === 4 && halfYearLabeled(last4)) return 'semiannual';
+    if (economicHalfYearFilings(data)) return 'semiannual';
     return data?.reportingFrequency || 'quarterly';
   }
 
@@ -98,6 +131,12 @@
         balance: result.statementFrequencies.balance || 'semiannual',
         cashflow: result.statementFrequencies.cashflow || 'semiannual'
       };
+      // Drop FMP Q1/Q3 stubs so TTM uses two half-years and the half-year view
+      // does not try to sum missing Q1+Q2 pairs (0179.HK-class).
+      for (const type of ['income', 'balance', 'cashflow']) {
+        if (!Array.isArray(result.quarterly?.[type])) continue;
+        result.quarterly[type] = halfYearInterimRows(result.quarterly[type]);
+      }
     }
     for (const period of ['annual', 'quarterly']) {
       const annual = period === 'annual';
@@ -197,5 +236,6 @@
       .filter(Array.isArray).flat().some(row => code(row.reportedCurrency) !== target));
     return convertStatements(data, foreign ? await loadRates(reload, target, data.hkdFxSource) : null);
   }
-  return { rateFor, convertStatements, loadRates, normalize, inferReportingFrequency };
+  return { rateFor, convertStatements, loadRates, normalize, inferReportingFrequency,
+    economicHalfYearFilings, halfYearInterimRows };
 });

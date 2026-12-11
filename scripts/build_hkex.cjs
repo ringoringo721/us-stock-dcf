@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const { convertStatements, rateFor } = require('../usd_currency.js');
+const { convertStatements, rateFor, economicHalfYearFilings, halfYearInterimRows } = require('../usd_currency.js');
 const { value } = require('./usd_financials.cjs');
 const { normalizeBankStatements } = require('../financial_industry.js');
 const scores = require('../statement_scores.js');
@@ -146,11 +146,24 @@ function prepareStatements(evidence, { allowIncomplete = false, sourceWarnings =
       statements[period][type] = sorted(rows).map(row => ({ ...row }));
     }
   }
-  const original = statements.quarterly.income;
-  const semiannual = original.length >= 4 && original.every(row => ['Q2', 'Q4'].includes(row.period))
+  let original = statements.quarterly.income;
+  const pureQ2Q4 = original.length >= 4 && original.every(row => ['Q2', 'Q4'].includes(row.period))
     && original.some(row => row.period === 'Q2') && original.some(row => row.period === 'Q4')
     && original.every((row, i) => !i || key(row) > key(original[i - 1])
       && (key(row) - key(original[i - 1])) % 2 === 0);
+  // FMP may keep synthetic Q1/Q3 rows beside real H1/H2 (Q2/Q4) filings; Q2+Q4 ≈ FY
+  // revenue is enough to classify as semiannual and drop the stubs (0179.HK).
+  const economicHalf = !pureQ2Q4 && economicHalfYearFilings(statements);
+  const semiannual = pureQ2Q4 || economicHalf;
+  if (economicHalf) {
+    for (const type of ['income', 'balance', 'cashflow']) {
+      statements.quarterly[type] = halfYearInterimRows(statements.quarterly[type]);
+    }
+    original = statements.quarterly.income;
+    warn('providerSyntheticInterimDropped',
+      'Provider Q1/Q3 rows were dropped because Q2+Q4 revenue matches annual half-year economics; retained Q2/Q4 as H1/H2.',
+      { droppedOddPeriods: true });
+  }
   statements.reportingFrequency = semiannual ? 'semiannual' : 'quarterly';
   for (const period of ['annual', 'quarterly']) {
     const annual = period === 'annual';
@@ -489,7 +502,11 @@ function statementTable(data, includeHalfYears = true) {
     income: ['epsdiluted', 'grossProfitRatio', 'operatingIncomeRatio', 'incomeBeforeTaxRatio', 'netIncomeRatio', 'ebitdaratio'],
     balance: ['tradeAccountsReceivables', 'vendorNonTradeReceivables'],
     cashflow: ['netCashProvidedByOperatingActivities', 'netCashUsedForInvestingActivites',
-      'netCashUsedProvidedByFinancingActivities', 'otherInvestingActivites', 'otherFinancingActivites', 'dividendsPaid']
+      'netCashUsedProvidedByFinancingActivities', 'otherInvestingActivites', 'otherFinancingActivites',
+      'dividendsPaid', 'debtRepayment', 'commonStockIssued', 'commonStockRepurchased',
+      'investmentsInPropertyPlantAndEquipment', 'capitalExpenditure', 'freeCashFlow',
+      'operatingCashFlow', 'cashAtEndOfPeriod', 'cashAtBeginningOfPeriod', 'netChangeInCash',
+      'effectOfForexChangesOnCash']
   };
   raw.statementPeriodLengths = {};
   raw.quarterly_raw.statementPeriodLengths = {};
