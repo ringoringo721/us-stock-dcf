@@ -227,6 +227,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0995.HK": {"name_en": "Anhui Expressway", "name_zh": "安徽皖通高速", "exchange": "HKEX"},
     "2423.HK": {"name_en": "KE Holdings", "name_zh": "貝殼", "exchange": "HKEX"},
     "9987.HK": {"name_en": "Yum China", "name_zh": "百勝中國", "exchange": "HKEX"},
+    # Batch 5p — restaurant / tea-drink chain hubs + stage peers
+    "2097.HK": {"name_en": "Mixue", "name_zh": "蜜雪集團", "exchange": "HKEX"},
+    "1364.HK": {"name_en": "Guming", "name_zh": "古茗", "exchange": "HKEX"},
+    "0999.HK": {"name_en": "Xiaocaiyuan", "name_zh": "小菜園", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1121,6 +1125,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0003.HK", "中國城市燃氣對手", "China city-gas rival"],
         ["2688.HK", "中國城市燃氣對手", "China city-gas rival"],
         ["1193.HK", "中國城市燃氣對手", "China city-gas rival"],
+    ],
+    # Batch 5p — restaurant / tea-drink chains (China peers only; not MCD/SBUX pad).
+    "9987.HK": [
+        ["6862.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["2097.HK", "中國茶飲／餐飲對手", "China tea-drink / restaurant rival"],
+        ["1364.HK", "中國茶飲／餐飲對手", "China tea-drink / restaurant rival"],
+    ],
+    "6862.HK": [
+        ["9987.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["2097.HK", "中國茶飲／餐飲對手", "China tea-drink / restaurant rival"],
+        ["0999.HK", "中國正餐連鎖對手", "China casual-dining rival"],
+    ],
+    "2097.HK": [
+        ["1364.HK", "中國茶飲連鎖對手", "China tea-drink rival"],
+        ["9987.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["0999.HK", "中國正餐連鎖對手", "China casual-dining rival"],
+    ],
+    "1364.HK": [
+        ["2097.HK", "中國茶飲連鎖對手", "China tea-drink rival"],
+        ["9987.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["6862.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+    ],
+    "0999.HK": [
+        ["6862.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["9987.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
+        ["1364.HK", "中國茶飲／餐飲對手", "China tea-drink / restaurant rival"],
     ],
 }
 
@@ -2092,6 +2122,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "epc": ["1800.HK", "0390.HK", "3311.HK"],
         "offtake": ["0002.HK", "1816.HK", "0868.HK"],
     },
+    # Batch 5p — restaurant / tea-drink (mall landlords; Meituan traffic).
+    "9987.HK": {
+        "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+    },
+    # Haidilao — no 1579 Yihai affiliate condiment on inputs.
+    "6862.HK": {
+        "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+    },
+    "2097.HK": {
+        "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+    },
+    "1364.HK": {
+        "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+    },
+    "0999.HK": {
+        "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+        "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+    },
 }
 
 
@@ -2202,6 +2269,16 @@ CHINA_CITY_GAS_PLAYERS: dict[str, list[str]] = {
     "offtake": ["0002.HK", "1816.HK", "0868.HK"],
 }
 
+CHINA_RESTAURANT_PLAYERS: dict[str, list[str]] = {
+    "inputs": ["2319.HK", "0322.HK", "0151.HK"],
+    "logistics": ["2057.HK", "1519.HK", "2618.HK"],
+    # Mall / retail landlords — not port 0144 pad.
+    "stores": ["0823.HK", "1997.HK", "0101.HK"],
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    # Local-services + social traffic for dine-out / delivery.
+    "traffic": ["3690.HK", "0700.HK", "1024.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2281,6 +2358,9 @@ def main() -> int:
     }
     players["china-city-gas-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CITY_GAS_PLAYERS.items()
+    }
+    players["china-restaurant-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_RESTAURANT_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

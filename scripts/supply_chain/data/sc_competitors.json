@@ -35409,5 +35409,90 @@
       "中國城市燃氣對手",
       "China city-gas rival"
     ]
+  ],
+  "9987.HK": [
+    [
+      "6862.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "2097.HK",
+      "中國茶飲／餐飲對手",
+      "China tea-drink / restaurant rival"
+    ],
+    [
+      "1364.HK",
+      "中國茶飲／餐飲對手",
+      "China tea-drink / restaurant rival"
+    ]
+  ],
+  "6862.HK": [
+    [
+      "9987.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "2097.HK",
+      "中國茶飲／餐飲對手",
+      "China tea-drink / restaurant rival"
+    ],
+    [
+      "0999.HK",
+      "中國正餐連鎖對手",
+      "China casual-dining rival"
+    ]
+  ],
+  "2097.HK": [
+    [
+      "1364.HK",
+      "中國茶飲連鎖對手",
+      "China tea-drink rival"
+    ],
+    [
+      "9987.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "0999.HK",
+      "中國正餐連鎖對手",
+      "China casual-dining rival"
+    ]
+  ],
+  "1364.HK": [
+    [
+      "2097.HK",
+      "中國茶飲連鎖對手",
+      "China tea-drink rival"
+    ],
+    [
+      "9987.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "6862.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ]
+  ],
+  "0999.HK": [
+    [
+      "6862.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "9987.HK",
+      "中國餐飲連鎖對手",
+      "China restaurant-chain rival"
+    ],
+    [
+      "1364.HK",
+      "中國茶飲／餐飲對手",
+      "China tea-drink / restaurant rival"
+    ]
   ]
 }
