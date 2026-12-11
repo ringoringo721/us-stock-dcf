@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "2331.HK",
+  "name_en": "Li Ning",
+  "name_zh": "李寧",
+  "updatedAt": "2026-12-11",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-sportswear-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-sportswear-v1",
+    "label_zh": "中國運動服飾價值鏈",
+    "label_en": "China sportswear value chain",
+    "description_zh": "紡織／鞋材 → 成衣／鞋履代工 → 專賣／商場據點 → 銀行／支付 → 中國流量獲客。",
+    "description_en": "Textiles / footwear materials → apparel/footwear CMs → specialty / mall sites → banks/payments → China traffic."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "紡織／鞋材",
+      "label_en": "Textiles / footwear materials",
+      "summary_zh": "機能布料、紗線與鞋材。",
+      "summary_en": "Performance fabrics, yarn, and footwear materials.",
+      "players": [
+        {
+          "ticker": "2313.HK",
+          "name_en": "Shenzhou",
+          "name_zh": "申洲國際",
+          "role_zh": "申洲國際：紡織／鞋材代表性玩家",
+          "role_en": "Shenzhou: representative player in Textiles / footwear materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2299.HK",
+          "name_en": "Billion Industrial",
+          "name_zh": "百宏",
+          "role_zh": "百宏：紡織／鞋材代表性玩家",
+          "role_en": "Billion Industrial: representative player in Textiles / footwear materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1440.HK",
+          "name_en": "Star Shine",
+          "name_zh": "應星控股",
+          "role_zh": "應星控股：紡織／鞋材代表性玩家",
+          "role_en": "Star Shine: representative player in Textiles / footwear materials",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "order": 2,
+      "label_zh": "成衣／鞋履代工",
+      "label_en": "Apparel / footwear CMs",
+      "summary_zh": "成衣與運動鞋代工製造。",
+      "summary_en": "Apparel and athletic-footwear contract manufacturing.",
+      "players": [
+        {
+          "ticker": "0551.HK",
+          "name_en": "Yue Yuen",
+          "name_zh": "裕元",
+          "role_zh": "裕元：成衣／鞋履代工代表性玩家",
+          "role_en": "Yue Yuen: representative player in Apparel / footwear CMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1836.HK",
+          "name_en": "Stella",
+          "name_zh": "九興",
+          "role_zh": "九興：成衣／鞋履代工代表性玩家",
+          "role_en": "Stella: representative player in Apparel / footwear CMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2232.HK",
+          "name_en": "Crystal",
+          "name_zh": "晶苑",
+          "role_zh": "晶苑：成衣／鞋履代工代表性玩家",
+          "role_en": "Crystal: representative player in Apparel / footwear CMs",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "stores",
+      "order": 3,
+      "label_zh": "專賣／商場據點",
+      "label_en": "Specialty / mall sites",
+      "summary_zh": "運動專賣與商場地主據點。",
+      "summary_en": "Sports specialty retail and mall landlords.",
+      "players": [
+        {
+          "ticker": "6110.HK",
+          "name_en": "Topsports",
+          "name_zh": "滔搏",
+          "role_zh": "滔搏：專賣／商場據點代表性玩家",
+          "role_en": "Topsports: representative player in Specialty / mall sites",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0823.HK",
+          "name_en": "Link REIT",
+          "name_zh": "領展房產基金",
+          "role_zh": "領展房產基金：專賣／商場據點代表性玩家",
+          "role_en": "Link REIT: representative player in Specialty / mall sites",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1997.HK",
+          "name_en": "Wharf REIC",
+          "name_zh": "九龍倉置業",
+          "role_zh": "九龍倉置業：專賣／商場據點代表性玩家",
+          "role_en": "Wharf REIC: representative player in Specialty / mall sites",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "order": 4,
+      "label_zh": "銀行／支付",
+      "label_en": "Banks / payments",
+      "summary_zh": "銀行與保險科技支付鄰近。",
+      "summary_en": "Bank and insurtech payment adjacency.",
+      "players": [
+        {
+          "ticker": "0005.HK",
+          "name_en": "HSBC",
+          "name_zh": "滙豐",
+          "role_zh": "滙豐：銀行／支付代表性玩家",
+          "role_en": "HSBC: representative player in Banks / payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行／支付代表性玩家",
+          "role_en": "ICBC: representative player in Banks / payments",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6060.HK",
+          "name_en": "ZhongAn",
+          "name_zh": "眾安在線",
+          "role_zh": "眾安在線：銀行／支付代表性玩家",
+          "role_en": "ZhongAn: representative player in Banks / payments",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "order": 5,
+      "label_zh": "中國流量／行銷",
+      "label_en": "China traffic / marketing",
+      "summary_zh": "社群、短影音與到店獲客（非美系搜尋墊）。",
+      "summary_en": "Social, short-video, and local-services acquisition (not US search pad).",
+      "players": [
+        {
+          "ticker": "0700.HK",
+          "name_en": "Tencent",
+          "name_zh": "騰訊",
+          "role_zh": "騰訊：中國流量／行銷代表性玩家",
+          "role_en": "Tencent: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1024.HK",
+          "name_en": "Kuaishou",
+          "name_zh": "快手",
+          "role_zh": "快手：中國流量／行銷代表性玩家",
+          "role_en": "Kuaishou: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3690.HK",
+          "name_en": "Meituan",
+          "name_zh": "美團",
+          "role_zh": "美團：中國流量／行銷代表性玩家",
+          "role_en": "Meituan: representative player in China traffic / marketing",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "2020.HK",
+      "name_en": "ANTA",
+      "name_zh": "安踏",
+      "basis_zh": "中國運動服飾對手",
+      "basis_en": "China sportswear rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1368.HK",
+      "name_en": "Xtep",
+      "name_zh": "特步",
+      "basis_zh": "中國運動服飾對手",
+      "basis_en": "China sportswear rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1361.HK",
+      "name_en": "361 Degrees",
+      "name_zh": "三六一度",
+      "basis_zh": "中國運動服飾對手",
+      "basis_en": "China sportswear rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
