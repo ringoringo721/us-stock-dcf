@@ -83,7 +83,8 @@ test('finite positive EBITDA beats a stale nonPositiveEbitda reason', () => {
   assert.notEqual(FcffView.leverageUnavailableReason(stock, 'debt_to_ebitda'), 'negativeEbitda');
 });
 
-test('statement-basis lock ignores TTM reported net debt and MarketEv EBITDA', () => {
+test('statement-basis lock ignores catalogue cash and MarketEv TTM EBITDA', () => {
+  // Mirrors fcfLeverageCell / annualLeverageProxy after clearing TTM fields.
   const locked = {
     leverageStatementBasis: true,
     quotedNetDebt: null,
@@ -91,15 +92,20 @@ test('statement-basis lock ignores TTM reported net debt and MarketEv EBITDA', (
     localFCF0: null,
     fcf0: null,
     reportedEbitda: null,
-    reportedMultiples: { netDebt: -100, ebitda: -50, cash: 200, debt: 50 },
-    cash_and_short_term: 999,
-    debt: 10,
+    debt: null,
+    localDebt: null,
+    cash_and_short_term: null,
+    localCash: null,
+    cash: null,
+    reportedMultiples: { netDebt: null, ebitda: null, cash: null, debt: null },
     statements_raw: { income: { ebitda: [-9] } }
   };
   assert.equal(FcffView.netDebtMillions(locked), null);
   assert.equal(FcffView.leverageUnavailableReason(locked, 'net_debt_to_fcf'), 'missingFcf');
-  assert.notEqual(FcffView.leverageUnavailableReason(locked, 'net_debt_to_ebitda'), 'netCash');
+  assert.equal(FcffView.leverageUnavailableReason(locked, 'net_debt_to_ebitda'), 'missingEbitda');
   assert.equal(FcffView.leverageUnavailableReason(locked, 'ev_to_ebitda'), 'missingEbitda');
+  assert.notEqual(FcffView.leverageUnavailableReason(locked, 'net_debt_to_ebitda'), 'netCash');
+  assert.notEqual(FcffView.leverageUnavailableReason(locked, 'ev_to_ebitda'), 'negativeEbitda');
 });
 
 test('index.html wires leverageCellText into screener leverage columns', () => {
