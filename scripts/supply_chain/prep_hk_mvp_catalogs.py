@@ -259,6 +259,11 @@ ENTITIES: dict[str, dict[str, str]] = {
     # Packaging peer uses live 1812 Chenming (not delisted 0468 Greatview).
     "1880.HK": {"name_en": "CTG Duty Free", "name_zh": "中國中免", "exchange": "HKEX"},
     "6808.HK": {"name_en": "Sun Art", "name_zh": "高鑫零售", "exchange": "HKEX"},
+    # Batch 5t — China expressway / toll-road operator hubs
+    "0576.HK": {"name_en": "Zhejiang Expressway", "name_zh": "浙江滬杭甬", "exchange": "HKEX"},
+    "0548.HK": {"name_en": "Shenzhen Expressway", "name_zh": "深圳高速", "exchange": "HKEX"},
+    "0107.HK": {"name_en": "Sichuan Expressway", "name_zh": "四川成渝高速", "exchange": "HKEX"},
+    "0177.HK": {"name_en": "Jiangsu Expressway", "name_zh": "江蘇寧滬高速", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1255,6 +1260,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "0291.HK": [
         ["1876.HK", "中國啤酒對手", "China beer rival"],
         ["0168.HK", "中國啤酒對手", "China beer rival"],
+    ],
+    # Batch 5t — peer toll-road operators only (not logistics conglomerates).
+    "0576.HK": [
+        ["0995.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0548.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0177.HK", "中國收費高速對手", "China toll-expressway rival"],
+    ],
+    "0995.HK": [
+        ["0576.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0548.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0107.HK", "中國收費高速對手", "China toll-expressway rival"],
+    ],
+    "0548.HK": [
+        ["0576.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0995.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0177.HK", "中國收費高速對手", "China toll-expressway rival"],
+    ],
+    "0107.HK": [
+        ["0576.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0995.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0548.HK", "中國收費高速對手", "China toll-expressway rival"],
+    ],
+    "0177.HK": [
+        ["0576.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0548.HK", "中國收費高速對手", "China toll-expressway rival"],
+        ["0995.HK", "中國收費高速對手", "China toll-expressway rival"],
     ],
 }
 
@@ -2372,6 +2403,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "traffic": ["0700.HK", "1024.HK", "3690.HK"],
     },
+    # Batch 5t — expressway operators (equipment / materials / EPC / ITS / financing).
+    "0576.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "systems": ["3898.HK", "1766.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0995.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "systems": ["3898.HK", "1766.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0548.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "systems": ["3898.HK", "1766.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0107.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "systems": ["3898.HK", "1766.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0177.HK": {
+        "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+        "materials": ["0914.HK", "2009.HK", "0323.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "systems": ["3898.HK", "1766.HK", "1072.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
 }
 
 
@@ -2521,6 +2588,16 @@ CHINA_BEVERAGE_CPG_PLAYERS: dict[str, list[str]] = {
     "traffic": ["0700.HK", "1024.HK", "3690.HK"],
 }
 
+CHINA_EXPRESSWAY_PLAYERS: dict[str, list[str]] = {
+    # Civil construction OEMs — Zoomlion / Sany Heavy Industry / Lonking.
+    "equipment": ["1157.HK", "6031.HK", "3339.HK"],
+    "materials": ["0914.HK", "2009.HK", "0323.HK"],
+    "epc": ["1800.HK", "0390.HK", "3311.HK"],
+    # ITS / traction & power systems — not US toll-tech pads.
+    "systems": ["3898.HK", "1766.HK", "1072.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2612,6 +2689,9 @@ def main() -> int:
     }
     players["china-beverage-cpg-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_BEVERAGE_CPG_PLAYERS.items()
+    }
+    players["china-expressway-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_EXPRESSWAY_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
