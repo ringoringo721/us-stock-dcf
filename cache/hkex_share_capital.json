@@ -9382,7 +9382,7 @@
     "ticker": "0177.HK",
     "date": "2026-10-31",
     "filingDate": "2026-11-02",
-    "verifiedAt": "2026-11-10T13:06:38Z",
+    "verifiedAt": "2026-12-11T12:57:32Z",
     "coverage": "allOrdinaryShareClasses",
     "source": "Jiangsu Expressway Company Limited Monthly Return for Equity Issuer on Movements in Securities",
     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1102/2026110201972.pdf",
@@ -9399,6 +9399,12 @@
         "type": "ordinary",
         "issuedShares": 1222000000,
         "treasuryShares": 0
+      },
+      {
+        "name": "A",
+        "type": "ordinary",
+        "issuedShares": 3815747500,
+        "treasuryShares": 0
       }
     ],
     "providerReview": {
@@ -9407,7 +9413,7 @@
       "capitalDate": "2026-10-31",
       "reviewedThrough": "2026-10-19",
       "basis": "officialOrdinaryShareReturnOverridesReviewedProviderMismatch",
-      "note": "The captured provider outstanding-share count does not reconcile to the dated official monthly return total or any disclosed ordinary class. Use the explicitly dated monthly return (all ordinary classes, excluding treasury). Same mismatched provider *count* remains accepted when FMP republishes under a newer as-of date while this capital.date is current; a material change in the provider count still requires a fresh review. This is not a claim that no share movements occurred after month-end."
+      "note": "Restored issuer-wide ordinary classes H/A (was H 1222000000). A 3815747500 + H 1222000000 = 5037747500 per company disclosure (2025 annual results / 2026 EGM: 3,815,747,500 A Shares and 1,222,000,000 H Shares). FF301 H-listing monthly return only lists H; Domestic/A restored for issuer-wide mcap consistent with peer dual-listed expressways. The captured provider outstanding-share count does not reconcile to the dated official monthly return total or any disclosed ordinary class. Use the explicitly dated monthly return (all ordinary classes, excluding treasury). Same mismatched provider *count* remains accepted when FMP republishes under a newer as-of date while this capital.date is current; a material change in the provider count still requires a fresh review. This is not a claim that no share movements occurred after month-end."
     }
   },
   "1697.HK": {
