@@ -80,21 +80,29 @@ test('screener body cells clip; header + score badges stay visible', () => {
   assert.match(html, /#screener-table td:has\(\.badge-moat\)\s*\{[^}]*overflow:\s*hidden/);
 });
 
-test('sticky chrome parks table below chrome; pagination stays inside scroll box', () => {
+test('sticky chrome parks table shell; pagination outside h-scroll; chrome height capped', () => {
   assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*background:\s*var\(--bg\)/);
   assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*backdrop-filter:\s*none/);
   assert.equal(/\.screener-chrome\s*\{[^}]*backdrop-filter:\s*blur\(/.test(html), false);
-  // Park scroll box under chrome so thead is not covered when the page scrolls.
-  assert.match(html, /#screener-view #main-scroll-box\.table-scroll-wrapper\s*\{[^}]*position:\s*sticky/);
+  assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*max-height:\s*var\(--screener-chrome-cap/);
+  // Park shell under chrome so thead is not covered when the page scrolls.
+  assert.match(html, /#screener-view \.screener-table-park\s*\{[^}]*position:\s*sticky/);
+  assert.match(html, /id="screener-table-park"/);
   assert.match(html, /--screener-chrome-height/);
   assert.match(html, /function syncScreenerChromeMetrics/);
+  // Park offset uses measured chrome box only (CSS cap); no undershooting JS floor.
+  assert.equal(/floor\(window\.innerHeight \* 0\.45\)/.test(html), false);
+  assert.match(html, /tv-more-metrics-panel-portaled/);
+  assert.match(html, /function placeTvMoreMetricsPanel/);
   // Industries outside sticky chrome — expand cannot inflate parked top offset.
   assert.match(html, /filter-panel screener-chrome[\s\S]*?<\/div>\s*<!-- Outside sticky chrome[\s\S]*?id="screener-industries"[\s\S]*?id="tv-screener-body"/);
   const chromeBlock = html.match(/class="filter-panel screener-chrome"[\s\S]*?(?=<details class="screener-industries")/)?.[0] || '';
   assert.equal(/id="screener-industries"/.test(chromeBlock), false);
-  // Pagination lives inside the scroll box (not after it) so park cannot cover it.
-  assert.match(html, /scrollBox\.appendChild\(more\)/);
-  assert.equal(/main-scroll-box'\)\.after\(more\)/.test(html), false);
+  // Pagination outside #main-scroll-box so horizontal pan cannot hide it.
+  assert.match(html, /id="screener-pagination"/);
+  assert.match(html, /pagination\.appendChild\(more\)/);
+  assert.equal(/scrollBox\.appendChild\(more\)/.test(html), false);
+  assert.match(html, /chromeH - 8/);
   assert.match(html, /id="screener-more"|screener-more/);
   assert.match(html, /td:has\(\.badge-moat\)[\s\S]*?text-align:\s*center/);
 });
