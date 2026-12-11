@@ -35819,5 +35819,41 @@
       "中國收費高速對手",
       "China toll-expressway rival"
     ]
+  ],
+  "0270.HK": [
+    [
+      "0371.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ],
+    [
+      "0855.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ]
+  ],
+  "0371.HK": [
+    [
+      "0270.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ],
+    [
+      "0855.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ]
+  ],
+  "0855.HK": [
+    [
+      "0270.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ],
+    [
+      "0371.HK",
+      "中國水務公用對手",
+      "China water-utility rival"
+    ]
   ]
 }
