@@ -84,13 +84,16 @@ test('sticky chrome parks table shell; pagination outside h-scroll; chrome heigh
   assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*background:\s*var\(--bg\)/);
   assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*backdrop-filter:\s*none/);
   assert.equal(/\.screener-chrome\s*\{[^}]*backdrop-filter:\s*blur\(/.test(html), false);
-  assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*max-height:\s*45vh/);
+  assert.match(html, /#screener-view \.filter-panel\.screener-chrome\s*\{[^}]*max-height:\s*var\(--screener-chrome-cap/);
   // Park shell under chrome so thead is not covered when the page scrolls.
   assert.match(html, /#screener-view \.screener-table-park\s*\{[^}]*position:\s*sticky/);
   assert.match(html, /id="screener-table-park"/);
   assert.match(html, /--screener-chrome-height/);
   assert.match(html, /function syncScreenerChromeMetrics/);
-  assert.match(html, /innerHeight \* 0\.45/);
+  // Park offset uses measured chrome box only (CSS cap); no undershooting JS floor.
+  assert.equal(/floor\(window\.innerHeight \* 0\.45\)/.test(html), false);
+  assert.match(html, /tv-more-metrics-panel-portaled/);
+  assert.match(html, /function placeTvMoreMetricsPanel/);
   // Industries outside sticky chrome — expand cannot inflate parked top offset.
   assert.match(html, /filter-panel screener-chrome[\s\S]*?<\/div>\s*<!-- Outside sticky chrome[\s\S]*?id="screener-industries"[\s\S]*?id="tv-screener-body"/);
   const chromeBlock = html.match(/class="filter-panel screener-chrome"[\s\S]*?(?=<details class="screener-industries")/)?.[0] || '';

@@ -1321,7 +1321,8 @@
       backdrop-filter: none !important;
       -webkit-backdrop-filter: none !important;
       padding-bottom: 0; margin-bottom: 0;
-      max-height: 45vh;
+      /* Same cap the park offset reads via getBoundingClientRect (no separate JS floor). */
+      max-height: var(--screener-chrome-cap, 45vh);
       overflow-x: hidden;
       overflow-y: auto;
     }
@@ -1521,10 +1522,13 @@
     }
     .tv-more-metrics-panel.open { display: flex; }
     .tv-more-metrics-panel .tv-metric-wrap { flex: 0 0 auto; }
-    /* Menus from “更多指標” are teleported to <body> (sticky chrome / overflow
-       ancestors otherwise break position:fixed + clip the panel). */
+    /* Metric menus + “更多指標” panel teleport to <body> — chrome overflow:auto
+       would otherwise clip them once max-height: var(--screener-chrome-cap) bites. */
     .tv-metric-menu.tv-metric-menu-portaled {
       position: fixed !important; z-index: 80; margin-top: 0; min-width: 220px;
+    }
+    .tv-more-metrics-panel.tv-more-metrics-panel-portaled {
+      position: fixed !important; z-index: 70; display: flex;
     }
     #tv-filter-more-metrics .tv-more-count {
       display: inline-block; min-width: 1.25em; margin-left: 4px; font-variant-numeric: tabular-nums;
@@ -7063,11 +7067,38 @@
     syncTvMetricFilterChips();
   }
 
-  function closeTvMoreMetrics() {
+  function restoreTvMoreMetricsHome() {
     const panel = document.getElementById('tv-more-metrics-panel');
+    const wrap = document.getElementById('tv-more-metrics-wrap');
+    if (!panel || !wrap) return;
+    if (panel.parentElement !== wrap) wrap.appendChild(panel);
+    panel.classList.remove('tv-more-metrics-panel-portaled', 'open');
+    panel.style.top = '';
+    panel.style.left = '';
+    panel.style.width = '';
+  }
+
+  function closeTvMoreMetrics() {
     const btn = document.getElementById('tv-filter-more-metrics');
-    panel?.classList.remove('open');
+    restoreTvMoreMetricsHome();
     btn?.setAttribute('aria-expanded', 'false');
+  }
+
+  function placeTvMoreMetricsPanel(panel, btn) {
+    // Portal out of overflow:auto chrome so the panel is not clipped.
+    if (panel.parentElement !== document.body) document.body.appendChild(panel);
+    panel.classList.add('tv-more-metrics-panel-portaled', 'open');
+    const rect = btn.getBoundingClientRect();
+    const width = Math.min(560, window.innerWidth - 32);
+    let left = Math.min(Math.max(8, rect.left), window.innerWidth - width - 8);
+    let top = rect.bottom + 6;
+    const height = Math.min(360, window.innerHeight * 0.5);
+    if (top + Math.min(height, 240) > window.innerHeight - 8) {
+      top = Math.max(8, rect.top - Math.min(height, 240) - 6);
+    }
+    panel.style.top = `${top}px`;
+    panel.style.left = `${left}px`;
+    panel.style.width = `${width}px`;
   }
 
   function toggleTvMoreMetrics(event) {
@@ -7081,7 +7112,7 @@
       closeTvMoreMetrics();
       return;
     }
-    panel.classList.add('open');
+    placeTvMoreMetricsPanel(panel, btn);
     btn.setAttribute('aria-expanded', 'true');
   }
 
@@ -7106,20 +7137,10 @@
   }
 
   function placeTvMetricMenu(menu, btn) {
-    // Escape sticky chrome backdrop-filter containing block + overflow:auto clip by
-    // portaling menus opened from #tv-more-metrics-panel onto document.body.
-    const fromMore = !!btn.closest('.tv-more-metrics-panel');
+    // Always portal onto body — primary chips live under overflow:auto chrome too.
     menu.dataset.metricField = btn.id.replace(/^tv-filter-/, '');
-    if (fromMore) {
-      if (menu.parentElement !== document.body) document.body.appendChild(menu);
-      menu.classList.add('tv-metric-menu-portaled');
-    } else {
-      restoreTvMetricMenuHome(menu);
-      menu.classList.remove('tv-metric-menu-portaled');
-      menu.style.top = '';
-      menu.style.left = '';
-      return;
-    }
+    if (menu.parentElement !== document.body) document.body.appendChild(menu);
+    menu.classList.add('tv-metric-menu-portaled');
     const rect = btn.getBoundingClientRect();
     menu.style.visibility = 'hidden';
     menu.classList.add('open');
@@ -7646,11 +7667,10 @@
     if (!chrome) return;
     const rect = chrome.getBoundingClientRect();
     // When pinned, use bottom edge so park top tracks live chrome (avoids under-measure cover).
+    // Do NOT apply a separate JS floor(0.45*innerHeight) cap — that can undershoot CSS
+    // max-height: var(--screener-chrome-cap, 45vh) and park the table under the overlay.
     const pinned = rect.top <= 1;
-    const raw = pinned ? Math.ceil(rect.bottom) : Math.ceil(rect.height);
-    // Cap so wrapped chips / notes cannot park the table off-screen or zero max-height.
-    const cap = Math.max(120, Math.floor(window.innerHeight * 0.45));
-    const chromeH = Math.min(Math.max(raw, 1), cap);
+    const chromeH = Math.max(1, pinned ? Math.ceil(rect.bottom) : Math.ceil(rect.height));
     document.documentElement.style.setProperty('--screener-chrome-height', `${chromeH}px`);
     let above = 0;
     const anchor = park || box;
