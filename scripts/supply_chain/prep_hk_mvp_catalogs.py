@@ -237,7 +237,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6110.HK": {"name_en": "Topsports", "name_zh": "滔搏", "exchange": "HKEX"},
     "2313.HK": {"name_en": "Shenzhou", "name_zh": "申洲國際", "exchange": "HKEX"},
     "2299.HK": {"name_en": "Billion Industrial", "name_zh": "百宏", "exchange": "HKEX"},
-    "1440.HK": {"name_en": "Star Shine", "name_zh": "星輝控股", "exchange": "HKEX"},
+    "1440.HK": {"name_en": "Star Shine", "name_zh": "應星控股", "exchange": "HKEX"},
     "0551.HK": {"name_en": "Yue Yuen", "name_zh": "裕元", "exchange": "HKEX"},
     "1836.HK": {"name_en": "Stella", "name_zh": "九興", "exchange": "HKEX"},
     "2232.HK": {"name_en": "Crystal", "name_zh": "晶苑", "exchange": "HKEX"},
