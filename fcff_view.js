@@ -65,17 +65,21 @@
       : (language === 'en' ? 'Valuation unavailable: ' : '估值不可用：') + reason;
   }
 
-  /** Net debt in calculation-currency millions; ≤0 means net cash. */
+  /** Net debt in calculation-currency millions; ≤0 means net cash. Prefer the same basis as the multiple. */
   function netDebtMillions(stock) {
-    const marketEv = resolveMarketEv();
-    if (marketEv?.netDebtMillions) return marketEv.netDebtMillions(stock);
     if (finite(stock?.quotedNetDebt)) return stock.quotedNetDebt;
+    if (finite(stock?.reportedMultiples?.netDebt)) return stock.reportedMultiples.netDebt;
     if (finite(stock?.net_debt)) return stock.net_debt;
-    const debt = finite(stock?.localDebt) ? stock.localDebt : stock?.debt;
+    const debt = finite(stock?.localDebt) ? stock.localDebt
+      : finite(stock?.reportedMultiples?.debt) ? stock.reportedMultiples.debt
+        : stock?.debt;
     const cash = finite(stock?.cash_and_short_term) ? stock.cash_and_short_term
       : finite(stock?.localCash) ? stock.localCash
-        : finite(stock?.cash) ? stock.cash : null;
-    return finite(debt) && finite(cash) ? debt - cash : null;
+        : finite(stock?.reportedMultiples?.cash) ? stock.reportedMultiples.cash
+          : finite(stock?.cash) ? stock.cash : null;
+    if (finite(debt) && finite(cash)) return debt - cash;
+    const marketEv = resolveMarketEv();
+    return marketEv?.netDebtMillions ? marketEv.netDebtMillions(stock) : null;
   }
 
   function reportedEbitdaMillions(stock) {
@@ -104,7 +108,10 @@
 
     const reportedReason = stock?.reportedMultiples?.reasons?.[kind];
     const ebitda = reportedEbitdaMillions(stock);
-    if (isEbitda && (reportedReason === 'nonPositiveEbitda' || (finite(ebitda) && ebitda <= 0))) {
+    // Finite EBITDA wins over a stale TTM reason (e.g. annual peer FY > 0).
+    if (isEbitda && finite(ebitda)) {
+      if (ebitda <= 0) return 'negativeEbitda';
+    } else if (isEbitda && reportedReason === 'nonPositiveEbitda') {
       return 'negativeEbitda';
     }
 
@@ -117,15 +124,20 @@
       missingEbitdaPeriod: 'missingEbitda',
       currentMarketCapUnavailable: 'missingMcap',
       missingReportedCapital: 'missingCapital',
-      invalidCalculation: 'missingData',
-      nonPositiveEbitda: 'negativeEbitda'
+      invalidCalculation: 'missingData'
     };
+    // Ignore stale nonPositiveEbitda once a positive EBITDA is known for this cell.
+    if (reportedReason === 'nonPositiveEbitda' && !(isEbitda && finite(ebitda) && ebitda > 0)) {
+      return 'negativeEbitda';
+    }
     if (reportedReason && mapped[reportedReason]) return mapped[reportedReason];
     if (isEbitda && !finite(ebitda)) return 'missingEbitda';
     if (isFcf && !finite(fcf)) return 'missingFcf';
     if (isNetDebt && !finite(net)) return 'missingCapital';
     if (kind === 'debt_to_ebitda' || kind === 'debt_to_fcf') {
-      const debt = finite(stock?.localDebt) ? stock.localDebt : stock?.debt;
+      const debt = finite(stock?.localDebt) ? stock.localDebt
+        : finite(stock?.reportedMultiples?.debt) ? stock.reportedMultiples.debt
+          : stock?.debt;
       if (!finite(debt)) return 'missingCapital';
     }
     if (kind === 'ev_to_ebitda' && !finite(stock?.mcap) && !finite(stock?.EV) && !finite(stock?.ev)) {

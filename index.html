@@ -7750,8 +7750,11 @@
     source.balanceDate && `${en ? 'Balance date' : '資產負債表日期'}: ${source.balanceDate}`,
     kind === 'ev_to_ebitda' && source.quoteDate && `${en ? 'Quote date' : '報價日期'}: ${source.quoteDate}`,
     Number.isFinite(source.ebitda) && `EBITDA: ${source.currency} ${source.ebitda.toLocaleString('en-US', { maximumFractionDigits: 3 })} ${en ? 'million' : '百萬'}`,
-    source.reasons?.[kind] && reasons[source.reasons[kind]],
-    naHint].filter(Boolean).join(' · ');
+    (() => {
+      const fromSource = source.reasons?.[kind] && reasons[source.reasons[kind]];
+      if (fromSource && naHint && fromSource === naHint) return fromSource;
+      return [fromSource, naHint].filter(Boolean).join(' · ') || null;
+    })()].filter(Boolean).join(' · ');
   }
 
   function leverageCellText(item, kind, digits) {
@@ -12441,6 +12444,31 @@
     const nonPositiveMultipleTitle = (stock, levelLabel, levelValue) => isEn
       ? `${levelLabel} is ${Number(levelValue).toFixed(1)}M (non-positive); valuation multiples that require a positive denominator stay N/A. ${annualNote(stock)}`
       : `${levelLabel} 為 ${Number(levelValue).toFixed(1)}M（非正）；需正數分母的估值倍數保留 N/A。${annualNote(stock)}`;
+    const annualLeverageProxy = (stock, kind) => {
+      if (!annual || !kind.endsWith('_to_ebitda') || !stock.peerAnnual) return stock;
+      const ebitda = stock.peerAnnual.income?.ebitda;
+      const net = stock.peerAnnual.balance?.netDebt;
+      const debt = stock.peerAnnual.balance?.totalDebt;
+      const reasons = { ...(stock.reportedMultiples?.reasons || {}) };
+      // FY basis only — do not keep a TTM nonPositiveEbitda / missing reason.
+      if (Number.isFinite(ebitda)) reasons[kind] = ebitda <= 0 ? 'nonPositiveEbitda' : null;
+      else delete reasons[kind];
+      return {
+        ...stock,
+        reportedEbitda: Number.isFinite(ebitda) ? ebitda : null,
+        net_debt: Number.isFinite(net) ? net : null,
+        quotedNetDebt: Number.isFinite(net) ? net : null,
+        debt: Number.isFinite(debt) ? debt : stock.debt,
+        localDebt: Number.isFinite(debt) ? debt : stock.localDebt,
+        reportedMultiples: {
+          ...(stock.reportedMultiples || {}),
+          ebitda: Number.isFinite(ebitda) ? ebitda : null,
+          netDebt: Number.isFinite(net) ? net : null,
+          debt: Number.isFinite(debt) ? debt : stock.reportedMultiples?.debt,
+          reasons
+        }
+      };
+    };
     const leverageCell = (stock, kind) => {
       if (peerUnavailable(stock)) {
         return `<span data-peer-metric="${kind}" data-peer-statements="unavailable" title="${escapeAttribute(peerUnavailableTitle())}">${peerUnavailableLabel()}</span>`;
@@ -12452,21 +12480,7 @@
       const text = Number.isFinite(stock[kind])
         ? `${stock[kind].toFixed(2)}x`
         : (typeof FcffView !== 'undefined' && FcffView.leverageUnavailableLabel
-          ? FcffView.leverageUnavailableLabel(
-            annual && kind.endsWith('_to_ebitda') && Number.isFinite(stock.peerAnnual?.income?.ebitda)
-              ? { ...stock, reportedEbitda: stock.peerAnnual.income.ebitda,
-                reportedMultiples: {
-                  ...(stock.reportedMultiples || {}),
-                  ebitda: stock.peerAnnual.income.ebitda,
-                  reasons: {
-                    ...(stock.reportedMultiples?.reasons || {}),
-                    [kind]: stock.peerAnnual.income.ebitda <= 0 ? 'nonPositiveEbitda' : stock.reportedMultiples?.reasons?.[kind]
-                  }
-                } }
-              : stock,
-            kind,
-            currentLang
-          )
+          ? FcffView.leverageUnavailableLabel(annualLeverageProxy(stock, kind), kind, currentLang)
           : 'N/A');
       return `<span data-peer-metric="${kind}" title="${escapeAttribute(title)}">${text}</span>`;
     };
@@ -12474,12 +12488,15 @@
       if (peerUnavailable(stock)) return unavailableCell();
       const f = getFinVal(stock, 'cashflow', 'freeCashFlow');
       if (Number.isFinite(f) && f > 0 && Number.isFinite(debtOrNet)) return fmtX(debtOrNet / f);
+      // Use only this statement FCF — do not fall back to catalogue TTM fcf0.
       const proxy = {
         ...stock,
-        localFCF0: Number.isFinite(f) ? f : stock.localFCF0 ?? stock.fcf0,
-        fcf0: Number.isFinite(f) ? f : stock.fcf0,
+        localFCF0: Number.isFinite(f) ? f : null,
+        fcf0: Number.isFinite(f) ? f : null,
         debt: kind === 'debt_to_fcf' ? debtOrNet : stock.debt,
+        localDebt: kind === 'debt_to_fcf' ? debtOrNet : stock.localDebt,
         net_debt: kind === 'net_debt_to_fcf' ? debtOrNet : stock.net_debt,
+        quotedNetDebt: kind === 'net_debt_to_fcf' && Number.isFinite(debtOrNet) ? debtOrNet : null,
         [kind]: null
       };
       const label = typeof FcffView !== 'undefined' && FcffView.leverageUnavailableLabel

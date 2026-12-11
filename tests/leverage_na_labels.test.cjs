@@ -51,6 +51,38 @@ test('other gaps stay short English / locale labels', () => {
   );
 });
 
+test('quoted / reported net debt wins over catalogue MarketEv basis', () => {
+  const stock = {
+    net_debt: 200,
+    debt: 250,
+    cash_and_short_term: 50,
+    quotedNetDebt: -40,
+    fcf0: -10,
+    reportedEbitda: -5
+  };
+  assert.equal(FcffView.netDebtMillions(stock), -40);
+  assert.equal(FcffView.leverageUnavailableReason(stock, 'net_debt_to_fcf'), 'netCash');
+  assert.equal(FcffView.leverageUnavailableReason({
+    net_debt: 200,
+    reportedMultiples: { netDebt: -15, ebitda: -5, reasons: { net_debt_to_ebitda: 'nonPositiveEbitda' } }
+  }, 'net_debt_to_ebitda'), 'netCash');
+});
+
+test('finite positive EBITDA beats a stale nonPositiveEbitda reason', () => {
+  const stock = {
+    net_debt: 50,
+    debt: 80,
+    cash_and_short_term: 30,
+    reportedEbitda: 20,
+    reportedMultiples: {
+      ebitda: 20,
+      reasons: { debt_to_ebitda: 'nonPositiveEbitda', ev_to_ebitda: 'nonPositiveEbitda' }
+    }
+  };
+  assert.equal(FcffView.leverageUnavailableReason(stock, 'debt_to_ebitda'), 'missingData');
+  assert.notEqual(FcffView.leverageUnavailableReason(stock, 'debt_to_ebitda'), 'negativeEbitda');
+});
+
 test('index.html wires leverageCellText into screener leverage columns', () => {
   const html = require('node:fs').readFileSync(require.resolve('../index.html'), 'utf8');
   assert.match(html, /function leverageCellText\(/);
