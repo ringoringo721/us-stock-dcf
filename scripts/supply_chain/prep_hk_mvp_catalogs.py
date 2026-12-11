@@ -241,6 +241,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0551.HK": {"name_en": "Yue Yuen", "name_zh": "裕元", "exchange": "HKEX"},
     "1836.HK": {"name_en": "Stella", "name_zh": "九興", "exchange": "HKEX"},
     "2232.HK": {"name_en": "Crystal", "name_zh": "晶苑", "exchange": "HKEX"},
+    # Batch 5r — Macau casino resorts + aviation passenger peers
+    "0027.HK": {"name_en": "Galaxy Entertainment", "name_zh": "銀河娛樂", "exchange": "HKEX"},
+    "1928.HK": {"name_en": "Sands China", "name_zh": "金沙中國", "exchange": "HKEX"},
+    "2282.HK": {"name_en": "MGM China", "name_zh": "美高梅中國", "exchange": "HKEX"},
+    "1128.HK": {"name_en": "Wynn Macau", "name_zh": "永利澳門", "exchange": "HKEX"},
+    "0880.HK": {"name_en": "SJM Holdings", "name_zh": "澳博控股", "exchange": "HKEX"},
+    "0293.HK": {"name_en": "Cathay Pacific", "name_zh": "國泰航空", "exchange": "HKEX"},
+    "0753.HK": {"name_en": "Air China", "name_zh": "中國國航", "exchange": "HKEX"},
+    "1055.HK": {"name_en": "China Southern Airlines", "name_zh": "中國南航", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1188,6 +1197,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2020.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
         ["2331.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
         ["1368.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
+    ],
+    # Batch 5r — Macau casino peers only (not Melco 0200 / Naga 3918 this tip).
+    "0027.HK": [
+        ["1928.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["2282.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["1128.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+    ],
+    "1928.HK": [
+        ["0027.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["2282.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["1128.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+    ],
+    "2282.HK": [
+        ["0027.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["1928.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["0880.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+    ],
+    "1128.HK": [
+        ["0027.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["1928.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["0880.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+    ],
+    "0880.HK": [
+        ["0027.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["1928.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
+        ["2282.HK", "澳門博彩度假對手", "Macau casino-resort rival"],
     ],
 }
 
@@ -2233,6 +2268,42 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "traffic": ["0700.HK", "1024.HK", "3690.HK"],
     },
+    # Batch 5r — Macau casinos (construction / airlines / F&B / payments / China traffic).
+    "0027.HK": {
+        "construction": ["3311.HK", "1800.HK", "0390.HK"],
+        "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+        "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+    },
+    "1928.HK": {
+        "construction": ["3311.HK", "1800.HK", "0390.HK"],
+        "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+        "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+    },
+    "2282.HK": {
+        "construction": ["3311.HK", "1800.HK", "0390.HK"],
+        "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+        "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+    },
+    "1128.HK": {
+        "construction": ["3311.HK", "1800.HK", "0390.HK"],
+        "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+        "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+    },
+    "0880.HK": {
+        "construction": ["3311.HK", "1800.HK", "0390.HK"],
+        "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+        "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+    },
 }
 
 
@@ -2362,6 +2433,15 @@ CHINA_SPORTSWEAR_PLAYERS: dict[str, list[str]] = {
     "traffic": ["0700.HK", "1024.HK", "3690.HK"],
 }
 
+MACAU_CASINO_PLAYERS: dict[str, list[str]] = {
+    "construction": ["3311.HK", "1800.HK", "0390.HK"],
+    "passenger": ["0293.HK", "0753.HK", "1055.HK"],
+    "hospitality": ["9987.HK", "6862.HK", "3690.HK"],
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    # China digital acquisition — not Booking / Expedia OTA pad.
+    "traffic": ["0700.HK", "1024.HK", "9988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2447,6 +2527,9 @@ def main() -> int:
     }
     players["china-sportswear-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_SPORTSWEAR_PLAYERS.items()
+    }
+    players["macau-casino-v1"] = {
+        sid: list(ticks) for sid, ticks in MACAU_CASINO_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
