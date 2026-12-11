@@ -231,6 +231,16 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2097.HK": {"name_en": "Mixue", "name_zh": "蜜雪集團", "exchange": "HKEX"},
     "1364.HK": {"name_en": "Guming", "name_zh": "古茗", "exchange": "HKEX"},
     "0999.HK": {"name_en": "Xiaocaiyuan", "name_zh": "小菜園", "exchange": "HKEX"},
+    # Batch 5q — sportswear brands + specialty retail + CM / materials peers
+    "1368.HK": {"name_en": "Xtep", "name_zh": "特步", "exchange": "HKEX"},
+    "1361.HK": {"name_en": "361 Degrees", "name_zh": "三六一度", "exchange": "HKEX"},
+    "6110.HK": {"name_en": "Topsports", "name_zh": "滔搏", "exchange": "HKEX"},
+    "2313.HK": {"name_en": "Shenzhou", "name_zh": "申洲國際", "exchange": "HKEX"},
+    "2299.HK": {"name_en": "Billion Industrial", "name_zh": "百宏", "exchange": "HKEX"},
+    "1440.HK": {"name_en": "Star Shine", "name_zh": "星輝控股", "exchange": "HKEX"},
+    "0551.HK": {"name_en": "Yue Yuen", "name_zh": "裕元", "exchange": "HKEX"},
+    "1836.HK": {"name_en": "Stella", "name_zh": "九興", "exchange": "HKEX"},
+    "2232.HK": {"name_en": "Crystal", "name_zh": "晶苑", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1151,6 +1161,33 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["6862.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
         ["9987.HK", "中國餐飲連鎖對手", "China restaurant-chain rival"],
         ["1364.HK", "中國茶飲／餐飲對手", "China tea-drink / restaurant rival"],
+    ],
+    # Batch 5q — sportswear brands (peers only; Topsports is channel not brand rival).
+    "2020.HK": [
+        ["2331.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1368.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1361.HK", "中國運動服飾對手", "China sportswear rival"],
+    ],
+    "2331.HK": [
+        ["2020.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1368.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1361.HK", "中國運動服飾對手", "China sportswear rival"],
+    ],
+    "1368.HK": [
+        ["2020.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["2331.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1361.HK", "中國運動服飾對手", "China sportswear rival"],
+    ],
+    "1361.HK": [
+        ["2020.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["2331.HK", "中國運動服飾對手", "China sportswear rival"],
+        ["1368.HK", "中國運動服飾對手", "China sportswear rival"],
+    ],
+    # Topsports — brand DTC / specialty share-of-wallet rivals (not on stores stage).
+    "6110.HK": [
+        ["2020.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
+        ["2331.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
+        ["1368.HK", "中國運動品牌直營對手", "China sportswear brand DTC rival"],
     ],
 }
 
@@ -2159,6 +2196,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "payments": ["0005.HK", "1398.HK", "6060.HK"],
         "traffic": ["3690.HK", "0700.HK", "1024.HK"],
     },
+    # Batch 5q — sportswear brands (Topsports on stores; peer brands rivals only).
+    "2020.HK": {
+        "materials": ["2313.HK", "2299.HK", "1440.HK"],
+        "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+        "stores": ["6110.HK", "0823.HK", "1997.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "2331.HK": {
+        "materials": ["2313.HK", "2299.HK", "1440.HK"],
+        "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+        "stores": ["6110.HK", "0823.HK", "1997.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "1368.HK": {
+        "materials": ["2313.HK", "2299.HK", "1440.HK"],
+        "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+        "stores": ["6110.HK", "0823.HK", "1997.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    "1361.HK": {
+        "materials": ["2313.HK", "2299.HK", "1440.HK"],
+        "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+        "stores": ["6110.HK", "0823.HK", "1997.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
+    # Topsports — mall landlords only; brand DTC rivals stay off stages.
+    "6110.HK": {
+        "materials": ["2313.HK", "2299.HK", "1440.HK"],
+        "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+        "stores": ["0823.HK", "1997.HK", "0101.HK"],
+        "payments": ["0005.HK", "1398.HK", "6060.HK"],
+        "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+    },
 }
 
 
@@ -2279,6 +2353,15 @@ CHINA_RESTAURANT_PLAYERS: dict[str, list[str]] = {
     "traffic": ["3690.HK", "0700.HK", "1024.HK"],
 }
 
+CHINA_SPORTSWEAR_PLAYERS: dict[str, list[str]] = {
+    "materials": ["2313.HK", "2299.HK", "1440.HK"],
+    "manufacturing": ["0551.HK", "1836.HK", "2232.HK"],
+    # Specialty + mall — brand hubs; Topsports override drops self / brand rivals.
+    "stores": ["6110.HK", "0823.HK", "1997.HK"],
+    "payments": ["0005.HK", "1398.HK", "6060.HK"],
+    "traffic": ["0700.HK", "1024.HK", "3690.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2361,6 +2444,9 @@ def main() -> int:
     }
     players["china-restaurant-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_RESTAURANT_PLAYERS.items()
+    }
+    players["china-sportswear-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_SPORTSWEAR_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
