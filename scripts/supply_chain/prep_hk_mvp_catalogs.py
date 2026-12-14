@@ -264,6 +264,10 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0548.HK": {"name_en": "Shenzhen Expressway", "name_zh": "深圳高速", "exchange": "HKEX"},
     "0107.HK": {"name_en": "Sichuan Expressway", "name_zh": "四川成渝高速", "exchange": "HKEX"},
     "0177.HK": {"name_en": "Jiangsu Expressway", "name_zh": "江蘇寧滬高速", "exchange": "HKEX"},
+    # Batch 5u — China water-utility hubs (regulated water; thin ≥5B tip)
+    "0270.HK": {"name_en": "Guangdong Investment", "name_zh": "粵海投資", "exchange": "HKEX"},
+    "0371.HK": {"name_en": "BEWG", "name_zh": "北控水務", "exchange": "HKEX"},
+    "0855.HK": {"name_en": "China Water Affairs", "name_zh": "中國水務", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1286,6 +1290,19 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0576.HK", "中國收費高速對手", "China toll-expressway rival"],
         ["0548.HK", "中國收費高速對手", "China toll-expressway rival"],
         ["0995.HK", "中國收費高速對手", "China toll-expressway rival"],
+    ],
+    # Batch 5u — peer regulated water utilities only (not city-gas / IPP).
+    "0270.HK": [
+        ["0371.HK", "中國水務公用對手", "China water-utility rival"],
+        ["0855.HK", "中國水務公用對手", "China water-utility rival"],
+    ],
+    "0371.HK": [
+        ["0270.HK", "中國水務公用對手", "China water-utility rival"],
+        ["0855.HK", "中國水務公用對手", "China water-utility rival"],
+    ],
+    "0855.HK": [
+        ["0270.HK", "中國水務公用對手", "China water-utility rival"],
+        ["0371.HK", "中國水務公用對手", "China water-utility rival"],
     ],
 }
 
@@ -2439,6 +2456,29 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "systems": ["3898.HK", "1766.HK", "1072.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
+    # Batch 5u — water utilities (equipment / chemicals / EPC / energy / financing).
+    # Own plants/networks stay off stages; peer water utilities rivals-only.
+    "0270.HK": {
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "1866.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "energy": ["0002.HK", "0836.HK", "0902.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0371.HK": {
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "1866.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "energy": ["0002.HK", "0836.HK", "0902.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0855.HK": {
+        "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "1866.HK"],
+        "epc": ["1800.HK", "0390.HK", "3311.HK"],
+        "energy": ["0002.HK", "0836.HK", "0902.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
 }
 
 
@@ -2598,6 +2638,16 @@ CHINA_EXPRESSWAY_PLAYERS: dict[str, list[str]] = {
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
 
+CHINA_WATER_UTILITY_PLAYERS: dict[str, list[str]] = {
+    # Smart meters / power-electrical / civil equipment — not captive plants.
+    "equipment": ["3393.HK", "1072.HK", "1157.HK"],
+    "chemicals": ["0148.HK", "0189.HK", "1866.HK"],
+    "epc": ["1800.HK", "0390.HK", "3311.HK"],
+    # Plant electricity — not peer water utilities or city-gas rivals.
+    "energy": ["0002.HK", "0836.HK", "0902.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2692,6 +2742,9 @@ def main() -> int:
     }
     players["china-expressway-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_EXPRESSWAY_PLAYERS.items()
+    }
+    players["china-water-utility-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_WATER_UTILITY_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

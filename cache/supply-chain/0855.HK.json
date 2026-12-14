@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "ticker": "0855.HK",
+  "name_en": "China Water Affairs",
+  "name_zh": "中國水務",
+  "updatedAt": "2026-12-11",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-water-utility-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-water-utility-v1",
+    "label_zh": "中國水務公用價值鏈",
+    "label_en": "China water-utility value chain",
+    "description_zh": "水務設備／儀表 → 水處理化學品 → 基建 EPC → 廠站電力／能源 → 銀行融資。",
+    "description_en": "Water equipment / meters → treatment chemicals → infra EPC → plant power/energy → bank financing."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "水務設備／儀表",
+      "label_en": "Water equipment / meters",
+      "summary_zh": "泵閥、處理設備與智慧水表。",
+      "summary_en": "Pumps, treatment gear, and smart water meters.",
+      "players": [
+        {
+          "ticker": "3393.HK",
+          "name_en": "Wasion",
+          "name_zh": "威勝控股",
+          "role_zh": "威勝控股：水務設備／儀表代表性玩家",
+          "role_en": "Wasion: representative player in Water equipment / meters",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：水務設備／儀表代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Water equipment / meters",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：水務設備／儀表代表性玩家",
+          "role_en": "Zoomlion: representative player in Water equipment / meters",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "chemicals",
+      "order": 2,
+      "label_zh": "水處理化學品",
+      "label_en": "Treatment chemicals",
+      "summary_zh": "淨水／污水處理化學品供應。",
+      "summary_en": "Potable and wastewater treatment chemicals.",
+      "players": [
+        {
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：水處理化學品代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Treatment chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：水處理化學品代表性玩家",
+          "role_en": "Dongyue Group: representative player in Treatment chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1866.HK",
+          "name_en": "China XLX Fertiliser",
+          "name_zh": "中國心連心化肥",
+          "role_zh": "中國心連心化肥：水處理化學品代表性玩家",
+          "role_en": "China XLX Fertiliser: representative player in Treatment chemicals",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "order": 3,
+      "label_zh": "基建 EPC 承包",
+      "label_en": "Infra EPC contractors",
+      "summary_zh": "管網與廠站外部承包（非自有資產）。",
+      "summary_en": "External network/plant EPC — not captive utility assets.",
+      "players": [
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：基建 EPC 承包代表性玩家",
+          "role_en": "CCCC: representative player in Infra EPC contractors",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：基建 EPC 承包代表性玩家",
+          "role_en": "China Railway Group: representative player in Infra EPC contractors",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：基建 EPC 承包代表性玩家",
+          "role_en": "CSCI: representative player in Infra EPC contractors",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 4,
+      "label_zh": "廠站電力／能源",
+      "label_en": "Plant power / energy",
+      "summary_zh": "水廠用電與能源鄰近。",
+      "summary_en": "Plant electricity and energy adjacency.",
+      "players": [
+        {
+          "ticker": "0002.HK",
+          "name_en": "CLP",
+          "name_zh": "中電控股",
+          "role_zh": "中電控股：廠站電力／能源代表性玩家",
+          "role_en": "CLP: representative player in Plant power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0836.HK",
+          "name_en": "CR Power",
+          "name_zh": "華潤電力",
+          "role_zh": "華潤電力：廠站電力／能源代表性玩家",
+          "role_en": "CR Power: representative player in Plant power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：廠站電力／能源代表性玩家",
+          "role_en": "Huaneng Power: representative player in Plant power / energy",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "financing",
+      "order": 5,
+      "label_zh": "銀行融資",
+      "label_en": "Bank financing",
+      "summary_zh": "大型銀行公用事業融資鄰近。",
+      "summary_en": "Mega-bank utility financing adjacency.",
+      "players": [
+        {
+          "ticker": "0939.HK",
+          "name_en": "CCB",
+          "name_zh": "建設銀行",
+          "role_zh": "建設銀行：銀行融資代表性玩家",
+          "role_en": "CCB: representative player in Bank financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行融資代表性玩家",
+          "role_en": "ICBC: representative player in Bank financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3988.HK",
+          "name_en": "Bank of China",
+          "name_zh": "中國銀行",
+          "role_zh": "中國銀行：銀行融資代表性玩家",
+          "role_en": "Bank of China: representative player in Bank financing",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0270.HK",
+      "name_en": "Guangdong Investment",
+      "name_zh": "粵海投資",
+      "basis_zh": "中國水務公用對手",
+      "basis_en": "China water-utility rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0371.HK",
+      "name_en": "BEWG",
+      "name_zh": "北控水務",
+      "basis_zh": "中國水務公用對手",
+      "basis_en": "China water-utility rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
