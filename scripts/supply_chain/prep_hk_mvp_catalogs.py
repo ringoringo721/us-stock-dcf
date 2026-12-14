@@ -300,6 +300,12 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0868.HK": {"name_en": "Xinyi Glass", "name_zh": "信義玻璃", "exchange": "HKEX"},
     "3606.HK": {"name_en": "Fuyao Glass", "name_zh": "福耀玻璃", "exchange": "HKEX"},
     "2333.HK": {"name_en": "Great Wall Motor", "name_zh": "長城汽車", "exchange": "HKEX"},
+    # Batch 5z — China integrated steel hubs + auto / cement offtake peers
+    "0323.HK": {"name_en": "Maanshan Iron & Steel", "name_zh": "馬鞍山鋼鐵", "exchange": "HKEX"},
+    "0347.HK": {"name_en": "Angang Steel", "name_zh": "鞍鋼股份", "exchange": "HKEX"},
+    "1053.HK": {"name_en": "Chongqing Iron & Steel", "name_zh": "重慶鋼鐵", "exchange": "HKEX"},
+    "2238.HK": {"name_en": "GAC Group", "name_zh": "廣汽集團", "exchange": "HKEX"},
+    "0914.HK": {"name_en": "Anhui Conch Cement", "name_zh": "海螺水泥", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1416,6 +1422,19 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "2610.HK": [
         ["1378.HK", "中國鋁業對手", "China aluminum rival"],
         ["2600.HK", "中國鋁業對手", "China aluminum rival"],
+    ],
+    # Batch 5z — peer integrated steel mills only (not specialty 0826 / Deep Source 0990).
+    "0323.HK": [
+        ["0347.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+        ["1053.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+    ],
+    "0347.HK": [
+        ["0323.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+        ["1053.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+    ],
+    "1053.HK": [
+        ["0323.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+        ["0347.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
     ],
 }
 
@@ -2713,6 +2732,29 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
         "offtake": ["0868.HK", "3606.HK", "2333.HK"],
     },
+    # Batch 5z — integrated steel (equipment / coking-coal / energy / logistics / auto-cement offtake).
+    # Own blast furnaces stay off stages; peer steel mills rivals-only.
+    "0323.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "coking-coal": ["1088.HK", "1171.HK", "1898.HK"],
+        "energy": ["0836.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["2333.HK", "2238.HK", "0914.HK"],
+    },
+    "0347.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "coking-coal": ["1088.HK", "1171.HK", "1898.HK"],
+        "energy": ["0836.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["2333.HK", "2238.HK", "0914.HK"],
+    },
+    "1053.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "coking-coal": ["1088.HK", "1171.HK", "1898.HK"],
+        "energy": ["0836.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["2333.HK", "2238.HK", "0914.HK"],
+    },
 }
 
 
@@ -2921,6 +2963,15 @@ CHINA_ALUMINUM_PLAYERS: dict[str, list[str]] = {
     "offtake": ["0868.HK", "3606.HK", "2333.HK"],
 }
 
+CHINA_STEEL_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    "coking-coal": ["1088.HK", "1171.HK", "1898.HK"],
+    "energy": ["0836.HK", "0902.HK", "1816.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    # Auto / cement offtake — not US steel pads; not steel-mill rivals.
+    "offtake": ["2333.HK", "2238.HK", "0914.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3030,6 +3081,9 @@ def main() -> int:
     }
     players["china-aluminum-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_ALUMINUM_PLAYERS.items()
+    }
+    players["china-steel-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_STEEL_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
