@@ -293,6 +293,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2362.HK": {"name_en": "Jinchuan International", "name_zh": "金川國際", "exchange": "HKEX"},
     "1888.HK": {"name_en": "Kingboard Laminates", "name_zh": "建滔積層板", "exchange": "HKEX"},
     "2727.HK": {"name_en": "Shanghai Electric", "name_zh": "上海電氣", "exchange": "HKEX"},
+    # Batch 5y — China aluminum hubs + glass / auto offtake peers
+    "1378.HK": {"name_en": "China Hongqiao", "name_zh": "中國宏橋", "exchange": "HKEX"},
+    "2600.HK": {"name_en": "Chalco", "name_zh": "中國鋁業", "exchange": "HKEX"},
+    "2610.HK": {"name_en": "Nanshan Aluminium", "name_zh": "南山鋁業國際", "exchange": "HKEX"},
+    "0868.HK": {"name_en": "Xinyi Glass", "name_zh": "信義玻璃", "exchange": "HKEX"},
+    "3606.HK": {"name_en": "Fuyao Glass", "name_zh": "福耀玻璃", "exchange": "HKEX"},
+    "2333.HK": {"name_en": "Great Wall Motor", "name_zh": "長城汽車", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1396,6 +1403,19 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0358.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
         ["1208.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
         ["1258.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+    ],
+    # Batch 5y — peer China aluminum only (not RUSAL 0486; not Chalieco 2068).
+    "1378.HK": [
+        ["2600.HK", "中國鋁業對手", "China aluminum rival"],
+        ["2610.HK", "中國鋁業對手", "China aluminum rival"],
+    ],
+    "2600.HK": [
+        ["1378.HK", "中國鋁業對手", "China aluminum rival"],
+        ["2610.HK", "中國鋁業對手", "China aluminum rival"],
+    ],
+    "2610.HK": [
+        ["1378.HK", "中國鋁業對手", "China aluminum rival"],
+        ["2600.HK", "中國鋁業對手", "China aluminum rival"],
     ],
 }
 
@@ -2670,6 +2690,29 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
         "offtake": ["1888.HK", "1072.HK", "2727.HK"],
     },
+    # Batch 5y — aluminum (equipment / chemicals / energy / logistics / glass-auto offtake).
+    # Own bauxite/alumina/smelters stay off stages; peer aluminum rivals-only; no 2068 Chalieco.
+    "1378.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["0868.HK", "3606.HK", "2333.HK"],
+    },
+    "2600.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["0868.HK", "3606.HK", "2333.HK"],
+    },
+    "2610.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["0868.HK", "3606.HK", "2333.HK"],
+    },
 }
 
 
@@ -2869,6 +2912,15 @@ CHINA_COPPER_MINING_PLAYERS: dict[str, list[str]] = {
     "offtake": ["1888.HK", "1072.HK", "2727.HK"],
 }
 
+CHINA_ALUMINUM_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+    "energy": ["1088.HK", "0836.HK", "0902.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    # Glass / auto offtake — not US aluminum pads; not aluminum rivals; not 2068 Chalieco.
+    "offtake": ["0868.HK", "3606.HK", "2333.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2975,6 +3027,9 @@ def main() -> int:
     }
     players["china-copper-mining-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_COPPER_MINING_PLAYERS.items()
+    }
+    players["china-aluminum-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_ALUMINUM_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

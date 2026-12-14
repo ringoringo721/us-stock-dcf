@@ -36076,5 +36076,41 @@
       "中國銅／有色礦對手",
       "China copper / base-metal mining rival"
     ]
+  ],
+  "1378.HK": [
+    [
+      "2600.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ],
+    [
+      "2610.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ]
+  ],
+  "2600.HK": [
+    [
+      "1378.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ],
+    [
+      "2610.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ]
+  ],
+  "2610.HK": [
+    [
+      "1378.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ],
+    [
+      "2600.HK",
+      "中國鋁業對手",
+      "China aluminum rival"
+    ]
   ]
 }
