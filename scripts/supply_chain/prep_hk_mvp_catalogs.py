@@ -279,6 +279,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1929.HK": {"name_en": "Chow Tai Fook", "name_zh": "周大福", "exchange": "HKEX"},
     "0590.HK": {"name_en": "Luk Fook", "name_zh": "六福集團", "exchange": "HKEX"},
     "0116.HK": {"name_en": "Chow Sang Sang", "name_zh": "周生生", "exchange": "HKEX"},
+    # Batch 5w — China / HK passenger-airline hubs + airport / TravelSky peers
+    "0670.HK": {"name_en": "China Eastern", "name_zh": "東方航空", "exchange": "HKEX"},
+    "0696.HK": {"name_en": "TravelSky", "name_zh": "中國民航信息網絡", "exchange": "HKEX"},
+    "0694.HK": {"name_en": "Beijing Capital Airport", "name_zh": "北京首都機場", "exchange": "HKEX"},
+    "0357.HK": {"name_en": "Meilan Airport", "name_zh": "美蘭空港", "exchange": "HKEX"},
+    # Mainland airport peer (A-share) — not 0152 Shenzhen International (toll/port logistics).
+    "600009.SS": {"name_en": "Shanghai Airport", "name_zh": "上海機場", "exchange": "SSE"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1340,6 +1347,27 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["1787.HK", "中國金礦對手", "China gold-mining rival"],
         ["1818.HK", "中國金礦對手", "China gold-mining rival"],
         ["6693.HK", "中國金礦對手", "China gold-mining rival"],
+    ],
+    # Batch 5w — peer passenger airlines only (not airports / TravelSky / fuel).
+    "0293.HK": [
+        ["1055.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0753.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0670.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+    ],
+    "1055.HK": [
+        ["0293.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0753.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0670.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+    ],
+    "0753.HK": [
+        ["0293.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["1055.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0670.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+    ],
+    "0670.HK": [
+        ["0293.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["1055.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+        ["0753.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
     ],
 }
 
@@ -2553,6 +2581,37 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
         "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
     },
+    # Batch 5w — passenger airlines (jet fuel / IT / airports / cargo / financing).
+    # Own fleet/routes stay off stages; peer airlines rivals-only.
+    # Airports: true airport operators only — not 0152 Shenzhen International (toll/port).
+    "0293.HK": {
+        "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
+        "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "1055.HK": {
+        "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
+        "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0753.HK": {
+        "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
+        "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0670.HK": {
+        "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+        "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
+        "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
 }
 
 
@@ -2733,6 +2792,16 @@ CHINA_GOLD_MINING_PLAYERS: dict[str, list[str]] = {
     "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
 }
 
+CHINA_AIRLINE_PLAYERS: dict[str, list[str]] = {
+    "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
+    # TravelSky + cloud/software — not US GDS pad; not airline rivals.
+    "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
+    # True airport operators — not 0152 Shenzhen International (toll/port logistics).
+    "airports": ["0694.HK", "0357.HK", "600009.SS"],
+    "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2833,6 +2902,9 @@ def main() -> int:
     }
     players["china-gold-mining-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_GOLD_MINING_PLAYERS.items()
+    }
+    players["china-airline-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_AIRLINE_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
