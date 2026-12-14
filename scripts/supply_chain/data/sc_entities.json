@@ -7929,7 +7929,7 @@
     "exchange": "HKEX"
   },
   "2238.HK": {
-    "name_en": "GAC",
+    "name_en": "GAC Group",
     "name_zh": "廣汽集團",
     "exchange": "HKEX"
   },
@@ -8677,7 +8677,7 @@
     "exchange": "HKEX"
   },
   "0914.HK": {
-    "name_en": "Conch Cement",
+    "name_en": "Anhui Conch Cement",
     "name_zh": "海螺水泥",
     "exchange": "HKEX"
   },
@@ -9394,6 +9394,16 @@
   "3606.HK": {
     "name_en": "Fuyao Glass",
     "name_zh": "福耀玻璃",
+    "exchange": "HKEX"
+  },
+  "0347.HK": {
+    "name_en": "Angang Steel",
+    "name_zh": "鞍鋼股份",
+    "exchange": "HKEX"
+  },
+  "1053.HK": {
+    "name_en": "Chongqing Iron & Steel",
+    "name_zh": "重慶鋼鐵",
     "exchange": "HKEX"
   }
 }
