@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "0358.HK",
+  "name_en": "Jiangxi Copper",
+  "name_zh": "江西銅業",
+  "updatedAt": "2026-12-14",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-copper-mining-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-copper-mining-v1",
+    "label_zh": "中國銅／有色礦價值鏈",
+    "label_en": "China copper / base-metal mining value chain",
+    "description_zh": "礦山設備 → 選冶化學品 → 礦山電力／能源 → 港口／海運物流 → 電氣／覆銅板 offtake。",
+    "description_en": "Mining equipment → process chemicals → mine power/energy → port/marine logistics → electrical / CCL offtake."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "礦山設備 OEM",
+      "label_en": "Mining equipment OEMs",
+      "summary_zh": "露天／井下常用工程與礦山設備。",
+      "summary_en": "Surface and underground mining / civil equipment.",
+      "players": [
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：礦山設備 OEM代表性玩家",
+          "role_en": "Zoomlion: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0631.HK",
+          "name_en": "Sany Heavy Equipment",
+          "name_zh": "三一國際",
+          "role_zh": "三一國際：礦山設備 OEM代表性玩家",
+          "role_en": "Sany Heavy Equipment: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3339.HK",
+          "name_en": "Lonking",
+          "name_zh": "龍工",
+          "role_zh": "龍工：礦山設備 OEM代表性玩家",
+          "role_en": "Lonking: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "chemicals",
+      "order": 2,
+      "label_zh": "選冶化學品",
+      "label_en": "Process chemicals",
+      "summary_zh": "選礦／冶煉化學品與特化供應。",
+      "summary_en": "Beneficiation and metallurgical specialty chemicals.",
+      "players": [
+        {
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：選冶化學品代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Process chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：選冶化學品代表性玩家",
+          "role_en": "Dongyue Group: representative player in Process chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0546.HK",
+          "name_en": "Fufeng Group",
+          "name_zh": "阜豐集團",
+          "role_zh": "阜豐集團：選冶化學品代表性玩家",
+          "role_en": "Fufeng Group: representative player in Process chemicals",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 3,
+      "label_zh": "礦山電力／能源",
+      "label_en": "Mine power / energy",
+      "summary_zh": "礦山用電與燃料／電力鄰近。",
+      "summary_en": "Mine electricity and fuel / power adjacency.",
+      "players": [
+        {
+          "ticker": "1088.HK",
+          "name_en": "China Shenhua",
+          "name_zh": "中國神華",
+          "role_zh": "中國神華：礦山電力／能源代表性玩家",
+          "role_en": "China Shenhua: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0836.HK",
+          "name_en": "CR Power",
+          "name_zh": "華潤電力",
+          "role_zh": "華潤電力：礦山電力／能源代表性玩家",
+          "role_en": "CR Power: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：礦山電力／能源代表性玩家",
+          "role_en": "Huaneng Power: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 4,
+      "label_zh": "港口／海運物流",
+      "label_en": "Port / marine logistics",
+      "summary_zh": "精礦／銅產品港口與海運。",
+      "summary_en": "Concentrate / copper product port and ocean logistics.",
+      "players": [
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：港口／海運物流代表性玩家",
+          "role_en": "CMPort: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：港口／海運物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：港口／海運物流代表性玩家",
+          "role_en": "OOIL: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "offtake",
+      "order": 5,
+      "label_zh": "電氣／覆銅板 offtake",
+      "label_en": "Electrical / CCL offtake",
+      "summary_zh": "下游電氣設備與覆銅板需求方（非銅礦對手）。",
+      "summary_en": "Downstream electrical equipment and copper-clad laminate demand — not copper-mining rivals.",
+      "players": [
+        {
+          "ticker": "1888.HK",
+          "name_en": "Kingboard Laminates",
+          "name_zh": "建滔積層板",
+          "role_zh": "建滔積層板：電氣／覆銅板 offtake代表性玩家",
+          "role_en": "Kingboard Laminates: representative player in Electrical / CCL offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：電氣／覆銅板 offtake代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Electrical / CCL offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2727.HK",
+          "name_en": "Shanghai Electric",
+          "name_zh": "上海電氣",
+          "role_zh": "上海電氣：電氣／覆銅板 offtake代表性玩家",
+          "role_en": "Shanghai Electric: representative player in Electrical / CCL offtake",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "1208.HK",
+      "name_en": "MMG",
+      "name_zh": "五礦資源",
+      "basis_zh": "中國銅／有色礦對手",
+      "basis_en": "China copper / base-metal mining rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1258.HK",
+      "name_en": "China Nonferrous Mining",
+      "name_zh": "中國有色礦業",
+      "basis_zh": "中國銅／有色礦對手",
+      "basis_en": "China copper / base-metal mining rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2362.HK",
+      "name_en": "Jinchuan International",
+      "name_zh": "金川國際",
+      "basis_zh": "中國銅／有色礦對手",
+      "basis_en": "China copper / base-metal mining rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

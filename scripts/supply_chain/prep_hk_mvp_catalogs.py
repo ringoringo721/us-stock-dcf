@@ -286,6 +286,13 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0357.HK": {"name_en": "Meilan Airport", "name_zh": "美蘭空港", "exchange": "HKEX"},
     # Mainland airport peer (A-share) — not 0152 Shenzhen International (toll/port logistics).
     "600009.SS": {"name_en": "Shanghai Airport", "name_zh": "上海機場", "exchange": "SSE"},
+    # Batch 5x — China copper / base-metal mining hubs + electrical offtake peer
+    "0358.HK": {"name_en": "Jiangxi Copper", "name_zh": "江西銅業", "exchange": "HKEX"},
+    "1208.HK": {"name_en": "MMG", "name_zh": "五礦資源", "exchange": "HKEX"},
+    "1258.HK": {"name_en": "China Nonferrous Mining", "name_zh": "中國有色礦業", "exchange": "HKEX"},
+    "2362.HK": {"name_en": "Jinchuan International", "name_zh": "金川國際", "exchange": "HKEX"},
+    "1888.HK": {"name_en": "Kingboard Laminates", "name_zh": "建滔積層板", "exchange": "HKEX"},
+    "2727.HK": {"name_en": "Shanghai Electric", "name_zh": "上海電氣", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1368,6 +1375,27 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0293.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
         ["1055.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
         ["0753.HK", "中港航空客運對手", "China / HK passenger-airline rival"],
+    ],
+    # Batch 5x — peer copper / base-metal miners only (not gold; not 2899 Zijin).
+    "0358.HK": [
+        ["1208.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["1258.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["2362.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+    ],
+    "1208.HK": [
+        ["0358.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["1258.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["2362.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+    ],
+    "1258.HK": [
+        ["0358.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["1208.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["2362.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+    ],
+    "2362.HK": [
+        ["0358.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["1208.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
+        ["1258.HK", "中國銅／有色礦對手", "China copper / base-metal mining rival"],
     ],
 }
 
@@ -2612,6 +2640,36 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
+    # Batch 5x — copper miners (equipment / chemicals / energy / logistics / offtake).
+    # Own mines/smelters stay off stages; peer copper miners rivals-only.
+    "0358.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["1888.HK", "1072.HK", "2727.HK"],
+    },
+    "1208.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["1888.HK", "1072.HK", "2727.HK"],
+    },
+    "1258.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["1888.HK", "1072.HK", "2727.HK"],
+    },
+    "2362.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "offtake": ["1888.HK", "1072.HK", "2727.HK"],
+    },
 }
 
 
@@ -2802,6 +2860,15 @@ CHINA_AIRLINE_PLAYERS: dict[str, list[str]] = {
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
 
+CHINA_COPPER_MINING_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+    "energy": ["1088.HK", "0836.HK", "0902.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    # CCL / electrical equipment offtake — not US copper pads; not mining rivals.
+    "offtake": ["1888.HK", "1072.HK", "2727.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2905,6 +2972,9 @@ def main() -> int:
     }
     players["china-airline-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_AIRLINE_PLAYERS.items()
+    }
+    players["china-copper-mining-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_COPPER_MINING_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
