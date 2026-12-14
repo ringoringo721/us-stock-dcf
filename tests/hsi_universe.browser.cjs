@@ -201,12 +201,29 @@ function expectedAnnualCells(stock) {
           assert.equal(row.leverage.length, 3, row.ticker);
           for (const cell of row.leverage) {
             const value = stock[cell.metric], digits = cell.metric === 'ev_to_ebitda' ? 1 : 2;
-            assert.equal(cell.text, Number.isFinite(value) ? `${value.toFixed(digits)}x` : 'N/A',
-              `${row.ticker}/${language}/${cell.metric}`);
+            const expected = Number.isFinite(value)
+              ? `${value.toFixed(digits)}x`
+              : (language === 'en'
+                ? (stock.reportedMultiples.reasons[cell.metric] === 'nonPositiveEbitda'
+                  && Number.isFinite(stock.net_debt) && stock.net_debt <= 0
+                  && cell.metric === 'net_debt_to_ebitda' ? 'Net Cash'
+                  : stock.reportedMultiples.reasons[cell.metric] === 'nonPositiveEbitda' ? '-ve EBITDA'
+                    : null)
+                : (stock.reportedMultiples.reasons[cell.metric] === 'nonPositiveEbitda'
+                  && Number.isFinite(stock.net_debt) && stock.net_debt <= 0
+                  && cell.metric === 'net_debt_to_ebitda' ? '淨現金'
+                  : stock.reportedMultiples.reasons[cell.metric] === 'nonPositiveEbitda' ? '負 EBITDA'
+                    : null));
+            if (expected != null) {
+              assert.equal(cell.text, expected, `${row.ticker}/${language}/${cell.metric}`);
+            } else {
+              assert.notEqual(cell.text, 'N/A', `${row.ticker}/${language}/${cell.metric}: bare N/A replaced`);
+              assert.ok(cell.text.length > 0, `${row.ticker}/${language}/${cell.metric}`);
+            }
             assert.ok(cell.note.includes(stock.reportedMultiples.balanceDate), row.ticker);
             if (stock.reportedMultiples.reasons[cell.metric] === 'nonPositiveEbitda') {
               assert.match(cell.note, language === 'en' ? /zero or negative.*not meaningful/ : /零或負數.*不具可比性/);
-              assert.ok(!cell.style.includes('var(--green)'), `${row.ticker}: N/A is not net cash`);
+              assert.ok(!cell.style.includes('var(--green)'), `${row.ticker}: unavailable cell is not green net-cash ratio`);
             }
             if (cell.metric === 'net_debt_to_ebitda' && Number.isFinite(value) && value < 0) {
               assert.ok(cell.style.includes('var(--green)'), `${row.ticker}: genuine net cash`);

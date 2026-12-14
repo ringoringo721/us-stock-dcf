@@ -64,6 +64,115 @@
     return pair ? market.labels({ value: pair[language === 'en' ? 1 : 0] }).value
       : (language === 'en' ? 'Valuation unavailable: ' : '估值不可用：') + reason;
   }
+
+  /** Net debt in calculation-currency millions; ≤0 means net cash. Prefer the same basis as the multiple. */
+  function netDebtMillions(stock) {
+    if (finite(stock?.quotedNetDebt)) return stock.quotedNetDebt;
+    if (finite(stock?.reportedMultiples?.netDebt)) return stock.reportedMultiples.netDebt;
+    if (finite(stock?.net_debt)) return stock.net_debt;
+    const debt = finite(stock?.localDebt) ? stock.localDebt
+      : finite(stock?.reportedMultiples?.debt) ? stock.reportedMultiples.debt
+        : stock?.debt;
+    const cash = finite(stock?.cash_and_short_term) ? stock.cash_and_short_term
+      : finite(stock?.localCash) ? stock.localCash
+        : finite(stock?.reportedMultiples?.cash) ? stock.reportedMultiples.cash
+          : finite(stock?.cash) ? stock.cash : null;
+    if (finite(debt) && finite(cash)) return debt - cash;
+    // Statement/FY-locked proxies must not fall back to catalogue / MarketEv TTM capital.
+    if (stock?.leverageStatementBasis) return null;
+    const marketEv = resolveMarketEv();
+    return marketEv?.netDebtMillions ? marketEv.netDebtMillions(stock) : null;
+  }
+
+  function reportedEbitdaMillions(stock) {
+    if (finite(stock?.reportedEbitda)) return stock.reportedEbitda;
+    if (finite(stock?.reportedMultiples?.ebitda)) return stock.reportedMultiples.ebitda;
+    if (stock?.leverageStatementBasis) return null;
+    const marketEv = resolveMarketEv();
+    return marketEv?.ttmEbitdaMillions ? marketEv.ttmEbitdaMillions(stock) : null;
+  }
+
+  function reportedFcfMillions(stock) {
+    if (finite(stock?.localFCF0)) return stock.localFCF0;
+    if (finite(stock?.fcf0)) return stock.fcf0;
+    return null;
+  }
+
+  /**
+   * Short cell label when EV/Debt/NetDebt ÷ EBITDA or Debt/NetDebt ÷ FCF is N/A.
+   * Priority: Net Cash (net-debt ratios) → -ve EBITDA → -ve FCF → other short cause.
+   */
+  function leverageUnavailableReason(stock, kind) {
+    const isNetDebt = kind === 'net_debt_to_ebitda' || kind === 'net_debt_to_fcf';
+    const isEbitda = kind === 'ev_to_ebitda' || kind === 'debt_to_ebitda' || kind === 'net_debt_to_ebitda';
+    const isFcf = kind === 'debt_to_fcf' || kind === 'net_debt_to_fcf';
+    const net = netDebtMillions(stock);
+    if (isNetDebt && finite(net) && net <= 0) return 'netCash';
+
+    const reportedReason = stock?.reportedMultiples?.reasons?.[kind];
+    const ebitda = reportedEbitdaMillions(stock);
+    // Finite EBITDA wins over a stale TTM reason (e.g. annual peer FY > 0).
+    if (isEbitda && finite(ebitda)) {
+      if (ebitda <= 0) return 'negativeEbitda';
+    } else if (isEbitda && reportedReason === 'nonPositiveEbitda') {
+      return 'negativeEbitda';
+    }
+
+    const fcf = reportedFcfMillions(stock);
+    if (isFcf && finite(fcf) && fcf <= 0) return 'negativeFcf';
+
+    const mapped = {
+      missingFx: 'missingFx',
+      missingEbitda: 'missingEbitda',
+      missingEbitdaPeriod: 'missingEbitda',
+      currentMarketCapUnavailable: 'missingMcap',
+      missingReportedCapital: 'missingCapital',
+      invalidCalculation: 'missingData'
+    };
+    // Ignore stale nonPositiveEbitda once a positive EBITDA is known for this cell.
+    if (reportedReason === 'nonPositiveEbitda' && !(isEbitda && finite(ebitda) && ebitda > 0)) {
+      return 'negativeEbitda';
+    }
+    if (reportedReason && mapped[reportedReason]) return mapped[reportedReason];
+    if (isEbitda && !finite(ebitda)) return 'missingEbitda';
+    if (isFcf && !finite(fcf)) return 'missingFcf';
+    if (isNetDebt && !finite(net)) return 'missingCapital';
+    if (kind === 'debt_to_ebitda' || kind === 'debt_to_fcf') {
+      const debt = finite(stock?.localDebt) ? stock.localDebt
+        : finite(stock?.reportedMultiples?.debt) ? stock.reportedMultiples.debt
+          : stock?.debt;
+      if (!finite(debt)) return 'missingCapital';
+    }
+    if (kind === 'ev_to_ebitda' && !finite(stock?.mcap) && !finite(stock?.EV) && !finite(stock?.ev)) {
+      return 'missingMcap';
+    }
+    return 'missingData';
+  }
+
+  const leverageNaLabels = {
+    netCash: ['淨現金', 'Net Cash'],
+    negativeEbitda: ['負 EBITDA', '-ve EBITDA'],
+    negativeFcf: ['負 FCF', '-ve FCF'],
+    missingFx: ['缺匯率', 'missing FX'],
+    missingEbitda: ['缺 EBITDA', 'missing EBITDA'],
+    missingFcf: ['缺 FCF', 'missing FCF'],
+    missingMcap: ['缺市值', 'missing mcap'],
+    missingCapital: ['缺資本', 'missing capital'],
+    missingData: ['缺資料', 'missing data']
+  };
+
+  function leverageUnavailableLabel(stock, kind, language = 'en') {
+    const reason = leverageUnavailableReason(stock, kind);
+    const pair = leverageNaLabels[reason] || leverageNaLabels.missingData;
+    return pair[language === 'en' ? 1 : 0];
+  }
+
+  function formatLeverageMultiple(stock, kind, digits, language = 'en') {
+    const value = stock?.[kind];
+    if (finite(value)) return `${Number(value).toFixed(digits)}x`;
+    return leverageUnavailableLabel(stock, kind, language);
+  }
+
   function metrics(stock, snapshot, result) {
     const defaults = { ...snapshot?.defaults, ...snapshot?.quotedCapital };
     const reported = stock.reportedMultiples?.version === 1 ? stock.reportedMultiples : null;
@@ -798,5 +907,8 @@
     context.saved = { params: readScenario(), currency: market.currency };
     document.getElementById('fcff-legacy').textContent = '';
   }
-  return { compatible, metrics, reasonText, load, rerender, recalculate, save };
+  return {
+    compatible, metrics, reasonText, load, rerender, recalculate, save,
+    netDebtMillions, leverageUnavailableReason, leverageUnavailableLabel, formatLeverageMultiple
+  };
 });
