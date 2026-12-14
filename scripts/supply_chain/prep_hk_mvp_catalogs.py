@@ -306,6 +306,11 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1053.HK": {"name_en": "Chongqing Iron & Steel", "name_zh": "重慶鋼鐵", "exchange": "HKEX"},
     "2238.HK": {"name_en": "GAC Group", "name_zh": "廣汽集團", "exchange": "HKEX"},
     "0914.HK": {"name_en": "Anhui Conch Cement", "name_zh": "海螺水泥", "exchange": "HKEX"},
+    # Batch 6a — China cement hubs (0914 also offtake peer above)
+    "6655.HK": {"name_en": "Huaxin Cement", "name_zh": "華新建材", "exchange": "HKEX"},
+    "2009.HK": {"name_en": "BBMG", "name_zh": "金隅集團", "exchange": "HKEX"},
+    "2233.HK": {"name_en": "West China Cement", "name_zh": "中國西部水泥", "exchange": "HKEX"},
+    "1313.HK": {"name_en": "CR Building Materials", "name_zh": "華潤建材科技", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1435,6 +1440,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "1053.HK": [
         ["0323.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
         ["0347.HK", "中國綜合鋼鐵對手", "China integrated steel rival"],
+    ],
+    # Batch 6a — peer cement / building-materials only (not Lesso 2128 pipes).
+    "0914.HK": [
+        ["6655.HK", "中國水泥對手", "China cement rival"],
+        ["2009.HK", "中國水泥對手", "China cement rival"],
+        ["2233.HK", "中國水泥對手", "China cement rival"],
+        ["1313.HK", "中國水泥對手", "China cement rival"],
+    ],
+    "6655.HK": [
+        ["0914.HK", "中國水泥對手", "China cement rival"],
+        ["2009.HK", "中國水泥對手", "China cement rival"],
+        ["2233.HK", "中國水泥對手", "China cement rival"],
+        ["1313.HK", "中國水泥對手", "China cement rival"],
+    ],
+    "2009.HK": [
+        ["0914.HK", "中國水泥對手", "China cement rival"],
+        ["6655.HK", "中國水泥對手", "China cement rival"],
+        ["2233.HK", "中國水泥對手", "China cement rival"],
+        ["1313.HK", "中國水泥對手", "China cement rival"],
+    ],
+    "2233.HK": [
+        ["0914.HK", "中國水泥對手", "China cement rival"],
+        ["6655.HK", "中國水泥對手", "China cement rival"],
+        ["2009.HK", "中國水泥對手", "China cement rival"],
+        ["1313.HK", "中國水泥對手", "China cement rival"],
+    ],
+    "1313.HK": [
+        ["0914.HK", "中國水泥對手", "China cement rival"],
+        ["6655.HK", "中國水泥對手", "China cement rival"],
+        ["2009.HK", "中國水泥對手", "China cement rival"],
+        ["2233.HK", "中國水泥對手", "China cement rival"],
     ],
 }
 
@@ -2755,6 +2791,45 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
         "offtake": ["2333.HK", "2238.HK", "0914.HK"],
     },
+    # Batch 6a — cement (equipment / energy / logistics / rebar / EPC offtake).
+    # Own quarries/kilns stay off stages; peer cement rivals-only; no 0836 on any hub
+    # (avoids CR Power affiliate pad on 1313 CR Building Materials).
+    # Rebar uses integrated steel mills — not laminate/fluorochem/amino-acid pads.
+    "0914.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "energy": ["1088.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+        "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+    },
+    "6655.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "energy": ["1088.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+        "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+    },
+    "2009.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "energy": ["1088.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+        "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+    },
+    "2233.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "energy": ["1088.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+        "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+    },
+    "1313.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "energy": ["1088.HK", "0902.HK", "1816.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+        "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+    },
 }
 
 
@@ -2972,6 +3047,17 @@ CHINA_STEEL_PLAYERS: dict[str, list[str]] = {
     "offtake": ["2333.HK", "2238.HK", "0914.HK"],
 }
 
+CHINA_CEMENT_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    # Avoid 0836 CR Power — affiliate pad risk for 1313 CR Building Materials.
+    "energy": ["1088.HK", "0902.HK", "1816.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    # RC rebar from integrated steel — not laminate/fluorochem/amino-acid pads.
+    "rebar": ["0323.HK", "0347.HK", "1053.HK"],
+    # Infra EPC offtake — not US cement pads; not cement rivals.
+    "offtake": ["1800.HK", "3311.HK", "0390.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3084,6 +3170,9 @@ def main() -> int:
     }
     players["china-steel-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_STEEL_PLAYERS.items()
+    }
+    players["china-cement-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_CEMENT_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g

@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "1313.HK",
+  "name_en": "CR Building Materials",
+  "name_zh": "華潤建材科技",
+  "updatedAt": "2026-12-14",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-cement-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-cement-v1",
+    "label_zh": "中國水泥價值鏈",
+    "label_en": "China cement value chain",
+    "description_zh": "礦山／窯爐設備 → 燃料／電力能源 → 港口／物流 → 鋼筋／鋼材 → 基建 EPC offtake。",
+    "description_en": "Quarry / kiln equipment → fuel/power → port/logistics → rebar / steel → infra EPC offtake."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "礦山／窯爐設備 OEM",
+      "label_en": "Quarry / kiln equipment OEMs",
+      "summary_zh": "石灰石礦與水泥窯常用工程設備。",
+      "summary_en": "Limestone quarry and cement-kiln civil equipment.",
+      "players": [
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：礦山／窯爐設備 OEM代表性玩家",
+          "role_en": "Zoomlion: representative player in Quarry / kiln equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0631.HK",
+          "name_en": "Sany Heavy Equipment",
+          "name_zh": "三一國際",
+          "role_zh": "三一國際：礦山／窯爐設備 OEM代表性玩家",
+          "role_en": "Sany Heavy Equipment: representative player in Quarry / kiln equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3339.HK",
+          "name_en": "Lonking",
+          "name_zh": "龍工",
+          "role_zh": "龍工：礦山／窯爐設備 OEM代表性玩家",
+          "role_en": "Lonking: representative player in Quarry / kiln equipment OEMs",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 2,
+      "label_zh": "燃料／電力能源",
+      "label_en": "Fuel / power energy",
+      "summary_zh": "水泥窯燃料與電力鄰近（非水泥對手）。",
+      "summary_en": "Kiln fuel and electricity adjacency — not cement rivals.",
+      "players": [
+        {
+          "ticker": "1088.HK",
+          "name_en": "China Shenhua",
+          "name_zh": "中國神華",
+          "role_zh": "中國神華：燃料／電力能源代表性玩家",
+          "role_en": "China Shenhua: representative player in Fuel / power energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：燃料／電力能源代表性玩家",
+          "role_en": "Huaneng Power: representative player in Fuel / power energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1816.HK",
+          "name_en": "CGN Power",
+          "name_zh": "中廣核電力",
+          "role_zh": "中廣核電力：燃料／電力能源代表性玩家",
+          "role_en": "CGN Power: representative player in Fuel / power energy",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 3,
+      "label_zh": "港口／物流",
+      "label_en": "Port / logistics",
+      "summary_zh": "熟料／水泥港口與海運物流。",
+      "summary_en": "Clinker / cement port and ocean logistics.",
+      "players": [
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：港口／物流代表性玩家",
+          "role_en": "CMPort: representative player in Port / logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：港口／物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Port / logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：港口／物流代表性玩家",
+          "role_en": "OOIL: representative player in Port / logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "rebar",
+      "order": 4,
+      "label_zh": "鋼筋／鋼材",
+      "label_en": "Rebar / steel",
+      "summary_zh": "混凝土結構常用綜合鋼廠鋼筋／鋼材（非水泥對手；港股無專一混凝土外加劑大盤）。",
+      "summary_en": "Integrated steel mills for RC rebar adjacency — not cement rivals; no ≥5B HK pure admixture pad.",
+      "players": [
+        {
+          "ticker": "0323.HK",
+          "name_en": "Maanshan Iron & Steel",
+          "name_zh": "馬鞍山鋼鐵",
+          "role_zh": "馬鞍山鋼鐵：鋼筋／鋼材代表性玩家",
+          "role_en": "Maanshan Iron & Steel: representative player in Rebar / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0347.HK",
+          "name_en": "Angang Steel",
+          "name_zh": "鞍鋼股份",
+          "role_zh": "鞍鋼股份：鋼筋／鋼材代表性玩家",
+          "role_en": "Angang Steel: representative player in Rebar / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1053.HK",
+          "name_en": "Chongqing Iron & Steel",
+          "name_zh": "重慶鋼鐵",
+          "role_zh": "重慶鋼鐵：鋼筋／鋼材代表性玩家",
+          "role_en": "Chongqing Iron & Steel: representative player in Rebar / steel",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "offtake",
+      "order": 5,
+      "label_zh": "基建 EPC offtake",
+      "label_en": "Infra EPC offtake",
+      "summary_zh": "下游基建承包用水泥需求方（非水泥對手）。",
+      "summary_en": "Downstream infra EPC cement demand — not cement rivals.",
+      "players": [
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：基建 EPC offtake代表性玩家",
+          "role_en": "CCCC: representative player in Infra EPC offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：基建 EPC offtake代表性玩家",
+          "role_en": "CSCI: representative player in Infra EPC offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0390.HK",
+          "name_en": "China Railway Group",
+          "name_zh": "中國中鐵",
+          "role_zh": "中國中鐵：基建 EPC offtake代表性玩家",
+          "role_en": "China Railway Group: representative player in Infra EPC offtake",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0914.HK",
+      "name_en": "Anhui Conch Cement",
+      "name_zh": "海螺水泥",
+      "basis_zh": "中國水泥對手",
+      "basis_en": "China cement rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "6655.HK",
+      "name_en": "Huaxin Cement",
+      "name_zh": "華新建材",
+      "basis_zh": "中國水泥對手",
+      "basis_en": "China cement rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2009.HK",
+      "name_en": "BBMG",
+      "name_zh": "金隅集團",
+      "basis_zh": "中國水泥對手",
+      "basis_en": "China cement rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "2233.HK",
+      "name_en": "West China Cement",
+      "name_zh": "中國西部水泥",
+      "basis_zh": "中國水泥對手",
+      "basis_en": "China cement rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
