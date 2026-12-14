@@ -35940,5 +35940,73 @@
       "中國金礦對手",
       "China gold-mining rival"
     ]
+  ],
+  "0293.HK": [
+    [
+      "1055.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0753.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0670.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ]
+  ],
+  "1055.HK": [
+    [
+      "0293.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0753.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0670.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ]
+  ],
+  "0753.HK": [
+    [
+      "0293.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "1055.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0670.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ]
+  ],
+  "0670.HK": [
+    [
+      "0293.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "1055.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ],
+    [
+      "0753.HK",
+      "中港航空客運對手",
+      "China / HK passenger-airline rival"
+    ]
   ]
 }
