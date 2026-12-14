@@ -23,8 +23,8 @@
     "id": "china-cement-v1",
     "label_zh": "中國水泥價值鏈",
     "label_en": "China cement value chain",
-    "description_zh": "礦山／窯爐設備 → 燃料／電力能源 → 港口／物流 → 外加劑／化學品 → 基建 EPC offtake。",
-    "description_en": "Quarry / kiln equipment → fuel/power → port/logistics → admixture chemicals → infra EPC offtake."
+    "description_zh": "礦山／窯爐設備 → 燃料／電力能源 → 港口／物流 → 鋼筋／鋼材 → 基建 EPC offtake。",
+    "description_en": "Quarry / kiln equipment → fuel/power → port/logistics → rebar / steel → infra EPC offtake."
   },
   "stages": [
     {
@@ -130,35 +130,35 @@
       ]
     },
     {
-      "id": "chemicals",
+      "id": "rebar",
       "order": 4,
-      "label_zh": "外加劑／化學品",
-      "label_en": "Admixture / chemicals",
-      "summary_zh": "混凝土外加劑與特化化學品。",
-      "summary_en": "Concrete admixtures and specialty chemicals.",
+      "label_zh": "鋼筋／鋼材",
+      "label_en": "Rebar / steel",
+      "summary_zh": "混凝土結構常用綜合鋼廠鋼筋／鋼材（非水泥對手；港股無專一混凝土外加劑大盤）。",
+      "summary_en": "Integrated steel mills for RC rebar adjacency — not cement rivals; no ≥5B HK pure admixture pad.",
       "players": [
         {
-          "ticker": "0148.HK",
-          "name_en": "Kingboard Holdings",
-          "name_zh": "建滔集團",
-          "role_zh": "建滔集團：外加劑／化學品代表性玩家",
-          "role_en": "Kingboard Holdings: representative player in Admixture / chemicals",
+          "ticker": "0323.HK",
+          "name_en": "Maanshan Iron & Steel",
+          "name_zh": "馬鞍山鋼鐵",
+          "role_zh": "馬鞍山鋼鐵：鋼筋／鋼材代表性玩家",
+          "role_en": "Maanshan Iron & Steel: representative player in Rebar / steel",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0189.HK",
-          "name_en": "Dongyue Group",
-          "name_zh": "東岳集團",
-          "role_zh": "東岳集團：外加劑／化學品代表性玩家",
-          "role_en": "Dongyue Group: representative player in Admixture / chemicals",
+          "ticker": "0347.HK",
+          "name_en": "Angang Steel",
+          "name_zh": "鞍鋼股份",
+          "role_zh": "鞍鋼股份：鋼筋／鋼材代表性玩家",
+          "role_en": "Angang Steel: representative player in Rebar / steel",
           "exchange": "HKEX"
         },
         {
-          "ticker": "0546.HK",
-          "name_en": "Fufeng Group",
-          "name_zh": "阜豐集團",
-          "role_zh": "阜豐集團：外加劑／化學品代表性玩家",
-          "role_en": "Fufeng Group: representative player in Admixture / chemicals",
+          "ticker": "1053.HK",
+          "name_en": "Chongqing Iron & Steel",
+          "name_zh": "重慶鋼鐵",
+          "role_zh": "重慶鋼鐵：鋼筋／鋼材代表性玩家",
+          "role_en": "Chongqing Iron & Steel: representative player in Rebar / steel",
           "exchange": "HKEX"
         }
       ]

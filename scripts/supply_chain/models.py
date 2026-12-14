@@ -4874,13 +4874,13 @@ MODELS: dict[str, dict] = {
     "china-cement-v1": {
         "label_zh": "中國水泥價值鏈",
         "label_en": "China cement value chain",
-        "description_zh": "礦山／窯爐設備 → 燃料／電力能源 → 港口／物流 → 外加劑／化學品 → 基建 EPC offtake。",
-        "description_en": "Quarry / kiln equipment → fuel/power → port/logistics → admixture chemicals → infra EPC offtake.",
+        "description_zh": "礦山／窯爐設備 → 燃料／電力能源 → 港口／物流 → 鋼筋／鋼材 → 基建 EPC offtake。",
+        "description_en": "Quarry / kiln equipment → fuel/power → port/logistics → rebar / steel → infra EPC offtake.",
         "stages": [
             {"id": "equipment", "order": 1, "label_zh": "礦山／窯爐設備 OEM", "label_en": "Quarry / kiln equipment OEMs", "summary_zh": "石灰石礦與水泥窯常用工程設備。", "summary_en": "Limestone quarry and cement-kiln civil equipment."},
             {"id": "energy", "order": 2, "label_zh": "燃料／電力能源", "label_en": "Fuel / power energy", "summary_zh": "水泥窯燃料與電力鄰近（非水泥對手）。", "summary_en": "Kiln fuel and electricity adjacency — not cement rivals."},
             {"id": "logistics", "order": 3, "label_zh": "港口／物流", "label_en": "Port / logistics", "summary_zh": "熟料／水泥港口與海運物流。", "summary_en": "Clinker / cement port and ocean logistics."},
-            {"id": "chemicals", "order": 4, "label_zh": "外加劑／化學品", "label_en": "Admixture / chemicals", "summary_zh": "混凝土外加劑與特化化學品。", "summary_en": "Concrete admixtures and specialty chemicals."},
+            {"id": "rebar", "order": 4, "label_zh": "鋼筋／鋼材", "label_en": "Rebar / steel", "summary_zh": "混凝土結構常用綜合鋼廠鋼筋／鋼材（非水泥對手；港股無專一混凝土外加劑大盤）。", "summary_en": "Integrated steel mills for RC rebar adjacency — not cement rivals; no ≥5B HK pure admixture pad."},
             {"id": "offtake", "order": 5, "label_zh": "基建 EPC offtake", "label_en": "Infra EPC offtake", "summary_zh": "下游基建承包用水泥需求方（非水泥對手）。", "summary_en": "Downstream infra EPC cement demand — not cement rivals."},
         ],
     },

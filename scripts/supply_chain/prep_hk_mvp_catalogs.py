@@ -2791,42 +2791,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
         "offtake": ["2333.HK", "2238.HK", "0914.HK"],
     },
-    # Batch 6a — cement (equipment / energy / logistics / chemicals / EPC offtake).
+    # Batch 6a — cement (equipment / energy / logistics / rebar / EPC offtake).
     # Own quarries/kilns stay off stages; peer cement rivals-only; no 0836 on any hub
     # (avoids CR Power affiliate pad on 1313 CR Building Materials).
+    # Rebar uses integrated steel mills — not laminate/fluorochem/amino-acid pads.
     "0914.HK": {
         "equipment": ["1157.HK", "0631.HK", "3339.HK"],
         "energy": ["1088.HK", "0902.HK", "1816.HK"],
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
     "6655.HK": {
         "equipment": ["1157.HK", "0631.HK", "3339.HK"],
         "energy": ["1088.HK", "0902.HK", "1816.HK"],
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
     "2009.HK": {
         "equipment": ["1157.HK", "0631.HK", "3339.HK"],
         "energy": ["1088.HK", "0902.HK", "1816.HK"],
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
     "2233.HK": {
         "equipment": ["1157.HK", "0631.HK", "3339.HK"],
         "energy": ["1088.HK", "0902.HK", "1816.HK"],
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
     "1313.HK": {
         "equipment": ["1157.HK", "0631.HK", "3339.HK"],
         "energy": ["1088.HK", "0902.HK", "1816.HK"],
         "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
 }
@@ -3051,7 +3052,8 @@ CHINA_CEMENT_PLAYERS: dict[str, list[str]] = {
     # Avoid 0836 CR Power — affiliate pad risk for 1313 CR Building Materials.
     "energy": ["1088.HK", "0902.HK", "1816.HK"],
     "logistics": ["0144.HK", "1919.HK", "0316.HK"],
-    "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+    # RC rebar from integrated steel — not laminate/fluorochem/amino-acid pads.
+    "rebar": ["0323.HK", "0347.HK", "1053.HK"],
     # Infra EPC offtake — not US cement pads; not cement rivals.
     "offtake": ["1800.HK", "3311.HK", "0390.HK"],
 }
