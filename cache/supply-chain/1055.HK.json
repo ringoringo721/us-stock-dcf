@@ -120,12 +120,13 @@
           "exchange": "HKEX"
         },
         {
-          "ticker": "0152.HK",
-          "name_en": "Shenzhen International",
-          "name_zh": "深圳國際",
-          "role_zh": "深圳國際：機場營運代表性玩家",
-          "role_en": "Shenzhen International: representative player in Airport operators",
-          "exchange": "HKEX"
+          "ticker": "600009.SS",
+          "name_en": "Shanghai Airport",
+          "name_zh": "上海機場",
+          "role_zh": "上海機場：機場營運代表性玩家",
+          "role_en": "Shanghai Airport: representative player in Airport operators",
+          "exchange": "SSE",
+          "listedInApp": false
         }
       ]
     },

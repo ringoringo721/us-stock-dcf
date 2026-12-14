@@ -284,6 +284,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0696.HK": {"name_en": "TravelSky", "name_zh": "中國民航信息網絡", "exchange": "HKEX"},
     "0694.HK": {"name_en": "Beijing Capital Airport", "name_zh": "北京首都機場", "exchange": "HKEX"},
     "0357.HK": {"name_en": "Meilan Airport", "name_zh": "美蘭空港", "exchange": "HKEX"},
+    # Mainland airport peer (A-share) — not 0152 Shenzhen International (toll/port logistics).
+    "600009.SS": {"name_en": "Shanghai Airport", "name_zh": "上海機場", "exchange": "SSE"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -2581,31 +2583,32 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
     # Batch 5w — passenger airlines (jet fuel / IT / airports / cargo / financing).
     # Own fleet/routes stay off stages; peer airlines rivals-only.
+    # Airports: true airport operators only — not 0152 Shenzhen International (toll/port).
     "0293.HK": {
         "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
-        "airports": ["0694.HK", "0357.HK", "0152.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
         "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "1055.HK": {
         "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
-        "airports": ["0694.HK", "0357.HK", "0152.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
         "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "0753.HK": {
         "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
-        "airports": ["0694.HK", "0357.HK", "0152.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
         "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "0670.HK": {
         "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
         "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
-        "airports": ["0694.HK", "0357.HK", "0152.HK"],
+        "airports": ["0694.HK", "0357.HK", "600009.SS"],
         "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
@@ -2793,7 +2796,8 @@ CHINA_AIRLINE_PLAYERS: dict[str, list[str]] = {
     "jet-fuel": ["0386.HK", "0857.HK", "0883.HK"],
     # TravelSky + cloud/software — not US GDS pad; not airline rivals.
     "airline-it": ["0696.HK", "0700.HK", "3888.HK"],
-    "airports": ["0694.HK", "0357.HK", "0152.HK"],
+    # True airport operators — not 0152 Shenzhen International (toll/port logistics).
+    "airports": ["0694.HK", "0357.HK", "600009.SS"],
     "cargo-logistics": ["2618.HK", "2057.HK", "1919.HK"],
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
