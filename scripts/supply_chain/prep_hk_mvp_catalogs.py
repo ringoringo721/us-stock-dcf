@@ -311,6 +311,14 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2009.HK": {"name_en": "BBMG", "name_zh": "金隅集團", "exchange": "HKEX"},
     "2233.HK": {"name_en": "West China Cement", "name_zh": "中國西部水泥", "exchange": "HKEX"},
     "1313.HK": {"name_en": "CR Building Materials", "name_zh": "華潤建材科技", "exchange": "HKEX"},
+    # Batch 6b — China thermal IPP hubs + fuel / equipment / offtake peers
+    "0902.HK": {"name_en": "Huaneng Power", "name_zh": "華能國際", "exchange": "HKEX"},
+    "0836.HK": {"name_en": "CR Power", "name_zh": "華潤電力", "exchange": "HKEX"},
+    "0991.HK": {"name_en": "Datang Power", "name_zh": "大唐發電", "exchange": "HKEX"},
+    "1071.HK": {"name_en": "Huadian Power", "name_zh": "華電國際", "exchange": "HKEX"},
+    "2380.HK": {"name_en": "China Power International", "name_zh": "中國電力", "exchange": "HKEX"},
+    "1138.HK": {"name_en": "COSCO SHIPPING Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
+    "1133.HK": {"name_en": "Harbin Electric", "name_zh": "哈爾濱電氣", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1471,6 +1479,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["6655.HK", "中國水泥對手", "China cement rival"],
         ["2009.HK", "中國水泥對手", "China cement rival"],
         ["2233.HK", "中國水泥對手", "China cement rival"],
+    ],
+    # Batch 6b — peer thermal / conventional IPP only (not nuclear 1816 / wind 0916).
+    "0902.HK": [
+        ["0836.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0991.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["1071.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["2380.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+    ],
+    "0836.HK": [
+        ["0902.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0991.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["1071.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["2380.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+    ],
+    "0991.HK": [
+        ["0902.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0836.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["1071.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["2380.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+    ],
+    "1071.HK": [
+        ["0902.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0836.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0991.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["2380.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+    ],
+    "2380.HK": [
+        ["0902.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0836.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["0991.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+        ["1071.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
     ],
 }
 
@@ -2830,6 +2869,44 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "rebar": ["0323.HK", "0347.HK", "1053.HK"],
         "offtake": ["1800.HK", "3311.HK", "0390.HK"],
     },
+    # Batch 6b — thermal IPP (equipment / coal fuel / logistics / industrial offtake / financing).
+    # Own plants stay off stages; peer IPPs rivals-only; no CR Gas/CR Building on 0836.
+    # Equipment: Big Three turbine/generator OEMs — not Zoomlion / not CRRC Times rail.
+    "0902.HK": {
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+        "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+        "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0836.HK": {
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+        "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+        "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0991.HK": {
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+        "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+        "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "1071.HK": {
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+        "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+        "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "2380.HK": {
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+        "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+        "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
 }
 
 
@@ -3058,6 +3135,16 @@ CHINA_CEMENT_PLAYERS: dict[str, list[str]] = {
     "offtake": ["1800.HK", "3311.HK", "0390.HK"],
 }
 
+CHINA_IPP_PLAYERS: dict[str, list[str]] = {
+    # Big Three turbine/generator OEMs — not Zoomlion / not CRRC Times rail.
+    "equipment": ["1072.HK", "2727.HK", "1133.HK"],
+    "fuel": ["1088.HK", "1171.HK", "1898.HK"],
+    "logistics": ["0144.HK", "1919.HK", "1138.HK"],
+    # Power-intensive industrial offtake — not US utility pads; not IPP rivals.
+    "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3173,6 +3260,9 @@ def main() -> int:
     }
     players["china-cement-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_CEMENT_PLAYERS.items()
+    }
+    players["china-ipp-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_IPP_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
