@@ -426,6 +426,32 @@ test('Semiannual TTM derives actual H2 from FY minus H1 before FX; no quarters o
   assert.equal(raw.quarterly.cashflow.at(-1).cashAtBeginningOfPeriod, 15);
   assert.equal(raw.quarterly.cashflow.at(-1).cashAtEndOfPeriod, 23);
 });
+test('Semiannual mid-year TTM uses H1 share counts and NI÷shares EPS when FY date does not match', () => {
+  const source = evidence(true);
+  // Append post-FY H1 so TTM ends mid-year with no annual row on that date (0179.HK-class).
+  for (const type of ['income', 'balance', 'cashflow']) {
+    const template = source.responses[type].rows.find(row => row.period === 'Q2') || source.responses[type].rows[0];
+    const row = { ...template, date: '2026-09-30', fiscalYear: '2027', period: 'Q2', revenue: 48 };
+    if (type === 'income') {
+      Object.assign(row, { netIncome: 50, epsDiluted: 1.1, weightedAverageShsOut: 12,
+        weightedAverageShsOutDil: 13 });
+    }
+    if (type === 'cashflow') Object.assign(row, { operatingCashFlow: 8, cashAtEndOfPeriod: 18 });
+    source.responses[type].rows.push(row);
+  }
+  const raw = prepareStatements(source);
+  assert.equal(raw.reportingFrequency, 'semiannual');
+  assert.equal(raw.quarterly.income.at(-1).date, '2026-09-30');
+  const prior = raw.quarterly.income.find(row => row.date === '2026-03-31');
+  assert.equal(prior.derivation, 'annualMinusReportedH1');
+  assert.equal(prior.epsDiluted, null);
+  assert.equal(prior.weightedAverageShsOut, null);
+  prior.netIncome = 40;
+  assert.equal(flowValue(raw, 'income', 'weightedAverageShsOutDil'), 13);
+  assert.equal(flowValue(raw, 'income', 'weightedAverageShsOut'), 12);
+  assert.equal(flowValue(raw, 'income', 'epsdiluted'), 90 / 13);
+  assert.equal(flowValue(raw, 'income', 'eps'), 90 / 12);
+});
 test('a historical gap cannot relabel genuine half-year reports as quarters or erase supported recent TTM', () => {
   const source = evidence(true);
   for (const type of ['income', 'balance', 'cashflow']) {

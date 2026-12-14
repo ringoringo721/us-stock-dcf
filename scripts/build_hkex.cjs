@@ -338,11 +338,47 @@ function ttmRows(data, type) {
         || (Date.parse(row.date) - Date.parse(matches[index - 1].date)) / 86400000 > maxDays))) return [];
   return matches;
 }
+// Semiannual TTM share counts: prefer interim WAS, else carry latest completed FY.
+// Derived H2 rows intentionally null EPS/shares (cannot subtract), so mid-year TTM
+// must not require an annual row dated on the latest H1 end.
+function semiannualShareCount(data, type, field, rows) {
+  const latest = value(rows.at(-1), field);
+  if (finite(latest)) return latest;
+  const prior = value(rows[0], field);
+  if (finite(prior)) return prior;
+  for (const row of sorted(data.annual[type] || []).reverse()) {
+    if (row.periodLength !== undefined && row.periodLength !== 12) continue;
+    const amount = value(row, field);
+    if (finite(amount)) return amount;
+  }
+  return null;
+}
+
 function flowValue(data, type, field) {
   const rows = ttmRows(data, type);
   if (context.cadence(data, type).frequency === 'semiannual' && rows.length === 2 && /^eps|^weightedAverageShs/i.test(field)) {
-    return value(data.annual[type].find(row => row.date === rows.at(-1).date
-      && (row.periodLength === undefined || row.periodLength === 12)), field);
+    // When TTM ends on a fiscal year-end, keep the reported FY EPS / share count.
+    const fy = data.annual[type].find(row => row.date === rows.at(-1).date
+      && (row.periodLength === undefined || row.periodLength === 12));
+    const reportedFy = value(fy, field);
+    if (finite(reportedFy)) return reportedFy;
+
+    if (/^weightedAverageShs/i.test(field)) {
+      const both = rows.map(row => value(row, field));
+      if (both.every(finite)) return (both[0] + both[1]) / 2;
+      return semiannualShareCount(data, type, field, rows);
+    }
+
+    // Mid-year: sum half-year EPS only when both halves report it; otherwise form
+    // TTM EPS from TTM net income ÷ usable weighted-average shares (FMP fields only).
+    const halves = rows.map(row => value(row, field));
+    if (halves.every(finite)) return halves[0] + halves[1];
+    const diluted = /^epsdiluted$/i.test(field) || field === 'epsDiluted';
+    const primaryShares = diluted ? 'weightedAverageShsOutDil' : 'weightedAverageShsOut';
+    const fallbackShares = diluted ? 'weightedAverageShsOut' : 'weightedAverageShsOutDil';
+    const shares = semiannualShareCount(data, type, primaryShares, rows)
+      ?? semiannualShareCount(data, type, fallbackShares, rows);
+    return divide(sum(rows.map(row => value(row, 'netIncome'))), shares);
   }
 
   if (field === 'cashAtEndOfPeriod') return value(rows.at(-1), field);

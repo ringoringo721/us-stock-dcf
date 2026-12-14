@@ -4016,6 +4016,7 @@
       analysis_growth_positiveToNegative: "正轉負",
       analysis_growth_transition_note: "前後完整財年數值正負翻轉，以方向標示取代百分比。",
       fin_ttm_fmp_gap_note: " · TTM 欄 N/A：FMP 未提供可組成連續兩個半年（或四季）的期中欄位，或該列在供應商資料中缺值；年度欄有數字不代表 TTM 可加總。不補造、不以 EDGAR 覆寫。",
+      fin_ttm_eps_shares_gap_note: " · TTM EPS／股數 N/A：期中缺加權平均股數（且無最近全年股數可沿用），或無法以 TTM 淨利÷股數組成 EPS；不以虛構半年 EPS 填補。",
       fin_half_fmp_gap_note: " · 半年欄 N/A：該 H1／H2 在 FMP 缺對應期中報表或欄位（常見於只有全年、或 H1 未入庫）。相鄰 H2 有值不代表可反推缺失的 H1。不補造。",
       fin_field_fmp_gap_note: " · 列級 N/A：FMP 該欄位在對應期間為空（含穩定版欄位更名後仍無對應值）；不以其他期間或推算填補。",
       analysis_annual_growth_missingField: "年度來源缺少所需欄位，無法計算可比較的年增率；不代表財報載入失敗。",
@@ -4742,6 +4743,7 @@
       analysis_growth_positiveToNegative: "Positive to negative",
       analysis_growth_transition_note: "The values change sign between complete fiscal years; the direction is shown instead of a percentage.",
       fin_ttm_fmp_gap_note: " · TTM column N/A: FMP lacks consecutive half-year (or four-quarter) interim fields for this line, or the provider value is blank. Populated annual columns do not imply a TTM sum. No invented figures; no EDGAR overwrite.",
+      fin_ttm_eps_shares_gap_note: " · TTM EPS/shares N/A: interim weighted-average shares missing (and no recent FY share count to carry), or TTM net income÷shares cannot be formed; half-year EPS is not invented.",
       fin_half_fmp_gap_note: " · Half-year column N/A: FMP has no matching interim statement/field for that H1/H2 (often FY-only or missing H1). A populated adjacent H2 does not justify inventing the missing H1.",
       fin_field_fmp_gap_note: " · Row-level N/A: FMP left this field blank for the period (including after stable-API renames). No other-period fill or estimate.",
       analysis_annual_growth_missingField: "A required annual source field is missing; comparable growth cannot be calculated. This is not a statement-loading failure.",
@@ -9593,9 +9595,11 @@
           if (!Number.isFinite(val)) {
             const naTitle = s.propertyFvProvenance
               ? MarketContext.propertyFvNote(s, currentLang)
-              : (!isQuarter && colIdx === 5 ? I18N_DICT[currentLang].fin_ttm_fmp_gap_note
-                : activeStatementPeriod === 'semiannual' ? I18N_DICT[currentLang].fin_half_fmp_gap_note
-                  : I18N_DICT[currentLang].fin_field_fmp_gap_note);
+              : (!isQuarter && colIdx === 5 && (it.isPerShare || it.isShares)
+                ? I18N_DICT[currentLang].fin_ttm_eps_shares_gap_note
+                : (!isQuarter && colIdx === 5 ? I18N_DICT[currentLang].fin_ttm_fmp_gap_note
+                  : activeStatementPeriod === 'semiannual' ? I18N_DICT[currentLang].fin_half_fmp_gap_note
+                    : I18N_DICT[currentLang].fin_field_fmp_gap_note));
             rowsHtml += `<td class="text-muted" title="${naTitle.replace(/"/g, '&quot;')}">N/A</td>`;
             return;
           }
