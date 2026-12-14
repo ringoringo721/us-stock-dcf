@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "ticker": "6693.HK",
+  "name_en": "Chifeng Jilong",
+  "name_zh": "赤峰黃金",
+  "updatedAt": "2026-12-14",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-gold-mining-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-gold-mining-v1",
+    "label_zh": "中國金礦價值鏈",
+    "label_en": "China gold-mining value chain",
+    "description_zh": "礦山設備 → 選冶化學品 → 礦山電力／能源 → 港口／海運物流 → 珠寶零售 offtake。",
+    "description_en": "Mining equipment → process chemicals → mine power/energy → port/marine logistics → jewellery retail offtake."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "礦山設備 OEM",
+      "label_en": "Mining equipment OEMs",
+      "summary_zh": "露天／井下常用工程與礦山設備。",
+      "summary_en": "Surface and underground mining / civil equipment.",
+      "players": [
+        {
+          "ticker": "1157.HK",
+          "name_en": "Zoomlion",
+          "name_zh": "中聯重科",
+          "role_zh": "中聯重科：礦山設備 OEM代表性玩家",
+          "role_en": "Zoomlion: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0631.HK",
+          "name_en": "Sany Heavy Equipment",
+          "name_zh": "三一國際",
+          "role_zh": "三一國際：礦山設備 OEM代表性玩家",
+          "role_en": "Sany Heavy Equipment: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3339.HK",
+          "name_en": "Lonking",
+          "name_zh": "龍工",
+          "role_zh": "龍工：礦山設備 OEM代表性玩家",
+          "role_en": "Lonking: representative player in Mining equipment OEMs",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "chemicals",
+      "order": 2,
+      "label_zh": "選冶化學品",
+      "label_en": "Process chemicals",
+      "summary_zh": "選礦／冶煉化學品與特化供應。",
+      "summary_en": "Beneficiation and metallurgical specialty chemicals.",
+      "players": [
+        {
+          "ticker": "0148.HK",
+          "name_en": "Kingboard Holdings",
+          "name_zh": "建滔集團",
+          "role_zh": "建滔集團：選冶化學品代表性玩家",
+          "role_en": "Kingboard Holdings: representative player in Process chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0189.HK",
+          "name_en": "Dongyue Group",
+          "name_zh": "東岳集團",
+          "role_zh": "東岳集團：選冶化學品代表性玩家",
+          "role_en": "Dongyue Group: representative player in Process chemicals",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0546.HK",
+          "name_en": "Fufeng Group",
+          "name_zh": "阜豐集團",
+          "role_zh": "阜豐集團：選冶化學品代表性玩家",
+          "role_en": "Fufeng Group: representative player in Process chemicals",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 3,
+      "label_zh": "礦山電力／能源",
+      "label_en": "Mine power / energy",
+      "summary_zh": "礦山用電與燃料／電力鄰近。",
+      "summary_en": "Mine electricity and fuel / power adjacency.",
+      "players": [
+        {
+          "ticker": "1088.HK",
+          "name_en": "China Shenhua",
+          "name_zh": "中國神華",
+          "role_zh": "中國神華：礦山電力／能源代表性玩家",
+          "role_en": "China Shenhua: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0836.HK",
+          "name_en": "CR Power",
+          "name_zh": "華潤電力",
+          "role_zh": "華潤電力：礦山電力／能源代表性玩家",
+          "role_en": "CR Power: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0902.HK",
+          "name_en": "Huaneng Power",
+          "name_zh": "華能國際",
+          "role_zh": "華能國際：礦山電力／能源代表性玩家",
+          "role_en": "Huaneng Power: representative player in Mine power / energy",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 4,
+      "label_zh": "港口／海運物流",
+      "label_en": "Port / marine logistics",
+      "summary_zh": "精礦／金產品港口與海運。",
+      "summary_en": "Concentrate / bullion port and ocean logistics.",
+      "players": [
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：港口／海運物流代表性玩家",
+          "role_en": "CMPort: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：港口／海運物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0316.HK",
+          "name_en": "OOIL",
+          "name_zh": "東方海外",
+          "role_zh": "東方海外：港口／海運物流代表性玩家",
+          "role_en": "OOIL: representative player in Port / marine logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "jewellery",
+      "order": 5,
+      "label_zh": "珠寶零售 offtake",
+      "label_en": "Jewellery retail offtake",
+      "summary_zh": "下游珠寶零售需求方（非金礦對手）。",
+      "summary_en": "Downstream jewellery retailers — not gold-mining rivals.",
+      "players": [
+        {
+          "ticker": "1929.HK",
+          "name_en": "Chow Tai Fook",
+          "name_zh": "周大福",
+          "role_zh": "周大福：珠寶零售 offtake代表性玩家",
+          "role_en": "Chow Tai Fook: representative player in Jewellery retail offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0590.HK",
+          "name_en": "Luk Fook",
+          "name_zh": "六福集團",
+          "role_zh": "六福集團：珠寶零售 offtake代表性玩家",
+          "role_en": "Luk Fook: representative player in Jewellery retail offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0116.HK",
+          "name_en": "Chow Sang Sang",
+          "name_zh": "周生生",
+          "role_zh": "周生生：珠寶零售 offtake代表性玩家",
+          "role_en": "Chow Sang Sang: representative player in Jewellery retail offtake",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "2259.HK",
+      "name_en": "Zijin Gold International",
+      "name_zh": "紫金黃金國際",
+      "basis_zh": "中國金礦對手",
+      "basis_en": "China gold-mining rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1787.HK",
+      "name_en": "Shandong Gold",
+      "name_zh": "山東黃金",
+      "basis_zh": "中國金礦對手",
+      "basis_en": "China gold-mining rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1818.HK",
+      "name_en": "Zhaojin Mining",
+      "name_zh": "招金礦業",
+      "basis_zh": "中國金礦對手",
+      "basis_en": "China gold-mining rival",
+      "exchange": "HKEX"
+    }
+  ]
+}

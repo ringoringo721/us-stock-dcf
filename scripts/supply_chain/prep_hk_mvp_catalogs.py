@@ -268,6 +268,17 @@ ENTITIES: dict[str, dict[str, str]] = {
     "0270.HK": {"name_en": "Guangdong Investment", "name_zh": "粵海投資", "exchange": "HKEX"},
     "0371.HK": {"name_en": "BEWG", "name_zh": "北控水務", "exchange": "HKEX"},
     "0855.HK": {"name_en": "China Water Affairs", "name_zh": "中國水務", "exchange": "HKEX"},
+    # Batch 5v — China gold-mining hubs + jewellery offtake / mining-equipment peers
+    "2259.HK": {"name_en": "Zijin Gold International", "name_zh": "紫金黃金國際", "exchange": "HKEX"},
+    "1787.HK": {"name_en": "Shandong Gold", "name_zh": "山東黃金", "exchange": "HKEX"},
+    "1818.HK": {"name_en": "Zhaojin Mining", "name_zh": "招金礦業", "exchange": "HKEX"},
+    "6693.HK": {"name_en": "Chifeng Jilong", "name_zh": "赤峰黃金", "exchange": "HKEX"},
+    "3939.HK": {"name_en": "Wanguo Gold", "name_zh": "萬國黃金集團", "exchange": "HKEX"},
+    "0631.HK": {"name_en": "Sany Heavy Equipment", "name_zh": "三一國際", "exchange": "HKEX"},
+    "0546.HK": {"name_en": "Fufeng Group", "name_zh": "阜豐集團", "exchange": "HKEX"},
+    "1929.HK": {"name_en": "Chow Tai Fook", "name_zh": "周大福", "exchange": "HKEX"},
+    "0590.HK": {"name_en": "Luk Fook", "name_zh": "六福集團", "exchange": "HKEX"},
+    "0116.HK": {"name_en": "Chow Sang Sang", "name_zh": "周生生", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1303,6 +1314,32 @@ COMPETITORS: dict[str, list[list[str]]] = {
     "0855.HK": [
         ["0270.HK", "中國水務公用對手", "China water-utility rival"],
         ["0371.HK", "中國水務公用對手", "China water-utility rival"],
+    ],
+    # Batch 5v — peer gold miners only (not 2899 Zijin Mining parent of 2259; not jewellery).
+    "2259.HK": [
+        ["1787.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1818.HK", "中國金礦對手", "China gold-mining rival"],
+        ["6693.HK", "中國金礦對手", "China gold-mining rival"],
+    ],
+    "1787.HK": [
+        ["2259.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1818.HK", "中國金礦對手", "China gold-mining rival"],
+        ["3939.HK", "中國金礦對手", "China gold-mining rival"],
+    ],
+    "1818.HK": [
+        ["2259.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1787.HK", "中國金礦對手", "China gold-mining rival"],
+        ["6693.HK", "中國金礦對手", "China gold-mining rival"],
+    ],
+    "6693.HK": [
+        ["2259.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1787.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1818.HK", "中國金礦對手", "China gold-mining rival"],
+    ],
+    "3939.HK": [
+        ["1787.HK", "中國金礦對手", "China gold-mining rival"],
+        ["1818.HK", "中國金礦對手", "China gold-mining rival"],
+        ["6693.HK", "中國金礦對手", "China gold-mining rival"],
     ],
 }
 
@@ -2479,6 +2516,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "energy": ["0002.HK", "0836.HK", "0902.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
+    # Batch 5v — gold miners (equipment / chemicals / energy / logistics / jewellery).
+    # Own mines stay off stages; peer gold miners rivals-only; no 2899 Zijin parent pad.
+    "2259.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+    },
+    "1787.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+    },
+    "1818.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+    },
+    "6693.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+    },
+    "3939.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+    },
 }
 
 
@@ -2648,6 +2722,17 @@ CHINA_WATER_UTILITY_PLAYERS: dict[str, list[str]] = {
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
 
+CHINA_GOLD_MINING_PLAYERS: dict[str, list[str]] = {
+    # Mining / heavy equipment — Zoomlion / Sany Heavy Equipment / Lonking.
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+    # Mine power / fuel adjacency — not peer gold miners.
+    "energy": ["1088.HK", "0836.HK", "0902.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    # Jewellery retail offtake — not US gold pads; not mining rivals.
+    "jewellery": ["1929.HK", "0590.HK", "0116.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -2745,6 +2830,9 @@ def main() -> int:
     }
     players["china-water-utility-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_WATER_UTILITY_PLAYERS.items()
+    }
+    players["china-gold-mining-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_GOLD_MINING_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
