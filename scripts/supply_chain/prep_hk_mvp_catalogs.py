@@ -318,7 +318,7 @@ ENTITIES: dict[str, dict[str, str]] = {
     "1071.HK": {"name_en": "Huadian Power", "name_zh": "華電國際", "exchange": "HKEX"},
     "2380.HK": {"name_en": "China Power International", "name_zh": "中國電力", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO SHIPPING Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
-    "3898.HK": {"name_en": "CRRC Times Electric", "name_zh": "時代電氣", "exchange": "HKEX"},
+    "1133.HK": {"name_en": "Harbin Electric", "name_zh": "哈爾濱電氣", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -2871,37 +2871,37 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
     },
     # Batch 6b — thermal IPP (equipment / coal fuel / logistics / industrial offtake / financing).
     # Own plants stay off stages; peer IPPs rivals-only; no CR Gas/CR Building on 0836.
-    # Equipment: Dongfang + Shanghai Electric + CRRC Times Electric — not Zoomlion construction OEM.
+    # Equipment: Big Three turbine/generator OEMs — not Zoomlion / not CRRC Times rail.
     "0902.HK": {
-        "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
         "fuel": ["1088.HK", "1171.HK", "1898.HK"],
         "logistics": ["0144.HK", "1919.HK", "1138.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "0836.HK": {
-        "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
         "fuel": ["1088.HK", "1171.HK", "1898.HK"],
         "logistics": ["0144.HK", "1919.HK", "1138.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "0991.HK": {
-        "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
         "fuel": ["1088.HK", "1171.HK", "1898.HK"],
         "logistics": ["0144.HK", "1919.HK", "1138.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "1071.HK": {
-        "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
         "fuel": ["1088.HK", "1171.HK", "1898.HK"],
         "logistics": ["0144.HK", "1919.HK", "1138.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
     "2380.HK": {
-        "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+        "equipment": ["1072.HK", "2727.HK", "1133.HK"],
         "fuel": ["1088.HK", "1171.HK", "1898.HK"],
         "logistics": ["0144.HK", "1919.HK", "1138.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
@@ -3136,8 +3136,8 @@ CHINA_CEMENT_PLAYERS: dict[str, list[str]] = {
 }
 
 CHINA_IPP_PLAYERS: dict[str, list[str]] = {
-    # Turbine/generator + power electronics — not Zoomlion construction machinery.
-    "equipment": ["1072.HK", "2727.HK", "3898.HK"],
+    # Big Three turbine/generator OEMs — not Zoomlion / not CRRC Times rail.
+    "equipment": ["1072.HK", "2727.HK", "1133.HK"],
     "fuel": ["1088.HK", "1171.HK", "1898.HK"],
     "logistics": ["0144.HK", "1919.HK", "1138.HK"],
     # Power-intensive industrial offtake — not US utility pads; not IPP rivals.
