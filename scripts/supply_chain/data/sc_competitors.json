@@ -36008,5 +36008,73 @@
       "中港航空客運對手",
       "China / HK passenger-airline rival"
     ]
+  ],
+  "0358.HK": [
+    [
+      "1208.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "1258.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "2362.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ]
+  ],
+  "1208.HK": [
+    [
+      "0358.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "1258.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "2362.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ]
+  ],
+  "1258.HK": [
+    [
+      "0358.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "1208.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "2362.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ]
+  ],
+  "2362.HK": [
+    [
+      "0358.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "1208.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ],
+    [
+      "1258.HK",
+      "中國銅／有色礦對手",
+      "China copper / base-metal mining rival"
+    ]
   ]
 }
