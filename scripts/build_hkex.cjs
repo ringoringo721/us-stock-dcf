@@ -147,7 +147,9 @@ function prepareStatements(evidence, { allowIncomplete = false, sourceWarnings =
     }
   }
   let original = statements.quarterly.income;
-  const pureQ2Q4 = original.length >= 4 && original.every(row => ['Q2', 'Q4'].includes(row.period))
+  // length >= 2: short FMP histories (e.g. 0600.HK / 3308.HK with only three H periods)
+  // are still economic half-years when every interim is Q2/Q4 with even fiscal spacing.
+  const pureQ2Q4 = original.length >= 2 && original.every(row => ['Q2', 'Q4'].includes(row.period))
     && original.some(row => row.period === 'Q2') && original.some(row => row.period === 'Q4')
     && original.every((row, i) => !i || key(row) > key(original[i - 1])
       && (key(row) - key(original[i - 1])) % 2 === 0);
@@ -342,14 +344,16 @@ function ttmRows(data, type) {
 // Derived H2 rows intentionally null EPS/shares (cannot subtract), so mid-year TTM
 // must not require an annual row dated on the latest H1 end.
 function semiannualShareCount(data, type, field, rows) {
+  // FMP sometimes publishes 0 WAS on an interim; treat non-positive as missing.
+  const usable = amount => finite(amount) && amount > 0;
   const latest = value(rows.at(-1), field);
-  if (finite(latest)) return latest;
+  if (usable(latest)) return latest;
   const prior = value(rows[0], field);
-  if (finite(prior)) return prior;
+  if (usable(prior)) return prior;
   for (const row of sorted(data.annual[type] || []).reverse()) {
     if (row.periodLength !== undefined && row.periodLength !== 12) continue;
     const amount = value(row, field);
-    if (finite(amount)) return amount;
+    if (usable(amount)) return amount;
   }
   return null;
 }
@@ -365,7 +369,7 @@ function flowValue(data, type, field) {
 
     if (/^weightedAverageShs/i.test(field)) {
       const both = rows.map(row => value(row, field));
-      if (both.every(finite)) return (both[0] + both[1]) / 2;
+      if (both.every(amount => finite(amount) && amount > 0)) return (both[0] + both[1]) / 2;
       return semiannualShareCount(data, type, field, rows);
     }
 

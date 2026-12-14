@@ -426,6 +426,19 @@ test('Semiannual TTM derives actual H2 from FY minus H1 before FX; no quarters o
   assert.equal(raw.quarterly.cashflow.at(-1).cashAtBeginningOfPeriod, 15);
   assert.equal(raw.quarterly.cashflow.at(-1).cashAtEndOfPeriod, 23);
 });
+test('Short Q2/Q4-only interim histories still classify as semiannual for TTM', () => {
+  const source = evidence(true);
+  for (const type of ['income', 'balance', 'cashflow']) {
+    source.responses[type].rows = source.responses[type].rows
+      .filter(row => row.date >= '2025-03-31')
+      .slice(0, 3);
+  }
+  const raw = prepareStatements(source);
+  assert.equal(raw.reportingFrequency, 'semiannual');
+  assert.equal(raw.quarterly.income.length >= 2, true);
+  assert.ok(Number.isFinite(flowValue(raw, 'income', 'revenue')));
+});
+
 test('Semiannual mid-year TTM uses H1 share counts and NI÷shares EPS when FY date does not match', () => {
   const source = evidence(true);
   // Append post-FY H1 so TTM ends mid-year with no annual row on that date (0179.HK-class).

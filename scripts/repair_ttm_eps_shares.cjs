@@ -56,19 +56,20 @@ function main() {
     const finPath = path.join(finDir, `${ticker}_statements_v2.json`);
     const record = JSON.parse(fs.readFileSync(companyPath, 'utf8'));
     summary.scanned += 1;
-    const rf = record.stock?.reportingFrequency || record.stock?.statements_raw?.reportingFrequency;
-    if (rf !== 'semiannual') {
-      summary.skipped.push({ ticker, reason: 'notSemiannualPack' });
-      continue;
-    }
-    summary.candidates += 1;
     try {
       const cache = JSON.parse(fs.readFileSync(finPath, 'utf8'));
       const prepared = prepareStatements(evidenceFromCache(ticker, cache), { allowIncomplete: true });
+      // Rematerialize whenever prepare classifies semiannual — including packs still
+      // labeled annual/quarterly that were skipped by the first pack-rf filter pass.
       if (prepared.reportingFrequency !== 'semiannual') {
-        summary.skipped.push({ ticker, reason: 'stillQuarterlyAfterPrepare' });
+        summary.skipped.push({
+          ticker,
+          reason: 'notSemiannualAfterPrepare',
+          packRf: record.stock?.reportingFrequency || record.stock?.statements_raw?.reportingFrequency
+        });
         continue;
       }
+      summary.candidates += 1;
       const rates = loadRates(cache);
       const display = convertStatements(prepared, rates, 'HKD');
       const table = statementTable(display);
