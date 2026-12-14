@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "ticker": "1811.HK",
+  "name_en": "CGN New Energy",
+  "name_zh": "中廣核新能源",
+  "updatedAt": "2026-12-14",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-renewable-ipp-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-renewable-ipp-v1",
+    "label_zh": "中國可再生發電 IPP 價值鏈",
+    "label_en": "China renewable IPP value chain",
+    "description_zh": "風機／發電設備 → 矽料／塔筒材料 → 能源工程 EPC → 高耗電工業 offtake → 銀行融資。",
+    "description_en": "Wind / power equipment → poly / tower materials → energy EPC → power-intensive industrial offtake → bank financing."
+  },
+  "stages": [
+    {
+      "id": "equipment",
+      "order": 1,
+      "label_zh": "風機／發電設備 OEM",
+      "label_en": "Wind / power equipment OEMs",
+      "summary_zh": "風電機組與發電設備（非可再生對手）。",
+      "summary_en": "Wind turbines and power equipment — not renewable rivals.",
+      "players": [
+        {
+          "ticker": "2208.HK",
+          "name_en": "Goldwind",
+          "name_zh": "金風科技",
+          "role_zh": "金風科技：風機／發電設備 OEM代表性玩家",
+          "role_en": "Goldwind: representative player in Wind / power equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1072.HK",
+          "name_en": "Dongfang Electric",
+          "name_zh": "東方電氣",
+          "role_zh": "東方電氣：風機／發電設備 OEM代表性玩家",
+          "role_en": "Dongfang Electric: representative player in Wind / power equipment OEMs",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2727.HK",
+          "name_en": "Shanghai Electric",
+          "name_zh": "上海電氣",
+          "role_zh": "上海電氣：風機／發電設備 OEM代表性玩家",
+          "role_en": "Shanghai Electric: representative player in Wind / power equipment OEMs",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "order": 2,
+      "label_zh": "矽料／塔筒材料",
+      "label_en": "Poly / tower materials",
+      "summary_zh": "光伏矽料與風電塔筒鋼材鄰近（非可再生對手；避免信義集團互墊）。",
+      "summary_en": "Solar poly and wind-tower steel adjacency — not renewable rivals; no Xinyi-group pads.",
+      "players": [
+        {
+          "ticker": "3800.HK",
+          "name_en": "GCL Technology",
+          "name_zh": "協鑫科技",
+          "role_zh": "協鑫科技：矽料／塔筒材料代表性玩家",
+          "role_en": "GCL Technology: representative player in Poly / tower materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0323.HK",
+          "name_en": "Maanshan Iron & Steel",
+          "name_zh": "馬鞍山鋼鐵",
+          "role_zh": "馬鞍山鋼鐵：矽料／塔筒材料代表性玩家",
+          "role_en": "Maanshan Iron & Steel: representative player in Poly / tower materials",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0347.HK",
+          "name_en": "Angang Steel",
+          "name_zh": "鞍鋼股份",
+          "role_zh": "鞍鋼股份：矽料／塔筒材料代表性玩家",
+          "role_en": "Angang Steel: representative player in Poly / tower materials",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "order": 3,
+      "label_zh": "能源工程 EPC",
+      "label_en": "Energy engineering EPC",
+      "summary_zh": "風電／光伏場站工程承包（非可再生對手）。",
+      "summary_en": "Wind / solar plant EPC — not renewable rivals.",
+      "players": [
+        {
+          "ticker": "3996.HK",
+          "name_en": "China Energy Engineering",
+          "name_zh": "中國能建",
+          "role_zh": "中國能建：能源工程 EPC代表性玩家",
+          "role_en": "China Energy Engineering: representative player in Energy engineering EPC",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1800.HK",
+          "name_en": "CCCC",
+          "name_zh": "中國交建",
+          "role_zh": "中國交建：能源工程 EPC代表性玩家",
+          "role_en": "CCCC: representative player in Energy engineering EPC",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3311.HK",
+          "name_en": "CSCI",
+          "name_zh": "中國建築國際",
+          "role_zh": "中國建築國際：能源工程 EPC代表性玩家",
+          "role_en": "CSCI: representative player in Energy engineering EPC",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "offtake",
+      "order": 4,
+      "label_zh": "高耗電工業 offtake",
+      "label_en": "Power-intensive industrial offtake",
+      "summary_zh": "下游電解鋁／水泥等高耗電需求方（非可再生對手）。",
+      "summary_en": "Downstream aluminum / cement power demand — not renewable rivals.",
+      "players": [
+        {
+          "ticker": "1378.HK",
+          "name_en": "China Hongqiao",
+          "name_zh": "中國宏橋",
+          "role_zh": "中國宏橋：高耗電工業 offtake代表性玩家",
+          "role_en": "China Hongqiao: representative player in Power-intensive industrial offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2600.HK",
+          "name_en": "Chalco",
+          "name_zh": "中國鋁業",
+          "role_zh": "中國鋁業：高耗電工業 offtake代表性玩家",
+          "role_en": "Chalco: representative player in Power-intensive industrial offtake",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0914.HK",
+          "name_en": "Anhui Conch Cement",
+          "name_zh": "海螺水泥",
+          "role_zh": "海螺水泥：高耗電工業 offtake代表性玩家",
+          "role_en": "Anhui Conch Cement: representative player in Power-intensive industrial offtake",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "financing",
+      "order": 5,
+      "label_zh": "銀行融資",
+      "label_en": "Bank financing",
+      "summary_zh": "大型銀行可再生項目融資鄰近。",
+      "summary_en": "Mega-bank renewable-project financing adjacency.",
+      "players": [
+        {
+          "ticker": "0939.HK",
+          "name_en": "CCB",
+          "name_zh": "建設銀行",
+          "role_zh": "建設銀行：銀行融資代表性玩家",
+          "role_en": "CCB: representative player in Bank financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1398.HK",
+          "name_en": "ICBC",
+          "name_zh": "工商銀行",
+          "role_zh": "工商銀行：銀行融資代表性玩家",
+          "role_en": "ICBC: representative player in Bank financing",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "3988.HK",
+          "name_en": "Bank of China",
+          "name_zh": "中國銀行",
+          "role_zh": "中國銀行：銀行融資代表性玩家",
+          "role_en": "Bank of China: representative player in Bank financing",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0916.HK",
+      "name_en": "Longyuan Power",
+      "name_zh": "龍源電力",
+      "basis_zh": "中國可再生 IPP 對手",
+      "basis_en": "China renewable IPP rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "0956.HK",
+      "name_en": "Suntien Green Energy",
+      "name_zh": "新天綠能",
+      "basis_zh": "中國可再生 IPP 對手",
+      "basis_en": "China renewable IPP rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "1798.HK",
+      "name_en": "Datang Renewable",
+      "name_zh": "大唐新能源",
+      "basis_zh": "中國可再生 IPP 對手",
+      "basis_en": "China renewable IPP rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "3868.HK",
+      "name_en": "Xinyi Energy",
+      "name_zh": "信義能源",
+      "basis_zh": "中國可再生 IPP 對手",
+      "basis_en": "China renewable IPP rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
