@@ -319,6 +319,15 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2380.HK": {"name_en": "China Power International", "name_zh": "中國電力", "exchange": "HKEX"},
     "1138.HK": {"name_en": "COSCO SHIPPING Energy", "name_zh": "中遠海能", "exchange": "HKEX"},
     "1133.HK": {"name_en": "Harbin Electric", "name_zh": "哈爾濱電氣", "exchange": "HKEX"},
+    # Batch 6c — China renewable IPP hubs + wind OEM / poly / EPC peers
+    "0916.HK": {"name_en": "Longyuan Power", "name_zh": "龍源電力", "exchange": "HKEX"},
+    "0956.HK": {"name_en": "Suntien Green Energy", "name_zh": "新天綠能", "exchange": "HKEX"},
+    "1811.HK": {"name_en": "CGN New Energy", "name_zh": "中廣核新能源", "exchange": "HKEX"},
+    "1798.HK": {"name_en": "Datang Renewable", "name_zh": "大唐新能源", "exchange": "HKEX"},
+    "3868.HK": {"name_en": "Xinyi Energy", "name_zh": "信義能源", "exchange": "HKEX"},
+    "2208.HK": {"name_en": "Goldwind", "name_zh": "金風科技", "exchange": "HKEX"},
+    "3800.HK": {"name_en": "GCL Technology", "name_zh": "協鑫科技", "exchange": "HKEX"},
+    "3996.HK": {"name_en": "China Energy Engineering", "name_zh": "中國能建", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1510,6 +1519,37 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0836.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
         ["0991.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
         ["1071.HK", "中國火力 IPP 對手", "China thermal IPP rival"],
+    ],
+    # Batch 6c — peer renewable IPP only (not nuclear 1816 / thermal / HK regulated).
+    "0916.HK": [
+        ["0956.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1811.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1798.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["3868.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+    ],
+    "0956.HK": [
+        ["0916.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1811.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1798.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["3868.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+    ],
+    "1811.HK": [
+        ["0916.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["0956.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1798.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["3868.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+    ],
+    "1798.HK": [
+        ["0916.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["0956.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1811.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["3868.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+    ],
+    "3868.HK": [
+        ["0916.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["0956.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1811.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+        ["1798.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
     ],
 }
 
@@ -2907,6 +2947,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
     },
+    # Batch 6c — renewable IPP. Own plants off stages; peers rivals-only.
+    # No 1816 CGN Power pad on 1811; no Xinyi Glass/Solar pads on 3868.
+    "0916.HK": {
+        "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+        "materials": ["3800.HK", "0323.HK", "0347.HK"],
+        "epc": ["3996.HK", "1800.HK", "3311.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "0956.HK": {
+        "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+        "materials": ["3800.HK", "0323.HK", "0347.HK"],
+        "epc": ["3996.HK", "1800.HK", "3311.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "1811.HK": {
+        "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+        "materials": ["3800.HK", "0323.HK", "0347.HK"],
+        "epc": ["3996.HK", "1800.HK", "3311.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "1798.HK": {
+        "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+        "materials": ["3800.HK", "0323.HK", "0347.HK"],
+        "epc": ["3996.HK", "1800.HK", "3311.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    "3868.HK": {
+        "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+        "materials": ["3800.HK", "0323.HK", "0347.HK"],
+        "epc": ["3996.HK", "1800.HK", "3311.HK"],
+        "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+        "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
 }
 
 
@@ -3145,6 +3222,17 @@ CHINA_IPP_PLAYERS: dict[str, list[str]] = {
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
 
+CHINA_RENEWABLE_IPP_PLAYERS: dict[str, list[str]] = {
+    # Wind turbine OEM + power equipment — not construction machinery / rail.
+    "equipment": ["2208.HK", "1072.HK", "2727.HK"],
+    # Poly + tower steel — not Xinyi Glass/Solar (3868 affiliate risk); not renewable rivals.
+    "materials": ["3800.HK", "0323.HK", "0347.HK"],
+    "epc": ["3996.HK", "1800.HK", "3311.HK"],
+    # Power-intensive industrial offtake — not nuclear 1816 affiliate pad; not renewable rivals.
+    "offtake": ["1378.HK", "2600.HK", "0914.HK"],
+    "financing": ["0939.HK", "1398.HK", "3988.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3263,6 +3351,9 @@ def main() -> int:
     }
     players["china-ipp-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_IPP_PLAYERS.items()
+    }
+    players["china-renewable-ipp-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_RENEWABLE_IPP_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
