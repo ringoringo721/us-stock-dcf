@@ -673,6 +673,39 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
         },
     },
+    # Batch 6d — China passenger OEMs self-assemble; assembly stage = body/chassis Tier-1, not EMS.
+    "2333.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9927.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "2238.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "1114.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
     # Batch 5l — Qinhuangdao coal / bulk port (not container e-comm pad).
     "3369.HK": {
         "carriers": {
@@ -951,6 +984,22 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     },
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "2333.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9927.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "2238.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "1114.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
     },
     "3369.HK": {
