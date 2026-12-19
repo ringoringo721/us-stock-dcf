@@ -328,6 +328,11 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2208.HK": {"name_en": "Goldwind", "name_zh": "金風科技", "exchange": "HKEX"},
     "3800.HK": {"name_en": "GCL Technology", "name_zh": "協鑫科技", "exchange": "HKEX"},
     "3996.HK": {"name_en": "China Energy Engineering", "name_zh": "中國能建", "exchange": "HKEX"},
+    # Batch 6d — China passenger auto OEM hubs (Geely/BYD/Li/XPeng/NIO already seeded)
+    "2333.HK": {"name_en": "Great Wall Motor", "name_zh": "長城汽車", "exchange": "HKEX"},
+    "9927.HK": {"name_en": "Seres", "name_zh": "賽力斯", "exchange": "HKEX"},
+    "2238.HK": {"name_en": "GAC Group", "name_zh": "廣汽集團", "exchange": "HKEX"},
+    "1114.HK": {"name_en": "Brilliance China Auto", "name_zh": "華晨中國", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1550,6 +1555,35 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0956.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
         ["1811.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
         ["1798.HK", "中國可再生 IPP 對手", "China renewable IPP rival"],
+    ],
+    # Batch 6d — China passenger auto OEM peers (plus seeded Geely/BYD/Li as rivals).
+    "2333.HK": [
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["9927.HK", "中國整車對手", "China auto OEM rival"],
+        ["2238.HK", "中國整車對手", "China auto OEM rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+    ],
+    "9927.HK": [
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["2333.HK", "中國整車對手", "China auto OEM rival"],
+        ["2015.HK", "中國新勢力電動車對手", "China NEV rival"],
+        ["9868.HK", "中國新勢力電動車對手", "China NEV rival"],
+    ],
+    "2238.HK": [
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["2333.HK", "中國整車對手", "China auto OEM rival"],
+        ["9927.HK", "中國整車對手", "China auto OEM rival"],
+        ["1114.HK", "中國整車對手", "China auto OEM rival"],
+    ],
+    "1114.HK": [
+        ["0175.HK", "中國整車對手", "China auto OEM rival"],
+        ["1211.HK", "中國電動車／整車對手", "China EV / auto OEM rival"],
+        ["2333.HK", "中國整車對手", "China auto OEM rival"],
+        ["2238.HK", "中國整車對手", "China auto OEM rival"],
+        ["9927.HK", "中國整車對手", "China auto OEM rival"],
     ],
 }
 
@@ -2983,6 +3017,35 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "epc": ["3996.HK", "1800.HK", "3311.HK"],
         "offtake": ["1378.HK", "2600.HK", "0914.HK"],
         "financing": ["0939.HK", "1398.HK", "3988.HK"],
+    },
+    # Batch 6d — passenger auto OEM (same China chain as Geely/BYD; OEMs rivals-only).
+    "2333.HK": {
+        "materials": ["2899.HK", "1772.HK", "0323.HK"],
+        "components": ["3750.HK", "3606.HK", "1316.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["2688.HK", "1193.HK", "0836.HK"],
+    },
+    "9927.HK": {
+        "materials": ["2899.HK", "1772.HK", "0323.HK"],
+        "components": ["3750.HK", "3606.HK", "1316.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["2688.HK", "1193.HK", "0836.HK"],
+    },
+    "2238.HK": {
+        "materials": ["2899.HK", "1772.HK", "0323.HK"],
+        "components": ["3750.HK", "3606.HK", "1316.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["2688.HK", "1193.HK", "0836.HK"],
+    },
+    "1114.HK": {
+        "materials": ["2899.HK", "1772.HK", "0323.HK"],
+        "components": ["3750.HK", "3606.HK", "1316.HK"],
+        "assembly": ["0425.HK", "0868.HK", "0179.HK"],
+        "dealers": ["0881.HK", "1268.HK", "3669.HK"],
+        "energy": ["2688.HK", "1193.HK", "0836.HK"],
     },
 }
 

@@ -354,6 +354,14 @@ BATCH6C_RENEWABLE_HUBS: list[str] = [
     "3868.HK",
 ]
 
+# Batch 6d — China passenger auto OEM peers (long-tail ≥5B; Geely/BYD/NEV already seeded).
+BATCH6D_AUTO_OEM_HUBS: list[str] = [
+    "2333.HK",
+    "9927.HK",
+    "2238.HK",
+    "1114.HK",
+]
+
 
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
@@ -364,7 +372,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -665,6 +673,39 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — BYD self-assembles; not an EMS stage.",
         },
     },
+    # Batch 6d — China passenger OEMs self-assemble; assembly stage = body/chassis Tier-1, not EMS.
+    "2333.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "9927.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "2238.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
+    "1114.HK": {
+        "assembly": {
+            "label_zh": "車身／底盤 Tier-1",
+            "label_en": "Body / chassis Tier-1",
+            "summary_zh": "車身、玻璃與底盤 Tier-1 零件（整車主自製，非 EMS 代工段）。",
+            "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
+        },
+    },
     # Batch 5l — Qinhuangdao coal / bulk port (not container e-comm pad).
     "3369.HK": {
         "carriers": {
@@ -943,6 +984,22 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     },
     "1211.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源服務（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "2333.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "9927.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "2238.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
+        "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "1114.HK": {
+        "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
     },
     "3369.HK": {
