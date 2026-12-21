@@ -371,6 +371,13 @@ BATCH6E_AUTO_PARTS_HUBS: list[str] = [
     "1316.HK",
 ]
 
+# Batch 6f — leftover China auto parts / glass hubs deferred from 6e.
+BATCH6F_AUTO_PARTS_HUBS: list[str] = [
+    "0868.HK",
+    "2025.HK",
+    "1057.HK",
+]
+
 
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
@@ -381,7 +388,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH6E_AUTO_PARTS_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH6E_AUTO_PARTS_HUBS, *BATCH6F_AUTO_PARTS_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -724,6 +731,41 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Glass building materials and steel/aluminum — Xinyi Glass stays rival-only.",
         },
     },
+    # Batch 6f — Xinyi float glass buys soda ash and furnace gas; silica mines stay off stages.
+    "0868.HK": {
+        "materials": {
+            "label_zh": "純鹼／窯爐燃氣",
+            "label_en": "Soda ash / furnace gas",
+            "summary_zh": "浮法窯爐用純鹼與燃氣（硅砂自有不上階段；福耀／旗濱只列對手）。",
+            "summary_en": "Soda ash and furnace gas for float lines — captive silica stays off stages; Fuyao and Kibing stay rival-only.",
+        },
+        "customers": {
+            "label_zh": "建築／整車客戶",
+            "label_en": "Construction / auto customers",
+            "summary_zh": "建築玻璃與汽車玻璃 offtake（客戶，非整車或玻璃對手）。",
+            "summary_en": "Architectural and auto-glass offtake — customers, not OEM or glass rivals.",
+        },
+        "equipment": {
+            "label_zh": "產線自動化設備",
+            "label_en": "Line automation equipment",
+            "summary_zh": "玻璃產線自動化、檢測與加工設備（非玻璃對手）。",
+            "summary_en": "Glass-line automation, inspection, and processing tools — not glass rivals.",
+        },
+        "aftermarket": {
+            "label_zh": "汽車玻璃售後",
+            "label_en": "Auto-glass aftermarket",
+            "summary_zh": "汽車玻璃替換與經銷通路（浮法建築客戶見客戶段）。",
+            "summary_en": "Auto-glass replacement and dealer channels — float construction offtake sits on the customer stage.",
+        },
+    },
+    "2025.HK": {
+        "equipment": {
+            "label_zh": "鑄造／產線設備",
+            "label_en": "Casting / line equipment",
+            "summary_zh": "缸體缸蓋鑄造與機加產線設備（非缸體對手）。",
+            "summary_en": "Cylinder-block casting and machining line equipment — not block rivals.",
+        },
+    },
     # Batch 6e — Hesai sells lidar into ADAS / robotaxi stacks, not Tuhu aftermarket.
     "2525.HK": {
         "materials": {
@@ -1054,6 +1096,18 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1316.HK": {
         "description_zh": "鋼鋁／材料 → 產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（轉向系統；世寶只列對手）。",
         "description_en": "Steel/aluminum → line equipment → OEM customers → aftermarket → logistics (steering; Shibao rivals only).",
+    },
+    "0868.HK": {
+        "description_zh": "純鹼／窯爐燃氣 → 產線設備 → 建築／整車客戶 → 汽車玻璃售後 → 工業物流（浮法與汽車玻璃；福耀／旗濱只列對手）。",
+        "description_en": "Soda ash / furnace gas → line equipment → construction/auto customers → auto-glass aftermarket → logistics (float and auto glass; Fuyao and Kibing rivals only).",
+    },
+    "2025.HK": {
+        "description_zh": "鋼鋁／材料 → 鑄造／產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（缸體／缸蓋；自有鑄件不上階段）。",
+        "description_en": "Steel/aluminum → casting / line equipment → OEM customers → aftermarket → logistics (cylinder blocks/heads; own castings stay off stages).",
+    },
+    "1057.HK": {
+        "description_zh": "鋼鋁／材料 → 產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（轉向系統；耐世特只列對手）。",
+        "description_en": "Steel/aluminum → line equipment → OEM customers → aftermarket → logistics (steering; Nexteer rivals only).",
     },
     "3369.HK": {
         "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
