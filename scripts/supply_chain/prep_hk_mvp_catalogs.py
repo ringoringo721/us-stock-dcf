@@ -353,6 +353,14 @@ ENTITIES: dict[str, dict[str, str]] = {
     "000683.SZ": {"name_en": "Berun Chemical", "name_zh": "博源化工", "exchange": "SZSE"},
     "601636.SS": {"name_en": "Kibing Group", "name_zh": "旗濱集團", "exchange": "SSE"},
     "603950.SS": {"name_en": "Changyuan Donggu", "name_zh": "長源東谷", "exchange": "SSE"},
+    # Batch 6g — China white-goods hubs + component suppliers / A-share AC rival
+    "0300.HK": {"name_en": "Midea Group", "name_zh": "美的集團", "exchange": "HKEX"},
+    "6690.HK": {"name_en": "Haier Smart Home", "name_zh": "海爾智家", "exchange": "HKEX"},
+    "0921.HK": {"name_en": "Hisense Home Appliances", "name_zh": "海信家電", "exchange": "HKEX"},
+    "2580.HK": {"name_en": "Aux Electric", "name_zh": "奧克斯電氣", "exchange": "HKEX"},
+    "2050.HK": {"name_en": "Sanhua Intelligent Controls", "name_zh": "三花智控", "exchange": "HKEX"},
+    "000651.SZ": {"name_en": "Gree Electric", "name_zh": "格力電器", "exchange": "SZSE"},
+    "600619.SS": {"name_en": "Shanghai Highly", "name_zh": "海立股份", "exchange": "SSE"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1631,6 +1639,27 @@ COMPETITORS: dict[str, list[list[str]]] = {
     ],
     "1057.HK": [
         ["1316.HK", "汽車轉向系統對手", "Auto steering rival"],
+    ],
+    # Batch 6g — white goods. Product-true rivals only; channels/components stay off the rival arc.
+    "0300.HK": [
+        ["6690.HK", "白電對手", "White-goods rival"],
+        ["000651.SZ", "空調對手", "Air-conditioner rival"],
+        ["0921.HK", "暖通／冰洗對手", "HVAC / fridge-washer rival"],
+    ],
+    "6690.HK": [
+        ["0300.HK", "白電對手", "White-goods rival"],
+        ["000651.SZ", "空調對手", "Air-conditioner rival"],
+        ["0921.HK", "暖通／冰洗對手", "HVAC / fridge-washer rival"],
+    ],
+    "0921.HK": [
+        ["0300.HK", "白電對手", "White-goods rival"],
+        ["6690.HK", "白電對手", "White-goods rival"],
+        ["000651.SZ", "空調對手", "Air-conditioner rival"],
+    ],
+    "2580.HK": [
+        ["0300.HK", "空調對手", "Air-conditioner rival"],
+        ["000651.SZ", "空調對手", "Air-conditioner rival"],
+        ["6690.HK", "空調對手", "Air-conditioner rival"],
     ],
 }
 
@@ -3153,6 +3182,34 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
         "logistics": ["1919.HK", "0144.HK", "0636.HK"],
     },
+    # Batch 6g — white goods. Rivals stay off stages; no captive compressors / Haier logistics / Hisense Hitachi.
+    "0300.HK": {
+        "materials": ["0358.HK", "2600.HK", "0323.HK"],
+        # Midea makes GMCC compressors — external valves/motors and molding equipment only.
+        "components": ["2050.HK", "0179.HK", "1882.HK"],
+        "channels": ["9618.HK", "9988.HK", "6808.HK"],
+        "logistics": ["2618.HK", "6936.HK", "0636.HK"],
+    },
+    "6690.HK": {
+        "materials": ["0358.HK", "2600.HK", "0323.HK"],
+        "components": ["2050.HK", "600619.SS", "0179.HK"],
+        "channels": ["9618.HK", "9988.HK", "6808.HK"],
+        # Haier RRS / Gooday captive logistics stay off stages.
+        "logistics": ["2618.HK", "6936.HK", "0636.HK"],
+    },
+    "0921.HK": {
+        "materials": ["0358.HK", "2600.HK", "0323.HK"],
+        "components": ["2050.HK", "600619.SS", "0179.HK"],
+        "channels": ["9618.HK", "9988.HK", "6808.HK"],
+        "logistics": ["2618.HK", "6936.HK", "0636.HK"],
+    },
+    "2580.HK": {
+        "materials": ["0358.HK", "2600.HK", "0323.HK"],
+        # Aux has captive compressor capacity — keep Highly off; use external valves/motors/molding.
+        "components": ["2050.HK", "0179.HK", "1882.HK"],
+        "channels": ["9618.HK", "9988.HK", "6808.HK"],
+        "logistics": ["2618.HK", "6936.HK", "0636.HK"],
+    },
 }
 
 
@@ -3410,6 +3467,13 @@ CHINA_AUTO_PARTS_PLAYERS: dict[str, list[str]] = {
     "logistics": ["1919.HK", "0144.HK", "0636.HK"],
 }
 
+CHINA_APPLIANCE_PLAYERS: dict[str, list[str]] = {
+    "materials": ["0358.HK", "2600.HK", "0323.HK"],
+    "components": ["2050.HK", "600619.SS", "0179.HK"],
+    "channels": ["9618.HK", "9988.HK", "6808.HK"],
+    "logistics": ["2618.HK", "6936.HK", "0636.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3534,6 +3598,9 @@ def main() -> int:
     }
     players["china-auto-parts-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_AUTO_PARTS_PLAYERS.items()
+    }
+    players["china-appliance-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_APPLIANCE_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
