@@ -333,6 +333,20 @@ ENTITIES: dict[str, dict[str, str]] = {
     "9927.HK": {"name_en": "Seres", "name_zh": "賽力斯", "exchange": "HKEX"},
     "2238.HK": {"name_en": "GAC Group", "name_zh": "廣汽集團", "exchange": "HKEX"},
     "1114.HK": {"name_en": "Brilliance China Auto", "name_zh": "華晨中國", "exchange": "HKEX"},
+    # Batch 6e — China auto Tier-1 parts hubs + true product rivals / ADAS customers
+    "3606.HK": {"name_en": "Fuyao Glass", "name_zh": "福耀玻璃", "exchange": "HKEX"},
+    "2525.HK": {"name_en": "Hesai", "name_zh": "禾賽", "exchange": "HKEX"},
+    "2498.HK": {"name_en": "RoboSense", "name_zh": "速騰聚創", "exchange": "HKEX"},
+    "1571.HK": {"name_en": "Xin Point", "name_zh": "信邦控股", "exchange": "HKEX"},
+    "1057.HK": {"name_en": "Zhejiang Shibao", "name_zh": "浙江世寶", "exchange": "HKEX"},
+    "9690.HK": {"name_en": "Tuhu", "name_zh": "途虎", "exchange": "HKEX"},
+    "1882.HK": {"name_en": "Haitian International", "name_zh": "海天國際", "exchange": "HKEX"},
+    "0470.HK": {"name_en": "Wuxi Lead", "name_zh": "先導智能", "exchange": "HKEX"},
+    "3323.HK": {"name_en": "CNBM", "name_zh": "中國建材", "exchange": "HKEX"},
+    "9660.HK": {"name_en": "Horizon Robotics", "name_zh": "地平線機器人", "exchange": "HKEX"},
+    "6880.HK": {"name_en": "Momenta", "name_zh": "Momenta", "exchange": "HKEX"},
+    "2026.HK": {"name_en": "Pony AI", "name_zh": "小馬智行", "exchange": "HKEX"},
+    "6594.T": {"name_en": "Nidec", "name_zh": "日本電產", "exchange": "TSE"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1584,6 +1598,22 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["2333.HK", "中國整車對手", "China auto OEM rival"],
         ["2238.HK", "中國整車對手", "China auto OEM rival"],
         ["9927.HK", "中國整車對手", "China auto OEM rival"],
+    ],
+    # Batch 6e — true product rivals only (glass ≠ trim ≠ lidar ≠ motors ≠ steering).
+    "3606.HK": [
+        ["0868.HK", "汽車玻璃對手", "Auto glass rival"],
+    ],
+    "0425.HK": [
+        ["1571.HK", "汽車飾件對手", "Auto trim rival"],
+    ],
+    "2525.HK": [
+        ["2498.HK", "車載激光雷達對手", "Auto lidar rival"],
+    ],
+    "0179.HK": [
+        ["6594.T", "微電機／驅動對手", "Micro-motor / motion rival"],
+    ],
+    "1316.HK": [
+        ["1057.HK", "汽車轉向系統對手", "Auto steering rival"],
     ],
 }
 
@@ -3047,6 +3077,43 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "dealers": ["0881.HK", "1268.HK", "3669.HK"],
         "energy": ["2688.HK", "1193.HK", "0836.HK"],
     },
+    # Batch 6e — auto Tier-1. OEMs are customers; peer parts stay rivals-only.
+    # No 0868 on 3606 (Xinyi is auto-glass rival). No hub self-products on stages.
+    "3606.HK": {
+        "materials": ["3323.HK", "2600.HK", "0323.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "0425.HK": {
+        "materials": ["0323.HK", "0347.HK", "2600.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "2525.HK": {
+        "materials": ["0981.HK", "1347.HK", "2382.HK"],
+        "equipment": ["0470.HK", "0522.HK", "1882.HK"],
+        "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["9660.HK", "6880.HK", "2026.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "0179.HK": {
+        "materials": ["0323.HK", "0347.HK", "2600.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "1316.HK": {
+        "materials": ["0323.HK", "0347.HK", "2600.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
 }
 
 
@@ -3296,6 +3363,14 @@ CHINA_RENEWABLE_IPP_PLAYERS: dict[str, list[str]] = {
     "financing": ["0939.HK", "1398.HK", "3988.HK"],
 }
 
+CHINA_AUTO_PARTS_PLAYERS: dict[str, list[str]] = {
+    "materials": ["0323.HK", "0347.HK", "2600.HK"],
+    "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+    "customers": ["0175.HK", "1211.HK", "2333.HK"],
+    "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+    "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3417,6 +3492,9 @@ def main() -> int:
     }
     players["china-renewable-ipp-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_RENEWABLE_IPP_PLAYERS.items()
+    }
+    players["china-auto-parts-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_AUTO_PARTS_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
