@@ -347,6 +347,12 @@ ENTITIES: dict[str, dict[str, str]] = {
     "6880.HK": {"name_en": "Momenta", "name_zh": "Momenta", "exchange": "HKEX"},
     "2026.HK": {"name_en": "Pony AI", "name_zh": "小馬智行", "exchange": "HKEX"},
     "6594.T": {"name_en": "Nidec", "name_zh": "日本電產", "exchange": "TSE"},
+    # Batch 6f — leftover auto-parts hubs + true regional rivals / OEM customers
+    "2025.HK": {"name_en": "Ruifeng Power", "name_zh": "瑞豐動力", "exchange": "HKEX"},
+    "9973.HK": {"name_en": "Chery Automobile", "name_zh": "奇瑞汽車", "exchange": "HKEX"},
+    "000683.SZ": {"name_en": "Berun Chemical", "name_zh": "博源化工", "exchange": "SZSE"},
+    "601636.SS": {"name_en": "Kibing Group", "name_zh": "旗濱集團", "exchange": "SSE"},
+    "603950.SS": {"name_en": "Changyuan Donggu", "name_zh": "長源東谷", "exchange": "SSE"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1614,6 +1620,17 @@ COMPETITORS: dict[str, list[list[str]]] = {
     ],
     "1316.HK": [
         ["1057.HK", "汽車轉向系統對手", "Auto steering rival"],
+    ],
+    # Batch 6f — leftover parts hubs. Product-true rivals only; batch peers are not mutual rivals.
+    "0868.HK": [
+        ["3606.HK", "汽車玻璃對手", "Auto glass rival"],
+        ["601636.SS", "浮法玻璃對手", "Float glass rival"],
+    ],
+    "2025.HK": [
+        ["603950.SS", "缸體／缸蓋對手", "Cylinder block / head rival"],
+    ],
+    "1057.HK": [
+        ["1316.HK", "汽車轉向系統對手", "Auto steering rival"],
     ],
 }
 
@@ -3111,6 +3128,28 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "materials": ["0323.HK", "0347.HK", "2600.HK"],
         "equipment": ["1882.HK", "0470.HK", "0522.HK"],
         "customers": ["0175.HK", "1211.HK", "2333.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    # Batch 6f — leftover auto parts. Rivals stay off stages; no Xinyi Solar affiliate.
+    "0868.HK": {
+        "materials": ["000683.SZ", "1193.HK", "2688.HK"],
+        "equipment": ["0470.HK", "0522.HK", "1882.HK"],
+        "customers": ["1109.HK", "0175.HK", "1211.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "2025.HK": {
+        "materials": ["0323.HK", "0347.HK", "2600.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["1211.HK", "0175.HK", "9973.HK"],
+        "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
+        "logistics": ["1919.HK", "0144.HK", "0636.HK"],
+    },
+    "1057.HK": {
+        "materials": ["0323.HK", "0347.HK", "2600.HK"],
+        "equipment": ["1882.HK", "0470.HK", "0522.HK"],
+        "customers": ["0175.HK", "9973.HK", "9863.HK"],
         "aftermarket": ["0881.HK", "1268.HK", "9690.HK"],
         "logistics": ["1919.HK", "0144.HK", "0636.HK"],
     },

@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "ticker": "0868.HK",
+  "name_en": "Xinyi Glass",
+  "name_zh": "信義玻璃",
+  "updatedAt": "2026-12-21",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-auto-parts-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-auto-parts-v1",
+    "label_zh": "中國汽車 Tier-1 零組件價值鏈",
+    "label_en": "China auto Tier-1 parts value chain",
+    "description_zh": "純鹼／窯爐燃氣 → 產線設備 → 建築／整車客戶 → 汽車玻璃售後 → 工業物流（浮法與汽車玻璃；福耀／旗濱只列對手）。",
+    "description_en": "Soda ash / furnace gas → line equipment → construction/auto customers → auto-glass aftermarket → logistics (float and auto glass; Fuyao and Kibing rivals only)."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "純鹼／窯爐燃氣",
+      "label_en": "Soda ash / furnace gas",
+      "summary_zh": "浮法窯爐用純鹼與燃氣（硅砂自有不上階段；福耀／旗濱只列對手）。",
+      "summary_en": "Soda ash and furnace gas for float lines — captive silica stays off stages; Fuyao and Kibing stay rival-only.",
+      "players": [
+        {
+          "ticker": "000683.SZ",
+          "name_en": "Berun Chemical",
+          "name_zh": "博源化工",
+          "role_zh": "博源化工：純鹼／窯爐燃氣代表性玩家",
+          "role_en": "Berun Chemical: representative player in Soda ash / furnace gas",
+          "exchange": "SZSE",
+          "listedInApp": false
+        },
+        {
+          "ticker": "1193.HK",
+          "name_en": "CR Gas",
+          "name_zh": "華潤燃氣",
+          "role_zh": "華潤燃氣：純鹼／窯爐燃氣代表性玩家",
+          "role_en": "CR Gas: representative player in Soda ash / furnace gas",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2688.HK",
+          "name_en": "ENN Energy",
+          "name_zh": "新奧能源",
+          "role_zh": "新奧能源：純鹼／窯爐燃氣代表性玩家",
+          "role_en": "ENN Energy: representative player in Soda ash / furnace gas",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "order": 2,
+      "label_zh": "產線自動化設備",
+      "label_en": "Line automation equipment",
+      "summary_zh": "玻璃產線自動化、檢測與加工設備（非玻璃對手）。",
+      "summary_en": "Glass-line automation, inspection, and processing tools — not glass rivals.",
+      "players": [
+        {
+          "ticker": "0470.HK",
+          "name_en": "Wuxi Lead",
+          "name_zh": "先導智能",
+          "role_zh": "先導智能：產線自動化設備代表性玩家",
+          "role_en": "Wuxi Lead: representative player in Line automation equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0522.HK",
+          "name_en": "ASMPT",
+          "name_zh": "ASMPT",
+          "role_zh": "ASMPT：產線自動化設備代表性玩家",
+          "role_en": "ASMPT: representative player in Line automation equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1882.HK",
+          "name_en": "Haitian International",
+          "name_zh": "海天國際",
+          "role_zh": "海天國際：產線自動化設備代表性玩家",
+          "role_en": "Haitian International: representative player in Line automation equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "order": 3,
+      "label_zh": "建築／整車客戶",
+      "label_en": "Construction / auto customers",
+      "summary_zh": "建築玻璃與汽車玻璃 offtake（客戶，非整車或玻璃對手）。",
+      "summary_en": "Architectural and auto-glass offtake — customers, not OEM or glass rivals.",
+      "players": [
+        {
+          "ticker": "1109.HK",
+          "name_en": "CR Land",
+          "name_zh": "華潤置地",
+          "role_zh": "華潤置地：建築／整車客戶代表性玩家",
+          "role_en": "CR Land: representative player in Construction / auto customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0175.HK",
+          "name_en": "Geely",
+          "name_zh": "吉利汽車",
+          "role_zh": "吉利汽車：建築／整車客戶代表性玩家",
+          "role_en": "Geely: representative player in Construction / auto customers",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1211.HK",
+          "name_en": "BYD",
+          "name_zh": "比亞迪",
+          "role_zh": "比亞迪：建築／整車客戶代表性玩家",
+          "role_en": "BYD: representative player in Construction / auto customers",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "aftermarket",
+      "order": 4,
+      "label_zh": "汽車玻璃售後",
+      "label_en": "Auto-glass aftermarket",
+      "summary_zh": "汽車玻璃替換與經銷通路（浮法建築客戶見客戶段）。",
+      "summary_en": "Auto-glass replacement and dealer channels — float construction offtake sits on the customer stage.",
+      "players": [
+        {
+          "ticker": "0881.HK",
+          "name_en": "Zhongsheng",
+          "name_zh": "中升控股",
+          "role_zh": "中升控股：汽車玻璃售後代表性玩家",
+          "role_en": "Zhongsheng: representative player in Auto-glass aftermarket",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1268.HK",
+          "name_en": "Meidong Auto",
+          "name_zh": "美東汽車",
+          "role_zh": "美東汽車：汽車玻璃售後代表性玩家",
+          "role_en": "Meidong Auto: representative player in Auto-glass aftermarket",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9690.HK",
+          "name_en": "Tuhu",
+          "name_zh": "途虎",
+          "role_zh": "途虎：汽車玻璃售後代表性玩家",
+          "role_en": "Tuhu: representative player in Auto-glass aftermarket",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 5,
+      "label_zh": "工業物流",
+      "label_en": "Industrial logistics",
+      "summary_zh": "港口、海運與第三方工業物流。",
+      "summary_en": "Ports, ocean freight, and third-party industrial logistics.",
+      "players": [
+        {
+          "ticker": "1919.HK",
+          "name_en": "COSCO Shipping Holdings",
+          "name_zh": "中遠海控",
+          "role_zh": "中遠海控：工業物流代表性玩家",
+          "role_en": "COSCO Shipping Holdings: representative player in Industrial logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0144.HK",
+          "name_en": "CMPort",
+          "name_zh": "招商港口",
+          "role_zh": "招商港口：工業物流代表性玩家",
+          "role_en": "CMPort: representative player in Industrial logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0636.HK",
+          "name_en": "KLN",
+          "name_zh": "嘉里物流",
+          "role_zh": "嘉里物流：工業物流代表性玩家",
+          "role_en": "KLN: representative player in Industrial logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "3606.HK",
+      "name_en": "Fuyao Glass",
+      "name_zh": "福耀玻璃",
+      "basis_zh": "汽車玻璃對手",
+      "basis_en": "Auto glass rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "601636.SS",
+      "name_en": "Kibing Group",
+      "name_zh": "旗濱集團",
+      "basis_zh": "浮法玻璃對手",
+      "basis_en": "Float glass rival",
+      "exchange": "SSE",
+      "listedInApp": false
+    }
+  ]
+}
