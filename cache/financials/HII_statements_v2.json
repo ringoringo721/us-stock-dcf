@@ -247,11 +247,11 @@
         "deferredRevenue": 0,
         "otherCurrentLiabilities": 2489000000,
         "totalCurrentLiabilities": 3045000000,
-        "longTermDebt": 2923000000,
+        "longTermDebt": 2700000000,
         "capitalLeaseObligationsNonCurrent": 223000000,
         "deferredRevenueNonCurrent": 0,
         "deferredTaxLiabilitiesNonCurrent": 572000000,
-        "otherNonCurrentLiabilities": 913000000,
+        "otherNonCurrentLiabilities": 1136000000,
         "totalNonCurrentLiabilities": 4631000000,
         "otherLiabilities": 0,
         "capitalLeaseObligations": 223000000,
@@ -268,8 +268,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 12749000000,
         "totalInvestments": 0,
-        "totalDebt": 3146000000,
-        "netDebt": 2372000000
+        "totalDebt": 2923000000,
+        "netDebt": 2149000000
       },
       {
         "date": "2024-12-31",
@@ -1824,11 +1824,11 @@
         "deferredRevenue": 0,
         "otherCurrentLiabilities": 2489000000,
         "totalCurrentLiabilities": 3045000000,
-        "longTermDebt": 2923000000,
+        "longTermDebt": 2700000000,
         "capitalLeaseObligationsNonCurrent": 223000000,
         "deferredRevenueNonCurrent": 0,
         "deferredTaxLiabilitiesNonCurrent": 572000000,
-        "otherNonCurrentLiabilities": 913000000,
+        "otherNonCurrentLiabilities": 1136000000,
         "totalNonCurrentLiabilities": 4631000000,
         "otherLiabilities": 0,
         "capitalLeaseObligations": 223000000,
@@ -1845,8 +1845,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 12749000000,
         "totalInvestments": 0,
-        "totalDebt": 3146000000,
-        "netDebt": 2372000000
+        "totalDebt": 2923000000,
+        "netDebt": 2149000000
       },
       {
         "date": "2025-09-30",

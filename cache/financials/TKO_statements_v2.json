@@ -16,19 +16,19 @@
         "researchAndDevelopmentExpenses": 0,
         "generalAndAdministrativeExpenses": 0,
         "sellingAndMarketingExpenses": 0,
-        "sellingGeneralAndAdministrativeExpenses": 1577983000,
-        "otherExpenses": -192229000,
-        "operatingExpenses": 1385754000,
-        "costAndExpenses": 3773897000,
+        "sellingGeneralAndAdministrativeExpenses": 1511993000,
+        "otherExpenses": 0,
+        "operatingExpenses": 1511993000,
+        "costAndExpenses": 3900136000,
         "netInterestIncome": -202724000,
         "interestIncome": 0,
         "interestExpense": 202724000,
         "depreciationAndAmortization": 484990000,
         "ebitda": 1307775000,
         "ebit": 822785000,
-        "nonOperatingIncomeExcludingInterest": 138469000,
-        "operatingIncome": 961254000,
-        "totalOtherIncomeExpensesNet": -341193000,
+        "nonOperatingIncomeExcludingInterest": 12230000,
+        "operatingIncome": 835015000,
+        "totalOtherIncomeExpensesNet": -214954000,
         "incomeBeforeTax": 620061000,
         "incomeTaxExpense": 73771000,
         "netIncomeFromContinuingOperations": 546290000,
@@ -79,7 +79,7 @@
         "netIncomeDeductions": 0,
         "bottomLineNetIncome": 9408000,
         "eps": 0.12,
-        "epsDiluted": 0.0547,
+        "epsDiluted": 0.02,
         "weightedAverageShsOut": 81340000,
         "weightedAverageShsOutDil": 171875000
       },
@@ -813,7 +813,7 @@
         "eps": 1.35,
         "epsDiluted": 1.33,
         "weightedAverageShsOut": 73101667,
-        "weightedAverageShsOutDil": 194631394
+        "weightedAverageShsOutDil": 74152562
       },
       {
         "date": "2026-06-30",
@@ -854,7 +854,7 @@
         "eps": 1.36,
         "epsDiluted": 1.34,
         "weightedAverageShsOut": 74797769,
-        "weightedAverageShsOutDil": 194631394
+        "weightedAverageShsOutDil": 75870706
       },
       {
         "date": "2026-03-31",
