@@ -7934,7 +7934,7 @@
     "exchange": "HKEX"
   },
   "1114.HK": {
-    "name_en": "Brilliance",
+    "name_en": "Brilliance China Auto",
     "name_zh": "華晨中國",
     "exchange": "HKEX"
   },
@@ -9474,6 +9474,11 @@
   "3996.HK": {
     "name_en": "China Energy Engineering",
     "name_zh": "中國能建",
+    "exchange": "HKEX"
+  },
+  "9927.HK": {
+    "name_en": "Seres",
+    "name_zh": "賽力斯",
     "exchange": "HKEX"
   }
 }
