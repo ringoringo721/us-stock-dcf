@@ -362,6 +362,15 @@ BATCH6D_AUTO_OEM_HUBS: list[str] = [
     "1114.HK",
 ]
 
+# Batch 6e — China auto Tier-1 parts (long-tail ≥5B; OEMs stay customers, not rivals).
+BATCH6E_AUTO_PARTS_HUBS: list[str] = [
+    "3606.HK",
+    "0425.HK",
+    "2525.HK",
+    "0179.HK",
+    "1316.HK",
+]
+
 
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
@@ -372,7 +381,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH6E_AUTO_PARTS_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -706,6 +715,30 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Body, glass, and chassis Tier-1 — OEM self-assembles; not an EMS stage.",
         },
     },
+    # Batch 6e — Fuyao glass materials are building-materials / metals, not Xinyi.
+    "3606.HK": {
+        "materials": {
+            "label_zh": "建材／鋼鋁材料",
+            "label_en": "Building / steel-aluminum materials",
+            "summary_zh": "玻璃建材與鋼鋁原材料（信義玻璃只列對手，不上階段）。",
+            "summary_en": "Glass building materials and steel/aluminum — Xinyi Glass stays rival-only.",
+        },
+    },
+    # Batch 6e — Hesai sells lidar into ADAS / robotaxi stacks, not Tuhu aftermarket.
+    "2525.HK": {
+        "materials": {
+            "label_zh": "晶圓／光學材料",
+            "label_en": "Wafer / optical materials",
+            "summary_zh": "車載激光雷達用晶圓代工與光學模組鄰近（非雷達對手）。",
+            "summary_en": "Foundry and optical-module adjacency for auto lidar — not lidar rivals.",
+        },
+        "aftermarket": {
+            "label_zh": "智駕方案客戶",
+            "label_en": "ADAS / robotaxi customers",
+            "summary_zh": "智駕方案與自動駕駛車隊客戶（非售後養護墊）。",
+            "summary_en": "ADAS stack and robotaxi fleet customers — not aftermarket service pads.",
+        },
+    },
     # Batch 5l — Qinhuangdao coal / bulk port (not container e-comm pad).
     "3369.HK": {
         "carriers": {
@@ -1001,6 +1034,26 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1114.HK": {
         "description_zh": "原材料／礦 → 電池與 Tier-1 → 車身／底盤 Tier-1 → 經銷交付 → 充電／能源（主自製整車，非 EMS）。",
         "description_en": "Materials → battery/Tier-1 → body/chassis Tier-1 → dealers → charging/energy (self-assembled OEM, not EMS).",
+    },
+    "3606.HK": {
+        "description_zh": "建材／鋼鋁材料 → 成型／產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（汽車玻璃；信義只列對手）。",
+        "description_en": "Building / steel-aluminum materials → forming equipment → OEM customers → aftermarket → logistics (auto glass; Xinyi rivals only).",
+    },
+    "0425.HK": {
+        "description_zh": "鋼鋁／材料 → 注塑／產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（外飾件；自有飾條不上階段）。",
+        "description_en": "Steel/aluminum → molding equipment → OEM customers → aftermarket → logistics (exterior trim; own trim stays off stages).",
+    },
+    "2525.HK": {
+        "description_zh": "晶圓／光學材料 → 產線／封裝設備 → 整車 OEM 客戶 → 智駕方案客戶 → 工業物流（車載激光雷達；自有雷達不上階段）。",
+        "description_en": "Wafer/optics → line/packaging equipment → OEM customers → ADAS customers → logistics (auto lidar; own lidar stays off stages).",
+    },
+    "0179.HK": {
+        "description_zh": "鋼鋁／材料 → 產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（車用微電機；自有電機不上階段）。",
+        "description_en": "Steel/aluminum → line equipment → OEM customers → aftermarket → logistics (auto micro-motors; own motors stay off stages).",
+    },
+    "1316.HK": {
+        "description_zh": "鋼鋁／材料 → 產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（轉向系統；世寶只列對手）。",
+        "description_en": "Steel/aluminum → line equipment → OEM customers → aftermarket → logistics (steering; Shibao rivals only).",
     },
     "3369.HK": {
         "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",

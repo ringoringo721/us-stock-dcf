@@ -6314,5 +6314,32 @@
       "1398.HK",
       "3988.HK"
     ]
+  },
+  "china-auto-parts-v1": {
+    "materials": [
+      "0323.HK",
+      "0347.HK",
+      "2600.HK"
+    ],
+    "equipment": [
+      "1882.HK",
+      "0470.HK",
+      "0522.HK"
+    ],
+    "customers": [
+      "0175.HK",
+      "1211.HK",
+      "2333.HK"
+    ],
+    "aftermarket": [
+      "0881.HK",
+      "1268.HK",
+      "9690.HK"
+    ],
+    "logistics": [
+      "1919.HK",
+      "0144.HK",
+      "0636.HK"
+    ]
   }
 }
