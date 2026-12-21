@@ -4916,10 +4916,10 @@ MODELS: dict[str, dict] = {
         "description_zh": "鋼鋁／材料 → 成型／產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流。同業只列真實產品對手；自有玻璃／轉向／雷達／電機不上階段。",
         "description_en": "Steel/aluminum materials → forming / line equipment → auto OEM customers → aftermarket channel → industrial logistics. True product rivals only; own glass/steering/lidar/motors stay off stages.",
         "stages": [
-            {"id": "materials", "order": 1, "label_zh": "鋼鋁／材料", "label_en": "Steel / aluminum materials", "summary_zh": "鋼材、鋁材與工業原材料（非整車對手；福耀不上信義玻璃）。", "summary_en": "Steel, aluminum, and industrial materials — not OEM rivals; Fuyao does not pad Xinyi Glass."},
+            {"id": "materials", "order": 1, "label_zh": "鋼鋁／材料", "label_en": "Steel / aluminum materials", "summary_zh": "鋼材、鋁材與工業原材料（非整車對手）。", "summary_en": "Steel, aluminum, and industrial materials — not OEM rivals."},
             {"id": "equipment", "order": 2, "label_zh": "成型／產線設備", "label_en": "Forming / line equipment", "summary_zh": "注塑、產線自動化與封裝設備（非汽配對手）。", "summary_en": "Injection molding, line automation, and packaging tools — not parts rivals."},
             {"id": "customers", "order": 3, "label_zh": "整車 OEM 客戶", "label_en": "Auto OEM customers", "summary_zh": "採購 Tier-1 零件的整車廠（客戶，非對手）。", "summary_en": "OEMs that buy Tier-1 parts — customers, not rivals."},
-            {"id": "aftermarket", "order": 4, "label_zh": "售後通路", "label_en": "Aftermarket channel", "summary_zh": "經銷與售後養護通路（途虎不作本批 hub）。", "summary_en": "Dealer and aftermarket service channels — Tuhu is not a hub this batch."},
+            {"id": "aftermarket", "order": 4, "label_zh": "售後通路", "label_en": "Aftermarket channel", "summary_zh": "經銷與售後養護通路。", "summary_en": "Dealer and aftermarket service channels."},
             {"id": "logistics", "order": 5, "label_zh": "工業物流", "label_en": "Industrial logistics", "summary_zh": "港口、海運與第三方工業物流。", "summary_en": "Ports, ocean freight, and third-party industrial logistics."},
         ],
     },
