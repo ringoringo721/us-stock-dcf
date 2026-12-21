@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "ticker": "2580.HK",
+  "name_en": "Aux Electric",
+  "name_zh": "奧克斯電氣",
+  "updatedAt": "2026-12-21",
+  "source": {
+    "type": "curated",
+    "basis": "Industry value-chain template + curated product/market rivals for HK SC hubs (MVP + ≥HKD 100B bank cascade). Not a live supplier API dump. Prefer .HK dual-list counters on HK pages. Preview-before-merge.",
+    "notes_zh": "本頁為港股供應鏈／競爭策展種子（產業價值鏈模板＋人工策展對手）。未呼叫即時供應商 API；FMP 同業名單不作價值鏈依據。雙重上市優先港股 .HK 代號。若主力市場在中國／亞洲，階段玩家與對手優先中港／區域上市，不以美股公司名單灌水。競爭對手採產品／市場真實對手原則（參考美股 AAPL 教訓）。",
+    "notes_en": "HK curated supply-chain seed (industry value-chain template + curated rivals). No live supplier API. Dual-listed names prefer .HK. When the major market is China/Asia, stage players and rivals prefer CN/HK/regional listings — not US-company dumps. Competitors follow true product/market rivalry (AAPL lesson).",
+    "competitorRationale_zh": "競爭弧只列主力市場真實產品對手；階段玩家與對手分開；雙重上市優先 .HK；中國市場不以美股節點為預設。",
+    "competitorRationale_en": "Rival arc = true product rivals in the major market; stages ≠ rivals; dual listings prefer .HK; China-facing hubs are not US-node dumps.",
+    "modelId": "china-appliance-v1",
+    "references": [
+      "Industry model via TICKER_MODEL (HK SC)",
+      "HKEX listings + hk_market_dcf.json / expansion hub rows",
+      "AAPL curated seed shape (schema reference)",
+      "docs/hk-supply-chain-plan.md + HK BM-first cascade"
+    ]
+  },
+  "model": {
+    "id": "china-appliance-v1",
+    "label_zh": "中國家電／白電價值鏈",
+    "label_en": "China white-goods / home-appliance value chain",
+    "description_zh": "銅鋁鋼材 → 閥件／電機／注塑設備 → 零售／電商通路 → 第三方物流（家用與中央空調；自有壓縮機產能不上階段）。",
+    "description_en": "Copper/aluminum/steel → valves/motors/molding → retail channels → third-party logistics (residential and central AC; captive compressor capacity stays off stages)."
+  },
+  "stages": [
+    {
+      "id": "materials",
+      "order": 1,
+      "label_zh": "銅鋁鋼材",
+      "label_en": "Copper / aluminum / steel",
+      "summary_zh": "家電用銅、鋁與鋼材（非家電對手）。",
+      "summary_en": "Copper, aluminum, and steel inputs — not appliance rivals.",
+      "players": [
+        {
+          "ticker": "0358.HK",
+          "name_en": "Jiangxi Copper",
+          "name_zh": "江西銅業",
+          "role_zh": "江西銅業：銅鋁鋼材代表性玩家",
+          "role_en": "Jiangxi Copper: representative player in Copper / aluminum / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "2600.HK",
+          "name_en": "Chalco",
+          "name_zh": "中國鋁業",
+          "role_zh": "中國鋁業：銅鋁鋼材代表性玩家",
+          "role_en": "Chalco: representative player in Copper / aluminum / steel",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0323.HK",
+          "name_en": "Maanshan Iron & Steel",
+          "name_zh": "馬鞍山鋼鐵",
+          "role_zh": "馬鞍山鋼鐵：銅鋁鋼材代表性玩家",
+          "role_en": "Maanshan Iron & Steel: representative player in Copper / aluminum / steel",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "components",
+      "order": 2,
+      "label_zh": "閥件／電機／注塑設備",
+      "label_en": "Valves / motors / molding equipment",
+      "summary_zh": "外部閥件、電機與注塑設備（自有壓縮機產能不上階段）。",
+      "summary_en": "External valves, motors, and molding equipment — captive compressor capacity stays off stages.",
+      "players": [
+        {
+          "ticker": "2050.HK",
+          "name_en": "Sanhua Intelligent Controls",
+          "name_zh": "三花智控",
+          "role_zh": "三花智控：閥件／電機／注塑設備代表性玩家",
+          "role_en": "Sanhua Intelligent Controls: representative player in Valves / motors / molding equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0179.HK",
+          "name_en": "Johnson Electric",
+          "name_zh": "德昌電機",
+          "role_zh": "德昌電機：閥件／電機／注塑設備代表性玩家",
+          "role_en": "Johnson Electric: representative player in Valves / motors / molding equipment",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "1882.HK",
+          "name_en": "Haitian International",
+          "name_zh": "海天國際",
+          "role_zh": "海天國際：閥件／電機／注塑設備代表性玩家",
+          "role_en": "Haitian International: representative player in Valves / motors / molding equipment",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "order": 3,
+      "label_zh": "零售／電商通路",
+      "label_en": "Retail / e-commerce channels",
+      "summary_zh": "電商與商超通路（通路，非家電對手）。",
+      "summary_en": "E-commerce and hypermarket channels — channels, not appliance rivals.",
+      "players": [
+        {
+          "ticker": "9618.HK",
+          "name_en": "JD.com",
+          "name_zh": "京東",
+          "role_zh": "京東：零售／電商通路代表性玩家",
+          "role_en": "JD.com: representative player in Retail / e-commerce channels",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "9988.HK",
+          "name_en": "Alibaba",
+          "name_zh": "阿里巴巴",
+          "role_zh": "阿里巴巴：零售／電商通路代表性玩家",
+          "role_en": "Alibaba: representative player in Retail / e-commerce channels",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6808.HK",
+          "name_en": "Sun Art",
+          "name_zh": "高鑫零售",
+          "role_zh": "高鑫零售：零售／電商通路代表性玩家",
+          "role_en": "Sun Art: representative player in Retail / e-commerce channels",
+          "exchange": "HKEX"
+        }
+      ]
+    },
+    {
+      "id": "logistics",
+      "order": 4,
+      "label_zh": "第三方物流",
+      "label_en": "Third-party logistics",
+      "summary_zh": "第三方倉配與快遞（自營物流不上階段）。",
+      "summary_en": "Third-party warehouse and express — captive logistics stays off stages.",
+      "players": [
+        {
+          "ticker": "2618.HK",
+          "name_en": "JD Logistics",
+          "name_zh": "京東物流",
+          "role_zh": "京東物流：第三方物流代表性玩家",
+          "role_en": "JD Logistics: representative player in Third-party logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "6936.HK",
+          "name_en": "SF Holding",
+          "name_zh": "順豐控股",
+          "role_zh": "順豐控股：第三方物流代表性玩家",
+          "role_en": "SF Holding: representative player in Third-party logistics",
+          "exchange": "HKEX"
+        },
+        {
+          "ticker": "0636.HK",
+          "name_en": "KLN",
+          "name_zh": "嘉里物流",
+          "role_zh": "嘉里物流：第三方物流代表性玩家",
+          "role_en": "KLN: representative player in Third-party logistics",
+          "exchange": "HKEX"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "ticker": "0300.HK",
+      "name_en": "Midea Group",
+      "name_zh": "美的集團",
+      "basis_zh": "空調對手",
+      "basis_en": "Air-conditioner rival",
+      "exchange": "HKEX"
+    },
+    {
+      "ticker": "000651.SZ",
+      "name_en": "Gree Electric",
+      "name_zh": "格力電器",
+      "basis_zh": "空調對手",
+      "basis_en": "Air-conditioner rival",
+      "exchange": "SZSE",
+      "listedInApp": false
+    },
+    {
+      "ticker": "6690.HK",
+      "name_en": "Haier Smart Home",
+      "name_zh": "海爾智家",
+      "basis_zh": "空調對手",
+      "basis_en": "Air-conditioner rival",
+      "exchange": "HKEX"
+    }
+  ]
+}
