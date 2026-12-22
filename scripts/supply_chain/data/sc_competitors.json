@@ -36647,5 +36647,73 @@
       "汽車轉向系統對手",
       "Auto steering rival"
     ]
+  ],
+  "0300.HK": [
+    [
+      "6690.HK",
+      "白電對手",
+      "White-goods rival"
+    ],
+    [
+      "000651.SZ",
+      "空調對手",
+      "Air-conditioner rival"
+    ],
+    [
+      "0921.HK",
+      "暖通／冰洗對手",
+      "HVAC / fridge-washer rival"
+    ]
+  ],
+  "6690.HK": [
+    [
+      "0300.HK",
+      "白電對手",
+      "White-goods rival"
+    ],
+    [
+      "000651.SZ",
+      "空調對手",
+      "Air-conditioner rival"
+    ],
+    [
+      "0921.HK",
+      "暖通／冰洗對手",
+      "HVAC / fridge-washer rival"
+    ]
+  ],
+  "0921.HK": [
+    [
+      "0300.HK",
+      "白電對手",
+      "White-goods rival"
+    ],
+    [
+      "6690.HK",
+      "白電對手",
+      "White-goods rival"
+    ],
+    [
+      "000651.SZ",
+      "空調對手",
+      "Air-conditioner rival"
+    ]
+  ],
+  "2580.HK": [
+    [
+      "0300.HK",
+      "空調對手",
+      "Air-conditioner rival"
+    ],
+    [
+      "000651.SZ",
+      "空調對手",
+      "Air-conditioner rival"
+    ],
+    [
+      "6690.HK",
+      "空調對手",
+      "Air-conditioner rival"
+    ]
   ]
 }
