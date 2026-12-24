@@ -242,10 +242,10 @@
         "otherPayables": 108000000,
         "accruedExpenses": 0,
         "shortTermDebt": 750000000,
-        "capitalLeaseObligationsCurrent": 0,
+        "capitalLeaseObligationsCurrent": 119000000,
         "taxPayables": 108000000,
         "deferredRevenue": 0,
-        "otherCurrentLiabilities": 2257000000,
+        "otherCurrentLiabilities": 2138000000,
         "totalCurrentLiabilities": 4637000000,
         "longTermDebt": 6311000000,
         "capitalLeaseObligationsNonCurrent": 315000000,
@@ -254,7 +254,7 @@
         "otherNonCurrentLiabilities": 260000000,
         "totalNonCurrentLiabilities": 8358000000,
         "otherLiabilities": 0,
-        "capitalLeaseObligations": 315000000,
+        "capitalLeaseObligations": 434000000,
         "totalLiabilities": 12995000000,
         "treasuryStock": -53807000000,
         "preferredStock": 0,
@@ -268,8 +268,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 17610000000,
         "totalInvestments": 3819000000,
-        "totalDebt": 7376000000,
-        "netDebt": 5509000000
+        "totalDebt": 7495000000,
+        "netDebt": 5628000000
       },
       {
         "date": "2024-12-31",
@@ -571,7 +571,7 @@
         "operatingCashFlow": 1959000000,
         "capitalExpenditure": -525000000,
         "freeCashFlow": 1434000000,
-        "incomeTaxesPaid": 0,
+        "incomeTaxesPaid": 1457000000,
         "interestPaid": 256000000
       },
       {
@@ -1819,10 +1819,10 @@
         "otherPayables": 108000000,
         "accruedExpenses": 0,
         "shortTermDebt": 750000000,
-        "capitalLeaseObligationsCurrent": 0,
+        "capitalLeaseObligationsCurrent": 119000000,
         "taxPayables": 108000000,
         "deferredRevenue": 0,
-        "otherCurrentLiabilities": 2257000000,
+        "otherCurrentLiabilities": 2138000000,
         "totalCurrentLiabilities": 4637000000,
         "longTermDebt": 6311000000,
         "capitalLeaseObligationsNonCurrent": 315000000,
@@ -1831,7 +1831,7 @@
         "otherNonCurrentLiabilities": 260000000,
         "totalNonCurrentLiabilities": 8358000000,
         "otherLiabilities": 0,
-        "capitalLeaseObligations": 315000000,
+        "capitalLeaseObligations": 434000000,
         "totalLiabilities": 12995000000,
         "treasuryStock": -53807000000,
         "preferredStock": 0,
@@ -1845,8 +1845,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 17610000000,
         "totalInvestments": 3819000000,
-        "totalDebt": 7376000000,
-        "netDebt": 5509000000
+        "totalDebt": 7495000000,
+        "netDebt": 5628000000
       },
       {
         "date": "2025-09-30",
@@ -2904,8 +2904,8 @@
         "operatingCashFlow": 875000000,
         "capitalExpenditure": -126000000,
         "freeCashFlow": 749000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 124000000,
+        "interestPaid": 48000000
       },
       {
         "date": "2026-06-30",
@@ -2953,8 +2953,8 @@
         "operatingCashFlow": 523000000,
         "capitalExpenditure": -223000000,
         "freeCashFlow": 300000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 245000000,
+        "interestPaid": 82000000
       },
       {
         "date": "2026-03-31",
@@ -3051,8 +3051,8 @@
         "operatingCashFlow": 583000000,
         "capitalExpenditure": -117000000,
         "freeCashFlow": 466000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 213000000,
+        "interestPaid": 87000000
       },
       {
         "date": "2025-09-30",

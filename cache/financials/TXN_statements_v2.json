@@ -571,8 +571,8 @@
         "operatingCashFlow": 7153000000,
         "capitalExpenditure": -4550000000,
         "freeCashFlow": 2603000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 335000000,
+        "interestPaid": 542000000
       },
       {
         "date": "2024-12-31",
@@ -670,7 +670,7 @@
         "capitalExpenditure": -5071000000,
         "freeCashFlow": 1349000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 321000000
       },
       {
         "date": "2022-12-31",
@@ -719,7 +719,7 @@
         "capitalExpenditure": -2797000000,
         "freeCashFlow": 5923000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 198000000
       },
       {
         "date": "2021-12-31",
@@ -768,7 +768,7 @@
         "capitalExpenditure": -2462000000,
         "freeCashFlow": 6294000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 181000000
       }
     ]
   },
@@ -3051,8 +3051,8 @@
         "operatingCashFlow": 2254000000,
         "capitalExpenditure": -925000000,
         "freeCashFlow": 1329000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 89000000,
+        "interestPaid": 542000000
       },
       {
         "date": "2025-09-30",
@@ -3444,7 +3444,7 @@
         "capitalExpenditure": -1148000000,
         "freeCashFlow": 776000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 321000000
       },
       {
         "date": "2023-09-30",
@@ -3640,7 +3640,7 @@
         "capitalExpenditure": -967000000,
         "freeCashFlow": 1075000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 198000000
       },
       {
         "date": "2022-09-30",
@@ -3836,7 +3836,7 @@
         "capitalExpenditure": -1282000000,
         "freeCashFlow": 1075000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 181000000
       }
     ]
   }

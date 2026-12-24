@@ -242,10 +242,10 @@
         "otherPayables": 0,
         "accruedExpenses": 0,
         "shortTermDebt": 44420000,
-        "capitalLeaseObligationsCurrent": 0,
+        "capitalLeaseObligationsCurrent": 19522000,
         "taxPayables": 0,
         "deferredRevenue": 0,
-        "otherCurrentLiabilities": 817145000,
+        "otherCurrentLiabilities": 797623000,
         "totalCurrentLiabilities": 1068231000,
         "longTermDebt": 2128581999,
         "capitalLeaseObligationsNonCurrent": 0,
@@ -254,7 +254,7 @@
         "otherNonCurrentLiabilities": 185401000,
         "totalNonCurrentLiabilities": 2470706000,
         "otherLiabilities": 0,
-        "capitalLeaseObligations": 0,
+        "capitalLeaseObligations": 19522000,
         "totalLiabilities": 3538937000,
         "treasuryStock": -1735281000,
         "preferredStock": 0,
@@ -268,8 +268,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 6315166000,
         "totalInvestments": 0,
-        "totalDebt": 2173001999,
-        "netDebt": 1950762999
+        "totalDebt": 2192523999,
+        "netDebt": 1970284999
       },
       {
         "date": "2024-12-28",
@@ -572,7 +572,7 @@
         "capitalExpenditure": -71843000,
         "freeCashFlow": 558354000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 104200000
       },
       {
         "date": "2024-12-28",
@@ -621,7 +621,7 @@
         "capitalExpenditure": -49310000,
         "freeCashFlow": 637506000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 97700000
       },
       {
         "date": "2023-12-30",
@@ -719,7 +719,7 @@
         "capitalExpenditure": -69522000,
         "freeCashFlow": 263030000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 77200000
       },
       {
         "date": "2021-12-31",
@@ -768,7 +768,7 @@
         "capitalExpenditure": -51551000,
         "freeCashFlow": 371848000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 50600000
       }
     ]
   },
@@ -1819,10 +1819,10 @@
         "otherPayables": 0,
         "accruedExpenses": 0,
         "shortTermDebt": 44420000,
-        "capitalLeaseObligationsCurrent": 0,
+        "capitalLeaseObligationsCurrent": 19522000,
         "taxPayables": 0,
         "deferredRevenue": 0,
-        "otherCurrentLiabilities": 817145000,
+        "otherCurrentLiabilities": 797623000,
         "totalCurrentLiabilities": 1068231000,
         "longTermDebt": 2128581999,
         "capitalLeaseObligationsNonCurrent": 0,
@@ -1831,7 +1831,7 @@
         "otherNonCurrentLiabilities": 185401000,
         "totalNonCurrentLiabilities": 2470706000,
         "otherLiabilities": 0,
-        "capitalLeaseObligations": 0,
+        "capitalLeaseObligations": 19522000,
         "totalLiabilities": 3538937000,
         "treasuryStock": -1735281000,
         "preferredStock": 0,
@@ -1845,8 +1845,8 @@
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 6315166000,
         "totalInvestments": 0,
-        "totalDebt": 2173001999,
-        "netDebt": 1950762999
+        "totalDebt": 2192523999,
+        "netDebt": 1970284999
       },
       {
         "date": "2025-09-27",
@@ -2905,7 +2905,7 @@
         "capitalExpenditure": 268000,
         "freeCashFlow": 84915000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 22400000
       },
       {
         "date": "2026-07-04",
@@ -2954,7 +2954,7 @@
         "capitalExpenditure": -10695000,
         "freeCashFlow": 87029000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 25400000
       },
       {
         "date": "2026-04-04",
@@ -3003,7 +3003,7 @@
         "capitalExpenditure": -7939000,
         "freeCashFlow": 57667000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 25200000
       },
       {
         "date": "2026-01-03",
@@ -3052,7 +3052,7 @@
         "capitalExpenditure": 4188000,
         "freeCashFlow": 194907000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 33000000
       },
       {
         "date": "2025-09-27",
@@ -3101,7 +3101,7 @@
         "capitalExpenditure": -20266000,
         "freeCashFlow": 156075000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 25500000
       },
       {
         "date": "2025-06-28",
@@ -3150,7 +3150,7 @@
         "capitalExpenditure": -28188000,
         "freeCashFlow": 93815000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 21000000
       },
       {
         "date": "2025-03-29",
@@ -3199,7 +3199,7 @@
         "capitalExpenditure": -33732000,
         "freeCashFlow": 107402000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 24700000
       },
       {
         "date": "2024-12-28",
@@ -3248,7 +3248,7 @@
         "capitalExpenditure": -13141000,
         "freeCashFlow": 226593000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 22100000
       },
       {
         "date": "2024-09-28",
@@ -3297,7 +3297,7 @@
         "capitalExpenditure": -11409000,
         "freeCashFlow": 145256000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 24500000
       },
       {
         "date": "2024-06-29",
@@ -3395,7 +3395,7 @@
         "capitalExpenditure": -13823000,
         "freeCashFlow": 127078000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 27900000
       },
       {
         "date": "2023-12-30",
@@ -3444,7 +3444,7 @@
         "capitalExpenditure": -15534000,
         "freeCashFlow": 240153000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 25800000
       },
       {
         "date": "2023-09-30",
@@ -3493,7 +3493,7 @@
         "capitalExpenditure": -21330000,
         "freeCashFlow": 197823000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 31300000
       },
       {
         "date": "2023-07-01",
@@ -3542,7 +3542,7 @@
         "capitalExpenditure": -23010000,
         "freeCashFlow": 38938000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 31600000
       },
       {
         "date": "2023-04-01",
@@ -3591,7 +3591,7 @@
         "capitalExpenditure": -27110000,
         "freeCashFlow": 64892000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 30500000
       },
       {
         "date": "2022-12-31",
@@ -3640,7 +3640,7 @@
         "capitalExpenditure": -16375000,
         "freeCashFlow": 142728000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 20200000
       },
       {
         "date": "2022-10-01",
@@ -3738,7 +3738,7 @@
         "capitalExpenditure": -17636000,
         "freeCashFlow": 87166000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 16000000
       },
       {
         "date": "2022-04-02",
@@ -3836,7 +3836,7 @@
         "capitalExpenditure": -16819000,
         "freeCashFlow": 60540000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 12100000
       }
     ]
   }

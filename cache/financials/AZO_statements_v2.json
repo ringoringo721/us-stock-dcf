@@ -1606,7 +1606,7 @@
         "fiscalYear": "2027",
         "period": "Q1",
         "cashAndCashEquivalents": 293050000,
-        "shortTermInvestments": 30435000,
+        "shortTermInvestments": 0,
         "cashAndShortTermInvestments": 293050000,
         "netReceivables": 774265000,
         "accountsReceivables": 774265000,
@@ -1617,11 +1617,11 @@
         "totalCurrentAssets": 9118974000,
         "propertyPlantEquipmentNet": 11455855000,
         "goodwill": 302645000,
-        "intangibleAssets": 53600000,
-        "goodwillAndIntangibleAssets": 356245000,
-        "longTermInvestments": 169970500,
-        "taxAssets": 0,
-        "otherNonCurrentAssets": 448599500,
+        "intangibleAssets": 0,
+        "goodwillAndIntangibleAssets": 302645000,
+        "longTermInvestments": 0,
+        "taxAssets": 161142000,
+        "otherNonCurrentAssets": 511028000,
         "totalNonCurrentAssets": 12430670000,
         "otherAssets": 0,
         "totalAssets": 21549644000,
@@ -1631,7 +1631,7 @@
         "accruedExpenses": 1193661000,
         "shortTermDebt": 0,
         "capitalLeaseObligationsCurrent": 301357000,
-        "taxPayables": 0,
+        "taxPayables": 123468000,
         "deferredRevenue": 0,
         "otherCurrentLiabilities": 123468000,
         "totalCurrentLiabilities": 10280762000,
@@ -1639,23 +1639,23 @@
         "capitalLeaseObligationsNonCurrent": 3321676000,
         "deferredRevenueNonCurrent": 0,
         "deferredTaxLiabilitiesNonCurrent": 738308000,
-        "otherNonCurrentLiabilities": 854750999,
+        "otherNonCurrentLiabilities": 854751000,
         "totalNonCurrentLiabilities": 14197372000,
         "otherLiabilities": 0,
         "capitalLeaseObligations": 3623033000,
         "totalLiabilities": 24478134000,
         "treasuryStock": -2439104000,
         "preferredStock": 0,
-        "commonStock": -2928490000,
+        "commonStock": 167000,
         "retainedEarnings": -2202722000,
         "additionalPaidInCapital": 2117559000,
         "accumulatedOtherComprehensiveIncomeLoss": -404390000,
-        "otherTotalStockholdersEquity": 2928490000,
+        "otherTotalStockholdersEquity": 0,
         "totalStockholdersEquity": -2928490000,
         "totalEquity": -2928490000,
         "minorityInterest": 0,
         "totalLiabilitiesAndTotalEquity": 21549644000,
-        "totalInvestments": 200405500,
+        "totalInvestments": 0,
         "totalDebt": 12905670000,
         "netDebt": 12612620000
       },
@@ -2954,7 +2954,7 @@
         "capitalExpenditure": -436101000,
         "freeCashFlow": 693429000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 413463000
       },
       {
         "date": "2026-05-09",
@@ -3150,7 +3150,7 @@
         "capitalExpenditure": -441634000,
         "freeCashFlow": 511121000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 413026000
       },
       {
         "date": "2025-05-10",
@@ -3346,7 +3346,7 @@
         "capitalExpenditure": -346786000,
         "freeCashFlow": 723464000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 353819000
       },
       {
         "date": "2024-05-04",
@@ -3542,7 +3542,7 @@
         "capitalExpenditure": -366216000,
         "freeCashFlow": 701796000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 260866000
       },
       {
         "date": "2023-05-06",
@@ -3738,7 +3738,7 @@
         "capitalExpenditure": -303041000,
         "freeCashFlow": 924980000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 178561000
       },
       {
         "date": "2022-05-07",

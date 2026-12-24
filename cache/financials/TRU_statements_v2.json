@@ -571,8 +571,8 @@
         "operatingCashFlow": 987600000,
         "capitalExpenditure": -326000000,
         "freeCashFlow": 661600000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 259700000,
+        "interestPaid": 234300000
       },
       {
         "date": "2024-12-31",
@@ -3248,7 +3248,7 @@
         "capitalExpenditure": -117100000,
         "freeCashFlow": 136900000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 261000000
       },
       {
         "date": "2024-09-30",
@@ -3444,7 +3444,7 @@
         "capitalExpenditure": -97500000,
         "freeCashFlow": 101000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 281200000
       },
       {
         "date": "2023-09-30",
@@ -3640,7 +3640,7 @@
         "capitalExpenditure": -105700000,
         "freeCashFlow": 116100000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 221100000
       },
       {
         "date": "2022-09-30",
@@ -3836,7 +3836,7 @@
         "capitalExpenditure": -66100000,
         "freeCashFlow": 82000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 109100000
       }
     ]
   }

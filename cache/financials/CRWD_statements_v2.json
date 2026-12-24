@@ -2904,8 +2904,8 @@
         "operatingCashFlow": 665176000,
         "capitalExpenditure": -162756000,
         "freeCashFlow": 502420000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 13358000,
+        "interestPaid": 11250000
       },
       {
         "date": "2026-07-31",
@@ -3150,7 +3150,7 @@
         "capitalExpenditure": -47786000,
         "freeCashFlow": 285046000,
         "incomeTaxesPaid": 9005000,
-        "interestPaid": 0
+        "interestPaid": -11250000
       },
       {
         "date": "2025-04-30",

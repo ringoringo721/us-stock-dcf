@@ -571,8 +571,8 @@
         "operatingCashFlow": 1785000000,
         "capitalExpenditure": -807000000,
         "freeCashFlow": 978000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 192000000,
+        "interestPaid": 229000000
       },
       {
         "date": "2024-12-31",
@@ -2904,8 +2904,8 @@
         "operatingCashFlow": 557000000,
         "capitalExpenditure": -131000000,
         "freeCashFlow": 426000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 132000000,
+        "interestPaid": 45000000
       },
       {
         "date": "2026-06-30",
@@ -2953,8 +2953,8 @@
         "operatingCashFlow": 112000000,
         "capitalExpenditure": -128000000,
         "freeCashFlow": -16000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 296000000,
+        "interestPaid": 78000000
       },
       {
         "date": "2026-03-31",
@@ -3003,7 +3003,7 @@
         "capitalExpenditure": -186000000,
         "freeCashFlow": 41000000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 32000000
       },
       {
         "date": "2025-12-31",
@@ -3051,8 +3051,8 @@
         "operatingCashFlow": 629000000,
         "capitalExpenditure": -205000000,
         "freeCashFlow": 424000000,
-        "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "incomeTaxesPaid": 30000000,
+        "interestPaid": 80000000
       },
       {
         "date": "2025-09-30",
@@ -3640,7 +3640,7 @@
         "capitalExpenditure": -172700000,
         "freeCashFlow": 257800000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 38400000
       },
       {
         "date": "2022-09-30",
@@ -3738,7 +3738,7 @@
         "capitalExpenditure": -80900000,
         "freeCashFlow": 35400000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 39500000
       },
       {
         "date": "2022-03-31",
@@ -3787,7 +3787,7 @@
         "capitalExpenditure": -139800000,
         "freeCashFlow": 30100000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 44800000
       },
       {
         "date": "2021-12-31",
@@ -3836,7 +3836,7 @@
         "capitalExpenditure": -101800000,
         "freeCashFlow": 255600000,
         "incomeTaxesPaid": 0,
-        "interestPaid": 0
+        "interestPaid": 36200000
       }
     ]
   }
