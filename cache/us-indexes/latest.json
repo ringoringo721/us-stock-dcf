@@ -8,7 +8,7 @@
       "historical-price-eod/full"
     ]
   },
-  "capturedAt": "2026-12-24T22:39:12.714Z",
+  "capturedAt": "2026-12-25T22:23:46.614Z",
   "indexes": [
     {
       "id": "GSPC",
@@ -16,8 +16,8 @@
       "kind": "major",
       "labelZh": "標普500",
       "labelEn": "S&P 500",
-      "price": 7432.9,
-      "changePct": 0.7381,
+      "price": 7430.93,
+      "changePct": 0.7114,
       "sparkline": [
         7720.39,
         7580.07,
@@ -58,7 +58,7 @@
         7349.16,
         7318.07,
         7378.44,
-        7432.9
+        7430.93
       ]
     },
     {
@@ -67,7 +67,7 @@
       "kind": "major",
       "labelZh": "納斯達克綜合",
       "labelEn": "NASDAQ Composite",
-      "price": 25187.1508,
+      "price": 25187.15,
       "changePct": 0.63202,
       "sparkline": [
         26184.72,
@@ -118,8 +118,8 @@
       "kind": "major",
       "labelZh": "道瓊斯",
       "labelEn": "Dow Jones",
-      "price": 50539.15,
-      "changePct": 0.86354,
+      "price": 50539.1,
+      "changePct": 0.86336,
       "sparkline": [
         52342.56,
         51770.31,
@@ -169,8 +169,8 @@
       "kind": "major",
       "labelZh": "羅素2000",
       "labelEn": "Russell 2000",
-      "price": 2701.39694,
-      "changePct": 0.46926,
+      "price": 2701.4,
+      "changePct": 0.46936,
       "sparkline": [
         2859.22,
         2811.84,
@@ -211,7 +211,7 @@
         2695.66,
         2676.87,
         2688.78,
-        2701.39694
+        2701.4
       ]
     },
     {
