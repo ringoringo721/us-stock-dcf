@@ -378,6 +378,14 @@ BATCH6F_AUTO_PARTS_HUBS: list[str] = [
     "1057.HK",
 ]
 
+# Batch 6g — China white goods / household appliances (≥5B leftover cluster).
+BATCH6G_APPLIANCE_HUBS: list[str] = [
+    "0300.HK",
+    "6690.HK",
+    "0921.HK",
+    "2580.HK",
+]
+
 
 # Batch 2 — energy mega / coal / OFS (skip 0883/0386 already in HUBS).
 BATCH2_ENERGY_HUBS: list[str] = [
@@ -388,7 +396,7 @@ BATCH2_ENERGY_HUBS: list[str] = [
     "2883.HK",
 ]
 
-ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH6E_AUTO_PARTS_HUBS, *BATCH6F_AUTO_PARTS_HUBS, *BATCH2_ENERGY_HUBS]))
+ALL_HK_SC_HUBS: list[str] = list(dict.fromkeys([*HUBS, *BATCH1_BANK_HUBS, *BATCH3_INTERNET_HUBS, *BATCH4_INS_TELECOM_HUBS, *BATCH5A_PROPERTY_HUBS, *BATCH5B_PROP_MGMT_HUBS, *BATCH5C_REIT_LANDLORD_HUBS, *BATCH5D_BIOTECH_HUBS, *BATCH5E_BROKER_HUBS, *BATCH5F_CXO_HUBS, *BATCH5G_SEMI_HUBS, *BATCH5H_OPTICAL_HUBS, *BATCH5I_OEM_EMS_HUBS, *BATCH5J_AUTO_BATTERY_HUBS, *BATCH5K_SHIPPING_HUBS, *BATCH5L_PORT_HUBS, *BATCH5M_EXPRESS_HUBS, *BATCH5N_EPC_HUBS, *BATCH5O_CITY_GAS_HUBS, *BATCH5P_RESTAURANT_HUBS, *BATCH5Q_SPORTSWEAR_HUBS, *BATCH5R_MACAU_GAMING_HUBS, *BATCH5S_BEVERAGE_CPG_HUBS, *BATCH5T_EXPRESSWAY_HUBS, *BATCH5U_WATER_HUBS, *BATCH5V_GOLD_HUBS, *BATCH5W_AIRLINE_HUBS, *BATCH5X_COPPER_HUBS, *BATCH5Y_ALUMINUM_HUBS, *BATCH5Z_STEEL_HUBS, *BATCH6A_CEMENT_HUBS, *BATCH6B_IPP_HUBS, *BATCH6C_RENEWABLE_HUBS, *BATCH6D_AUTO_OEM_HUBS, *BATCH6E_AUTO_PARTS_HUBS, *BATCH6F_AUTO_PARTS_HUBS, *BATCH6G_APPLIANCE_HUBS, *BATCH2_ENERGY_HUBS]))
 
 # Hub-only stage label/summary patches (keep shared model_id; align labels to curated players).
 HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
@@ -766,6 +774,31 @@ HUB_STAGE_LABEL_OVERRIDES: dict[str, dict[str, dict[str, str]]] = {
             "summary_en": "Cylinder-block casting and machining line equipment — not block rivals.",
         },
     },
+    # Batch 6g — Midea/Aux make compressors in-house; stage is external valves/motors/molding.
+    "0300.HK": {
+        "components": {
+            "label_zh": "閥件／電機／注塑設備",
+            "label_en": "Valves / motors / molding equipment",
+            "summary_zh": "外部閥件、電機與注塑設備（美芝壓縮機自製不上階段）。",
+            "summary_en": "External valves, motors, and molding equipment — captive GMCC compressors stay off stages.",
+        },
+    },
+    "2580.HK": {
+        "components": {
+            "label_zh": "閥件／電機／注塑設備",
+            "label_en": "Valves / motors / molding equipment",
+            "summary_zh": "外部閥件、電機與注塑設備（自有壓縮機產能不上階段）。",
+            "summary_en": "External valves, motors, and molding equipment — captive compressor capacity stays off stages.",
+        },
+    },
+    "6690.HK": {
+        "logistics": {
+            "label_zh": "第三方物流",
+            "label_en": "Third-party logistics",
+            "summary_zh": "第三方倉配與快遞（日日順／統倉自營物流不上階段）。",
+            "summary_en": "Third-party warehouse and express — RRS / Gooday captive logistics stays off stages.",
+        },
+    },
     # Batch 6e — Hesai sells lidar into ADAS / robotaxi stacks, not Tuhu aftermarket.
     "2525.HK": {
         "materials": {
@@ -1108,6 +1141,22 @@ HUB_MODEL_DESCRIPTION_OVERRIDES: dict[str, dict[str, str]] = {
     "1057.HK": {
         "description_zh": "鋼鋁／材料 → 產線設備 → 整車 OEM 客戶 → 售後通路 → 工業物流（轉向系統；耐世特只列對手）。",
         "description_en": "Steel/aluminum → line equipment → OEM customers → aftermarket → logistics (steering; Nexteer rivals only).",
+    },
+    "0300.HK": {
+        "description_zh": "銅鋁鋼材 → 閥件／電機／注塑設備 → 零售／電商通路 → 第三方物流（智能家居為主；美芝壓縮機自製不上階段）。",
+        "description_en": "Copper/aluminum/steel → valves/motors/molding → retail channels → third-party logistics (smart home core; captive GMCC compressors stay off stages).",
+    },
+    "6690.HK": {
+        "description_zh": "銅鋁鋼材 → 壓縮機／閥件／電機 → 零售／電商通路 → 第三方物流（冰箱／洗衣／空調／廚電；日日順自營物流不上階段）。",
+        "description_en": "Copper/aluminum/steel → compressors/valves/motors → retail channels → third-party logistics (fridge/washer/AC/kitchen; RRS captive logistics stays off stages).",
+    },
+    "0921.HK": {
+        "description_zh": "銅鋁鋼材 → 壓縮機／閥件／電機 → 零售／電商通路 → 第三方物流（暖通＋冰洗；海信日立合併附屬不上階段）。",
+        "description_en": "Copper/aluminum/steel → compressors/valves/motors → retail channels → third-party logistics (HVAC plus fridge/washer; Hisense Hitachi affiliate stays off stages).",
+    },
+    "2580.HK": {
+        "description_zh": "銅鋁鋼材 → 閥件／電機／注塑設備 → 零售／電商通路 → 第三方物流（家用與中央空調；自有壓縮機產能不上階段）。",
+        "description_en": "Copper/aluminum/steel → valves/motors/molding → retail channels → third-party logistics (residential and central AC; captive compressor capacity stays off stages).",
     },
     "3369.HK": {
         "description_zh": "碼頭設備／港口工程 → 乾散／能源海運客戶 → 鐵路／機車疏運 → 電力 offtaker → 煤炭貨主；同業港口只列對手。",
