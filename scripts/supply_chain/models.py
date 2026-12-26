@@ -4935,6 +4935,19 @@ MODELS: dict[str, dict] = {
             {"id": "logistics", "order": 4, "label_zh": "第三方物流", "label_en": "Third-party logistics", "summary_zh": "第三方倉配與快遞（自營物流不上階段）。", "summary_en": "Third-party warehouse and express — captive logistics stays off stages."},
         ],
     },
+    "china-diversified-mining-v1": {
+        "label_zh": "中國多金屬礦業價值鏈",
+        "label_en": "China diversified-metals mining value chain",
+        "description_zh": "礦山設備 → 選冶化學品 → 礦山電力／能源 → 港口／海運物流 → 金屬下游 offtake。同業礦企只列對手；自有礦山與冶煉不上階段。",
+        "description_en": "Mining equipment → process chemicals → mine power/energy → port/marine logistics → downstream metal offtake. Peer miners stay rivals only; own mines and smelters stay off stages.",
+        "stages": [
+            {"id": "equipment", "order": 1, "label_zh": "礦山設備 OEM", "label_en": "Mining equipment OEMs", "summary_zh": "露天／井下常用工程與礦山設備。", "summary_en": "Surface and underground mining / civil equipment."},
+            {"id": "chemicals", "order": 2, "label_zh": "選冶化學品", "label_en": "Process chemicals", "summary_zh": "選礦／冶煉化學品與特化供應。", "summary_en": "Beneficiation and metallurgical specialty chemicals."},
+            {"id": "energy", "order": 3, "label_zh": "礦山電力／能源", "label_en": "Mine power / energy", "summary_zh": "礦山用電與燃料／電力鄰近。", "summary_en": "Mine electricity and fuel / power adjacency."},
+            {"id": "logistics", "order": 4, "label_zh": "港口／海運物流", "label_en": "Port / marine logistics", "summary_zh": "精礦與金屬產品港口與海運。", "summary_en": "Concentrate and metal-product port and ocean logistics."},
+            {"id": "offtake", "order": 5, "label_zh": "金屬下游 offtake", "label_en": "Downstream metal offtake", "summary_zh": "珠寶、覆銅板與電氣等下游需求方（非礦業對手）。", "summary_en": "Jewellery, copper-clad laminate, and electrical demand — not mining rivals."},
+        ],
+    },
     "cre-services-v1": {
         "label_zh": "房地產服務／經紀價值鏈",
         "label_en": "Commercial real-estate services value chain",
@@ -6858,6 +6871,8 @@ TICKER_MODEL: dict[str, str] = {
     "6690.HK": "china-appliance-v1",
     "0921.HK": "china-appliance-v1",
     "2580.HK": "china-appliance-v1",
+    "2899.HK": "china-diversified-mining-v1",
+    "3993.HK": "china-diversified-mining-v1",
     "0981.HK": "semiconductor-foundry-v1",
     "1347.HK": "semiconductor-foundry-v1",
     "6809.HK": "semiconductor-fabless-v1",

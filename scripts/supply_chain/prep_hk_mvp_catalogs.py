@@ -361,6 +361,8 @@ ENTITIES: dict[str, dict[str, str]] = {
     "2050.HK": {"name_en": "Sanhua Intelligent Controls", "name_zh": "三花智控", "exchange": "HKEX"},
     "000651.SZ": {"name_en": "Gree Electric", "name_zh": "格力電器", "exchange": "SZSE"},
     "600619.SS": {"name_en": "Shanghai Highly", "name_zh": "海立股份", "exchange": "SSE"},
+    # Batch 6h — diversified metals miners. 2899 already listed; 3993 is the peer hub.
+    "3993.HK": {"name_en": "CMOC Group", "name_zh": "洛陽鉬業", "exchange": "HKEX"},
 
     # Batch 5b — property management (物管)
     "1209.HK": {"name_en": "Mixc Lifestyle", "name_zh": "華潤萬象生活", "exchange": "HKEX"},
@@ -1660,6 +1662,17 @@ COMPETITORS: dict[str, list[list[str]]] = {
         ["0300.HK", "空調對手", "Air-conditioner rival"],
         ["000651.SZ", "空調對手", "Air-conditioner rival"],
         ["6690.HK", "空調對手", "Air-conditioner rival"],
+    ],
+    # Batch 6h — diversified miners. Copper peers are rivals; 2259 Zijin Gold stays off (affiliate).
+    "2899.HK": [
+        ["3993.HK", "多金屬礦對手", "Diversified-metals mining rival"],
+        ["0358.HK", "銅／有色礦對手", "Copper / base-metal mining rival"],
+        ["1208.HK", "銅／有色礦對手", "Copper / base-metal mining rival"],
+    ],
+    "3993.HK": [
+        ["2899.HK", "多金屬礦對手", "Diversified-metals mining rival"],
+        ["0358.HK", "銅／有色礦對手", "Copper / base-metal mining rival"],
+        ["1208.HK", "銅／有色礦對手", "Copper / base-metal mining rival"],
     ],
 }
 
@@ -3210,6 +3223,23 @@ OVERRIDES: dict[str, dict[str, list[str]]] = {
         "channels": ["9618.HK", "9988.HK", "6808.HK"],
         "logistics": ["2618.HK", "6936.HK", "0636.HK"],
     },
+    # Batch 6h — diversified miners. Own mines/smelters off stages; no 2259 affiliate.
+    "2899.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        # Gold jewellery plus copper CCL / electrical offtake.
+        "offtake": ["1929.HK", "1888.HK", "1072.HK"],
+    },
+    "3993.HK": {
+        "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+        "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+        "energy": ["1088.HK", "0836.HK", "0902.HK"],
+        "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+        # Copper electrical offtake plus CATL cobalt / battery demand.
+        "offtake": ["1888.HK", "1072.HK", "3750.HK"],
+    },
 }
 
 
@@ -3474,6 +3504,14 @@ CHINA_APPLIANCE_PLAYERS: dict[str, list[str]] = {
     "logistics": ["2618.HK", "6936.HK", "0636.HK"],
 }
 
+CHINA_DIVERSIFIED_MINING_PLAYERS: dict[str, list[str]] = {
+    "equipment": ["1157.HK", "0631.HK", "3339.HK"],
+    "chemicals": ["0148.HK", "0189.HK", "0546.HK"],
+    "energy": ["1088.HK", "0836.HK", "0902.HK"],
+    "logistics": ["0144.HK", "1919.HK", "0316.HK"],
+    "offtake": ["1929.HK", "1888.HK", "1072.HK"],
+}
+
 
 CHINA_COAL_PLAYERS: dict[str, list[str]] = {
     "equipment": ["1157.HK", "1766.HK", "3898.HK"],
@@ -3601,6 +3639,9 @@ def main() -> int:
     }
     players["china-appliance-v1"] = {
         sid: list(ticks) for sid, ticks in CHINA_APPLIANCE_PLAYERS.items()
+    }
+    players["china-diversified-mining-v1"] = {
+        sid: list(ticks) for sid, ticks in CHINA_DIVERSIFIED_MINING_PLAYERS.items()
     }
     # Do NOT overwrite shared semiconductor-fabless/foundry defaults here —
     # those templates are global (TSM/INTC/NVDA fall-through). HK Batch5g
